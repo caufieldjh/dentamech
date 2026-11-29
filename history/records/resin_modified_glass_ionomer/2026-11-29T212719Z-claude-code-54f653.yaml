@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_modified_glass_ionomer
+  path: kb/materials/resin_modified_glass_ionomer.yaml
+session:
+  id: 2026-11-29T212719Z-claude-code-54f653
+  timestamp: '2026-11-29T21:27:19Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Resin-modified glass ionomer from the stub to PROPOSED.
+  details: 'Filled composition (the glass-ionomer system, water, HEMA and the other monomers, initiator,
+    co-initiator and inhibitor extracted from commercial products), six properties (FDA setting time and
+    film thickness, fluoride release, HEMA release, the effect of delaying light activation, physical
+    properties against conventional glass ionomer), seven clinical uses, nine clinical performance rows
+    from trials and systematic reviews, five adverse effects (HEMA hazards, occupational contact dermatitis,
+    pulpal response in deep cavities, cytotoxicity, discoloration), the 21 CFR 872.3275(b) entry, ISO
+    9917-2, synonyms and three discussions. 58 quotes machine-checked; 3 url: quotes from the FDA guidance
+    and classification database are substrings of quotes on Acid-base cement. Corrected a candidate camphorquinone
+    term before use: CHEBI:28312 is chlorhexidine gluconate; CHEBI:34607 (bornane-2,3-dione) is bound.'
