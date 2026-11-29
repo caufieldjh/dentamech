@@ -1,19 +1,672 @@
 id: OHD:0001019
 name: Compomer resin-based composite
-description: A resin-based composite dental restoration material that contains fluoride-releasing silicate glass filler phase and a methacrylate based matrix with carboxylic acid functional groups.
+description: A light-cured resin-based composite modified to contain hydrophilic components, which draw water into the material after curing. It releases fluoride, less than glass ionomer cement but more than resin composite. It is used for Class I, II and V restorations, especially in children's teeth, and as a fissure sealant and orthodontic band cement.
+description_evidence:
+- reference: PMID:16790271
+  reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Their distinction is that they contain hydrophilic components, and these cause water to be drawn into the material following cure.
+  explanation: Hydrophilic components draw water in after curing. Narrative review; recorded as OTHER.
+- reference: PMID:31093618
+  reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: After visible-light curing, both restorations were finished and polished.
+  explanation: Light curing, here of Dyract eXtra in primary molars.
+- reference: PMID:40271845
+  reference_title: 'Evaluation of Factors Affecting Fluoride Release from Compomer Restorative Materials: A Systematic Review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Fifteen studies proved that compomers release less fluoride than glass ionomer cements but more than composite resins, as concluded from six studies.
+  explanation: Fluoride release between glass ionomer and composite.
+- reference: PMID:16790271
+  reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: However, clinical studies have shown these materials to perform acceptably in a variety of applications (Class I, Class II and Class V cavities, as fissure sealants and as orthodontic band cements), especially in children's teeth.
+  explanation: The uses named in the description.
 record_term:
   id: OHD:0001019
   label: compomer resin-based composite dental restoration material
 category: HYBRID
+synonyms:
+- compomer
+- polyacid-modified resin composite
+- polyacid-modified composite resin
+- PMRC
+setting_mechanisms:
+- LIGHT_CURED
+- ACID_BASE_REACTION
+composition:
+- name: Methacrylate monomers
+  role: MATRIX
+  description: The resin matrix. Bis-GMA, UDMA, HEMA and TEGDMA were the residual monomers measured from flowable compomers; which a given product contains, and in what proportion, is not stated.
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'During each time period, the number of residual monomers: bisphenol-A glycidyl methacrylate (bis-GMA), urethane dimethacrylate (UDMA), hydroxyethyl methacrylate (HEMA), and triethylene glycol dimethacrylate (TEGDMA) were determined with high-performance liquid chromatography (HPLC).'
+    explanation: The monomers measured as released from flowable compomers, so present in the matrix.
+- name: Bis-GMA
+  role: MATRIX
+  chemical:
+    preferred_term: bisphenol-A glycidyl methacrylate
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'During each time period, the number of residual monomers: bisphenol-A glycidyl methacrylate (bis-GMA), urethane dimethacrylate (UDMA), hydroxyethyl methacrylate (HEMA), and triethylene glycol dimethacrylate (TEGDMA) were determined with high-performance liquid chromatography (HPLC).'
+    explanation: Measured as a residual monomer from flowable compomers.
+- name: UDMA
+  role: MATRIX
+  chemical:
+    preferred_term: urethane dimethacrylate
+    term:
+      id: CHEBI:79946
+      label: Urethane dimethacrylate
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'During each time period, the number of residual monomers: bisphenol-A glycidyl methacrylate (bis-GMA), urethane dimethacrylate (UDMA), hydroxyethyl methacrylate (HEMA), and triethylene glycol dimethacrylate (TEGDMA) were determined with high-performance liquid chromatography (HPLC).'
+    explanation: Measured as a residual monomer from flowable compomers.
+- name: HEMA
+  role: MATRIX
+  chemical:
+    preferred_term: 2-hydroxyethyl methacrylate
+    term:
+      id: CHEBI:34288
+      label: 2-hydroxyethyl methacrylate
+  description: Whether it is one of the hydrophilic components that draw water into the cured material is not stated in the sources read.
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'During each time period, the number of residual monomers: bisphenol-A glycidyl methacrylate (bis-GMA), urethane dimethacrylate (UDMA), hydroxyethyl methacrylate (HEMA), and triethylene glycol dimethacrylate (TEGDMA) were determined with high-performance liquid chromatography (HPLC).'
+    explanation: Measured as a residual monomer from flowable compomers.
+- name: TEGDMA
+  role: MATRIX
+  description: No CHEBI term was found for it, so no chemical is bound.
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'During each time period, the number of residual monomers: bisphenol-A glycidyl methacrylate (bis-GMA), urethane dimethacrylate (UDMA), hydroxyethyl methacrylate (HEMA), and triethylene glycol dimethacrylate (TEGDMA) were determined with high-performance liquid chromatography (HPLC).'
+    explanation: Measured as a residual monomer from flowable compomers.
+- name: Acid-functional monomers
+  role: MATRIX
+  description: Monomers carrying acid groups, the "polyacid" modification. In one experimental series, raising the content of vinyl phosphonic acid and PMGDM, with reactive glass, moved properties toward glass ionomer. Which acid monomers commercial products contain is not stated.
+  evidence:
+  - reference: PMID:21783240
+    reference_title: Improving some selected properties of dental polyacid-modified composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Based on the results of this study, higher amounts of vinyl phosphonic acid (VPA), pyromellitic dianhydride glycerol dimethacrylate (PMGDM) and reactive glasses render the material with enhanced fluoride release and adhesion with properties similar to glass-ionomers whereas their decrease gives properties similar to conventional dental composite resins with improved properties such as strength and wear resistance.
+    explanation: VPA and PMGDM as acid-functional components of experimental polyacid-modified composite resins; PARTIAL because the formulations are experimental.
+- name: Ion-leachable glass filler
+  role: FILLER
+  description: A reactive (ionomer) glass. In an experimental model, silanating it was needed for strength but inhibited its acid-base reaction, and it raised water uptake over an unreactive glass.
+  evidence:
+  - reference: PMID:15387409
+    reference_title: The role of the ionomer glass component in polyacid-modified composite resin dental restorative materials.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: In order to model the processes that occur within polyacid-modified composite resin ("compomer") dental restoratives, a series of experiments has been carried out with silanated and silane-free ionomer glass G338, and silanated and silane-free unreactive glass (Raysorb T-4000).
+    explanation: Ionomer glass as the filler modelled; PARTIAL because the work uses an experimental system to model commercial compomers.
+  - reference: PMID:15387409
+    reference_title: The role of the ionomer glass component in polyacid-modified composite resin dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Overall these results demonstrate that silanation of the filler is essential for optimal physical properties but that, for the ionomer glass, it inhibits the acid-base reaction.
+    explanation: Silanation trade-off.
+  - reference: PMID:15387409
+    reference_title: The role of the ionomer glass component in polyacid-modified composite resin dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The presence of ionomer glass led to an increase in water uptake compared with the unreactive glass, regardless of the presence of silane.
+    explanation: Effect on water uptake.
+properties:
+- name: Fluoride release
+  property_type: FLUORIDE_RELEASE
+  description: An initial burst, then a lower steady release; less than glass ionomer cement, more than resin composite. Acidic conditions increase it, and some studies suggest it may be recharged from toothpaste or varnish.
+  evidence:
+  - reference: PMID:40271845
+    reference_title: 'Evaluation of Factors Affecting Fluoride Release from Compomer Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: This review found that fluoride release from compomers follows an initial burst phase before stabilizing at lower levels.
+    explanation: Release profile.
+  - reference: PMID:40271845
+    reference_title: 'Evaluation of Factors Affecting Fluoride Release from Compomer Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Fifteen studies proved that compomers release less fluoride than glass ionomer cements but more than composite resins, as concluded from six studies.
+    explanation: Ranking against glass ionomer and composite.
+  - reference: PMID:40271845
+    reference_title: 'Evaluation of Factors Affecting Fluoride Release from Compomer Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The release rate is significantly influenced by pH, with acidic conditions enhancing fluoride diffusion.
+    explanation: Effect of pH.
+  - reference: PMID:40271845
+    reference_title: 'Evaluation of Factors Affecting Fluoride Release from Compomer Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Some studies also highlighted the potential for fluoride recharge through external applications such as toothpaste or varnish.
+    explanation: Recharge.
+- name: Water sorption
+  property_type: WATER_SORPTION
+  description: Water is drawn in after curing and lowers some physical properties. Water diffuses in at rates similar to conventional composites.
+  evidence:
+  - reference: PMID:16790271
+    reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Their distinction is that they contain hydrophilic components, and these cause water to be drawn into the material following cure.
+    explanation: Water uptake after cure.
+  - reference: PMID:16790271
+    reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The water uptake leads to a decline in certain, though not all, physical properties.
+    explanation: Effect on properties.
+  - reference: PMID:18058000
+    reference_title: Water sorption/desorption in polyacid-modified composite resins for dentistry.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: It is concluded that the hydrophilic components of the former do not bring about an enhanced rate of water transport.
+    explanation: Rate of uptake, three commercial compomers against conventional composites.
+- name: Hygroscopic expansion
+  property_type: OTHER
+  description: 'Dyract expanded in water and reached a constant length at six months. Recorded as OTHER: no PropertyTypeEnum value covers hygroscopic expansion.'
+  evidence:
+  - reference: PMID:21998804
+    reference_title: 'Hygroscopic expansion of aesthetic restorative materials: one-year report.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Constant expansion was obtained for layered and bulked specimens of Dyract and Z100 at six month.
+    explanation: One-year study in distilled water at 37 °C.
+- name: Acid buffering
+  property_type: OTHER
+  description: 'Raises the pH of acidic solutions toward neutral, as glass ionomer does and resin composite does not. Recorded as OTHER: no PropertyTypeEnum value covers buffering.'
+  evidence:
+  - reference: PMID:12787457
+    reference_title: Changes in properties of polyacid-modified composite resins (compomers) following storage in acidic solutions.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In all acids, the compomers showed a distinct buffering effect, i.e. they increased the pH towards neutral, as did the glass-ionomer.
+    explanation: Three compomers, up to 6 months.
+  - reference: PMID:16790271
+    reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+    supports: PARTIAL
+    evidence_source: OTHER
+    snippet: This triggers an acid-base reaction, and gives the materials certain clinically-desirable properties (fluoride release, buffering capability) that are also associated with glass-ionomer cements.
+    explanation: Buffering named as a property of the class.
+- name: Biaxial flexural strength
+  property_type: FLEXURAL_STRENGTH
+  description: Below resin composite and above glass ionomer, and essentially unaffected by storage in acids for up to six months.
+  evidence:
+  - reference: PMID:12787457
+    reference_title: Changes in properties of polyacid-modified composite resins (compomers) following storage in acidic solutions.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The biaxial flexure strength was determined and found to be essentially unaffected by the complex chemical interactions with acidic storage solutions.
+    explanation: Effect of acid storage.
+  - reference: PMID:12787457
+    reference_title: Changes in properties of polyacid-modified composite resins (compomers) following storage in acidic solutions.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Values obtained for the compomers were lower than those of the composite resin, but above those of the glass-ionomer.
+    explanation: Ranking.
+- name: Degree of conversion, flowable compomer
+  property_type: DEGREE_OF_CONVERSION
+  value: 64.9 (top), 60.9 (bottom)
+  unit: '%'
+  conditions: Twinky Star Flow, 2 mm thick, recommended exposure time.
+  evidence:
+  - reference: PMID:30503020
+    reference_title: Effect of exposure time and pre-heating on the conversion degree of conventional, bulk-fill, fiber reinforced and polyacid-modified resin composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: FUF (69.0% and 53.4%) and TS (64.9% and 60.9%) in 2mm provided higher DC% at the top and bottom with the recommended curing time, compared to the other materials, except SDR.
+    explanation: TS is Twinky Star Flow, the polyacid-modified material in the study.
+clinical_uses:
+- name: Class I and II restorations in primary molars
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:20020589
+    reference_title: Clinical success of compomer and amalgam restorations in primary molars. Follow up in 36 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The study confirmed that the assessed compomer is a suitable restorative material for class I and class II restorations in primary molar teeth.
+    explanation: 36-month split-mouth comparison with amalgam.
+  - reference: PMID:16790271
+    reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: However, clinical studies have shown these materials to perform acceptably in a variety of applications (Class I, Class II and Class V cavities, as fissure sealants and as orthodontic band cements), especially in children's teeth.
+    explanation: Class I and II use, especially in children's teeth.
+- name: Class V restorations
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:17968599
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in class V carious lesions: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study evaluated the 5-year clinical performance of polyacid-modified resin composite, Dyract (DeTrey/Dentsply, Konstanz, Germany), restorations in class V carious lesions.
+    explanation: Carious Class V lesions.
+  - reference: PMID:18435377
+    reference_title: A clinical evaluation of a resin composite and a compomer in non-carious Class V lesions. A 3-year follow-up.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To compare the clinical performance of a resin composite and a polyacid-modified resin composite (compomer) in non-carious cervical lesions using a one-step self-etch adhesive.
+    explanation: Non-carious cervical lesions.
+- name: Class III restorations
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:17073207
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in Class III cavities: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study evaluated the 5-year clinical performance of Dyract polyacid-modified resin composite material in Class III cavities.
+    explanation: Anterior proximal cavities.
+- name: Class II restorations in permanent teeth, including the open sandwich technique
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:16555660
+    reference_title: Clinical performance of posterior compomer restorations over 4 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To clinically evaluate two polyacid-modified resin composites (Hytac and Dyract AP) for the restoration of posterior teeth over a 4-year period and to investigate accessible margins by light microscopy.
+    explanation: Posterior restorations.
+  - reference: PMID:16956709
+    reference_title: Nine-year evaluation of a polyacid-modified resin composite/resin composite open sandwich technique in Class II cavities.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A polyacid-modified resin composite (PMRC; compomer, Dyract) was placed as an intermediate layer and covered with resin composite (RC, Prisma TPH).
+    explanation: Intermediate layer in an open sandwich restoration.
+- name: Atraumatic restorative treatment in primary molars
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:30171345
+    reference_title: 'Glass carbomer and compomer for ART restorations: 3-year results of a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Both compomer and high viscosity glass ionomer cement are suitable materials for ART in primary molars.
+    explanation: Randomised trial against glass ionomer and glass carbomer.
+- name: Fissure sealant and preventive resin restoration
+  use_context: PREVENTIVE
+  evidence:
+  - reference: PMID:16790271
+    reference_title: Polyacid-modified composite resins ("compomers") and their use in clinical dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: However, clinical studies have shown these materials to perform acceptably in a variety of applications (Class I, Class II and Class V cavities, as fissure sealants and as orthodontic band cements), especially in children's teeth.
+    explanation: Use as a fissure sealant.
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study suggested that flowable resin composite and flowable compomer could be used for preventive resin restorations.
+    explanation: Flowable compomer in preventive resin restorations.
+- name: Cementation of orthodontic bands and bonded expanders
+  use_context: ORTHODONTIC
+  evidence:
+  - reference: PMID:15947223
+    reference_title: An investigation into the use of two polyacid-modified composite resins (compomers) and a resin-modified glass poly(alkenoate) cement used to retain orthodontic bands.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No significant differences were observed in the in vitro median force to deband or in vivo band failure rates between the glass poly(alkenoate) cement and the polyacid-modified composite resins.
+    explanation: Molar bands, randomised cross-mouth trial.
+  - reference: PMID:36764948
+    reference_title: 'Comparison between a glass ionomer cement and a compomer concerning bonded acrylic expander retention and white spot formation : A randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Among the products used in the study, the compomer should be preferred over the GIC for cementation of acrylic splint-type rapid maxillary expanders in terms of failure rate and WSLs.
+    explanation: Bonded acrylic rapid maxillary expanders.
+clinical_performance:
+- name: Retention of Class V restorations in carious lesions, 5 years
+  measure_type: RETENTION_RATE
+  value: '84'
+  unit: '%'
+  follow_up_years: 5.0
+  description: Dyract. Colour change and marginal discoloration were significant at 5 years but no restoration needed replacing for them. A 3-year report of Dyract Class V restorations gave 92.4%.
+  evidence:
+  - reference: PMID:17968599
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in class V carious lesions: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The retention rate after 5 years compared to baseline in class V carious restorations was 84%, with only 12 restorations failing.
+    explanation: 5-year retention.
+  - reference: PMID:16279721
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite in class V carious lesions: 3-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Retention rate after three years in Class V carious restorations was 92.4%, with only seven failed restorations.
+    explanation: 3-year report of Dyract Class V restorations in carious lesions.
+- name: Retention in non-carious cervical lesions, 3 years
+  measure_type: RETENTION_RATE
+  value: '86.7'
+  unit: '%'
+  follow_up_years: 3.0
+  comparator: Resin composite, 86.6%; no significant difference
+  evidence:
+  - reference: PMID:18435377
+    reference_title: A clinical evaluation of a resin composite and a compomer in non-carious Class V lesions. A 3-year follow-up.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Retention rates were 86.6% for composite and 86.7% for compomer at 36 months.
+    explanation: Both arms.
+  - reference: PMID:18435377
+    reference_title: A clinical evaluation of a resin composite and a compomer in non-carious Class V lesions. A 3-year follow-up.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was no significant difference in performance between the materials in any of the categories evaluated.
+    explanation: No difference.
+- name: Retention in non-carious Class V lesions, 2 years
+  measure_type: RETENTION_RATE
+  value: '96'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: Nanocomposite (Filtek Supreme), 100%
+  evidence:
+  - reference: PMID:19058687
+    reference_title: 'Noncarious class V lesions restored with a polyacid modified resin composite and a nanocomposite: a two-year clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Filtek Supreme's retention rate (100%) was found to be significantly better than that of Dyract eXtra (96%).
+    explanation: Dyract eXtra against a nanocomposite.
+- name: Survival of Class III restorations, 5 years
+  measure_type: SURVIVAL_RATE
+  value: '94.6'
+  unit: '%'
+  follow_up_years: 5.0
+  description: 'Six restorations failed: five for secondary caries and one for pulpitis. The abstract calls 94.6% the cumulative failure rate; with six failures it can only be the survival rate, so it is recorded as such and the evidence is PARTIAL.'
+  evidence:
+  - reference: PMID:17073207
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in Class III cavities: 5-year results.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 5 years, a total of six restorations had failed and the cumulative failure rate was 94.6%.
+    explanation: The abstract's wording says failure rate; six failures make 94.6% the survival rate. PARTIAL for that reason.
+  - reference: PMID:17073207
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in Class III cavities: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: By the 5-year recall, one restoration was replaced due to pulpitis and five were replaced due to secondary caries.
+    explanation: Reasons for failure.
+- name: Failure of posterior restorations in permanent teeth, 4 years
+  measure_type: COMPLICATION_RATE
+  value: '16'
+  unit: '%'
+  follow_up_years: 4.0
+  description: 'Across two compomers: 21% for Hytac and 9% for Dyract AP. Failures were tooth fracture, gap formation and adhesive failure. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to an overall failure rate.'
+  evidence:
+  - reference: PMID:16555660
+    reference_title: Clinical performance of posterior compomer restorations over 4 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Forty restorations were still in function after 4 years (overall failure rate 16%; Hytac: 21%; Dyract: 9%).'
+    explanation: Failure rates.
+- name: Open sandwich Class II restorations, 9 years
+  measure_type: ANNUAL_FAILURE_RATE
+  value: '1.1'
+  unit: '%/year'
+  follow_up_years: 9.0
+  comparator: Resin composite alone; survival not significantly different
+  description: Compomer as the intermediate layer under resin composite. The annual failure rate is across both techniques together.
+  evidence:
+  - reference: PMID:16956709
+    reference_title: Nine-year evaluation of a polyacid-modified resin composite/resin composite open sandwich technique in Class II cavities.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Over all annual failure rate during the 9-year period was 1.1%.
+    explanation: Across both groups, so PARTIAL for the compomer technique alone.
+  - reference: PMID:16956709
+    reference_title: Nine-year evaluation of a polyacid-modified resin composite/resin composite open sandwich technique in Class II cavities.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The survival rate was not significant different between the two techniques (p=0.604).
+    explanation: No difference between techniques.
+- name: Replacement of posterior restorations in primary teeth
+  measure_type: COMPLICATION_RATE
+  value: '5.8'
+  unit: '%'
+  population: New England Children's Amalgam Trial, primary tooth restorations, mean follow-up 2.8 years
+  comparator: Amalgam, 4.0% (p = .10); recurrent caries 3.0% against 0.5% (p = .002)
+  description: 'Replacement was not significantly more frequent than for amalgam overall, but replacement for recurrent caries was. Recorded as COMPLICATION_RATE: the value is a replacement rate.'
+  evidence:
+  - reference: PMID:17545265
+    reference_title: 'The longevity of amalgam versus compomer/composite restorations in posterior primary and permanent teeth: findings From the New England Children''s Amalgam Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In primary teeth, the replacement rate was 5.8 percent of compomers versus 4.0 percent of amalgams (P=.10), with 3.0 percent versus 0.5 percent (P=.002), respectively, due to recurrent caries.
+    explanation: Replacement rates.
+  - reference: PMID:17545265
+    reference_title: 'The longevity of amalgam versus compomer/composite restorations in posterior primary and permanent teeth: findings From the New England Children''s Amalgam Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The average+/-standard deviation follow-up was 2.8+/-1.4 years for primary tooth restorations and 3.4+/-1.9 years for permanent tooth restorations.
+    explanation: Follow-up.
+- name: Class II restorations in primary molars, 2 years
+  measure_type: SUCCESS_RATE
+  value: '95.3'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: ACTIVA BioACTIVE, 93% (non-inferior)
+  description: Clinical success of Dyract; radiographic success was 88.3%.
+  evidence:
+  - reference: PMID:38600533
+    reference_title: 'Two-year clinical and radiographic evaluation of ACTIVA BioACTIVE versus Compomer (Dyract® eXtra) in the restoration of class-2 cavities of primary molars: a non-inferior split-mouth randomised clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The clinical and radiographic success rate of Dyract vs. ACTIVA was 95.3% and 88.3% vs. 93% and 86%, respectively.
+    explanation: Dyract's clinical and radiographic success.
+- name: Survival of ART restorations in primary molars, 3 years
+  measure_type: SURVIVAL_RATE
+  value: 78 (occlusal), 56 (occlusoproximal)
+  unit: '%'
+  follow_up_years: 3.0
+  comparator: High-viscosity glass ionomer 83% and 56%; glass carbomer 62% and 36%
+  evidence:
+  - reference: PMID:30171345
+    reference_title: 'Glass carbomer and compomer for ART restorations: 3-year results of a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The overall survival rate after 3 years of occlusal ART restorations was 73% (GIC = 83%; COM = 78%; CAR = 62%) and 49% for occlusoproximal ART restorations (GIC = 56%; COM = 56%; CAR = 36%).
+    explanation: COM is the compomer arm.
+- name: Annual failure rate in carious primary teeth, across trials
+  measure_type: ANNUAL_FAILURE_RATE
+  value: 0-14.7
+  unit: '%/year'
+  description: The range across the randomised trials of a systematic review for the EAPD guidelines. Most trials were at high risk of bias, and no meta-analysis was possible.
+  evidence:
+  - reference: PMID:35819627
+    reference_title: 'Clinical effectiveness of restorative materials for the restoration of carious primary teeth without pulp therapy: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Annual failure rates were: Amalgam 1-28%; atraumatic restorative treatment 1.2-37.1%; glass-ionomer cement (GIC) 7.6-16.6%, metal-reinforced GIC 29.9%, resin-modified GIC 1.9-16.9%, high-viscosity GIC 2.9-25.6%; glass carbomer ≤ 46.2%; compomer 0-14.7%; composite resin (CR) 0-19.5%, bulk-fill CR 0-16.9%; zirconia crowns 3.3%, composite strip crowns 15%, and preformed metal crowns (Hall-Technique) 3.1%.'
+    explanation: The compomer range, among the other materials'.
+  - reference: PMID:35819627
+    reference_title: 'Clinical effectiveness of restorative materials for the restoration of carious primary teeth without pulp therapy: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Four studies were evaluated at unclear and 25 at high risk of bias.
+    explanation: Quality of the trials.
+- name: Retention as a fissure sealant, 2 years
+  measure_type: RETENTION_RATE
+  value: '22'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: Resin sealant (FluroShield), 20%; no significant difference
+  description: Total retention of Compoglass; 52% partially retained and 26% lost. 56% of the sample was lost to follow-up by 24 months.
+  evidence:
+  - reference: PMID:16734311
+    reference_title: 'Compomer as a pit and fissure sealant: effectiveness and retention after 24 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 24-month evaluation, there was a reduction of 56% of the initial sample numbers (32/57), with 22% and 20% having total retention, 52% and 48% partial retention, and 26% and 32% total loss, respectively, for Compoglass and FluroShield.
+    explanation: Retention at 24 months.
+adverse_effects:
+- name: Recurrent caries in primary teeth
+  effect_category: SECONDARY_CARIES
+  description: In the New England Children's Amalgam Trial, compomers in primary teeth were replaced for recurrent caries more often than amalgams. Secondary caries also caused five of six failures in a 5-year Class III study.
+  evidence:
+  - reference: PMID:17545265
+    reference_title: 'The longevity of amalgam versus compomer/composite restorations in posterior primary and permanent teeth: findings From the New England Children''s Amalgam Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In primary teeth, the replacement rate was 5.8 percent of compomers versus 4.0 percent of amalgams (P=.10), with 3.0 percent versus 0.5 percent (P=.002), respectively, due to recurrent caries.
+    explanation: 3.0% against 0.5% replaced for recurrent caries.
+  - reference: PMID:17073207
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in Class III cavities: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: By the 5-year recall, one restoration was replaced due to pulpitis and five were replaced due to secondary caries.
+    explanation: Secondary caries as the main cause of failure.
+- name: Colour change and marginal discoloration
+  effect_category: ESTHETIC
+  description: Significant by 3 and 5 years in Class V restorations, though no restoration needed replacing for it.
+  evidence:
+  - reference: PMID:16279721
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite in class V carious lesions: 3-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Color change and marginal discoloration in restorations were found to be statistically significant (p = 0.013 and p < 0.001, respectively) at the end of third year, but none of the affected restorations required replacement.
+    explanation: 3 years, Class V.
+  - reference: PMID:17968599
+    reference_title: 'Clinical evaluation of a polyacid-modified resin composite (Dyract) in class V carious lesions: 5-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Color change and marginal discoloration in restorations were found to be statistically significant (p = 0.0238 and p < 0.0001, respectively) at the end of the 5 years, but did not require replacement of any of the restorations.
+    explanation: 5 years, Class V.
+- name: Residual monomer release
+  effect_category: TOXICITY
+  description: Flowable compomers released residual monomers, rising over the first hour, but no group exceeded the toxic dose.
+  evidence:
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In all groups, the amount of residual monomers increased after 1-h release periods (P < 0.05).
+    explanation: Release over time.
+  - reference: PMID:38317028
+    reference_title: Residual Monomer Release after the Polymerization of Different-Colored Flowable Compomer.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: According to the study, when the total amount of residual monomer released from all groups was compared, no difference was found and it was observed that none of them exceeded the toxic dose.
+    explanation: Below the toxic dose.
+- name: Pulpal response
+  effect_category: PULPAL_RESPONSE
+  description: In puppy primary molars, compomer caused destructive pulpal changes at 6 weeks, less severe than resin composite. No HP or MONDO term was bound.
+  evidence:
+  - reference: PMID:39590393
+    reference_title: Histological Evaluation of Polyacid-Modified Composite Resin and Conventional Composite Resin Used for Primary Molars Restoration.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: At 6 weeks, the specimens tested for compomer showed obvious destructive changes in the central region and the region of the pulp adjacent to the cavity.
+    explanation: Animal histology; recorded as OTHER, as the enum has no animal-study value.
+  - reference: PMID:39590393
+    reference_title: Histological Evaluation of Polyacid-Modified Composite Resin and Conventional Composite Resin Used for Primary Molars Restoration.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The teeth restored with compomer demonstrated more favorable pulpal reactions when compared with the teeth restored with conventional composite resin after 6 weeks.
+    explanation: Against resin composite.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  - OFW
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: The device type of the parent, resin-based composite. A compomer is a tooth-coloured resin material containing Bis-GMA among its monomers (PMID:38317028), so the identification's wording covers it. No 510(k) was looked up to confirm the route for a marketed compomer, and its use as an orthodontic band cement may fall under another regulation.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), quoted in full; the text in identification.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph; no 510(k) exemption is stated.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3690
+    reference_title: FDA Product Classification Database, regulation 872.3690
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
+    explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
+standards:
+- identifier: ISO 4049:2019
+  title: Dentistry - Polymer-based restorative materials
+  organization: ISO
+discussions:
+- discussion_id: setting-acid-base-compomer
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: Does an acid-base reaction follow water uptake in a cured compomer? A review says water drawn in after cure triggers one (PMID:16790271), and a study of three compomers stored in water and acids saw infrared changes it attributes to metal carboxylates from a secondary acid-base reaction (PMID:12787457). An infrared study found that water is needed to complete hardening but no acid-base reaction occurs, since the carboxylate band never appears (PMID:19834564). In an experimental model, silanating the ionomer glass inhibited its acid-base reaction (PMID:15387409).
+  rationale: setting_mechanisms records ACID_BASE_REACTION alongside LIGHT_CURED; that second value rests on the side of this disagreement the review and PMID:12787457 take.
+- discussion_id: commercial-composition-compomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: 'No source read gives the composition of a commercial compomer: which acid-functional monomers it contains, the glass, or any proportions. The monomers recorded are those measured as released from flowable compomers, and the acid monomers are those of an experimental series.'
+  rationale: Manufacturers' safety data sheets or a materials-science review would supply it.
+- discussion_id: amalgam-recurrent-caries-compomer
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - adverse_effects#Recurrent caries in primary teeth
+  prompt: Compomers release fluoride, yet in primary teeth they were replaced for recurrent caries more often than amalgam (PMID:17545265). The sources read do not explain the difference.
+  rationale: The fluoride-release benefit claimed for the class sits awkwardly with this clinical finding.
+notes: 'Setting mechanism. LIGHT_CURED is the primary set. ACID_BASE_REACTION is recorded as well, but it is disputed; see the setting discussion.
+
+  Category. HYBRID is kept from the seeded record: the material combines a resin composite with an ion-leachable glass.
+
+  Products. Dyract, Dyract AP, Dyract eXtra, Hytac, F2000, Compoglass, Twinky Star Flow, Transbond Plus and Ultra Band-Lok appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Parent evidence. The FDA product classification quote is a substring of the one on Resin-based composite; url: references are checked by people, not machines.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Compomer_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Compomer_Resin-based_Composite.
+- timestamp: '2026-11-29T21:06:59+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: composition (methacrylate monomers, acid-functional monomers, ion-leachable glass), six properties, seven clinical uses, eleven clinical performance rows, four adverse effects, the 872.3690 entry, ISO 4049, synonyms and three discussions. Set to PROPOSED.'
+updated_date: '2026-11-29'
