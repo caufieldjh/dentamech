@@ -67,7 +67,7 @@ composition:
     term:
       id: CHEBI:26078
       label: phosphoric acid
-  description: The acidic liquid. The liquid contains dissolved aluminium; zinc forms simple salts in it.
+  description: The acidic liquid. The liquid may contain dissolved aluminium; zinc forms simple salts in it.
   evidence:
   - reference: PMID:6948048
     reference_title: '[Studies on the setting reaction of the zinc phosphate dental cement (3)--quantitative analysis for consumed zinc oxide through setting reaction of the cement (author''s transl)].'
@@ -504,4 +504,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Cleanup from the PR #72 review note: the phosphoric acid component no longer says commercial liquids, which its quotes do not support; it says the liquid contains dissolved aluminium.'
-updated_date: '2026-11-28'
+- timestamp: '2026-11-29T23:56:52+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried the PR #77 review note: the phosphoric acid component says the liquid may contain dissolved aluminium, since PMID:6948048 used liquids with and without it.'
+updated_date: '2026-11-29'
