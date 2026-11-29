@@ -1,19 +1,605 @@
 id: OHD:0001005
 name: Resin-based cement
-description: A dental restoration material that contains methacrylate monomers, fillers and activator initiator system to facilitate light activated and/or chemically activated polymerization reactions.
+description: 'A polymerizing luting cement, light-, self- or dual-cured. Conventional resin cements are used with a separate adhesive; self-adhesive resin cements need neither acid conditioning nor an adhesive, because acidic functional monomers make them bond on their own. Conventional resin cements bond to dentin more strongly than self-adhesive ones. It is used to lute indirect restorations: crowns, inlays, onlays and partial crowns, and ceramic, zirconia and metal restorations.'
+description_evidence:
+- reference: PMID:37109832
+  reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: SARCs are generally dual-cured, photoactivated, and self-cured, with a slight increase in acidic pH, allowing self-adhesiveness and increasing resistance to hydrolysis.
+  explanation: Light-, self- and dual-curing; acidic pH gives self-adhesiveness.
+- reference: PMID:37109832
+  reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Self-adhesive resin cements (SARCs) are used because of their mechanical properties, ease of cementation protocols, and lack of requirements for acid conditioning or adhesive systems.
+  explanation: Self-adhesive cements need no acid conditioning or adhesive.
+- reference: PMID:29731837
+  reference_title: Phosphoric and carboxylic methacrylate esters as bonding agents in self-adhesive resin cements.
+  supports: PARTIAL
+  evidence_source: IN_VITRO
+  snippet: The results of the present study suggest that the chemical structure of the functional monomer influences the performance of an adhesive material.
+  explanation: That the functional monomer affects bonding; it supports self-adhesion by acidic monomers only indirectly, so PARTIAL.
+- reference: PMID:32101496
+  reference_title: Is Conventional Resin Cement Adhesive Performance to Dentin Better Than Self-adhesive? A Systematic Review and Meta-Analysis of Laboratory Studies.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Global analysis showed a difference between groups, with conventional resin cements presenting higher bond strength results than self-adhesive resin cements, in immediate and long-term time periods (both p=0.03).
+  explanation: Bond strength to dentin.
+- reference: PMID:38797576
+  reference_title: 'Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Based on clinical evidence, self-adhesive resin cements can be recommended for the cementation of indirect single-tooth restorations with a similar risk of failure to conventional cements.
+  explanation: Luting of indirect single-tooth restorations.
+- reference: PMID:37427500
+  reference_title: 'Resin cement selection for different types of fixed partial coverage restorations: A narrative systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Self-curing and dual-curing resin cements have been recommended for the cementation of metallic PCRs.
+  explanation: Metal partial coverage restorations.
+- reference: PMID:37427500
+  reference_title: 'Resin cement selection for different types of fixed partial coverage restorations: A narrative systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The PCRs fabricated from thin, translucent, and low-strength ceramics could be adhesively bonded by light-cure conventional resin cements.
+  explanation: Ceramic partial coverage restorations.
+- reference: PMID:34624421
+  reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: To determine the clinical performance of partial ceramic crowns (PCCs) luted with a conventional resin cement combined with a universal adhesive without or with selective enamel etching or luted with a self-adhesive resin cement.
+  explanation: Conventional cement used with an adhesive; partial crowns.
+- reference: PMID:42482875
+  reference_title: 'Post-Cementation Sensitivity of Zirconia Crowns: A Comparative Clinical Study of Glass Ionomer and Self-Adhesive Resin Cements.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: In Group I, zirconia crowns were cemented with conventional glass ionomer cement (Fuji I), whereas in Group II they were cemented with self-adhesive dual-cure resin cement (Calibra Ceram).
+  explanation: Zirconia crowns.
 record_term:
   id: OHD:0001005
   label: resin-based cement dental restoration material
 category: CEMENT
+synonyms:
+- resin cement
+- resin luting cement
+- resin luting agent
+setting_mechanisms:
+- LIGHT_CURED
+- SELF_CURED
+- DUAL_CURED
+composition:
+- name: Methacrylate resin matrix
+  role: MATRIX
+  description: Methacrylates make up the polymerizing matrix; which monomers, and in what proportion, the sources read do not say.
+  evidence:
+  - reference: PMID:34803525
+    reference_title: Bonding Reactions of Dental Self-Adhesive Cements with Synthetic Hydroxyapatite as a Function of the Polymerization Protocol.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: RelyX U200/HAp mixture under delayed photoactivation (DP) also exhibited higher binding energy between calcium moieties of the HAp and methacrylates in the cement.
+    explanation: Methacrylates named as constituents of a self-adhesive cement.
+- name: Acidic functional monomers
+  role: MATRIX
+  description: 'Monomers with phosphate or phosphonate groups that make self-adhesive cements acidic and let them bond without a separate adhesive. Their structure and pH affect bond strength: a phosphate-based cement (Maxcem, pH 1.78) bonded more weakly than two phosphonate-based ones.'
+  evidence:
+  - reference: PMID:29731837
+    reference_title: Phosphoric and carboxylic methacrylate esters as bonding agents in self-adhesive resin cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Furthermore, the pH of acidic functional monomers containing phosphonate or phosphate groups has an effect on the strength of bonds formed between dentin and restorative materials.
+    explanation: Phosphate and phosphonate acidic monomers.
+  - reference: PMID:29731837
+    reference_title: Phosphoric and carboxylic methacrylate esters as bonding agents in self-adhesive resin cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Maxcem, a phosphate-based self-adhesive cement, was demonstrated to form the weakest bonds.
+    explanation: Phosphate-based cement weakest.
+  - reference: PMID:29731837
+    reference_title: Phosphoric and carboxylic methacrylate esters as bonding agents in self-adhesive resin cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The pH values of RelyX Unicem, Maxcem and Multilink Sprint were 3.78, 1.78 and 3.42, respectively.
+    explanation: pH of three self-adhesive cements.
+properties:
+- name: Bond strength to dentin, conventional against self-adhesive
+  property_type: BOND_STRENGTH
+  description: Conventional resin cements bonded more strongly to dentin than self-adhesive ones, immediately and in the long term.
+  evidence:
+  - reference: PMID:32101496
+    reference_title: Is Conventional Resin Cement Adhesive Performance to Dentin Better Than Self-adhesive? A Systematic Review and Meta-Analysis of Laboratory Studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Global analysis showed a difference between groups, with conventional resin cements presenting higher bond strength results than self-adhesive resin cements, in immediate and long-term time periods (both p=0.03).
+    explanation: Meta-analysis of 19 laboratory studies of indirect restorations.
+- name: Bond strength to CAD/CAM blocks
+  property_type: BOND_STRENGTH
+  description: Self-adhesive cements' bond strength to CAD/CAM blocks depends on the substrate, and differs from that of conventional resin cement.
+  evidence:
+  - reference: PMID:37109832
+    reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The meta-analysis confirmed the substrate-dependent adhesive strength of SARCs, with significant differences between them and between SARCs and conventional resin-based adhesive cement (α < 0.05).
+    explanation: Meta-analysis.
+- name: Acidity of self-adhesive cements
+  property_type: OTHER
+  value: 1.78-3.78
+  unit: pH
+  conditions: RelyX Unicem, Maxcem and Multilink Sprint.
+  description: 'Self-cured specimens stayed more acidic than dual-cured ones throughout. Recorded as OTHER: no PropertyTypeEnum value covers acidity.'
+  evidence:
+  - reference: PMID:29731837
+    reference_title: Phosphoric and carboxylic methacrylate esters as bonding agents in self-adhesive resin cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The pH values of RelyX Unicem, Maxcem and Multilink Sprint were 3.78, 1.78 and 3.42, respectively.
+    explanation: pH values.
+  - reference: PMID:31574540
+    reference_title: Effects of Polymerization Mode and Interaction with Hydroxyapatite on the Rate of pH Neutralization, Mechanical Properties, and Depth of Cure in Self-Adhesive Cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Self-cure groups exhibited lower pH throughout the entire evaluation when compared with that of the dual-cure ones, irrespective of the addition of HAp.
+    explanation: Self-cure against dual-cure.
+- name: Degree of conversion under glass ceramics
+  property_type: DEGREE_OF_CONVERSION
+  description: Under vitreous ceramics up to 2 mm thick, light-cured cements reached a better degree of conversion than dual-cured ones. Good photoactivation was the most important variable.
+  evidence:
+  - reference: PMID:34853236
+    reference_title: 'Degree of conversion of resin-cements (light-cured/dual-cured) under different thicknesses of vitreous ceramics: systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Light-cured cements showed a better DC in relation to dual-cured cements in vitreous ceramic restorations with thicknesses up to 2 mm.
+    explanation: Up to 2 mm.
+  - reference: PMID:34853236
+    reference_title: 'Degree of conversion of resin-cements (light-cured/dual-cured) under different thicknesses of vitreous ceramics: systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: According to the findings, the use of good photoactivation is the most relevant variable to achieve an adequate DC in light-cured and dual-cured resin cements.
+    explanation: Photoactivation.
+- name: Colour stability
+  property_type: COLOR_STABILITY
+  description: Dual-cured cements changed colour more than light-cured ones, in vitro.
+  evidence:
+  - reference: PMID:37653684
+    reference_title: 'Color stability of dual-cured and light-cured resin cements: A systematic review and meta-analysis of in vitro studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The best available in vitro evidence suggests that dual-polymerizing cement has higher color variation than light-polymerized materials.
+    explanation: Meta-analysis of in vitro studies; heterogeneity 86%.
+- name: Fluoride release
+  property_type: FLUORIDE_RELEASE
+  description: Self-adhesive resin cements released less fluoride than glass ionomer cement; one inhibited demineralization about as well as glass ionomer.
+  evidence:
+  - reference: PMID:28829938
+    reference_title: Fluoride Ion Release of Self-Adhesive Resin Cements and Their Potential to Inhibit In Situ Enamel and Dentin Demineralization.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: SeT inhibited demineralization in enamel and dentin quite comparably to GIC. All resin cements released lower cumulative amounts of fluoride than the glass ionomer cement.
+    explanation: Four self-adhesive cements against glass ionomer.
+- name: Hygroscopic expansion
+  property_type: OTHER
+  description: 'Self-adhesive cements that neutralize their low pH poorly stay hydrophilic and can expand in water. Used as a partial core build-up under CAD/CAM crowns, one such cement cracked every crown within 180 days. Recorded as OTHER: no PropertyTypeEnum value covers hygroscopic expansion.'
+  evidence:
+  - reference: PMID:29709240
+    reference_title: Hygroscopic expansion of self-adhesive resin cements and the integrity of all-ceramic crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Low pH neutralization and subsequent remnant hydrophilicity can lead to hygroscopic expansion of self-adhesive resin cements (SARCs) after water storage.
+    explanation: Mechanism.
+  - reference: PMID:29709240
+    reference_title: Hygroscopic expansion of self-adhesive resin cements and the integrity of all-ceramic crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After 180 days storage, crack formation was observed in all specimens of group 1 (mean survival time of 85.5 days), in one specimen of group 2 and in two specimens of group 4.
+    explanation: Group 1 was iCEM as a partial build-up.
+- name: Acid resistance
+  property_type: OTHER
+  description: 'After 232 h in acidic media, some self-adhesive cements kept their microhardness and surface quality and others lost them. Recorded as OTHER: no PropertyTypeEnum value covers acid resistance.'
+  evidence:
+  - reference: PMID:35773036
+    reference_title: Acid resistance of self-adhesive resin luting cements - changes in surface texture parameters and microhardness.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: While the microhardness and surface quality of some resin luting cements hardly changed, others showed significantly reduced values in microhardness and changes in their surface quality (p < 0.001).
+    explanation: Variation among products.
+clinical_uses:
+- name: Luting of indirect single-tooth restorations
+  use_context: LUTING
+  evidence:
+  - reference: PMID:38797576
+    reference_title: 'Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Based on clinical evidence, self-adhesive resin cements can be recommended for the cementation of indirect single-tooth restorations with a similar risk of failure to conventional cements.
+    explanation: Self-adhesive and conventional resin cements for indirect single-tooth restorations.
+- name: Luting of partial ceramic crowns, inlays and onlays
+  use_context: LUTING
+  evidence:
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To determine the clinical performance of partial ceramic crowns (PCCs) luted with a conventional resin cement combined with a universal adhesive without or with selective enamel etching or luted with a self-adhesive resin cement.
+    explanation: Partial ceramic crowns.
+  - reference: PMID:34233204
+    reference_title: 'Indirect Resin Composite Inlays Cemented with a Self-adhesive, Self-etch or a Conventional Resin Cement Luting Agent: A 5 Years Prospective Clinical Evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Then, 120 indirect resin composite inlay restorations (SR Nexco) were placed and luted with three different resin cement strategies (n=40); an etch-and-rinse (Variolink N), self-etch (Panavia F2.0) and self-adhesive (RelyX Unicem).
+    explanation: Resin composite inlays, three strategies.
+- name: Luting of metal-based fixed partial dentures
+  use_context: LUTING
+  evidence:
+  - reference: PMID:19100611
+    reference_title: 'Self-adhesive resin cement versus zinc phosphate luting material: a prospective clinical trial begun 2003.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study compared the clinical outcomes of metal-based fixed partial dentures luted conventionally with zinc phosphate and self-adhesive resin cement.
+    explanation: Metal-based FPDs.
+  - reference: PMID:37427500
+    reference_title: 'Resin cement selection for different types of fixed partial coverage restorations: A narrative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Self-curing and dual-curing resin cements have been recommended for the cementation of metallic PCRs.
+    explanation: Self- and dual-curing cements for metal partial coverage restorations.
+- name: Luting of zirconia restorations
+  use_context: LUTING
+  evidence:
+  - reference: PMID:42482875
+    reference_title: 'Post-Cementation Sensitivity of Zirconia Crowns: A Comparative Clinical Study of Glass Ionomer and Self-Adhesive Resin Cements.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In Group I, zirconia crowns were cemented with conventional glass ionomer cement (Fuji I), whereas in Group II they were cemented with self-adhesive dual-cure resin cement (Calibra Ceram).
+    explanation: Zirconia crowns.
+  - reference: PMID:36510943
+    reference_title: 'Current scenario on adhesion to zirconia; surface pretreatments and resin cements: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Of all the different methods proposed, mechanochemical pretreatment of zirconia surface with alumina oxide and use of 10-methacryloyloxydecyl dihydrogen phosphate were found to be most effective as per majority of studies.
+    explanation: Bonding to zirconia.
+- name: Adhesive bonding of thin ceramic restorations and laminate veneers
+  use_context: LUTING
+  description: Thin, translucent, low-strength ceramics can be bonded with light-cured conventional resin cement. Self-etching and self-adhesive cements, especially dual-cured ones, are not generally indicated for laminate veneers.
+  contraindications:
+  - Self-etching and self-adhesive cements, especially dual-cured ones, for laminate veneers
+  evidence:
+  - reference: PMID:37427500
+    reference_title: 'Resin cement selection for different types of fixed partial coverage restorations: A narrative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The PCRs fabricated from thin, translucent, and low-strength ceramics could be adhesively bonded by light-cure conventional resin cements.
+    explanation: Light-cured conventional cement for thin ceramics.
+  - reference: PMID:37427500
+    reference_title: 'Resin cement selection for different types of fixed partial coverage restorations: A narrative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Self-etching and self-adhesive cements, especially dual-cure types, are not generally indicated for laminate veneers.
+    explanation: Not indicated for veneers.
+  - reference: PMID:24612840
+    reference_title: Aspects of bonding between resin luting cements and glass ceramic materials.
+    supports: PARTIAL
+    evidence_source: OTHER
+    snippet: Hydrofluoric acid (HF) etching followed by silanizaiton has become the most widely accepted surface treatment for glass ceramics.
+    explanation: Narrative review of bonding resin luting cements to glass ceramics; the quote is about treating the ceramic, so it is context for the use, not evidence of the indication. The misspelling is the abstract's.
+clinical_performance:
+- name: Failure of indirect single-tooth restorations, self-adhesive against conventional cement
+  measure_type: OTHER
+  description: 'No significant difference in failure rate after pooling nine randomised trials; one trial found more failures with self-adhesive cement for single ceramic crowns. Recorded as OTHER: the result is a pooled comparison.'
+  evidence:
+  - reference: PMID:38797576
+    reference_title: 'Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Eight studies detected nonsignificant differences in failure rates between cements.
+    explanation: Individual trials.
+  - reference: PMID:38797576
+    reference_title: 'Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Only 1 study reported a significantly higher failure rate on single-tooth ceramic crowns luted with self-adhesive resin cement.
+    explanation: The exception.
+  - reference: PMID:38797576
+    reference_title: 'Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Nonsignificant differences were detected after the results from all studies had been pooled.
+    explanation: Pooled.
+- name: Survival of partial ceramic crowns luted with a self-adhesive cement, 12.2 years
+  measure_type: SURVIVAL_RATE
+  value: '36.4'
+  unit: '%'
+  follow_up_years: 12.2
+  population: One split-mouth trial of CAD/CAM partial ceramic crowns, three per patient in 50 patients, with the same three luting arms; PMID:26971352, PMID:34624421 and PMID:41402152 report it at 18 months, 39 months and 12.2 years; at 12.2 years, 35 patients and 87 restorations entered the survival analysis
+  comparator: 'Conventional resin cement with a universal adhesive: 60.7% without and 80.8% with selective enamel etching'
+  description: RelyX Unicem (RXU) survived significantly worse than both adhesive approaches.
+  evidence:
+  - reference: PMID:41402152
+    reference_title: Randomized split-mouth clinical trial of CAD-CAM-partial ceramic crowns luted with a self-adhesive resin cement or with a conventional resin cement combined with a universal adhesive after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'The survival rates significantly differed between the groups: RXU (36.4 %), SBU-E (60.7 %), and SBU+E (80.8 %).'
+    explanation: Survival rates.
+  - reference: PMID:41402152
+    reference_title: Randomized split-mouth clinical trial of CAD-CAM-partial ceramic crowns luted with a self-adhesive resin cement or with a conventional resin cement combined with a universal adhesive after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: RXU demonstrated significantly lower survival compared to both SBU-E (p = 0.034) and SBU+E (p = 0.001), while no significant difference was observed between SBU-E and SBU+E (p = 0.141).
+    explanation: Significance.
+- name: Survival of partial ceramic crowns luted with a self-adhesive cement, 39 months
+  measure_type: SURVIVAL_RATE
+  value: '69'
+  unit: '%'
+  follow_up_years: 3.25
+  population: One split-mouth trial of CAD/CAM partial ceramic crowns, three per patient in 50 patients, with the same three luting arms; PMID:26971352, PMID:34624421 and PMID:41402152 report it at 18 months, 39 months and 12.2 years; 31 patients evaluated at 39 months
+  comparator: 'Conventional resin cement with a universal adhesive: 88% without and 96% with selective enamel etching'
+  description: Failures were unacceptable fractures and debondings.
+  evidence:
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Kaplan-Meier analysis showed higher survival rates after 39 months for SB+E (96%) and SB-E (88%) compared to RXU (69%) with statistically significant differences between RXU vs. SB-E (p = 0.022) and RXU vs. SB+E (p
+    explanation: Survival; the abstract's sentence continues past the quote.
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinically acceptable results were detected over time, except for "fracture of material and retention" (inacceptable fractures and debondings).
+    explanation: Failure modes.
+- name: Retention of partial ceramic crowns luted with a self-adhesive cement, 18 months
+  measure_type: RETENTION_RATE
+  value: '75.6'
+  unit: '%'
+  follow_up_years: 1.5
+  population: One split-mouth trial of CAD/CAM partial ceramic crowns, three per patient in 50 patients, with the same three luting arms; PMID:26971352, PMID:34624421 and PMID:41402152 report it at 18 months, 39 months and 12.2 years; 48 patients evaluated at 18 months
+  comparator: 'Universal adhesive and luting composite: 95.6% self-etch, 97.8% with selective enamel etching'
+  evidence:
+  - reference: PMID:26971352
+    reference_title: 'Controlled, prospective, randomized, clinical split-mouth evaluation of partial ceramic crowns luted with a new, universal adhesive system/resin cement: results after 18 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'MATERIAL AND METHODS: Three PCCs were placed in a split-mouth design in 50 patients.'
+    explanation: Design and enrolment, the same as in the 39-month and 12.2-year reports.
+  - reference: PMID:26971352
+    reference_title: 'Controlled, prospective, randomized, clinical split-mouth evaluation of partial ceramic crowns luted with a new, universal adhesive system/resin cement: results after 18 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Kaplan-Meier analysis revealed significantly higher retention rates for SB+E (97.8 %) and SB-E (95.6 %) in comparison to RXU2 (75.6 %).
+    explanation: RXU2 is RelyX Unicem 2.
+- name: Survival of self-adhesively luted partial ceramic crowns without selective enamel etching, 6.5 years
+  measure_type: SURVIVAL_RATE
+  value: '60'
+  unit: '%'
+  follow_up_years: 6.5
+  description: RelyX Unicem without (RXU) and with (RXU+E) selective enamel etching.
+  evidence:
+  - reference: PMID:26891618
+    reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Kaplan-Meier analysis showed a cumulative survival for RXU of 60% and for RXU+E of 82%, indicating
+    explanation: Survival; the sentence continues past the quote.
+  - reference: PMID:26891618
+    reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'After 6.5 years, 18 patients (9 male, 9 female; median age 41, range 25 to 59 years) with 36 RXU and RXU+E restorations were available for clinical assessment (patient recall rate: 53%), with 13 RXU and 14 RXU+E PCCs placed in molars and 5 RXU and 4 RXU+E PCCs in premolars.'
+    explanation: Recall.
+  population: 18 patients with 36 restorations at the 6.5-year recall (53% patient recall); a separate trial from the 50-patient one
+  comparator: The same cement with selective enamel etching, 82%
+- name: Resin composite inlays, 5 years
+  measure_type: RETENTION_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 5.0
+  comparator: Etch-and-rinse (Variolink N), self-etch (Panavia F2.0) and self-adhesive (RelyX Unicem) strategies, 40 inlays each
+  description: No restoration was lost under any of the three strategies. The 100% is derived from that sentence. The etch-and-rinse cement showed better marginal adaptation and discoloration over time.
+  evidence:
+  - reference: PMID:34233204
+    reference_title: 'Indirect Resin Composite Inlays Cemented with a Self-adhesive, Self-etch or a Conventional Resin Cement Luting Agent: A 5 Years Prospective Clinical Evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The outcome of the clinical trial showed that, there was neither loss of restorations nor recurrent caries after 5 years for all luting cements groups.
+    explanation: No losses in any group.
+- name: Resin nanoceramic inlays and onlays luted with a self-adhesive cement after selective enamel etching, 18 months
+  measure_type: SURVIVAL_RATE
+  value: '94.3'
+  unit: '%'
+  follow_up_years: 1.5
+  comparator: 'G-CEM LinkForce, a conventional resin cement used with a universal adhesive (G-Premio Bond): 91.4%; not significant. Three of its restorations were lost, two by debonding and one by ceramic fracture'
+  evidence:
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The survival rates of RXU (94.3%) and GCL group (91.4%) exhibited no statistically significant difference (p = 0.661).
+    explanation: Survival.
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The restorations were cemented with RelyX U200 Automix (3M ESPE, Seefeld, Germany) self-adhesive resin cement (RXU) after selective enamel etching or with G-CEM LinkForce (GC, Tokyo, Japan) adhesive resin cement (GCL) in combination with a universal adhesive (G-Premio Bond) in selective etch mode.
+    explanation: Which cement each arm used.
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At GCL group, three restorations were lost due to debondings (2) and ceramic fracture (1).
+    explanation: Losses in the conventional arm.
+  description: RelyX U200 Automix after selective enamel etching (RXU); 70 restorations in 53 patients.
+- name: Retention of metal-based fixed partial dentures luted with a self-adhesive cement
+  measure_type: RETENTION_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 3.16
+  comparator: Zinc phosphate cement
+  description: RelyX Unicem. No restoration in either arm was lost or recemented; the 100% is derived from that sentence.
+  evidence:
+  - reference: PMID:19100611
+    reference_title: 'Self-adhesive resin cement versus zinc phosphate luting material: a prospective clinical trial begun 2003.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: During that time no restoration was lost, no recementation became necessary.
+    explanation: Zero losses in both arms.
+  - reference: PMID:19100611
+    reference_title: 'Self-adhesive resin cement versus zinc phosphate luting material: a prospective clinical trial begun 2003.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'The mean observation time was 3.16+/-0.6 years (min: 2.0; max: 4.5 years).'
+    explanation: Follow-up.
+adverse_effects:
+- name: Debonding and fracture of self-adhesively luted partial crowns
+  effect_category: MECHANICAL_FAILURE
+  evidence:
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinically acceptable results were detected over time, except for "fracture of material and retention" (inacceptable fractures and debondings).
+    explanation: Failure modes over 39 months.
+- name: Post-cementation sensitivity
+  effect_category: PULPAL_RESPONSE
+  description: Lower with a self-adhesive dual-cure resin cement than with conventional glass ionomer under zirconia crowns. In one inlay/onlay trial, two teeth needed endodontic treatment for hypersensitivity. No HP or MONDO term was bound.
+  evidence:
+  - reference: PMID:42482875
+    reference_title: 'Post-Cementation Sensitivity of Zirconia Crowns: A Comparative Clinical Study of Glass Ionomer and Self-Adhesive Resin Cements.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Between-group comparisons showed significantly lower sensitivity scores in the Calibra Ceram group for all tested stimuli at both time points.
+    explanation: Against glass ionomer.
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 18 months, two teeth at RXU group were endodontically treated due to hypersensitivities.
+    explanation: Two cases requiring endodontic treatment.
+- name: Pulpal response
+  effect_category: PULPAL_RESPONSE
+  description: Short-term pulpal inflammation decreased over time and depended on remaining dentin thickness and material. Dual-cure self-adhesive cements appeared to have favourable biocompatibility in vital teeth.
+  evidence:
+  - reference: PMID:42505750
+    reference_title: 'The Impact of Luting Agents on the Pulp of Vital Teeth: A Systematic Review.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Human in vivo studies showed that short-term pulpal inflammation decreased over time, influenced by the remaining dentin thickness and material type.
+    explanation: In vivo findings across luting cements.
+  - reference: PMID:42505750
+    reference_title: 'The Impact of Luting Agents on the Pulp of Vital Teeth: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Dual-cure, self-adhesive resin cements appear to demonstrate favorable biocompatibility in vital teeth
+    explanation: Self-adhesive resin cements specifically; the review adds that application protocols may matter.
+- name: Marginal discoloration and deterioration
+  effect_category: ESTHETIC
+  evidence:
+  - reference: PMID:26891618
+    reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Both RXU and RXU+E revealed significant changes over time with respect to marginal adaptation (significant deterioration) and marginal discoloration (significant increase).
+    explanation: 6.5 years.
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 39-month, SB+E and SB-E showed significantly better results compared to RXU in "marginal adaptation"(p ≤ 0.021) and "marginal staining"(p ≤ 0.013).
+    explanation: Worse for the self-adhesive cement at 39 months.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3275'
+  regulation_title: Dental cement other than zinc oxide-eugenol
+  device_class: CLASS_II
+  product_codes:
+  - EMA
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: Paragraph (b) of the regulation. Its device is every dental cement other than zinc oxide-eugenol, which by its wording covers a resin-based luting cement. No 510(k) was looked up to confirm the route for a marketed resin cement; the bonding agents used with conventional resin cements are a separate device type (872.3200, resin tooth bonding agent, KLE) and are not recorded here. MZW and NEA, also under 872.3275, are not dental luting uses.
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class II.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMA cement, dental Dental cement 872.3275 2
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it. The verification dates are inherited from Acid-base cement, not checked again for this record.
+discussions:
+- discussion_id: self-adhesive-vs-conventional-resin-based-cement
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: Do self-adhesive resin cements fail more often than conventional ones? A systematic review of nine trials found no difference for indirect single-tooth restorations (PMID:38797576). One split-mouth trial of partial ceramic crowns, reported at 18 months (PMID:26971352), 39 months (PMID:34624421) and 12.2 years (PMID:41402152), found the self-adhesive RelyX Unicem behind adhesive luting at each follow-up. In a trial of resin nanoceramic inlays and onlays, a self-adhesive cement used after selective enamel etching did as well as a conventional cement with an adhesive at 18 months (PMID:35388956). Laboratory bond strength to dentin is lower for self-adhesive cements (PMID:32101496).
+  rationale: The long-term counter-evidence is a single trial, followed for 12 years, set against a pooled review of nine. Restoration type, selective etching and follow-up length may explain the difference, but the sources read do not settle it.
+- discussion_id: selective-etching-resin-based-cement
+  kind: OPEN_QUESTION
+  status: OPEN
+  prompt: Does selective enamel etching improve self-adhesive luting? A meta-analysis of two studies found no effect on longevity (PMID:31207007), while the 6.5-year partial-crown trial reports 82% survival with etching against 60% without (PMID:26891618), and the 12-year trial found adhesive luting with etching best (PMID:41402152).
+  rationale: The two-study meta-analysis is small; the clinical question matters for routine practice.
+- discussion_id: composition-resin-based-cement
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: 'No source read gives the composition of a commercial resin cement: the base monomers, fillers, initiator system or proportions. The methacrylate matrix and the acidic functional monomers are recorded from laboratory studies of self-adhesive cements.'
+  rationale: A materials-science review or manufacturers' safety data sheets would supply it.
+notes: '10-MDP. Not recorded as a component: the source read says it is effective for bonding to zirconia, not that it is in the cement. The zirconia use records it.
+
+  Scope. One record covers conventional (used with an adhesive) and self-adhesive resin cements; OHD has a single term for both. Self-adhesive-specific findings are named as such.
+
+  Standards. ISO 4049 is not recorded: the sources read use its depth-of-cure test (PMID:31574540) but do not say whether resin luting cements fall within its scope.
+
+  Products. RelyX Unicem and Unicem 2, RelyX U200, RelyX Ultimate, Maxcem, Multilink Sprint, Panavia F2.0, Panavia V5, Variolink N, Variolink Esthetic DC, iCEM, Calibra Ceram and others appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Parent. The seeded parent is the root, OHD:0000000, and is kept.
+
+  Product code evidence. The FDA product classification quote is the one on Acid-base cement; url: references are checked by people, not machines.'
 parents:
-  - OHD:0000000
+- OHD:0000000
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Resin-based_Cement.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Resin-based_Cement.
+- timestamp: '2026-11-29T21:46:49+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: composition (methacrylate matrix, acidic functional monomers, 10-MDP), eight properties, five clinical uses, eight clinical performance rows, four adverse effects, the 872.3275(b) entry, synonyms and three discussions, including a CONTROVERSY over self-adhesive against conventional resin cements. Set to PROPOSED.'
+- timestamp: '2026-11-29T22:29:17+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Answered the first review of PR #81. The 18-month, 39-month and 12.2-year partial crown reports are one trial; the CONTROVERSY and three rows now say so, and the controversy adds the nanoceramic trial in which a self-adhesive cement after selective etching matched a conventional one. Dropped 10-MDP as a component, as no source places it in the cement. Named the cements in the nanoceramic row. Restructured the 6.5-year row, marked two quotes PARTIAL, and noted that the regulatory verification dates are inherited.'
+updated_date: '2026-11-29'

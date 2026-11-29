@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_cement
+  path: kb/materials/resin_based_cement.yaml
+session:
+  id: 2026-11-29T222937Z-claude-code-900ef0
+  timestamp: '2026-11-29T22:29:37Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Answered the first automated review of PR #81 on Resin-based cement.'
+  details: The 18-month, 39-month and 12.2-year partial ceramic crown reports (PMID:26971352, PMID:34624421,
+    PMID:41402152) are one 50-patient split-mouth trial at three follow-ups, not three trials. The CONTROVERSY
+    and the three rows now say so, and the controversy adds the nanoceramic inlay trial (PMID:35388956),
+    in which a self-adhesive cement after selective etching matched a conventional cement with an adhesive.
+    Dropped 10-MDP from composition, since no source read places it in the cement. Named both cements
+    and the etching step in the nanoceramic row. Restructured the 6.5-year row with one value, a comparator
+    and a population. Marked the PMID:29731837 description quote and the PMID:24612840 glass-ceramic quote
+    PARTIAL. Noted that the regulatory verification dates are inherited from Acid-base cement, and renamed
+    a notes heading.
