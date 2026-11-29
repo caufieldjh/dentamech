@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_cement
+  path: kb/materials/resin_based_cement.yaml
+session:
+  id: 2026-11-29T214716Z-claude-code-cdca4f
+  timestamp: '2026-11-29T21:47:16Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Resin-based cement from the stub to PROPOSED.
+  details: Filled composition (methacrylate matrix, acidic phosphate and phosphonate functional monomers,
+    10-MDP), eight properties (bond strength to dentin and to CAD/CAM blocks, acidity, degree of conversion
+    under glass ceramics, colour stability, fluoride release, hygroscopic expansion, acid resistance),
+    five clinical uses, eight clinical performance rows from trials and a systematic review, four adverse
+    effects, the 21 CFR 872.3275(b) entry, synonyms and three discussions. A CONTROVERSY records that
+    a nine-trial review finds self-adhesive and conventional cements fail alike, while partial ceramic
+    crown trials to 12.2 years find the self-adhesive cement worse. 58 quotes machine-checked.
