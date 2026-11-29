@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: compomer_resin_based_composite
+  path: kb/materials/compomer_resin_based_composite.yaml
+session:
+  id: 2026-11-29T210738Z-claude-code-a337a6
+  timestamp: '2026-11-29T21:07:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Compomer resin-based composite from the stub to PROPOSED.
+  details: Filled composition (methacrylate monomers Bis-GMA, UDMA, HEMA and TEGDMA measured from flowable
+    compomers; acid-functional monomers from an experimental series; ion-leachable glass), six properties
+    (fluoride release, water sorption, hygroscopic expansion, acid buffering, flexural strength, degree
+    of conversion), seven clinical uses, eleven clinical performance rows from trials, a retrospective
+    study and a systematic review, four adverse effects, the 21 CFR 872.3690 entry, ISO 4049, synonyms
+    and three discussions, including a CONTROVERSY over whether an acid-base reaction follows water uptake.
+    65 quotes machine-checked. One abstract (PMID:17073207) labels a 94.6% rate as failure where its six
+    failures make it survival; recorded as survival and marked PARTIAL.
