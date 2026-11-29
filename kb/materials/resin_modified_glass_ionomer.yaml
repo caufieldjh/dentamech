@@ -1,21 +1,658 @@
 id: OHD:0001026
 name: Resin-modified glass ionomer
-description: An acid-base cement dental restoration material with modification of glass ionomer cement with some monomer component and associated activator initiator system to facilitate light and chemically activated polymerization reaction.
+description: A glass ionomer cement in which part of the water is replaced by a polymerizable monomer system, notably HEMA, so that the cement sets by both the acid-base reaction of the glass ionomer and polymerization of the monomer. Its physical properties are comparable with conventional glass ionomer, but the HEMA it releases makes it less biocompatible. It is used to restore cervical lesions and primary molars, as a liner, a fissure sealant and an orthodontic bonding cement.
+description_evidence:
+- reference: PMID:9645552
+  reference_title: Development of glass-ionomer cement systems.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: In order to improve toughness, speed of setting and resistance to dehydration, hybrid materials in which some of the water content of the glass-ionomer system was replaced by water-soluble polymers or monomer systems capable of ambient polymerization were formulated in the late 1980s.
+  explanation: Part of the water replaced by a polymerizable monomer system. Narrative review; recorded as OTHER.
+- reference: PMID:26916063
+  reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The setting of resin-modified glass ionomer cements (RMGIC) involves the acid-base reaction and the polymerization of HEMA monomers.
+  explanation: 'Dual set: acid-base reaction and HEMA polymerization.'
+- reference: PMID:27367737
+  reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Physical properties of the resin-modified glass-ionomers are shown to be good, and comparable with those of conventional glass-ionomers, but biocompatibility is somewhat compromised by the presence of the resin component, 2 hydroxyethyl methacrylate.
+  explanation: Properties comparable with conventional glass ionomer; biocompatibility compromised by HEMA.
+- reference: PMID:41452103
+  reference_title: 'Clinical Performance of Resin-Based Composite and Resin-Modified Glass Ionomer in Restoring Cervical Carious Lesions: A Systematic Review and Meta-Analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: To evaluate the clinical performance of resin-based composites (RBC) and resin-modified glass ionomer cement (RMGIC) restorations of cervical caries lesions in randomized clinical trials.
+  explanation: Cervical lesions.
+- reference: PMID:17394886
+  reference_title: 'Restoration of class II cavities in primary molar teeth with conventional and resin modified glass ionomer cements: a systematic review of the literature.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: There is evidence that RMGIC can perform successfully in small to moderate sized class II restorations.
+  explanation: Primary molars.
+- reference: PMID:23904575
+  reference_title: 'Effectiveness of a resin-modified glass ionomer liner in reducing hypersensitivity in posterior restorations: a study from the practitioners engaged in applied research and learning network.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Use of an RMGI liner did not reduce clinically measured or patient-reported POH in moderate-depth Class I and Class II restorations.
+  explanation: Use as a liner.
+- reference: PMID:20129029
+  reference_title: 'Resin-modified glass-ionomer cements versus resin-based materials as fissure sealants: a meta-analysis of clinical trials.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: To appraise quantitatively current evidence regarding the caries-preventing effect of resin-modified glass-ionomer cement (RM-GIC) fissure sealants in comparison to that of resin-based fissure sealants.
+  explanation: Fissure sealants.
+- reference: PMID:31882396
+  reference_title: 'Decalcification and bond failure rate in resin modified glass ionomer cement versus conventional composite for orthodontic bonding: A systematic review & meta-analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: 'No significant difference was found in the bond failure rate (risk ratio: 1.48; 95% CI: 0.57-3.87; P≤0.42).'
+  explanation: Orthodontic bonding, compared with composite.
 record_term:
   id: OHD:0001026
   label: resin-modified glass ionomer dental restoration material
 category: HYBRID
+synonyms:
+- RMGIC
+- RMGI
+- RM-GIC
+- resin-modified glass ionomer cement
 setting_mechanisms:
-  - ACID_BASE_REACTION
+- ACID_BASE_REACTION
+- LIGHT_CURED
+composition:
+- name: 'Glass-ionomer system: ion-leachable glass and polyacid'
+  role: OTHER
+  description: The acid-base half of the material. The polyacid is cross-linked by metal ions from the glass, as in a conventional glass ionomer. Recorded as OTHER because it is a pair of components, the powder glass and the polyacid, which the sources do not describe separately.
+  evidence:
+  - reference: PMID:9645552
+    reference_title: Development of glass-ionomer cement systems.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: These materials, which have been termed resin-modified glass-ionomer cements, involve, ideally, the formation of an interpenetrating polymer network combining the acid-base cross-linking reaction of the metal ion-polyacid with the cross-linking polymerization of the monomer system or additive action of the polymers.
+    explanation: The metal ion-polyacid acid-base reaction of the glass-ionomer system.
+- name: Water
+  role: SOLVENT
+  chemical:
+    preferred_term: water
+    term:
+      id: CHEBI:15377
+      label: water
+  description: Part of the water of a conventional glass ionomer is replaced by polymers or polymerizable monomers.
+  evidence:
+  - reference: PMID:9645552
+    reference_title: Development of glass-ionomer cement systems.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In order to improve toughness, speed of setting and resistance to dehydration, hybrid materials in which some of the water content of the glass-ionomer system was replaced by water-soluble polymers or monomer systems capable of ambient polymerization were formulated in the late 1980s.
+    explanation: Part, not all, of the water is replaced.
+- name: HEMA
+  role: MATRIX
+  chemical:
+    preferred_term: 2-hydroxyethyl methacrylate
+    term:
+      id: CHEBI:34288
+      label: 2-hydroxyethyl methacrylate
+  description: The monomer whose polymerization is the second setting reaction, and the resin component behind the material's compromised biocompatibility.
+  evidence:
+  - reference: PMID:26916063
+    reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The setting of resin-modified glass ionomer cements (RMGIC) involves the acid-base reaction and the polymerization of HEMA monomers.
+    explanation: HEMA polymerization as a setting reaction.
+  - reference: PMID:27367737
+    reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Physical properties of the resin-modified glass-ionomers are shown to be good, and comparable with those of conventional glass-ionomers, but biocompatibility is somewhat compromised by the presence of the resin component, 2 hydroxyethyl methacrylate.
+    explanation: HEMA as the resin component.
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Extracted from commercial products.
+- name: Bis-GMA
+  role: MATRIX
+  chemical:
+    preferred_term: bisphenol-A glycidyl methacrylate
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Bis-GMA among the monomers extracted from commercial resin-modified glass ionomers.
+- name: UDMA
+  role: MATRIX
+  chemical:
+    preferred_term: urethane dimethacrylate
+    term:
+      id: CHEBI:79946
+      label: Urethane dimethacrylate
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: UDMA among the monomers extracted from commercial resin-modified glass ionomers.
+- name: Bis-EMA
+  role: MATRIX
+  description: No CHEBI term was looked up for it, so no chemical is bound.
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Bis-EMA among the monomers extracted from commercial resin-modified glass ionomers.
+- name: TEGDMA
+  role: MATRIX
+  description: No CHEBI term was found for it, so no chemical is bound.
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: TEGDMA among the monomers extracted from commercial resin-modified glass ionomers.
+- name: Camphorquinone
+  role: INITIATOR
+  chemical:
+    preferred_term: camphorquinone
+    term:
+      id: CHEBI:34607
+      label: bornane-2,3-dione
+  description: Initiator; camphorquinone and diphenyliodonium chloride are both listed as initiators.
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Camphorquinone and diphenyliodonium chloride as initiators.
+- name: 4-(dimethylamino)ethyl benzoate
+  role: ACTIVATOR
+  description: Co-initiator. No CHEBI term was looked up for it, so no chemical is bound.
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Named as the co-initiator.
+- name: BHA
+  role: INHIBITOR
+  description: Inhibitor. No CHEBI term was looked up for it, so no chemical is bound.
+  evidence:
+  - reference: PMID:16826288
+    reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
+    explanation: Named as the inhibitor.
+properties:
+- name: Net setting time
+  property_type: SETTING_TIME
+  value: <=8
+  unit: min
+  test_method: ISO 9917-2
+  conditions: FDA performance criterion, resin-modified cements (Class 1 and Class 3 materials only), luting. For base/lining applications the limit is 6 min. No lower bound is set.
+  evidence:
+  - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
+    reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Resin-modified (Class 1 and Class 3 materials only) tsetting ≤ 8 min tsetting ≤ 6 min
+    explanation: 'Table 2, resin-modified row: luting then base/lining. A substring of the quote on Acid-base cement.'
+- name: Film thickness
+  property_type: FILM_THICKNESS
+  value: <=25
+  unit: µm
+  test_method: ISO 9917-2
+  conditions: FDA performance criterion for luting cements. Acid-base cement records why it reaches the resin-modified luting members.
+  evidence:
+  - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
+    reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+    supports: PARTIAL
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Performance Criteria: Maximum film thickness of 25 µm'
+    explanation: Film thickness criterion for luting cements.
+- name: Fluoride release
+  property_type: FLUORIDE_RELEASE
+  description: After the first day, released fluoride at significantly higher rates than the composites tested, as conventional glass ionomer did.
+  evidence:
+  - reference: PMID:16087226
+    reference_title: 'Fluoride release from dental cements and composites: a mechanistic study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Release rates of the commercial glass-ionomer cements and resin-modified glass-ionomer cements thereafter were significantly higher than the experimental and commercial composites at p = 0.05.
+    explanation: Long-term release against composites.
+- name: HEMA release
+  property_type: OTHER
+  description: 'HEMA is released into water, from 5.5 to 54.2 ppm at 10 minutes and up to 93.4 ppm at 24 hours across three products. Recorded as OTHER: no PropertyTypeEnum value covers monomer elution.'
+  evidence:
+  - reference: PMID:19826597
+    reference_title: Water Absorption and HEMA Release of Resin-Modified Glass-Ionomers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'At all time intervals Vitremer showed highest HEMA release ( 10 min: 54.2 ppm; 1 h: 86.8 ppm; 24 h: 93.4 ppm) (P=0.0001).'
+    explanation: Highest of three products.
+  - reference: PMID:19826597
+    reference_title: Water Absorption and HEMA Release of Resin-Modified Glass-Ionomers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'At the end of 10 minutes and first hour, following Vitremer, HEMA release was highest for Protec-Cem (10 min: 14.8 ppm; 1 h: 23.6 ppm) and then Advance (10 min: 5.5 ppm; 1 h: 18.8 ppm) (P<.05).'
+    explanation: The other two products.
+- name: Effect of delaying light activation
+  property_type: DEGREE_OF_CONVERSION
+  description: Delaying light activation after mixing raised HEMA release, which was highest with no light curing. Degree of conversion rose with delay up to 10 minutes, then fell, and was lowest with no light curing. Release and degree of conversion were not correlated.
+  evidence:
+  - reference: PMID:26916063
+    reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A delay in light-activation caused a significant increase in the cumulative HEMA release.
+    explanation: HEMA release with delay.
+  - reference: PMID:26916063
+    reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The DC increased significantly when the delay was increased, until a maximum value for 10 min delay, then decreased when the delay was more extended, with a minimum value for the group without light-curing.
+    explanation: Degree of conversion with delay.
+  - reference: PMID:26916063
+    reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: They also showed there is no correlation between the monomer release and the DC.
+    explanation: No correlation.
+- name: Physical properties relative to conventional glass ionomer
+  property_type: OTHER
+  description: 'Comparable with conventional glass ionomer. Recorded as OTHER: the source makes a general comparison, not a measurement.'
+  evidence:
+  - reference: PMID:27367737
+    reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Physical properties of the resin-modified glass-ionomers are shown to be good, and comparable with those of conventional glass-ionomers, but biocompatibility is somewhat compromised by the presence of the resin component, 2 hydroxyethyl methacrylate.
+    explanation: General comparison.
+clinical_uses:
+- name: Restoration of cervical lesions
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:41452103
+    reference_title: 'Clinical Performance of Resin-Based Composite and Resin-Modified Glass Ionomer in Restoring Cervical Carious Lesions: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To evaluate the clinical performance of resin-based composites (RBC) and resin-modified glass ionomer cement (RMGIC) restorations of cervical caries lesions in randomized clinical trials.
+    explanation: Cervical caries lesions.
+  - reference: PMID:29782222
+    reference_title: 'Clinical Effectiveness of a Resin-modified Glass Ionomer Cement and a Mild One-step Self-etch Adhesive Applied Actively and Passively in Noncarious Cervical Lesions: An 18-Month Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The retention rates at 18 months were 93.26% for the A-1SEA group, 86.21% for the P-1SEA group, and 90.91% for the RMGIC group.
+    explanation: Non-carious cervical lesions, as an arm of the trial.
+- name: Class II restorations in primary molars
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:17394886
+    reference_title: 'Restoration of class II cavities in primary molar teeth with conventional and resin modified glass ionomer cements: a systematic review of the literature.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: There is evidence that RMGIC can perform successfully in small to moderate sized class II restorations.
+    explanation: Small to moderate Class II cavities.
+- name: Liner under resin composite
+  use_context: LINER_OR_BASE
+  evidence:
+  - reference: PMID:23904575
+    reference_title: 'Effectiveness of a resin-modified glass ionomer liner in reducing hypersensitivity in posterior restorations: a study from the practitioners engaged in applied research and learning network.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Use of an RMGI liner did not reduce clinically measured or patient-reported POH in moderate-depth Class I and Class II restorations.
+    explanation: Moderate-depth Class I and II restorations.
+  - reference: PMID:26794189
+    reference_title: Clinical Performance of Composite Restorations with Resin-modified Glass Ionomer Lining in Root Surface Carious Lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the end of 18 months, a total of five lined and three unlined restorations were lost.
+    explanation: Liner under composite in root surface caries lesions.
+- name: Liner in deep cavities
+  use_context: LINER_OR_BASE
+  evidence:
+  - reference: PMID:20452013
+    reference_title: 'Pulp response to resin-modified glass ionomer and calcium hydroxide cements in deep cavities: A quantitative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To quantitatively determine whether the pulp response to resin-modified glass ionomer cements placed in deep cavities differs from that generated by calcium hydroxide cement.
+    explanation: Deep cavities, against calcium hydroxide.
+- name: Fissure sealant
+  use_context: PREVENTIVE
+  evidence:
+  - reference: PMID:20129029
+    reference_title: 'Resin-modified glass-ionomer cements versus resin-based materials as fissure sealants: a meta-analysis of clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To appraise quantitatively current evidence regarding the caries-preventing effect of resin-modified glass-ionomer cement (RM-GIC) fissure sealants in comparison to that of resin-based fissure sealants.
+    explanation: Sealants.
+- name: Orthodontic bonding
+  use_context: ORTHODONTIC
+  evidence:
+  - reference: PMID:31882396
+    reference_title: 'Decalcification and bond failure rate in resin modified glass ionomer cement versus conventional composite for orthodontic bonding: A systematic review & meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'No significant difference was found in the bond failure rate (risk ratio: 1.48; 95% CI: 0.57-3.87; P≤0.42).'
+    explanation: Bracket bonding against composite.
+- name: Luting cement
+  use_context: LUTING
+  evidence:
+  - reference: PMID:41914436
+    reference_title: Comparison of Post-Cementation Sensitivity Between Resin Modified Glass Ionomer Cement and Conventional Glass Ionomer Cement as a Luting Material-A Randomized Clinical Trial.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Post-cementation sensitivity was consistently lower in the RMGIC group compared to the GIC group across all time points.
+    explanation: Use as a luting cement, against conventional glass ionomer.
+clinical_performance:
+- name: Class II restorations in primary molars, 24 months
+  measure_type: SUCCESS_RATE
+  value: '90.8'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 55 children, 120 restorations per material
+  comparator: Glass hybrid (conventional glass ionomer), 66.7%; p < 0.001
+  evidence:
+  - reference: PMID:41697648
+    reference_title: 'Glass hybrid versus resin-modified glass ionomer cement in class II restorations of primary molars: a 24 months randomised clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was a statistically significantly higher success rate in the RMGIC group compared to GIC (90.8% and 66.7%, respectively, p < 0.001).
+    explanation: Success rates.
+  - reference: PMID:41697648
+    reference_title: 'Glass hybrid versus resin-modified glass ionomer cement in class II restorations of primary molars: a 24 months randomised clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of the 63 children initially included in the study, 55 attended all four recalls, with a total of 120 restorations per material.
+    explanation: Population.
+- name: Class II restorations in primary molars, 2 years, against composite
+  measure_type: COMPLICATION_RATE
+  value: '16'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: Resin composite (Z250), 16%
+  description: All-cause failure rate of Vitremer. It had better gingival health than composite, and occlusal wear was seen only with it. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to an all-cause failure rate.
+  evidence:
+  - reference: PMID:30324561
+    reference_title: 'Comparison of resin modified glass ionomer cement and composite resin in class II primary molar restorations: a 2-year parallel randomised clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The all-cause failure rate for both materials was 3% after 1 year (4 and 2% for Z250 and Vitremer, respectively) and 16% after 2 years (16% for both Z250 and Vitremer).
+    explanation: Failure rates.
+  - reference: PMID:30324561
+    reference_title: 'Comparison of resin modified glass ionomer cement and composite resin in class II primary molar restorations: a 2-year parallel randomised clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: However, Vitremer was associated with more favourable gingival health compared to composite (RR = 0.2; 95% CI 0.1, 0.9; P = 0.03), but also occlusal wear, which was observed exclusively for Vitremer.
+    explanation: Gingival health and wear.
+- name: Failure of Class II restorations in primary molars, across studies
+  measure_type: COMPLICATION_RATE
+  value: 2-24
+  unit: '%'
+  comparator: Conventional glass ionomer, 6.6-60%
+  description: Range across 20 clinical studies of a systematic review. Recorded as COMPLICATION_RATE, the closest value to a failure rate.
+  evidence:
+  - reference: PMID:17394886
+    reference_title: 'Restoration of class II cavities in primary molar teeth with conventional and resin modified glass ionomer cements: a systematic review of the literature.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Failure rates varied from 6.6% to 60% for GIC, and from 2% to 24% for RMGI.
+    explanation: Ranges.
+- name: Retention in cervical caries lesions, 36 months
+  measure_type: RETENTION_RATE
+  value: '92.2'
+  unit: '%'
+  follow_up_years: 3.0
+  comparator: Resin composite, 84.3%; no significant difference
+  evidence:
+  - reference: PMID:32902766
+    reference_title: 'Clinical comparison of a micro-hybride resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions: 36-month, split-mouth, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of the RBC lesions 84.3% (n = 43) and of the RMGIC restorations 92.2% (n = 47) were fully retained at 36 months.
+    explanation: Retention.
+- name: Retention in cervical caries lesions, 72 months
+  measure_type: RETENTION_RATE
+  value: '74'
+  unit: '%'
+  follow_up_years: 6.0
+  comparator: Resin composite, 75%; no significant difference
+  description: Riva Light Cure. Only 55% of restorations were evaluated at 72 months.
+  evidence:
+  - reference: PMID:38837034
+    reference_title: Long-term clinical comparison of a resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 72 months, 47 restorations in 19 patients were evaluated (55% follow-up rate).
+    explanation: Follow-up.
+  - reference: PMID:38837034
+    reference_title: Long-term clinical comparison of a resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Seventy-five percent of the RBC (n = 26) and 74% (n = 21) of the RMGIC restorations were fully retained.
+    explanation: Retention.
+- name: Retention in non-carious cervical lesions, 18 months
+  measure_type: RETENTION_RATE
+  value: '90.91'
+  unit: '%'
+  follow_up_years: 1.5
+  comparator: Composite with a mild one-step self-etch adhesive, 93.26% (active) and 86.21% (passive); no significant difference
+  evidence:
+  - reference: PMID:29782222
+    reference_title: 'Clinical Effectiveness of a Resin-modified Glass Ionomer Cement and a Mild One-step Self-etch Adhesive Applied Actively and Passively in Noncarious Cervical Lesions: An 18-Month Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The retention rates at 18 months were 93.26% for the A-1SEA group, 86.21% for the P-1SEA group, and 90.91% for the RMGIC group.
+    explanation: Retention.
+- name: Cervical caries lesions against resin composite, meta-analysis
+  measure_type: OTHER
+  description: 'No significant difference from resin composite in any outcome at 12 and 18 months, across nine randomised trials. Recorded as OTHER: the result is an overall comparison, not a single measure.'
+  evidence:
+  - reference: PMID:41452103
+    reference_title: 'Clinical Performance of Resin-Based Composite and Resin-Modified Glass Ionomer in Restoring Cervical Carious Lesions: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: No significant difference between the two restorations in the assessed clinical outcomes at 12 and 18 months.
+    explanation: Pooled comparison.
+- name: Caries prevention as a fissure sealant
+  measure_type: OTHER
+  description: 'Caries prevention equivalent to resin sealants at 6, 12 and 24 months; unpooled 36-month data favoured resin sealants. Recorded as OTHER: the measure is a relative risk of caries absence.'
+  evidence:
+  - reference: PMID:20129029
+    reference_title: 'Resin-modified glass-ionomer cements versus resin-based materials as fissure sealants: a meta-analysis of clinical trials.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: For the pooled data, equivalent caries-preventive effects were observed at 6 months (RR= 0.98, 95% CI 0.95- 1.00; p = 0.08); 12 months (RR=1.00, 95% CI 0.96-1.04, p = 0.99) and 24 months (RR=1.01, 95% CI 0.84-1.21, p = 0.91).
+    explanation: Pooled results to 24 months.
+- name: Caries prevention against resin composite
+  measure_type: OTHER
+  description: 'Either no difference or a caries-preventive advantage for resin-modified glass ionomer, across orthodontic and restorative trials. Recorded as OTHER: the measure is absence of caries.'
+  evidence:
+  - reference: PMID:21299939
+    reference_title: 'Caries-preventive effect of resin-modified glass-ionomer cement (RM-GIC) versus composite resin: a quantitative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The overall results showed either no difference between the materials, or indicated that RM-GIC has a superior caries-preventive effect.
+    explanation: Overall finding; the review notes risks of bias.
+adverse_effects:
+- name: HEMA-related biological hazards
+  effect_category: TOXICITY
+  description: HEMA released from the material is damaging, from pulpal inflammation to allergic contact dermatitis, so the material is markedly less biocompatible than conventional glass ionomer. Clinical results are generally positive.
+  evidence:
+  - reference: PMID:18539324
+    reference_title: The biocompatibility of resin-modified glass-ionomer cements for dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: HEMA is known to be released from these materials and has a variety of damaging biological properties, ranging from pulpal inflammation to allergic contact dermatitis.
+    explanation: Review of over 50 papers.
+  - reference: PMID:18539324
+    reference_title: The biocompatibility of resin-modified glass-ionomer cements for dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Resin-modified glass-ionomers cannot be considered biocompatible to nearly the same extent as conventional glass-ionomers.
+    explanation: Against conventional glass ionomer.
+  - reference: PMID:18539324
+    reference_title: The biocompatibility of resin-modified glass-ionomer cements for dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: However, clinical results with these materials that have been reported to date are generally positive.
+    explanation: Clinical results.
+- name: Allergic contact dermatitis in dental personnel
+  effect_category: OCCUPATIONAL
+  effect_term:
+    preferred_term: allergic contact dermatitis
+    term:
+      id: MONDO:0006525
+      label: allergic contact dermatitis
+  evidence:
+  - reference: PMID:18539324
+    reference_title: The biocompatibility of resin-modified glass-ionomer cements for dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Care needs to be taken with regard to their use in dentistry and, in particular, dental personnel may be at risk from adverse effects such as contact dermatitis and other immunological responses.
+    explanation: Occupational risk; a review, not an incidence figure.
+- name: Pulpal response in deep cavities
+  effect_category: PULPAL_RESPONSE
+  description: 'Against calcium hydroxide in deep cavities: no difference in inflammatory response at 30 days, 38% less inflammation with calcium hydroxide at 60 days, and more intact odontoblasts under calcium hydroxide at 381 days, from non-randomised trials. No HP or MONDO term was bound.'
+  evidence:
+  - reference: PMID:20452013
+    reference_title: 'Pulp response to resin-modified glass ionomer and calcium hydroxide cements in deep cavities: A quantitative systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Meta-analysis of datasets from these trials found no difference between the inflammatory cell response after 30 days (0.87; 95%CI 0.59-1.26; p=0.46); 38% less inflammatory cell response with calcium hydroxide after 60 days (0.62; 95%CI 0.50-0.76; p<0.00001); higher number of intact odontoblasts beneath restored cavities after 381 days (0.56; 95%CI 0.38-0.82; p=0.0008).
+    explanation: Pooled non-randomised datasets.
+- name: Cytotoxicity
+  effect_category: TOXICITY
+  description: Light-cured Ketac N100 lowered L929 fibroblast viability below control under both curing lights. Most of the compomer combinations tested did too.
+  evidence:
+  - reference: PMID:24592149
+    reference_title: Residual HEMA and TEGDMA release and cytotoxicity evaluation of resin-modified glass ionomer cement and compomers cured with different light sources.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All material-LCU combinations decreased the fibroblast cells' viability more than the control group (P < 0.01), except for Dyract Extra cured with a halogen LCU (P > 0.05).
+    explanation: Ketac N100 under both curing lights was among the combinations that lowered viability.
+- name: Discoloration in cervical restorations
+  effect_category: ESTHETIC
+  evidence:
+  - reference: PMID:32902766
+    reference_title: 'Clinical comparison of a micro-hybride resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions: 36-month, split-mouth, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was no significant difference between two materials in terms of retention and marginal adaptation (p > 0.05). No relation was found between caries activity, cavity dimensions and marginal adaptation (p > 0.05) but RMGIC restorations showed significantly more discoloration than RBC restorations after 36 months (p < 0.001).
+    explanation: More discoloration than composite at 36 months.
+  - reference: PMID:38837034
+    reference_title: Long-term clinical comparison of a resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: However, it is noteworthy that RMGIC restorations tend to discoloration over time compared to RBC.
+    explanation: At 72 months.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3275'
+  regulation_title: Dental cement other than zinc oxide-eugenol
+  device_class: CLASS_II
+  product_codes:
+  - EMA
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: Paragraph (b) of the regulation, inherited from Acid-base cement. Its device is every dental cement other than zinc oxide-eugenol, which by its wording covers resin-modified glass ionomer used as a cement, base or temporary filling. As a tooth-coloured restorative, a resin-modified glass ionomer may instead be cleared under 872.3690 (tooth shade resin material), as Acid-base cement notes; no 510(k) was looked up to confirm either route for a product, so no 872.3690 entry is recorded here. MZW and NEA, also under 872.3275, are not dental restorative uses.
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class II.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMA cement, dental Dental cement 872.3275 2
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+standards:
+- identifier: ISO 9917-2:2017
+  title: Dentistry - Water-based cements - Part 2 - Resin-modified cements
+  organization: ISO
+  url: https://www.iso.org/standard/69901.html
+discussions:
+- discussion_id: setting-competition-resin-modified-glass-ionomer
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - setting_mechanisms
+  prompt: The acid-base reaction and the polymerization compete (PMID:26916063). Delaying light activation by up to 10 minutes raised the degree of conversion but also raised HEMA release, and the two were not correlated. What delay, if any, best balances conversion and biocompatibility in clinical use is not settled by the sources read.
+  rationale: Clinicians light-cure immediately by default; the finding suggests a trade-off the record cannot resolve.
+- discussion_id: fda-criteria-resin-modified-glass-ionomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: Acid-base cement notes that the FDA dental cements guidance gives working time and flexural strength criteria for resin-modified cements only. Their values are not quoted on Acid-base cement, and the guidance text was not available this session, so they are not recorded here.
+  rationale: 'They belong on this record; a person with the guidance open can add them as url: evidence.'
+- discussion_id: composition-proportions-resin-modified-glass-ionomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: 'No source read gives the composition of a commercial product: the glass, the polyacid, the proportion of HEMA or the other monomers. The monomers and additives recorded are those extracted from commercial products.'
+  rationale: A materials-science review or manufacturers' safety data sheets would supply it.
+notes: 'Setting mechanism. ACID_BASE_REACTION and LIGHT_CURED are both recorded. OHD''s definition also names chemically activated polymerization; no source read describes a self-cure route, so it is not recorded.
+
+  Category. HYBRID is kept from the seeded record.
+
+  Products. Vitremer, Fuji II LC, Ketac N100, Riva Light Cure, Advance and Protec-Cem appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Parent evidence. The FDA guidance quotes are substrings of the quotes on Acid-base cement; url: references are checked by people, not machines.'
 parents:
-  - OHD:0001021
+- OHD:0001021
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Resin-modified_Glass_Ionomer.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Resin-modified_Glass_Ionomer.
+- timestamp: '2026-11-29T21:26:46+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: composition (glass-ionomer system, water, HEMA and other monomers, initiators), six properties, seven clinical uses, nine clinical performance rows from trials and systematic reviews, five adverse effects, the 872.3275(b) entry, ISO 9917-2, synonyms and three discussions. Set to PROPOSED.'
+updated_date: '2026-11-29'
