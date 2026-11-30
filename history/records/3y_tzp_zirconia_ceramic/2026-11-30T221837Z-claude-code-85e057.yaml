@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-11-30T221837Z-claude-code-85e057
+  timestamp: '2026-11-30T22:18:37Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: 'Second review of #91: quote 37 °C; sound, not extracted, molars'
+  details: 'The storage sentence was quoted with its temperature elided; the local copy''s math markup
+    was normalised to the PDF text (37 °C) and the full sentence is now quoted. Self-found in the same
+    pass: conditions said extracted molars, a word the paper does not use; now sound mandibular molars,
+    as quoted. Bundle re-signed.'

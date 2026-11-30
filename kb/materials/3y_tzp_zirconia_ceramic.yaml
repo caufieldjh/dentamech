@@ -56,7 +56,7 @@ properties:
     value: 3483 to 4371 (group means)
     unit: N
     test_method: Compressive load to fracture in a universal testing machine
-    conditions: In vitro; 32 extracted mandibular molars (n = 8 per group) restored with CAD/CAM overlays of monolithic translucent 3Y-TZP (IPS e.max ZirCAD) bonded with adhesive resin cement; four preparation designs (anatomic or flat cusp reduction, chamfer finish line or proximal steps); 45 days water storage at 37 °C, then 120,000 cycles of cyclic loading
+    conditions: In vitro; 32 sound mandibular molars (n = 8 per group) restored with CAD/CAM overlays of monolithic translucent 3Y-TZP (IPS e.max ZirCAD) bonded with adhesive resin cement; four preparation designs (anatomic or flat cusp reduction, chamfer finish line or proximal steps); 45 days water storage at 37 °C, then 120,000 cycles of cyclic loading
     description: Fracture load of the restored tooth, not of the material alone, so property_type is OTHER rather than a strength. Anatomic cusps with a chamfer finish line gave the highest mean (4371 ± 440 N) and flat cusps with proximal steps the lowest (3483 ± 567 N); only that pair differed significantly. The paper reports the FCC group's standard deviation as 698 in the abstract and 567.3 in the results (where FCS also has 567.3), and the ACC mean as 4317 N once in the discussion; the abstract's figures are used above. Failures were mostly catastrophic fractures without pulp involvement; one specimen fractured into the pulp.
     evidence:
       - reference: DOI:10.1186/s12903-025-07456-3
@@ -81,8 +81,8 @@ properties:
         reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: Specimens were stored in water at ... for 45 days then followed by cyclic loading fatigue for 120,000 cycles.
-        explanation: The aging protocol before fracture testing; the elided temperature is 37 °C.
+        snippet: Specimens were stored in water at 37 °C for 45 days then followed by cyclic loading fatigue for 120,000 cycles.
+        explanation: The aging protocol before fracture testing.
       - reference: DOI:10.1186/s12903-025-07456-3
         reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
         supports: SUPPORT
@@ -268,4 +268,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Review of #91: quoted the results figures (FCC 567.3) and the discussion''s 4317 N; removed the unquoted table breakdown; quoted the test machine; site narrowed to UBERON:0003667 lower jaw molar.'
+  - timestamp: '2026-11-30T22:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #91: quoted the storage sentence in full, 37 °C included, replacing the elided quote; conditions now say sound molars, as the paper does, not extracted.'
 updated_date: '2026-11-30'

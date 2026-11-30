@@ -134,6 +134,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: were trimmed accordingly
         explanation: The other materials, CeraForm among them, were trimmed to that reference.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The BT material, derived from porcine dermis collagen
+        explanation: What Collacone (BT) is made of, for the comparison in the description.
   - name: Osteoblast seeding and growth on scaffolds (ReproBone)
     property_type: BIOCOMPATIBILITY
     value: 99.4% cell seeding efficiency, against 58% (polystyrene) and 42.5% (polycaprolactone) scaffolds
@@ -233,7 +239,7 @@ discussions:
     status: OPEN
     prompt: 'The only sources are two in vitro studies, each of one product: CeraForm, in a study whose main question was how injectable platelet-rich fibrin interacts with graft materials, and ReproBone, used as a scaffold in a peri-implant tissue model. No clinical use, performance, adverse effect or standard is recorded from the literature. Clinical studies of biphasic calcium phosphate grafts in socket preservation or sinus augmentation, and a product''s 510(k), would fill this.'
     rationale: A record resting on two in vitro studies of two products says little about the class as used in patients.
-notes: Built from two in vitro studies, DOI:10.1186/s12903-025-07487-w (CC BY-NC-ND 4.0) and DOI:10.1186/s12903-025-06930-2 (CC BY 4.0), quoted from their full text through signed excerpts. The same study tested Bio-Oss Collagen and Collacone, which are not curated here because the paper names them only by brand and says nothing of what Bio-Oss is made of beyond granules. No parent record, since no record yet covers bone grafting materials; experimental is unset because CeraForm is a commercial product.
+notes: Built from two in vitro studies, DOI:10.1186/s12903-025-07487-w (CC BY-NC-ND 4.0) and DOI:10.1186/s12903-025-06930-2 (CC BY 4.0), quoted from their full text through signed excerpts. The same study tested Bio-Oss Collagen and Collacone, which are not curated here. For Bio-Oss Collagen the paper gives only 90% Bio-Oss granules and 10% porcine collagen, and never says what Bio-Oss is. Collacone is a porcine dermis collagen, quoted on the weight-stability property, but the study reports it only as a comparison, and whether a collagen cone is a bone grafting material was not decided here. No parent record, since no record yet covers bone grafting materials; experimental is unset because CeraForm is a commercial product.
 creation_date: '2026-11-30'
 updated_date: '2026-11-30'
 curation_history:
@@ -405,3 +411,15 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Review of #91: quoted the day-14 time course with i-PRF, the SEM method and the sample size reference; corrected the term proposal''s note on the name biphasic calcium phosphate for two sources.'
+  - timestamp: '2026-11-30T22:18:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #91: quoted Collacone as porcine dermis collagen, and corrected the notes, which wrongly said the paper names both left-out grafts only by brand.'
