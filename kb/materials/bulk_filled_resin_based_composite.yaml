@@ -85,7 +85,7 @@ composition:
     explanation: Properties follow filler amount.
 - name: Photoinitiator system
   role: INITIATOR
-  description: Light-curing initiators; some products contain an alternative photoinitiator. The sources read do not name the initiators.
+  description: Light-curing initiators in light-cured products; some contain an alternative photoinitiator. The sources read do not name the initiators, nor describe the chemical initiator system of the self-cured product recorded under setting_mechanisms.
   evidence:
   - reference: PMID:30375146
     reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
@@ -193,7 +193,7 @@ properties:
   property_type: POLYMERIZATION_SHRINKAGE
   value: 3.2 (flowable base), 1.9 (full-body)
   unit: '%'
-  description: From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%.
+  description: 'From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%. The same review contradicts itself: its next sentence says the bulk-fills reached their lower shrinkage stress despite higher volume shrinkage than conventional composites.'
   evidence:
   - reference: PMID:42642288
     reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
@@ -225,6 +225,12 @@ properties:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: Values for DC ranged between 19.41 and 93.71%, whereas polymerization shrinkage varied between 1.26 and 10.45%.
     explanation: Range for flowable products.
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The Flowable base bulk-fills achieved the significantly lowest shrinkage stress (2.4 MPa), followed by the Full-body bulk-fills (2.6 MPa), despite higher volume shrinkage compared to conventional composites.
+    explanation: The contradicting sentence.
 - name: Polymerization shrinkage stress
   property_type: SHRINKAGE_STRESS
   value: 2.4 (flowable base), 2.6 (full-body)
@@ -769,7 +775,7 @@ clinical_performance:
   value: Shorter overall and for full-body; no difference for flowable
   population: Class I or II cavities; three studies in a meta-analysis
   comparator: Conventional resin composite
-  description: 'A trial of 295 posterior restorations also found bulk-fill less time consuming than incremental placement. Recorded as OTHER: no PerformanceMeasureEnum value covers chairside time.'
+  description: 'A trial of 295 posterior restorations also found bulk-fill less time consuming than incremental placement. The meta-analysis searched both clinical trials and laboratory studies, its title calls it a meta-analysis of in vitro studies, and its abstract does not say which kind the three included studies were, so it is not clinical evidence on its own. Recorded as OTHER: no PerformanceMeasureEnum value covers chairside time.'
   evidence:
   - reference: PMID:31560449
     reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
@@ -807,6 +813,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: The use of bulk-fill composite, presented in capsules or syringes, is less time consuming and does not increase the risk or intensity of postoperative sensitivity relative to the traditional incremental technique.
     explanation: Less time consuming.
+  - reference: PMID:31560449
+    reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A search for clinical trials and laboratory studies was performed in PubMed/MEDLINE, Scopus, the Latin American and Caribbean Health Sciences Literature database, the Brazilian Library in Dentistry, Cochrane Library, Clinical Trials, and ReBEC (Registro Brasileiro de Ensaios Clínicos) databases without publication year or language restriction.
+    explanation: Both kinds of study were searched.
 adverse_effects:
 - name: Postoperative sensitivity
   effect_category: PULPAL_RESPONSE
@@ -892,7 +904,7 @@ adverse_effects:
     explanation: Interpretation.
 - name: Cytotoxicity and genotoxicity of extracts
   effect_category: TOXICITY
-  description: Extracts of three bulk-fill products were cytotoxic to mouse fibroblasts in a dose-dependent way, and the products differed in cytotoxicity and genotoxicity. In another study no composite tested was cytotoxic on day 1, and monomer elution rose with depth.
+  description: Extracts of three bulk-fill products were cytotoxic to mouse fibroblasts in a dose-dependent way, and the products differed in cytotoxicity and genotoxicity. In another study, of SDR Flow Plus, SonicFill2 and ACTIVA Bioactive Restorative against a conventional composite, no composite was cytotoxic on day 1, but ACTIVA fell below 70% cell viability on day 7; ACTIVA is a bioactive material that the study grouped with the bulk-fill products. Monomer elution rose with depth.
   evidence:
   - reference: PMID:37968357
     reference_title: Biocompatibility of bulk-fill resins in vitro.
@@ -924,6 +936,18 @@ adverse_effects:
     evidence_source: IN_VITRO
     snippet: In bulk-fill composites, DC decreased and monomer elution increased with increasing depth.
     explanation: Elution with depth.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study was designed to investigate the effect of thickness on the degree of conversion (DC) (n = 6), the elution of monomers (n = 6), depth of cure (DoC) (n = 10) and cytotoxicity (n = 6) of the bulk-fill composites SDR Flow Plus (SDR), SonicFill2 SingleFill (SF) and ACTIVA Bioactive Restorative (ACT) in comparison to the conventional G-aenial Posterior (GC).
+    explanation: The products tested, ACTIVA among the bulk-fill group.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Additionally, only ACTs had a cell viability of <70% on day 7.
+    explanation: ACTIVA below 70% viability at day 7.
 - name: Heat from high-intensity curing
   effect_category: PULPAL_RESPONSE
   description: A review of in vitro studies, with very low certainty of evidence, advises against high-intensity curing in deep cavities with reduced residual dentin, to avoid thermal damage.
@@ -1043,4 +1067,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: description, synonyms, setting mechanisms, composition (monomer matrix, filler, photoinitiator), nine properties, four clinical uses, thirteen clinical performance rows, six adverse effects, the 872.3690 entry, ISO 4049 and four discussions. Set to PROPOSED.'
+- timestamp: '2026-11-30T01:47:06+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes from #86: added the day-7 ACTIVA cytotoxicity result and the products tested (PMID:36990756); said the restorative-time meta-analysis searched clinical and laboratory studies; narrowed the initiator description to light-cured products; noted the shrinkage contradiction in PMID:42642288.'
 updated_date: '2026-11-30'
