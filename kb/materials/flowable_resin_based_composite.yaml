@@ -1,19 +1,1051 @@
 id: OHD:0001012
 name: Flowable resin-based composite
-description: A resin-based composite dental restoration material that has low-viscosity and is recommended for cervical lesions, restorations in deciduous teeth, and other small, low- or non-stress bearing restorations.
+description: A light-cured, low-viscosity resin-based composite. Its lower filler content gives it less resistance to wear and crack propagation than conventional composites, which limits its use as a restorative to small, non-contact, low-stress situations. It is used to restore non-carious cervical lesions, as a pit and fissure sealant, in preventive resin restorations and as a liner under composite restorations. Highly filled flowable composites have also been used in Class I and II restorations.
+description_evidence:
+- reference: PMID:10551104
+  reference_title: Polymerization shrinkage and elasticity of flowable composites and filled adhesives.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: This study examined these properties in visible-light-cured resins, in particular new flowable composites and filled adhesives.
+  explanation: Flowable composites studied as visible-light-cured resins.
+- reference: PMID:9601169
+  reference_title: A characterization of first-generation flowable composites.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: A plethora of new low-viscosity composite resin materials, or flowable composites, have been marketed during the last two years, but little has been published about them.
+  explanation: Flowable composites as low-viscosity composite resins.
+- reference: PMID:19907723
+  reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Flowables show less resistance against wear and crack propagation because of their lower filler content.
+  explanation: Lower filler content, less wear and crack resistance.
+- reference: PMID:19907723
+  reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The reduced mechanical properties limit their use as a restorative to small noncontact, low-stress clinical situations.
+  explanation: The restorative limit named in the description.
+- reference: PMID:28729119
+  reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: 'To answer the following PICO question (participant, intervention, comparator and outcome): Does flowable resin composite restorations compared with regular resin composites improve the marginal adaptation, marginal discoloration and retention rates of restorations placed in non-carious cervical lesions'
+  explanation: Restoration of non-carious cervical lesions.
+- reference: PMID:29372708
+  reference_title: Flowable composite as fissure sealing material? A systematic review and meta-analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The aim of this systematic review and meta-analysis was to evaluate fissure sealant retention in clinical studies in which investigators used flowable composites as pit and fissure sealants compared with conventional resin-based pit and fissure sealants.
+  explanation: Use as a pit and fissure sealant.
+- reference: PMID:16268391
+  reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: This study suggested that flowable resin composite and flowable compomer could be used for preventive resin restorations.
+  explanation: Preventive resin restorations.
+- reference: PMID:26665259
+  reference_title: 'Evaluation of the efficacy of flowable composite as lining material on microleakage of composite resin restorations: A systematic review and meta-analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The purpose of this study was to systematically evaluate existing evidence to verify whether an application of flowable composite as a liner provided less microleakage in Class 2 composite restorations.
+  explanation: Use as a liner under Class 2 composite restorations.
+- reference: PMID:40731580
+  reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Based on a limited number of RCTs, these materials demonstrate an adequate performance in class I and II restorations; however these findings should be interpreted with caution.
+  explanation: Highly filled flowable composites in Class I and II restorations.
 record_term:
   id: OHD:0001012
   label: flowable resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+- flowable composite
+- flowable resin composite
+- flowable composite resin
+- low-viscosity composite resin
+setting_mechanisms:
+- LIGHT_CURED
+composition:
+- name: Methacrylate monomers
+  role: MATRIX
+  description: The resin matrix. Bis-GMA and TEGDMA were released from every flowable composite tested in one study; UDMA is named among the monomers resin materials can contain. Proportions are not stated.
+  evidence:
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: TEGDMA and Bis-GMA release was detected in all tested flowable composites at all time periods.
+    explanation: 'Release of Bis-GMA and TEGDMA from all flowable composites tested. PARTIAL: release, not composition, is measured.'
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The materials can contain different types of monomers (Bis-GMA, UDMA, TEGDMA).
+    explanation: Monomers of resin materials generally, not flowables alone; PARTIAL for that reason.
+- name: Bis-GMA
+  role: MATRIX
+  chemical:
+    preferred_term: bisphenol-A glycidyl methacrylate
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  evidence:
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: TEGDMA and Bis-GMA release was detected in all tested flowable composites at all time periods.
+    explanation: 'Released from all flowable composites tested. PARTIAL: release, not composition, is measured.'
+- name: TEGDMA
+  role: MATRIX
+  description: Released from every flowable composite tested in one study; how much a given product contains is not stated.
+  evidence:
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: TEGDMA and Bis-GMA release was detected in all tested flowable composites at all time periods.
+    explanation: 'Released from all flowable composites tested. PARTIAL: release, not composition, is measured.'
+- name: UDMA
+  role: MATRIX
+  chemical:
+    preferred_term: urethane dimethacrylate
+    term:
+      id: CHEBI:79946
+      label: Urethane dimethacrylate
+  evidence:
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The materials can contain different types of monomers (Bis-GMA, UDMA, TEGDMA).
+    explanation: Named among the monomers of resin materials; PARTIAL because the sentence is about resin materials generally.
+  - reference: PMID:27213361
+    reference_title: Degree of Conversion and BisGMA, TEGDMA, UDMA Elution from Flowable Bulk Fill Composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The degree of conversion (DC) and the released bisphenol A diglycidyl ether dimethacrylate (BisGMA), triethylene glycol dimethacrylate (TEGDMA) and urethane dimethacrylate (UDMA) monomers of bulk-fill composites compared to that of conventional flowable ones were assessed using micro-Raman spectroscopy and high performance liquid chromatography (HPLC).
+    explanation: 'UDMA among the monomers measured as released from conventional flowable and bulk-fill composites. PARTIAL: release, not composition, is measured.'
+- name: Inorganic filler
+  role: FILLER
+  description: Present at a lower content than in the corresponding paste composites, which lowers wear and crack resistance. Highly filled flowable materials have since been developed. Measured filler contents differed from manufacturers' data for every material in one study.
+  evidence:
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Flowables show less resistance against wear and crack propagation because of their lower filler content.
+    explanation: Lower filler content than the paste materials.
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The continuous need for simplified, minimally invasive restorative procedures with a high precision has led to the advancement of highly filled flowable resin-based materials.
+    explanation: Highly filled flowable materials.
+  - reference: PMID:27820692
+    reference_title: Filler Content, Surface Microhardness, and Rheological Properties of Various Flowable Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The determined filler contents differed from the manufacturers' data for all the materials.
+    explanation: Measured content against manufacturers' data.
+properties:
+- name: Viscosity and flow
+  property_type: OTHER
+  description: 'Low viscosity before curing; flowable composites are non-Newtonian, shear-thinning fluids. Recorded as OTHER: no PropertyTypeEnum value covers viscosity or rheology.'
+  evidence:
+  - reference: PMID:9601169
+    reference_title: A characterization of first-generation flowable composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A plethora of new low-viscosity composite resin materials, or flowable composites, have been marketed during the last two years, but little has been published about them.
+    explanation: Low viscosity as the defining trait.
+  - reference: PMID:22119547
+    reference_title: Physical, mechanical and rheological characterization of resin-based pit and fissure sealants compared to flowable resin composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Eight flowable resin composites (Admira Flow, Filtek Supreme XT Flow, FlowLine, Grandio Flow, Point-4 Flowable, Premise Flowable, Revolution Formula 2, X-Flow) and four resin-based pit and fissure sealants (Clinpro, Delton FS(+), Estiseal F, Guardian Seal) were used in this study.
+    explanation: The materials tested.
+  - reference: PMID:22119547
+    reference_title: Physical, mechanical and rheological characterization of resin-based pit and fissure sealants compared to flowable resin composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All the materials tested are non-Newtonian, shear thinning fluids.
+    explanation: Eight flowable composites and four sealants.
+- name: Mechanical properties against conventional composite
+  property_type: OTHER
+  value: 60-90
+  unit: '% of conventional composite'
+  test_method: ISO 4049 and ISO/DIS 6872 tests
+  description: 'Eight first-generation flowable composites against two hybrids. Highly filled flowables are improved but still below medium-viscosity composites. Recorded as OTHER: the value spans several mechanical properties.'
+  evidence:
+  - reference: PMID:9601169
+    reference_title: A characterization of first-generation flowable composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical properties were generally about 60 to 90 percent of those of conventional composites.
+    explanation: The range.
+  - reference: PMID:9601169
+    reference_title: A characterization of first-generation flowable composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical property tests (ISO 4049, ISO/DIS 6872) of eight flowable composites and two hybrid composites were conducted.
+    explanation: Methods and materials.
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Despite their significant improvements, their mechanical properties remain inferior to those of medium-viscosity composite resins.
+    explanation: Highly filled flowables against medium-viscosity composites.
+- name: Polymerization shrinkage
+  property_type: POLYMERIZATION_SHRINKAGE
+  description: Generally higher than traditional non-flowable composites. Shrinkage can still open gaps and impair adaptation to the cavity whatever the type of flowable composite.
+  evidence:
+  - reference: PMID:10551104
+    reference_title: Polymerization shrinkage and elasticity of flowable composites and filled adhesives.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Flowable composites generally showed higher shrinkage than traditional non-flowable composites, while more densely filled adhesives presented lower shrinkage than lightly filled or unfilled resins.
+    explanation: Against non-flowable composites.
+  - reference: PMID:34451153
+    reference_title: Relationships between Flexural and Bonding Properties, Marginal Adaptation, and Polymerization Shrinkage in Flowable Composite Restorations for Dental Application.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In addition, clinicians should be aware that polymerization shrinkage of flowable composites can still lead to the formation of gaps and failure of adaptation to the cavity regardless of the type of composite.
+    explanation: Gaps and adaptation failure.
+- name: Polymerization shrinkage stress
+  property_type: SHRINKAGE_STRESS
+  description: 'Varies by material: a bulk-fill flowable composite was much lower than other flowables, and self-adhesive flowables were higher than control and bulk-fill flowables, with more gap formation.'
+  evidence:
+  - reference: PMID:34451153
+    reference_title: Relationships between Flexural and Bonding Properties, Marginal Adaptation, and Polymerization Shrinkage in Flowable Composite Restorations for Dental Application.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Polymerization shrinkage and stress varied depending on the material, and bulk-fill flowable composite showed much lower values than the others.
+    explanation: Variation between flowables.
+  - reference: PMID:32516396
+    reference_title: Polymerization Stress and Gap Formation of Self-adhesive, Bulk-fill and Flowable Composite Resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This laboratory study compared the polymerization stress and gap formation of self-adhesive, bulk-fill and control flowable composites.
+    explanation: The groups compared.
+  - reference: PMID:32516396
+    reference_title: Polymerization Stress and Gap Formation of Self-adhesive, Bulk-fill and Flowable Composite Resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The self-adhesive composites showed a significantly higher gap percentage and PS than the control and bulk-fill materials.
+    explanation: Self-adhesive flowables against control and bulk-fill flowables.
+- name: Elastic modulus
+  property_type: ELASTIC_MODULUS
+  description: 'In the low-medium range: below hybrid composites, while microfilled composites were lowest.'
+  evidence:
+  - reference: PMID:10551104
+    reference_title: Polymerization shrinkage and elasticity of flowable composites and filled adhesives.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The elastic moduli of flowable composites were in the low-medium range, whilst the hybrid composites showed the highest values and the microfilled the lowest.
+    explanation: Ranking of moduli.
+- name: Fracture toughness
+  property_type: FRACTURE_TOUGHNESS
+  description: Lower than that of the paste material each flowable variant derives from, in seven pairs that included composites, an ormocer and a compomer.
+  evidence:
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All tested restorative materials exhibited higher fracture toughness than their low-viscosity variations.
+    explanation: Paste against flowable variant.
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Seven restoratives (five composites, one ormocer, and one compomer) and their corresponding flowable materials were used to determine and compare the three-body wear with a bolus of millet-seed shells and rice food (Willytec).
+    explanation: The material pairs.
+- name: Three-body wear
+  property_type: WEAR_RESISTANCE
+  description: Heavily filled composites wore less than their flowable variants, attributed to the flowables' lower filler content.
+  evidence:
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Heavily filled composites experienced less wear than their flowable variations.
+    explanation: Wear ranking.
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Flowables show less resistance against wear and crack propagation because of their lower filler content.
+    explanation: The attributed cause.
+- name: Flexural and bond strength soon after curing
+  property_type: FLEXURAL_STRENGTH
+  description: Flexural properties and bond strength to enamel and dentin were much lower immediately after polymerization than at 24 hours, whatever the type of flowable composite.
+  evidence:
+  - reference: PMID:34451153
+    reference_title: Relationships between Flexural and Bonding Properties, Marginal Adaptation, and Polymerization Shrinkage in Flowable Composite Restorations for Dental Application.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural properties, and bond strength of the flowable composites to enamel and dentin were much lower immediately after polymerization than at 24 h, regardless of the type of the composite.
+    explanation: Immediate against 24 h.
+- name: Surface microhardness
+  property_type: HARDNESS
+  description: Highest in the materials with the highest filler content, though filler content was not the only factor. Values were kept or increased after 720 days compared with initial values, except for one material.
+  evidence:
+  - reference: PMID:27820692
+    reference_title: Filler Content, Surface Microhardness, and Rheological Properties of Various Flowable Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The materials with the highest filler content presented the highest microhardness, but filler content did not appear to be the only influencing parameter.
+    explanation: Hardness and filler.
+  - reference: PMID:27820692
+    reference_title: Filler Content, Surface Microhardness, and Rheological Properties of Various Flowable Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: With respect to the values recorded after photopolymerization, the values were maintained or increased after 720 days compared with the initial microhardness values, except for GHF.
+    explanation: Ageing in water; GHF is Grandioso Heavy Flow.
+- name: Radiopacity
+  property_type: RADIOPACITY
+  value: 2.77-5.54
+  unit: mm Al
+  description: Six contemporary flowable composites, including universal injectable, bulk-fill, ormocer-based and short-fibre-reinforced types. All exceeded dentin and met the ISO 4049 minimum.
+  evidence:
+  - reference: PMID:42745317
+    reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Six flowable resin composites, including universal injectable, bulk-fill, ormocer-based, and short-fiber-reinforced formulations, were investigated.
+    explanation: The materials.
+  - reference: PMID:42745317
+    reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: GC G-ænial Universal Injectable exhibited the highest radiopacity (5.54 ± 0.09 mm Al), whereas Omnichroma Flow Bulk showed the lowest value (2.77 ± 0.09 mm Al).
+    explanation: The range.
+  - reference: PMID:42745317
+    reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All tested composites exhibited mean radiopacity values above the dentin reference and met the minimum radiopacity requirement specified by ISO 4049.
+    explanation: Against dentin and ISO 4049.
+clinical_uses:
+- name: Restoration of non-carious cervical lesions
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'To answer the following PICO question (participant, intervention, comparator and outcome): Does flowable resin composite restorations compared with regular resin composites improve the marginal adaptation, marginal discoloration and retention rates of restorations placed in non-carious cervical lesions'
+    explanation: Flowable against regular composites in NCCLs.
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of two flowable composites for restoration of Class-V non-carious cervical lesions (NCCLs), one with novel (N'Durance® Dimer Flow, Septodont; ND) and one with modified conventional matrix composition (Filtek™ Supreme XTE Flow, 3M-ESPE; FS).
+    explanation: Two flowable composites in Class V NCCLs.
+- name: Small, non-contact, low-stress restorations
+  use_context: DIRECT_RESTORATION
+  contraindications:
+  - Extensive cavities, load-bearing areas, and excessive tooth wear or parafunctional activity (stated for highly filled flowables)
+  evidence:
+  - reference: PMID:19907723
+    reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The reduced mechanical properties limit their use as a restorative to small noncontact, low-stress clinical situations.
+    explanation: The restorative limit.
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The reported drawbacks in laboratory studies may contraindicate their clinical application in extensive cavities, load-bearing areas, and in cases of excessive tooth wear and parafunctional activity.
+    explanation: The contraindications, stated for highly filled flowables.
+- name: Class I and II restorations with highly filled flowable composite
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Based on a limited number of RCTs, these materials demonstrate an adequate performance in class I and II restorations; however these findings should be interpreted with caution.
+    explanation: Adequate performance from few RCTs.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study presents the possibility of using a flowable composite with high filler content, for performing class II restorations.
+    explanation: Class II restorations with a highly filled flowable.
+- name: Occlusal restorations in permanent teeth
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:37683798
+    reference_title: 'Self-adhesive flowable composite resins and flowable composite resins in permanent teeth with occlusal cavities: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: SAFCs exhibited clinical performance comparable to that of FCs in occlusal cavities.
+    explanation: Flowable and self-adhesive flowable composites in occlusal cavities.
+- name: Injection molding technique
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: These materials demonstrate a favorable initial performance in the injection molding technique.
+    explanation: Highly filled flowables.
+- name: Liner or intermediate layer under resin composite
+  use_context: LINER_OR_BASE
+  description: Used under Class II and occlusal composite restorations; a systematic review found it did not reduce microleakage or improve clinical performance.
+  evidence:
+  - reference: PMID:26665259
+    reference_title: 'Evaluation of the efficacy of flowable composite as lining material on microleakage of composite resin restorations: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The purpose of this study was to systematically evaluate existing evidence to verify whether an application of flowable composite as a liner provided less microleakage in Class 2 composite restorations.
+    explanation: Liner in Class 2 composite restorations.
+  - reference: PMID:26665259
+    reference_title: 'Evaluation of the efficacy of flowable composite as lining material on microleakage of composite resin restorations: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Application of flowable composite as a liner in composite restorations cannot reduce microleakage or improve clinical performance.
+    explanation: No benefit found.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The restorations were made with and without intermediary layer of a nanofilled flowable resin composite studied in an intraindividual comparison.
+    explanation: Intermediary layer in Class II restorations.
+  - reference: PMID:16708724
+    reference_title: Two-year clinical evaluation of ormocer and nanofill composite with and without a flowable liner.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In one of the two restorations in each patient, cavities were first lined with the flowable composite material Admira Flow or Filtek Flow after applying the two-step total-etch one-bottle adhesive (Admira Bond) or single bond adhesive (Single Bond).
+    explanation: Liner under occlusal restorations.
+- name: Pit and fissure sealant
+  use_context: PREVENTIVE
+  evidence:
+  - reference: PMID:29372708
+    reference_title: Flowable composite as fissure sealing material? A systematic review and meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The aim of this systematic review and meta-analysis was to evaluate fissure sealant retention in clinical studies in which investigators used flowable composites as pit and fissure sealants compared with conventional resin-based pit and fissure sealants.
+    explanation: Flowable composites as sealants.
+  - reference: PMID:24296163
+    reference_title: 'Clinical comparison of a flowable composite and fissure sealant: a 24-month split-mouth, randomized, and controlled study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this clinical study was to evaluate the retention rate and caries-prevention effect of a flowable composite compared to a conventional resin-based sealant in a young population over a 24-month period.
+    explanation: Trial of a flowable composite as a sealant.
+- name: Preventive resin restoration
+  use_context: PREVENTIVE
+  evidence:
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study suggested that flowable resin composite and flowable compomer could be used for preventive resin restorations.
+    explanation: Small cavities and caries-free fissures in permanent molars.
+- name: Sealing of occlusal caries in primary molars
+  use_context: OTHER
+  description: 'Sealing a lesion in the outer half of dentine instead of removing caries. Recorded as OTHER: sealing over caries is neither a restoration after caries removal nor prevention.'
+  evidence:
+  - reference: PMID:29800637
+    reference_title: 'Efficacy of sealing occlusal caries with a flowable composite in primary molars: A 2-year randomized controlled clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Children (6.79 ± 1.81 years, n = 28) presenting primary molars with occlusal caries in the outer half of dentine were randomized and allocated into 2 groups: test (sealing caries with a flowable resin - SC) and control (partial removal of caries followed by restoration - PRC).'
+    explanation: The sealing arm.
+clinical_performance:
+- name: Retention in non-carious cervical lesions against regular composite, 1 to 3 years
+  measure_type: RETENTION_RATE
+  follow_up_years: 3.0
+  comparator: Regular resin composite; no significant difference
+  description: Meta-analysis of eight randomised trials. Viscosity did not affect retention at 3 years (moderate confidence); flowables had better marginal adaptation, on doubtful-quality evidence.
+  evidence:
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: After abstract and title screening, 8 studies remained.
+    explanation: Eight trials.
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: We included randomized clinical trials (RCTs) that answered the PICO question.
+    explanation: Randomised trials.
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The study follow-ups ranged from 1 to 3 years.
+    explanation: Follow-up.
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: No significant difference was observed between groups for loss of retention and marginal discoloration in all follow-ups.
+    explanation: No difference.
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: We have moderate confidence that the resin composite viscosity does not influence the retention rates at 3 years.
+    explanation: Confidence.
+  - reference: PMID:28729119
+    reference_title: 'Effect of flowable composites on the clinical performance of non-carious cervical lesions: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Similar marginal discoloration and better marginal adaptation was observed for flowable composites but the quality of evidence is doubtful.
+    explanation: Margins.
+- name: Clinically acceptable NCCL restorations, 5 years
+  measure_type: SUCCESS_RATE
+  value: 94.7 (N'Durance Dimer Flow), 84.2 (Filtek Supreme XTE Flow)
+  unit: '%'
+  follow_up_years: 5.0
+  population: 50 patients with one restoration of each material in premolar NCCLs; 38 recalled at 60 months
+  description: No significant difference between the two flowables in any selected criterion except surface lustre.
+  evidence:
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of two flowable composites for restoration of Class-V non-carious cervical lesions (NCCLs), one with novel (N'Durance® Dimer Flow, Septodont; ND) and one with modified conventional matrix composition (Filtek™ Supreme XTE Flow, 3M-ESPE; FS).
+    explanation: The two materials.
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 50 patients received one ND and one FS restoration of NCCLs in premolars using Clearfil Protect Bond (Kuraray) as an adhesive without additional selective enamel etching.
+    explanation: Population.
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: '38 patients with both restorations under risk were available for the 60-mo recall (recall rate: 76%).'
+    explanation: Recall.
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 60-mo, 94.7% of ND and 84.2% of FS restorations were rated clinically acceptable.
+    explanation: Acceptable rates.
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No significant differences for all selected FDI criteria were recorded between ND and FS at each examination time point except for the criteria surface lustre at 60-mo, where FS showed significantly better results.
+    explanation: Comparison.
+- name: Retention of a highly filled flowable in NCCLs, 3 years
+  measure_type: RETENTION_RATE
+  value: '97.3'
+  unit: '%'
+  follow_up_years: 3.0
+  population: 84 NCCLs in 27 subjects, split-mouth
+  comparator: Conventional paste-type composite (Majesty), 97.3%
+  description: Clearfil Majesty ES Flow. Marginal adaptation was better than the paste composite at every recall.
+  evidence:
+  - reference: PMID:33797635
+    reference_title: 'Randomized controlled clinical trial of a highly filled flowable composite in non-carious cervical lesions: 3-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'A total of 84 NCCLs in 27 subjects were included in this split-mouth design study and randomly divided into two groups: a highly filled flowable composite Clearfil Majesty ES Flow group (ES, n = 42) and a conventional paste-type composite Majesty group (MJ, n = 42).'
+    explanation: Design.
+  - reference: PMID:33797635
+    reference_title: 'Randomized controlled clinical trial of a highly filled flowable composite in non-carious cervical lesions: 3-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Both groups had a 97.3% retention rate at the 3-year evaluation.
+    explanation: Retention.
+  - reference: PMID:33797635
+    reference_title: 'Randomized controlled clinical trial of a highly filled flowable composite in non-carious cervical lesions: 3-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The marginal adaptation performance of ES was significantly better than that of MJ at every evaluation point (p < 0.05).
+    explanation: Margins.
+- name: Retention in NCCLs by viscosity, 4 years
+  measure_type: RETENTION_RATE
+  value: 89.4 (low viscosity), 80.4 (high viscosity), 95.6 (ormocer)
+  unit: '%'
+  follow_up_years: 4.0
+  population: 183 NCCL restorations in 27 participants, universal adhesive with selective enamel etching
+  description: The high-viscosity methacrylate flowable was retained significantly less well than the low-viscosity and ormocer flowables.
+  evidence:
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'A total of 183 restorations were performed on NCCLs using a universal adhesive system (Futurabond U, Voco GmbH) with selective enamel etching on 27 participants: two participants received twelve restorations each, three received nine restorations each, and 22 participants received six restorations each.'
+    explanation: Population.
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Three different flowable composites were employed (n = 61): a low-viscosity methacrylate-based composite (GrandioSO Flow, LVM), a high-viscosity methacrylate-based composite (GrandioSO Heavy Flow, HVM), and an ormocer-based flowable composite (Admira Fusion Flow, ORM).'
+    explanation: The three flowables.
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The retention rates (95 % confidence interval) were 89.4 % for LVM, 80.4 % for HVM, and 95.6 % for ORM, with a significant difference between HVM vs. LVM and HVM vs. ORM (p < 0.05).
+    explanation: Retention.
+- name: Retention of a flowable in NCCLs, 2 years
+  measure_type: RETENTION_RATE
+  value: '54'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: Nanohybrid composite (Grandio), 60%; no significant difference
+  description: Grandio Flow with a one-step self-etching adhesive, 67 lesions.
+  evidence:
+  - reference: PMID:22724113
+    reference_title: 'Clinical evaluation of a nanohybrid and a flowable resin composite in non-carious cervical lesions: 24-month results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 134 non-carious cervical lesions were restored (67 with a nanohybrid resin composite, Grandio; 67 with a flowable resin composite, Grandio Flow) using a one-step self-etching adhesive system, Futura Bond NR, by one dentist.
+    explanation: Design.
+  - reference: PMID:22724113
+    reference_title: 'Clinical evaluation of a nanohybrid and a flowable resin composite in non-carious cervical lesions: 24-month results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 24-month recall, the retention rate was 60% for Grandio and 54% for Grandio Flow.
+    explanation: Retention.
+  - reference: PMID:22724113
+    reference_title: 'Clinical evaluation of a nanohybrid and a flowable resin composite in non-carious cervical lesions: 24-month results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant differences were found in retention rates among the restorative materials in any evaluation period (p > 0.05).
+    explanation: No difference.
+- name: Class II restorations with a highly filled flowable, 2 years
+  measure_type: OTHER
+  comparator: Conventional-viscosity composite of the same line (GrandioSO); no significant difference
+  description: 'GrandioSO Heavy Flow. Two restorations were lost across both materials, of 78 evaluated. Recorded as OTHER: the source gives no rate for the flowable alone.'
+  evidence:
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 47 patients received two class II restorations (n=94), one made with GrandioSO (conventional viscosity - CV), and the other with GrandioSO Heavy Flow (flowable viscosity - FV), subjecting both materials to the same clinical conditions.
+    explanation: Design.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 24 months, 40 patients attended the recall and 78 restorations were evaluated.
+    explanation: Recall.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Just two restorations were lost during the 24-month follow up.
+    explanation: Losses across both materials.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 2 years of clinical service, no significant differences were observed between GrandioSO conventional and GrandioSO Heavy Flow for the parameters analysed.
+    explanation: No difference.
+- name: Self-adhesive against conventional flowable composite in occlusal cavities, 2 years
+  measure_type: OTHER
+  description: 'Five randomised trials with 138 participants found no difference by modified USPHS criteria. Recorded as OTHER: the outcome is a criteria-based comparison, not a rate.'
+  evidence:
+  - reference: PMID:37683798
+    reference_title: 'Self-adhesive flowable composite resins and flowable composite resins in permanent teeth with occlusal cavities: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Five RCTs with 138 participants were included.
+    explanation: Trials.
+  - reference: PMID:37683798
+    reference_title: 'Self-adhesive flowable composite resins and flowable composite resins in permanent teeth with occlusal cavities: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: According to the modified United States Public Health Service Evaluation (USPHS) criteria, there was no discernible difference between the groups during the two-year follow-up period (maximum follow-up time).
+    explanation: No difference.
+- name: Failure of Class II restorations with and without a flowable intermediate layer, 2 years
+  measure_type: COMPLICATION_RATE
+  value: '2.2'
+  unit: '%'
+  follow_up_years: 2.0
+  comparator: Same nanofilled composite without the flowable layer; no difference
+  description: One failure in each group, 46 pairs evaluated. The rate is across both groups. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a failure rate.
+  evidence:
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Ninety-two restorations, 46 pairs, were evaluated at 2 years.
+    explanation: Pairs.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Two failures were observed, one in each group, resulting in a 2.2% failure rate.
+    explanation: Across both groups, so PARTIAL for the lined restorations alone.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No differences were observed between the restorations with and without the nanofilled flowable resin intermediary layer.
+    explanation: No difference.
+- name: Retention as a pit and fissure sealant against resin sealants, systematic reviews
+  measure_type: RETENTION_RATE
+  comparator: Conventional resin-based pit and fissure sealants
+  description: One meta-analysis of nine studies found slightly higher retention with flowables; another of seven found it better at 1 year but not at 2 years. A third review of ten studies found no difference in eight, on low-quality evidence.
+  evidence:
+  - reference: PMID:29372708
+    reference_title: Flowable composite as fissure sealing material? A systematic review and meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The authors found 11 studies that met the inclusion criteria for the systematic review and nine studies that could be used for the meta-analysis.
+    explanation: Nine studies in the meta-analysis.
+  - reference: PMID:29372708
+    reference_title: Flowable composite as fissure sealing material? A systematic review and meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: It seems that the use of flowable composite as a fissure sealing material can slightly increase the retention rate of sealants compared with conventional resin-based sealants.
+    explanation: Slightly higher retention.
+  - reference: PMID:32597778
+    reference_title: 'Retention of flowable composite resins in comparison to pit and fissure sealants: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Seven studies were included in the final review.
+    explanation: Seven studies.
+  - reference: PMID:32597778
+    reference_title: 'Retention of flowable composite resins in comparison to pit and fissure sealants: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Flowable composite resins proved to be a superior alternative to conventional sealants after 1 year of follow-up; however, no such difference between the 2 groups was observed after 2 years of follow-up.
+    explanation: 1 year against 2 years.
+  - reference: PMID:33005790
+    reference_title: 'Retention of pit and fissure sealants versus flowable composites in permanent teeth: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Ten articles were considered relevant for qualitative synthesis.
+    explanation: Ten studies.
+  - reference: PMID:33005790
+    reference_title: 'Retention of pit and fissure sealants versus flowable composites in permanent teeth: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The data extracted from two of the included articles showed statistically significant difference between the two materials based on their retention potential, of which one article favored superior retention of flowable composites and one article favored higher retention of PFS and the other eight studies showed no significant difference between the two materials.
+    explanation: Mostly no difference.
+  - reference: PMID:33005790
+    reference_title: 'Retention of pit and fissure sealants versus flowable composites in permanent teeth: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The current review has shown evidence suggesting the effective retention of resin-based pit-and-fissure-sealants and flowable composites when applied to prevent occlusal caries in permanent molars, however, this evidence is of low quality.
+    explanation: Low quality.
+- name: Complete retention as a fissure sealant, 2 years
+  measure_type: RETENTION_RATE
+  value: '88.5'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 34 patients aged 16 to 22, 220 sealants, split-mouth
+  comparator: Helioseal F resin sealant, 85.4%; no significant difference
+  description: Tetric Evo Flow.
+  evidence:
+  - reference: PMID:24296163
+    reference_title: 'Clinical comparison of a flowable composite and fissure sealant: a 24-month split-mouth, randomized, and controlled study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirty-four patients, ranging in age from 16 to 22 years, diagnosed with at least 2 non-cavitated pit-and-fissure caries in the first and second molars were selected for this randomized split-mouth design trial.
+    explanation: Population.
+  - reference: PMID:24296163
+    reference_title: 'Clinical comparison of a flowable composite and fissure sealant: a 24-month split-mouth, randomized, and controlled study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 220 sealants, were placed in 117 upper molars and 103 lower molars.
+    explanation: Sealants.
+  - reference: PMID:24296163
+    reference_title: 'Clinical comparison of a flowable composite and fissure sealant: a 24-month split-mouth, randomized, and controlled study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Tetric Evo Flow showed complete retention with 100%, 95.5%, 93.8%, and 88.5% at 1, 6, 12, and 24-month evaluations, respectively, while Helioseal F retention rates were 98.1%, 95.5%, 94.8%, and 85.4%, respectively, for the same evaluation periods.
+    explanation: Retention.
+  - reference: PMID:24296163
+    reference_title: 'Clinical comparison of a flowable composite and fissure sealant: a 24-month split-mouth, randomized, and controlled study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No significant differences were observed between the materials in retention rates or caries incidence for each evaluation period (p>0.05).
+    explanation: No difference.
+- name: Preventive resin restorations complete at 2 years
+  measure_type: RETENTION_RATE
+  follow_up_years: 2.0
+  population: Permanent molars with small cavities, children aged 7 to 15
+  comparator: Conventional preventive resin technique; no significant difference
+  description: 49 of 58 teeth treated with flowable resin composite were complete at 24 months.
+  evidence:
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study observed 205 permanent molars with small carious cavities less than 1.5 mm in width, which were obtained from 165 children aged 7 to 15 years.
+    explanation: Population.
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 24 months, 49 of the 58 teeth treated with flowable resin composite and 45 of the 57 teeth treated with flowable compomer were complete, compared to 42 of the 52 teeth treated with the conventional preventive resin technique.
+    explanation: Counts.
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There were no statistically significant differences in retention rates among all groups after 3, 6, 12, 18 or 24-months (p>0.05).
+    explanation: No difference.
+- name: Sealing occlusal caries in primary molars, 2 years
+  measure_type: SUCCESS_RATE
+  follow_up_years: 2.0
+  comparator: Partial caries removal followed by restoration; no clinical or radiographic difference
+  description: 48 primary molars of 21 children evaluated. Sealing took less chair time than partial removal and restoration.
+  evidence:
+  - reference: PMID:29800637
+    reference_title: 'Efficacy of sealing occlusal caries with a flowable composite in primary molars: A 2-year randomized controlled clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In 21 patients evaluated after 2 years, 48 primary molars were analyzed.
+    explanation: Recall.
+  - reference: PMID:29800637
+    reference_title: 'Efficacy of sealing occlusal caries with a flowable composite in primary molars: A 2-year randomized controlled clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinically, there was no difference between the groups.
+    explanation: Clinical.
+  - reference: PMID:29800637
+    reference_title: 'Efficacy of sealing occlusal caries with a flowable composite in primary molars: A 2-year randomized controlled clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was no difference between treatments (p = 0.848) considering lesion progression.
+    explanation: Radiographic progression.
+  - reference: PMID:29800637
+    reference_title: 'Efficacy of sealing occlusal caries with a flowable composite in primary molars: A 2-year randomized controlled clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The treatment time of SC (9.03 ± 1.91 min) was lower (p = 0.002) than the PRC time (17.13 ± 5.26 min).
+    explanation: Chair time.
+adverse_effects:
+- name: Loss of retention in cervical restorations
+  effect_category: MECHANICAL_FAILURE
+  description: In one trial, 54% of flowable NCCL restorations were retained at 2 years. In another, 17 of 183 flowable NCCL restorations were lost at 4 years, nine of them of the high-viscosity flowable.
+  evidence:
+  - reference: PMID:22724113
+    reference_title: 'Clinical evaluation of a nanohybrid and a flowable resin composite in non-carious cervical lesions: 24-month results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 24-month recall, the retention rate was 60% for Grandio and 54% for Grandio Flow.
+    explanation: 2-year retention.
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'A total of 183 restorations were performed on NCCLs using a universal adhesive system (Futurabond U, Voco GmbH) with selective enamel etching on 27 participants: two participants received twelve restorations each, three received nine restorations each, and 22 participants received six restorations each.'
+    explanation: 183 restorations.
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'After 48 months, 17 restorations were lost: LVM 6, HVM 9, ORM 2.'
+    explanation: 4-year losses by material; HVM is the high-viscosity flowable.
+- name: Marginal staining and colour change
+  effect_category: ESTHETIC
+  description: Deterioration tended to be more along enamel than dentine margins at 5 years. A highly filled flowable had more colour-match changes than its paste counterpart at 2 years, with no significant difference. Clinical reports of wear and staining in highly filled flowables prompted a systematic review.
+  evidence:
+  - reference: PMID:29102158
+    reference_title: 'Flowable composites for restoration of non-carious cervical lesions: Results after five years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was a trend for more deterioration along the enamel margins than along the dentine margins (criteria marginal staining and marginal adaptation).
+    explanation: Enamel margins.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 24 months, the higher number of changes from score Alfa to Bravo was observed for marginal discolouration (32.5% - CV and 39.5% - FV) and colour match (15% - CV and 31.6% - FV), followed by proximal contact (25% - CV and 23.7% - FV) and marginal adaptation (20% - CV and 21.1% - FV).
+    explanation: FV is the highly filled flowable.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Chi-square test showed no significant differences between the two materials for all parameters analysed.
+    explanation: No significant difference.
+  - reference: PMID:40731580
+    reference_title: 'Highly Filled Flowable Composite Resins as Sole Restorative Materials: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Given that several clinical reports present signs of wear and staining, this systematic review aims to investigate the mechanical and optical properties of highly filled flowable composite resins.
+    explanation: Reports of wear and staining.
+- name: Residual monomer release
+  effect_category: TOXICITY
+  description: Bis-GMA and TEGDMA were released from all flowables tested, more with a higher-power curing mode. Conventional flowables eluted more monomer than most bulk-fills. Eluates of flowable and non-flowable composites showed limited genotoxic activity in leukocytes.
+  evidence:
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: TEGDMA and Bis-GMA release was detected in all tested flowable composites at all time periods.
+    explanation: Release.
+  - reference: PMID:38360710
+    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For all materials, the extra power mode resulted in more residual monomer release.
+    explanation: Curing mode.
+  - reference: PMID:27213361
+    reference_title: Degree of Conversion and BisGMA, TEGDMA, UDMA Elution from Flowable Bulk Fill Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Conventional flowable composites showed a higher rate of monomer elution compared to the bulk-fills, except FBF, which showed a high amount of UDMA release.
+    explanation: Against bulk-fills.
+  - reference: PMID:23088700
+    reference_title: Genotoxic biomonitoring of flowable and non-flowable composite resins in peripheral blood leukocytes.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The objective of this study was to evaluate the genotoxicity of three flowable (Filtek Supreme XT Flow, Tetric EvoFlow, Gradia Direct Flo) and three non-flowable dental composite materials (Filtek Z250, Tetric EvoCeram, Gradia Direct Posterior).
+    explanation: Materials.
+  - reference: PMID:23088700
+    reference_title: Genotoxic biomonitoring of flowable and non-flowable composite resins in peripheral blood leukocytes.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Tested materials exhibited limited genotoxic activity in peripheral blood leukocytes.
+    explanation: 'PARTIAL: flowable and non-flowable composites are pooled.'
+- name: Caries after partial loss in preventive resin restorations
+  effect_category: SECONDARY_CARIES
+  description: One of 75 teeth treated with flowable resin composite developed caries, after partial loss at caries-free fissures.
+  evidence:
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Flowable resin composite was used to treat 75 teeth, and 71 teeth were treated with flowable compomer in both cavities and caries-free fissures.
+    explanation: Denominator.
+  - reference: PMID:16268391
+    reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One tooth treated with flowable resin composite and one tooth treated with flowable compomer developed caries after 18 and 24 months, respectively, resulting from partial loss at "caries-free fissures."
+    explanation: The caries case.
+- name: Postoperative sensitivity
+  effect_category: PULPAL_RESPONSE
+  frequency: None in two trials; under 5% of all restorations in a third
+  description: None in a 4-year NCCL trial or in a 2-year occlusal trial with and without flowable liners; under 5% in a 2-year Class II trial, across both materials.
+  evidence:
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All restorations were evaluated using FDI and USPHS criteria after 48 months.
+    explanation: NCCL trial, 48 months.
+  - reference: PMID:39147655
+    reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No restorations showed postoperative sensitivity or recurrence of caries.
+    explanation: No sensitivity.
+  - reference: PMID:16708724
+    reference_title: Two-year clinical evaluation of ormocer and nanofill composite with and without a flowable liner.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was no secondary caries or postoperative sensitivity in any of the restorations at the 6-month, 1-year, and 2-year follow-up examinations.
+    explanation: Occlusal restorations with and without flowable liners, 2 years.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 47 patients received two class II restorations (n=94), one made with GrandioSO (conventional viscosity - CV), and the other with GrandioSO Heavy Flow (flowable viscosity - FV), subjecting both materials to the same clinical conditions.
+    explanation: Class II trial of a highly filled flowable against a conventional composite.
+  - reference: PMID:24769385
+    reference_title: A split-mouth randomized clinical trial of conventional and heavy flowable composites in class II restorations.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Less than 5% of all restorations showed postoperative sensitivity.
+    explanation: 'PARTIAL: pooled with the conventional-viscosity arm.'
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  - OFW
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: The device type of the parent, resin-based composite. A flowable composite is a tooth-coloured resin material from which Bis-GMA is released (PMID:38360710), so the identification's wording covers it. No 510(k) was looked up to confirm the route for a marketed flowable composite, and its use as a pit and fissure sealant may fall under another regulation.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), quoted in full; the text in identification.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph; no 510(k) exemption is stated.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3690
+    reference_title: FDA Product Classification Database, regulation 872.3690
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
+    explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
+standards:
+- identifier: ISO 4049:2019
+  title: Dentistry - Polymer-based restorative materials
+  organization: ISO
+discussions:
+- discussion_id: flowable-liner-stress-buffer
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - clinical_uses
+  prompt: Does a flowable liner protect a composite restoration? A finite element model found every flowable lining reduced shrinkage stress (PMID:27251991), and flowables' lower rigidity may offset their higher shrinkage (PMID:10551104). Yet a systematic review found liners did not reduce microleakage or improve clinical performance (PMID:26665259), two 2-year trials found no difference with or without a liner (PMID:21104100, PMID:16708724), and an in vivo study found no effect on interfacial adaptation (PMID:15815923).
+  rationale: The liner use is recorded; whether it does what it is used for is disputed between models and clinical results.
+- discussion_id: flowable-viscosity-retention
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: Does viscosity affect retention in cervical lesions? A meta-analysis found no effect of flowable against regular composite at 3 years (PMID:28729119), and a highly filled flowable matched its paste counterpart (PMID:33797635). A 4-year trial found a high-viscosity flowable retained less well than a low-viscosity one (PMID:39147655).
+  rationale: The comparisons differ, flowable against paste and flowable against flowable of another viscosity, so which factor drives retention is unsettled.
+- discussion_id: flowable-composition-heterogeneity
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: No source read gives the filler fraction range or monomer proportions of flowable composites, and measured filler contents differed from manufacturers' data (PMID:27820692). The class spans low-viscosity, highly filled, self-adhesive and bulk-fill flowables, and the clinical evidence for highly filled flowables in Class I and II rests on a limited number of trials (PMID:40731580).
+  rationale: A materials-science review or manufacturers' safety data sheets would supply composition. Bulk-fill flowables have their own record; self-adhesive and highly filled flowables have no OHD term of their own.
+notes: 'Setting mechanism. LIGHT_CURED only; no dual- or self-cured flowable was in the sources read.
+
+  Composition. TEGDMA is left unbound: a ChEBI search found no term for it. The monomers rest on release studies, so their evidence is PARTIAL.
+
+  Scope. Bulk-fill flowable composites have their own record (bulk_filled_resin_based_composite); a trial of an SDR liner was left for it.
+
+  Products. Grandio Flow, GrandioSO Flow, GrandioSO Heavy Flow, Admira Flow, Admira Fusion Flow, Filtek Supreme XTE Flow, N''Durance Dimer Flow, Clearfil Majesty ES Flow, Tetric Evo Flow and Flow Line appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Parent evidence. The FDA product classification quote is a substring of the one on Resin-based composite; url: references are checked by people, not machines.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Flowable_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Flowable_Resin-based_Composite.
+- timestamp: '2026-11-30T01:39:42+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description and evidence, synonyms, setting mechanism, composition (methacrylate monomers, Bis-GMA, TEGDMA, UDMA, inorganic filler), ten properties, nine clinical uses, twelve clinical performance rows, five adverse effects, the 872.3690 entry, ISO 4049 and three discussions. Set to PROPOSED.'
+updated_date: '2026-11-30'
