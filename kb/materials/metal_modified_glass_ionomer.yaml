@@ -1,21 +1,748 @@
 id: OHD:0001020
 name: Metal modified glass ionomer
-description: An acid-base cement dental restoration material where in glass ionomer cements the glasses are fused with metals such as gold, silver, titanium, and silver to improve their strength.
+description: A glass ionomer cement whose glass powder is reinforced with metal, such as ceramic-coated silver or amalgam alloy particles, to overcome the brittleness, porosity and surface wear of conventional glass ionomer; Ketac Silver is a metal-reinforced cermet. In one laboratory study metal particles gave no gain in static strength, but the admixed type resisted fatigue better. In two clinical trials in primary molars, cermet restorations failed more often than conventional and resin-modified glass ionomer ones; the material has also been used for atraumatic restorative treatment and core build-ups.
+description_evidence:
+- reference: PMID:1813336
+  reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The present study compares the compressive strength after one week of some conventional glass-ionomer restorative materials with that of glass ionomers reinforced by the addition of ceramic-coated silver or dental amalgam alloy particles to the aluminosilicate glass powder.
+  explanation: Ceramic-coated silver or amalgam alloy particles added to the aluminosilicate glass powder.
+- reference: PMID:7546970
+  reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: This study reports on the results of a 2.5-year prospective clinical trial comparing the durability of two glass-ionomer cements, a conventional material (Ketac Fil) and a metal reinforced cermet (Ketac Silver) in the restoration of Class II lesions in primary molars.
+  explanation: Ketac Silver as a metal reinforced cermet.
+- reference: PMID:9823085
+  reference_title: Conventional glass ionomers as posterior restorations. A status report for the American Journal of Dentistry.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: The main criticisms of the GICs are their brittleness, poor surface polish, porosity and surface wear.
+  explanation: The shortcomings of conventional glass ionomer. Narrative status report; recorded as OTHER.
+- reference: PMID:9823085
+  reference_title: Conventional glass ionomers as posterior restorations. A status report for the American Journal of Dentistry.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: To overcome some of these deficiencies, considerable attention has been directed at improving their physical properties, especially with the addition of metal powders, the metal-modified GICs.
+  explanation: Metal powders added to overcome them.
+- reference: PMID:8598248
+  reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: There was no significant improvement in the static mechanical properties from incorporating metal particles into the glass ionomers.
+  explanation: No gain in static strength.
+- reference: PMID:8598248
+  reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: However, the addition of metal particles as in the admixed-type metal-reinforced glass ionomer produced a material with increased fatigue resistance.
+  explanation: Fatigue resistance of the admixed type.
+- reference: PMID:7546970
+  reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The failure rate of Ketac Fil, 23%, was significantly lower than that of Ketac Silver, 41% (P < 0.05).
+  explanation: More failures than conventional glass ionomer.
+- reference: PMID:10399410
+  reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: After 36 months, one of the resin-modified glass ionomer (RMGI) restorations and 13 (26.5%) of the silver cermet restorations had failed.
+  explanation: More failures than resin-modified glass ionomer.
+- reference: PMID:32644894
+  reference_title: 'Efficacy of GC Gold Label 9 and GC Miracle Mix(®) Restorations using Atraumatic Restorative Treatment (ART) in Rural Settings: A Randomized Controlled Trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Atraumatic Restorative Treatment (ART) was performed in 92 permanent posterior teeth with either high strength posterior glass ionomer or metal-reinforced glass ionomer restorations.
+  explanation: Atraumatic restorative treatment.
+- reference: PMID:15652165
+  reference_title: The failure rate of adhesively retained composite core build-ups in comparison with metal-added glass ionomer core build-ups.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: In 187 patients, 315 vital and non-vital teeth were built up after randomisation with either Rebilda D (RD), Rebilda SC (RSC) or Ketac Silver Aplicap (KSA).
+  explanation: Core build-ups.
 record_term:
   id: OHD:0001020
   label: metal modified glass ionomer dental restoration material
 category: CEMENT
+synonyms:
+- metal-reinforced glass ionomer
+- silver-reinforced glass ionomer
+- cermet
+- glass cermet cement
+- silver cermet
+- cermet ionomer cement
+- metal-modified GIC
 setting_mechanisms:
-  - ACID_BASE_REACTION
+- ACID_BASE_REACTION
+composition:
+- name: Aluminosilicate glass powder
+  role: POWDER
+  description: The glass of the glass ionomer, to which the metal is added.
+  evidence:
+  - reference: PMID:1813336
+    reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The present study compares the compressive strength after one week of some conventional glass-ionomer restorative materials with that of glass ionomers reinforced by the addition of ceramic-coated silver or dental amalgam alloy particles to the aluminosilicate glass powder.
+    explanation: Metal added to the aluminosilicate glass powder.
+- name: Silver
+  role: FILLER
+  chemical:
+    preferred_term: silver
+    term:
+      id: CHEBI:9141
+      label: silver(0)
+  description: Ceramic-coated silver particles added to the glass powder; pure silver is one of the metal powders tried. Recorded as FILLER, the closest ComponentRoleEnum value to a reinforcing particle.
+  evidence:
+  - reference: PMID:1813336
+    reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The present study compares the compressive strength after one week of some conventional glass-ionomer restorative materials with that of glass ionomers reinforced by the addition of ceramic-coated silver or dental amalgam alloy particles to the aluminosilicate glass powder.
+    explanation: Ceramic-coated silver particles.
+  - reference: PMID:9823085
+    reference_title: Conventional glass ionomers as posterior restorations. A status report for the American Journal of Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Different metal powders have been tried, including alloys of silver and tin, pure silver, gold, titanium, palladium and stainless steel.
+    explanation: Pure silver among the metal powders tried.
+- name: Dental amalgam alloy particles
+  role: FILLER
+  description: Admixed to the glass powder. In one study, lathe-cut particles up to 20% by weight were preferred; strength depended on particle shape and amount.
+  evidence:
+  - reference: PMID:1813336
+    reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The present study compares the compressive strength after one week of some conventional glass-ionomer restorative materials with that of glass ionomers reinforced by the addition of ceramic-coated silver or dental amalgam alloy particles to the aluminosilicate glass powder.
+    explanation: Amalgam alloy particles added to the powder.
+  - reference: PMID:1813336
+    reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results indicate that when dental amalgam alloy is added to the glass ionomer, lathe-cut particles are to be preferred but only in an amount up to 20% by weight.
+    explanation: Lathe-cut particles, up to 20% by weight.
+- name: Other metal powders
+  role: FILLER
+  description: Silver-tin alloys, gold, titanium, palladium and stainless steel have also been tried.
+  evidence:
+  - reference: PMID:9823085
+    reference_title: Conventional glass ionomers as posterior restorations. A status report for the American Journal of Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Different metal powders have been tried, including alloys of silver and tin, pure silver, gold, titanium, palladium and stainless steel.
+    explanation: The metal powders tried.
+properties:
+- name: Compressive strength
+  property_type: COMPRESSIVE_STRENGTH
+  description: Ketac Silver did not differ from Ketac Fil or the other conventional glass ionomers in one study, and metal particles gave no significant static strength gain in another. Riva Silver was stronger than Fuji II in a third. Among five core build-up materials (composite, compomer, resin-modified glass ionomer, amalgam and silver cermet), silver cermet had lower values for every property measured except elastic modulus.
+  evidence:
+  - reference: PMID:1813336
+    reference_title: Compressive strength of some polyalkenoates with or without dental amalgam alloy incorporation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The compressive strength of Ketac Silver does not differ significantly from that of Ketac Fill or from that of the conventional glass ionomers investigated.
+    explanation: No difference from conventional glass ionomer.
+  - reference: PMID:8598248
+    reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: There was no significant improvement in the static mechanical properties from incorporating metal particles into the glass ionomers.
+    explanation: No static strength gain from metal particles.
+  - reference: PMID:38854768
+    reference_title: Tensile strength of conventional glass ionomer cement and silver reinforced glass ionomer cement.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The results exhibited that both the compressive and diametral tensile strengths were significantly greater for the S-GIC cement in comparison to the C-GIC, with a notable p-value of 0.001.
+    explanation: Higher than conventional glass ionomer, for Riva Silver against Fuji II.
+  - reference: PMID:38854768
+    reference_title: Tensile strength of conventional glass ionomer cement and silver reinforced glass ionomer cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ten specimens of both C-GIC (GC Fuji II, Japan) and S-GIC (Riva Silver, SDI, Australia) were fabricated for the evaluation of compressive strength, and an identical number of samples were created for the examination of tensile strength.
+    explanation: The two products compared.
+  - reference: PMID:25684905
+    reference_title: Comparative study of mechanical properties of direct core build-up materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study was conducted to evaluate certain mechanical properties of commonly used materials for direct core build-up, including visible light cured composite, polyacid modified composite, resin modified glass ionomer, high copper amalgam, and silver cermet cement.
+    explanation: The core build-up materials compared.
+  - reference: PMID:25684905
+    reference_title: Comparative study of mechanical properties of direct core build-up materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Silver cermet showed less value for all the properties except for elastic modulus.
+    explanation: Lower values than the other core materials, except elastic modulus.
+- name: Diametral tensile strength
+  property_type: TENSILE_STRENGTH
+  description: Riva Silver had a higher diametral tensile strength than Fuji II. Silver cermet was lower than the other core build-up materials tested.
+  evidence:
+  - reference: PMID:38854768
+    reference_title: Tensile strength of conventional glass ionomer cement and silver reinforced glass ionomer cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results exhibited that both the compressive and diametral tensile strengths were significantly greater for the S-GIC cement in comparison to the C-GIC, with a notable p-value of 0.001.
+    explanation: Higher than conventional glass ionomer.
+  - reference: PMID:25684905
+    reference_title: Comparative study of mechanical properties of direct core build-up materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Silver cermet showed less value for all the properties except for elastic modulus.
+    explanation: Lower than the other core materials.
+- name: Flexural fatigue resistance
+  property_type: OTHER
+  description: 'The admixed-type metal-reinforced glass ionomer had the highest flexural fatigue resistance of four glass ionomers. Recorded as OTHER: no PropertyTypeEnum value covers fatigue.'
+  evidence:
+  - reference: PMID:8598248
+    reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, the addition of metal particles as in the admixed-type metal-reinforced glass ionomer produced a material with increased fatigue resistance.
+    explanation: Fatigue resistance of the admixed type.
+- name: Fluoride release
+  property_type: FLUORIDE_RELEASE
+  description: Sintered silver reduces fluoride release, across the in vitro studies of one systematic review; silver nanoparticles increase it.
+  evidence:
+  - reference: PMID:40649675
+    reference_title: 'The Impact of Environmental and Material Factors on Fluoride Release from Metal-Modified Glass Ionomer Cements: A Systematic Review of In Vitro Studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The addition of strontium, titanium oxide, silver nanoparticles, or zirconium oxide increases the release of fluoride ions, while sintered silver reduces it.
+    explanation: Sintered silver reduces release.
+- name: Cytocompatibility with metallic additives
+  property_type: BIOCOMPATIBILITY
+  description: Adding metallic agents, among them silver, did not significantly compromise cytocompatibility in vitro. The review pools nanoparticle and oxide additives, not only the cermet and admixed materials this record describes.
+  evidence:
+  - reference: PMID:41997415
+    reference_title: 'Cytotoxic effects of glass ionomer cements modified by metallic agents: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Results showed that the incorporation of metallic agents such as silver, zinc oxide, titanium dioxide, and magnesium carbonate apatite did not significantly compromise the cytocompatibility of glass ionomer cements.
+    explanation: Pooled in vitro result; its additives are wider than this material.
+- name: Antibacterial activity with metallic additives
+  property_type: ANTIBACTERIAL_ACTIVITY
+  description: Metallic agents, among them silver, enhanced the antimicrobial properties of glass ionomer. As above, the review covers nanoparticle and oxide additives, not only cermet and admixed materials.
+  evidence:
+  - reference: PMID:40490048
+    reference_title: 'Enhancing antimicrobial properties of glass ionomer cement through metallic agent reinforcement: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Results showed that metallic agents like silver, zinc oxide, titanium dioxide, and copper enhanced the antimicrobial properties of GIC and RMGIC.
+    explanation: Pooled result; its additives are wider than this material.
+- name: Surface porosity
+  property_type: OTHER
+  description: 'In primary molar restorations, Ketac-Silver had fewer and smaller surface pores than Chelon-Silver. Recorded as OTHER: no PropertyTypeEnum value covers porosity.'
+  evidence:
+  - reference: PMID:8941827
+    reference_title: A pilot study of the marginal adaptation and surface morphology of glass-cermet cements.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The pores in the surface of Ketac-Silver were fewer and smaller.
+    explanation: Two glass-cermets compared.
+clinical_uses:
+- name: Class I and II restorations in primary molars
+  use_context: DIRECT_RESTORATION
+  description: The most studied use. Several trials concluded the cermet cannot be recommended for Class II restorations in primary molars; one found it a viable alternative to amalgam.
+  evidence:
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The durability of Ketac Silver was such that it cannot be recommended for use in restoring carious primary molars.
+    explanation: Not recommended, after a trial against conventional glass ionomer.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The silver cermet material cannot be recommended for Class II restorations in primary teeth.
+    explanation: Not recommended for Class II, after a trial against resin-modified glass ionomer.
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The results clearly indicate that the condensable, metal-reinforced GIC Hi-Dense reveals no enhanced performance and lifetime expectancy for class II restorations in primary molars when compared to other non-resin-modified GICs.
+    explanation: Hi-Dense no better than other conventional glass ionomers in Class II.
+  - reference: PMID:2111833
+    reference_title: A comparison of glass cermet cement and amalgam restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: GCC is a viable alternative filling material.
+    explanation: A viable alternative to amalgam.
+- name: Tunnel restorations in primary molars
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:20830891
+    reference_title: Clinical and radiographic evaluation of cermet tunnel restorations on primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-one restorations of the tunnel type were performed with "cermet" cement on primary molars.
+    explanation: Tunnel restorations.
+- name: Atraumatic restorative treatment
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:32644894
+    reference_title: 'Efficacy of GC Gold Label 9 and GC Miracle Mix(®) Restorations using Atraumatic Restorative Treatment (ART) in Rural Settings: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Atraumatic Restorative Treatment (ART) was performed in 92 permanent posterior teeth with either high strength posterior glass ionomer or metal-reinforced glass ionomer restorations.
+    explanation: ART in permanent posterior teeth.
+  - reference: PMID:12816140
+    reference_title: 'Atraumatic restorative treatment (ART): a three-year clinical study in Malawi--comparison of conventional amalgam and ART restorations.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The 89 pairs of class I cavities were divided randomly into two groups, since two different cermet ionomer cement (CIC) filling materials were used.
+    explanation: Two cermet ionomer cements for ART Class I restorations.
+- name: Core build-up under crowns
+  use_context: OTHER
+  description: 'Recorded as OTHER: no ClinicalUseContextEnum value covers a core build-up.'
+  evidence:
+  - reference: PMID:15652165
+    reference_title: The failure rate of adhesively retained composite core build-ups in comparison with metal-added glass ionomer core build-ups.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In 187 patients, 315 vital and non-vital teeth were built up after randomisation with either Rebilda D (RD), Rebilda SC (RSC) or Ketac Silver Aplicap (KSA).
+    explanation: Ketac Silver Aplicap as a core build-up.
+  - reference: PMID:25684905
+    reference_title: Comparative study of mechanical properties of direct core build-up materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study was conducted to evaluate certain mechanical properties of commonly used materials for direct core build-up, including visible light cured composite, polyacid modified composite, resin modified glass ionomer, high copper amalgam, and silver cermet cement.
+    explanation: Silver cermet among direct core build-up materials.
+clinical_performance:
+- name: Class II restorations in primary molars, 2.5 years, against conventional glass ionomer
+  measure_type: COMPLICATION_RATE
+  value: '41'
+  unit: '%'
+  follow_up_years: 2.5
+  population: 46 pairs of restorations in 37 children
+  comparator: Conventional glass ionomer (Ketac Fil), 23%; P < 0.05
+  description: Failure rate of Ketac Silver. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a failure rate.
+  evidence:
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The failure rate of Ketac Fil, 23%, was significantly lower than that of Ketac Silver, 41% (P < 0.05).
+    explanation: Failure rates.
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Forty-six pairs of restorations were assessed in 37 children.
+    explanation: Population.
+- name: Class II restorations in primary molars, median survival, against conventional glass ionomer
+  measure_type: MEDIAN_SURVIVAL_TIME
+  value: '20.3'
+  unit: months
+  population: 46 pairs of restorations in 37 children
+  comparator: Conventional glass ionomer (Ketac Fil), 25.3 months; P < 0.05
+  description: Ketac Silver. Its marginal integrity and anatomic form also deteriorated more.
+  evidence:
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The median survival time of the Ketac Fil restorations was significantly greater, 25.3 months, than that of the Ketac Silver restorations, 20.3 months (P < 0.05).
+    explanation: Median survival.
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The deterioration in both marginal integrity and anatomic form of the Ketac Silver restorations was significantly greater than the Ketac Fil restorations (P < 0.05).
+    explanation: Deterioration.
+- name: Class II restorations in primary molars, 36 months, against resin-modified glass ionomer
+  measure_type: COMPLICATION_RATE
+  value: '26.5'
+  unit: '%'
+  follow_up_years: 3.0
+  population: Matched pairs of primary molars; 13 silver cermet failures
+  comparator: Resin-modified glass ionomer (Vitremer), one failure
+  description: Failures of Ketac-Silver, mostly marginal defects alone or with secondary caries. Median survival was 37 months. Recorded as COMPLICATION_RATE, the closest value to a failure rate.
+  evidence:
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 36 months, one of the resin-modified glass ionomer (RMGI) restorations and 13 (26.5%) of the silver cermet restorations had failed.
+    explanation: Failures.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The RMGI failed because of secondary caries, while most of the failures of the silver cermet fillings were marginal defects alone or in combination with secondary caries.
+    explanation: Failure modes.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The median survival time (MST) for the silver cermet restorations was 37 months.
+    explanation: Median survival.
+- name: Restorations in primary molars, 3 years
+  measure_type: SUCCESS_RATE
+  value: '46'
+  unit: '%'
+  follow_up_years: 3.0
+  population: 119 Ketac Silver restorations in caries-active children aged 4-7
+  description: 'Successful or acceptable by USPHS criteria: 66% at 1 year, 56% at 2 years and 46% at 3 years.'
+  evidence:
+  - reference: PMID:9065982
+    reference_title: A 3-year clinical evaluation of Ketac-Silver restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The percentage of successful and acceptable restorations was 66% after 1 yr, 56% after 2 yrs and 46% after 3 yrs.
+    explanation: Rates.
+  - reference: PMID:9065982
+    reference_title: A 3-year clinical evaluation of Ketac-Silver restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total number of 119 restorations were available for evaluation.
+    explanation: Population.
+- name: Interproximal restorations in primary molars, 1 year, against amalgam
+  measure_type: COMPLICATION_RATE
+  value: '40'
+  unit: '%'
+  follow_up_years: 1.0
+  population: 40 Ketac Silver restorations, half-mouth design, children aged 5-7
+  comparator: Amalgam (Dispersalloy), no fractures
+  description: Replaced because of fracture of the material.
+  evidence:
+  - reference: PMID:2110027
+    reference_title: 'Clinical evaluation of glass ionomer-silver cermet restorations in primary molars: one year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The glass ionomer restorations rated 35 to 55 per cent alpha for anatomic form and margins with 40 per cent being replaced due to fracture of the material.
+    explanation: Replacement for fracture.
+  - reference: PMID:2110027
+    reference_title: 'Clinical evaluation of glass ionomer-silver cermet restorations in primary molars: one year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Using the half mouth technique, 33 silver amalgam (Dispersalloy) and 40 glass ionomer (Ketec silver) restorations were placed in the primary molars of children aged five to seven years.
+    explanation: Population.
+- name: Restorations in primary molars, against amalgam
+  measure_type: OTHER
+  population: 215 restorations of both materials in 74 patients aged 4-10
+  comparator: Amalgam; lower overall failure rate, not significantly different
+  description: 'Recorded as OTHER: the source gives a comparison, not a rate.'
+  evidence:
+  - reference: PMID:2111833
+    reference_title: A comparison of glass cermet cement and amalgam restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The overall failure rate of amalgam is lower than that of GCC, but not significantly different.
+    explanation: Comparison.
+  - reference: PMID:2111833
+    reference_title: A comparison of glass cermet cement and amalgam restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Two hundred fifteen restorations were placed in the first and second primary molars of seventy-four patients, ranging in age from four to ten years.
+    explanation: Population.
+- name: Class II restorations in primary molars, 2 years, condensable cermet
+  measure_type: SURVIVAL_RATE
+  value: '66'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 35 Class II Hi-Dense restorations in 17 children
+  description: Class I restorations had a 92% two-year survival rate. Failures were retention loss, persisting hypersensitivity and one unsuccessful endodontic treatment.
+  evidence:
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: '(Two year survival rate: 92% for Class I and 66% for Class II)'
+    explanation: Survival.
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Seventeen children received a total of fifty four Hi-Dense fillings (nineteen class I and thirty five class II).
+    explanation: Population.
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Over the observation period of two years, five restorations failed due to total retention loss, two fillings needed replacement because of persisting hypersensitivity, one filling was lost because of an unsuccessful endodontic treatment, and four restorations remained intact until natural exfoliation
+    explanation: Failure modes.
+- name: Tunnel restorations in primary molars, 12 months
+  measure_type: COMPLICATION_RATE
+  value: '4.2'
+  unit: '%'
+  follow_up_years: 1.0
+  population: 51 cermet tunnel restorations
+  description: Fractured marginal ridges, 3.8% at 6 months and 4.2% at 12 months. All occlusal portions were intact and caries-free.
+  evidence:
+  - reference: PMID:20830891
+    reference_title: Clinical and radiographic evaluation of cermet tunnel restorations on primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The incidence of fractured marginal ridges was found to be 3.8% in group I and 4.2% in group II.
+    explanation: Marginal ridge fracture.
+  - reference: PMID:20830891
+    reference_title: Clinical and radiographic evaluation of cermet tunnel restorations on primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All restorations had their occlusal portion intact and were caries-free.
+    explanation: Occlusal portions.
+  - reference: PMID:20830891
+    reference_title: Clinical and radiographic evaluation of cermet tunnel restorations on primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-one restorations of the tunnel type were performed with "cermet" cement on primary molars.
+    explanation: Population.
+- name: ART restorations in permanent posterior teeth, 18 months
+  measure_type: SUCCESS_RATE
+  value: '87.2'
+  unit: '%'
+  follow_up_years: 1.5
+  population: 92 permanent posterior teeth in children, randomised 1:1 (Miracle Mix)
+  comparator: High-strength posterior glass ionomer (Gold Label 9), 61.8%; p = 0.015
+  evidence:
+  - reference: PMID:32644894
+    reference_title: 'Efficacy of GC Gold Label 9 and GC Miracle Mix(®) Restorations using Atraumatic Restorative Treatment (ART) in Rural Settings: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The success rate of metal-reinforced glass ionomer restorations was 100%, 95.4%, 90.4% and 87.2% as compared to high strength posterior glass ionomer whose success rates were 100%, 93%, 85% and 61.8% at the four follow ups respectively.
+    explanation: Success rates.
+  - reference: PMID:32644894
+    reference_title: 'Efficacy of GC Gold Label 9 and GC Miracle Mix(®) Restorations using Atraumatic Restorative Treatment (ART) in Rural Settings: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was a statistically significant difference between the success rate of the two materials at the end of 18 months with the metal-reinforced glass ionomer restorations having a higher success rate (p=0.015).
+    explanation: Difference at 18 months.
+  - reference: PMID:32644894
+    reference_title: 'Efficacy of GC Gold Label 9 and GC Miracle Mix(®) Restorations using Atraumatic Restorative Treatment (ART) in Rural Settings: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Atraumatic Restorative Treatment (ART) was performed in 92 permanent posterior teeth with either high strength posterior glass ionomer or metal-reinforced glass ionomer restorations.
+    explanation: Population.
+- name: ART Class I restorations, 3 years, against amalgam
+  measure_type: SURVIVAL_RATE
+  value: '81.0'
+  unit: '%'
+  follow_up_years: 3.0
+  population: 89 pairs of Class I cavities, split-mouth, secondary school students
+  comparator: Conventional amalgam restorations, 90.4%; P = .067
+  description: ART restorations with two cermet ionomer cements.
+  evidence:
+  - reference: PMID:12816140
+    reference_title: 'Atraumatic restorative treatment (ART): a three-year clinical study in Malawi--comparison of conventional amalgam and ART restorations.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The survival rates of ART restorations after three years (81.0%) were lower than those of amalgam restorations (90.4%) (P=.067).
+    explanation: Survival.
+  - reference: PMID:12816140
+    reference_title: 'Atraumatic restorative treatment (ART): a three-year clinical study in Malawi--comparison of conventional amalgam and ART restorations.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The 89 pairs of class I cavities were divided randomly into two groups, since two different cermet ionomer cement (CIC) filling materials were used.
+    explanation: Population and materials.
+- name: Core build-ups, early loss before crown cementation
+  measure_type: COMPLICATION_RATE
+  value: '28.8'
+  unit: '%'
+  population: 315 teeth in 187 patients, randomised across three materials
+  comparator: Adhesively retained composite cores, 15.3% (Rebilda SC) and 15% (Rebilda D)
+  description: Partial or total loss of Ketac Silver Aplicap build-ups before the crown was cemented.
+  evidence:
+  - reference: PMID:15652165
+    reference_title: The failure rate of adhesively retained composite core build-ups in comparison with metal-added glass ionomer core build-ups.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The early failure rate (partial or total loss) of core build-ups before crown cementation was significantly higher for KSA (28.8%), as compared to RSC (15.3%, p=0.037) and RD (15%, p=0.025).
+    explanation: Early failure rates.
+  - reference: PMID:15652165
+    reference_title: The failure rate of adhesively retained composite core build-ups in comparison with metal-added glass ionomer core build-ups.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In 187 patients, 315 vital and non-vital teeth were built up after randomisation with either Rebilda D (RD), Rebilda SC (RSC) or Ketac Silver Aplicap (KSA).
+    explanation: Population.
+adverse_effects:
+- name: Wear and abrasion
+  effect_category: MECHANICAL_FAILURE
+  description: At 3 years, 27% of Ketac Silver restorations in primary molars showed severe abrasion into dentin or were lost. Occlusal wear steps were frequent with Hi-Dense.
+  evidence:
+  - reference: PMID:9065982
+    reference_title: A 3-year clinical evaluation of Ketac-Silver restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Three year after placement 27% of the restorations showed severe abrasion into the dentin or were lost, 10% showed poor margin adaption or were fractured.
+    explanation: Abrasion at 3 years.
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The SEM analysis of surfaces and marginal areas exhibited an inferior adhesive performance primarily in proximal areas, whereas a negative step formation due to wear was frequently observed in occlusal parts.
+    explanation: Occlusal wear.
+- name: Bulk fracture
+  effect_category: MECHANICAL_FAILURE
+  description: 40% of Ketac Silver interproximal restorations in primary molars were replaced for fracture within a year.
+  evidence:
+  - reference: PMID:2110027
+    reference_title: 'Clinical evaluation of glass ionomer-silver cermet restorations in primary molars: one year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The glass ionomer restorations rated 35 to 55 per cent alpha for anatomic form and margins with 40 per cent being replaced due to fracture of the material.
+    explanation: Fracture.
+- name: Marginal breakdown
+  effect_category: MECHANICAL_FAILURE
+  description: Marginal integrity deteriorated more than with conventional glass ionomer, and marginal defects were the main failure mode against resin-modified glass ionomer.
+  evidence:
+  - reference: PMID:7546970
+    reference_title: 'The use of a reinforced glass-ionomer cermet for the restoration of primary molars: a clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The deterioration in both marginal integrity and anatomic form of the Ketac Silver restorations was significantly greater than the Ketac Fil restorations (P < 0.05).
+    explanation: Against conventional glass ionomer.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The RMGI failed because of secondary caries, while most of the failures of the silver cermet fillings were marginal defects alone or in combination with secondary caries.
+    explanation: Main failure mode.
+  - reference: PMID:8941827
+    reference_title: A pilot study of the marginal adaptation and surface morphology of glass-cermet cements.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Chelon-Silver restorations had a higher rate of cavomarginal breakdown than did Ketac-Silver and Dispersalloy restorations up to 18 months.
+    explanation: Cavomarginal breakdown of two glass-cermets.
+- name: Secondary caries
+  effect_category: SECONDARY_CARIES
+  description: Slightly more than 8% of Ketac Silver restorations at 3 years; also a part of the marginal failures against resin-modified glass ionomer.
+  evidence:
+  - reference: PMID:9065982
+    reference_title: A 3-year clinical evaluation of Ketac-Silver restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Slightly more than 8% showed deep margin discoloration and the same amount showed secondary caries lesions.
+    explanation: Incidence at 3 years.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The RMGI failed because of secondary caries, while most of the failures of the silver cermet fillings were marginal defects alone or in combination with secondary caries.
+    explanation: With marginal defects.
+- name: Persisting hypersensitivity
+  effect_category: PULPAL_RESPONSE
+  frequency: 2 of 54 restorations
+  description: Two Hi-Dense fillings were replaced for persisting hypersensitivity over two years.
+  evidence:
+  - reference: PMID:11325157
+    reference_title: Clinical performance of a condensable metal-reinforced glass ionomer cement in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Over the observation period of two years, five restorations failed due to total retention loss, two fillings needed replacement because of persisting hypersensitivity, one filling was lost because of an unsuccessful endodontic treatment, and four restorations remained intact until natural exfoliation
+    explanation: Replacement for hypersensitivity.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3275'
+  regulation_title: Dental cement other than zinc oxide-eugenol
+  device_class: CLASS_II
+  product_codes:
+  - EMA
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: Paragraph (b) of the regulation, inherited from Acid-base cement. Its device is every dental cement other than zinc oxide-eugenol, which by its wording covers a metal-modified glass ionomer used as a cement, base or temporary filling. No regulation names metal-modified glass ionomer on its own, and no 510(k) was looked up to confirm how a product used as a permanent filling or core build-up was cleared. MZW and NEA, also under 872.3275, are not dental restorative uses.
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class II.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMA cement, dental Dental cement 872.3275 2
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+standards:
+- identifier: ISO 9917-1:2025
+  title: Dentistry - Water-based cements - Part 1 - Acid-base cements
+  organization: ISO
+  url: https://www.iso.org/standard/76037.html
+discussions:
+- discussion_id: scope-metal-modified-glass-ionomer
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  prompt: 'OHD''s definition, and the older literature, mean glass fused or admixed with metal: cermets and amalgam alloy admixtures. Recent systematic reviews (PMID:40649675, PMID:41997415, PMID:40490048) use "metal-modified" or "metallic agents" for silver, zinc oxide, titanium dioxide and other nanoparticle or oxide additions. Their pooled results are recorded as PARTIAL. Whether nanoparticle-modified and oxide-modified glass ionomers belong under this term, or under a separate record, is not settled.'
+  rationale: It decides which literature this record should draw on.
+- discussion_id: liquid-metal-modified-glass-ionomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: No source read describes the liquid, the polyacid, or the proportion of metal in a commercial cermet, so they are not recorded. The parent records the acid-base reaction.
+  rationale: A materials-science text or a manufacturer's safety data sheet would supply it.
+- discussion_id: high-stress-use-metal-modified-glass-ionomer
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - clinical_uses
+  prompt: Whether these materials are strong enough for high-stress restorations is disputed (PMID:9823085). Most primary molar trials found cermets did worse than conventional or resin-modified glass ionomer, and a 1993 review judged them less successful (PMID:8473594); one trial found them a viable alternative to amalgam (PMID:2111833), and an ART trial found Miracle Mix outlasted a high-strength glass ionomer (PMID:32644894).
+  rationale: The trials disagree, and most are small and decades old.
+  evidence:
+  - reference: PMID:9823085
+    reference_title: Conventional glass ionomers as posterior restorations. A status report for the American Journal of Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: There is conflicting data as to whether or not these materials are sufficiently strong for use in high stress restorations, especially their potential use as replacement materials for amalgam fillings.
+    explanation: The dispute.
+  - reference: PMID:8473594
+    reference_title: Durability of restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The reported success rate of 33% over 5 years for conventional glass ionomer cements is encouraging, however cermets appear to be less successful but have not been evaluated over the longer term.
+    explanation: Less successful than conventional glass ionomer.
+notes: 'Category. CEMENT is kept from the seeded record.
+
+  Products. Ketac Silver, Chelon-Silver, Hi-Dense, Miracle Mix and Riva Silver appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Description. OHD''s definition says the glass is fused with metals such as gold, silver and titanium; the sources read name ceramic-coated silver, amalgam alloy and other metal powders, so the record follows them.'
 parents:
-  - OHD:0001021
+- OHD:0001021
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Metal_Modified_Glass_Ionomer.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Metal_Modified_Glass_Ionomer.
+- timestamp: '2026-11-30T01:05:39+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: composition (glass powder, silver, amalgam alloy, other metal powders), seven properties, four clinical uses, eleven clinical performance rows from primary molar, ART and core build-up trials, five adverse effects, the 872.3275(b) entry, ISO 9917-1, synonyms and three discussions. Set to PROPOSED.'
+- timestamp: '2026-11-30T01:06:00+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: composition (glass powder, silver, amalgam alloy, other metal powders), seven properties, four clinical uses, eleven clinical performance rows from primary molar, ART and core build-up trials, five adverse effects, the 872.3275(b) entry, ISO 9917-1, synonyms and three discussions. Set to PROPOSED.'
+updated_date: '2026-11-30'

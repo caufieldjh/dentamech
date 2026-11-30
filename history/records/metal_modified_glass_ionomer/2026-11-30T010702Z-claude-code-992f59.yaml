@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: metal_modified_glass_ionomer
+  path: kb/materials/metal_modified_glass_ionomer.yaml
+session:
+  id: 2026-11-30T010702Z-claude-code-992f59
+  timestamp: '2026-11-30T01:07:02Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Metal modified glass ionomer from the stub to PROPOSED.
+  details: Filled composition (aluminosilicate glass powder, silver, amalgam alloy particles, other metal
+    powders), seven properties (compressive and diametral tensile strength, fatigue resistance, fluoride
+    release, cytocompatibility and antibacterial activity with metallic additives, surface porosity),
+    four clinical uses (primary molar and tunnel restorations, ART, core build-up), eleven clinical performance
+    rows from primary molar, ART and core build-up trials, five adverse effects, the 21 CFR 872.3275(b)
+    entry, ISO 9917-1, synonyms and three discussions. A CONTROVERSY records that most primary molar trials
+    found cermets worse than conventional or resin-modified glass ionomer, while one found them a viable
+    alternative to amalgam and an ART trial found Miracle Mix outlasted a high-strength glass ionomer.
+    An OPEN_QUESTION asks whether nanoparticle and oxide additions belong under this term; those reviews
+    are recorded as PARTIAL. 75 quotes machine-checked; 23 papers logged (20 ACCEPT, 2 REJECT, 1 DEFER).
