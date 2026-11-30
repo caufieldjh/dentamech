@@ -201,9 +201,21 @@ properties:
     evidence_source: IN_VITRO
     snippet: However, the addition of metal particles as in the admixed-type metal-reinforced glass ionomer produced a material with increased fatigue resistance.
     explanation: Fatigue resistance of the admixed type.
+  - reference: PMID:8598248
+    reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results analyzed by Cox' proportional hazard model demonstrated that the admixed-type metal-reinforced glass ionomer had the highest fatigue resistance, while the water-hardening glass ionomer had the lowest fatigue resistance among the materials examined (p<0.5).
+    explanation: Highest of the materials examined.
+  - reference: PMID:8598248
+    reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compressive strength and three-point flexural strength of two different glass ionomers and two metal-reinforced glass ionomers were determined 1 d after the start of mixing.
+    explanation: The four glass ionomers compared.
 - name: Fluoride release
   property_type: FLUORIDE_RELEASE
-  description: Sintered silver reduces fluoride release, across the in vitro studies of one systematic review; silver nanoparticles increase it.
+  description: Sintered silver reduces fluoride release, across the in vitro studies of one systematic review.
   evidence:
   - reference: PMID:40649675
     reference_title: 'The Impact of Environmental and Material Factors on Fluoride Release from Metal-Modified Glass Ionomer Cements: A Systematic Review of In Vitro Studies.'
@@ -379,6 +391,18 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: The median survival time (MST) for the silver cermet restorations was 37 months.
     explanation: Median survival.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'METHODS: Matched pairs of primary molars with approximal caries that required operative treatment were used.'
+    explanation: Matched pairs.
+  - reference: PMID:10399410
+    reference_title: Clinical behaviour of glass ionomer restorations in primary teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each cavity was filled with either Vitremer or Ketac-Silver.
+    explanation: Vitremer as comparator.
 - name: Restorations in primary molars, 3 years
   measure_type: SUCCESS_RATE
   value: '46'
@@ -399,6 +423,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: A total number of 119 restorations were available for evaluation.
     explanation: Population.
+  - reference: PMID:9065982
+    reference_title: A 3-year clinical evaluation of Ketac-Silver restorations in primary molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Occlusal and proximal caries lesions in primary molars in 4-7-yr-old children with a high caries activity were restored with a cermet, Ketac Silver.
+    explanation: Caries-active children aged 4-7.
 - name: Interproximal restorations in primary molars, 1 year, against amalgam
   measure_type: COMPLICATION_RATE
   value: '40'
@@ -537,6 +567,18 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: The 89 pairs of class I cavities were divided randomly into two groups, since two different cermet ionomer cement (CIC) filling materials were used.
     explanation: Population and materials.
+  - reference: PMID:12816140
+    reference_title: 'Atraumatic restorative treatment (ART): a three-year clinical study in Malawi--comparison of conventional amalgam and ART restorations.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The study was carried out among secondary school students in Mzuzu, Malawi.
+    explanation: Secondary school students.
+  - reference: PMID:12816140
+    reference_title: 'Atraumatic restorative treatment (ART): a three-year clinical study in Malawi--comparison of conventional amalgam and ART restorations.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Based on a split-mouth design, each participant received both ART and conventional restorations.
+    explanation: Split-mouth design.
 - name: Core build-ups, early loss before crown cementation
   measure_type: COMPLICATION_RATE
   value: '28.8'
@@ -739,4 +781,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: composition (glass powder, silver, amalgam alloy, other metal powders), seven properties, four clinical uses, eleven clinical performance rows from primary molar, ART and core build-up trials, five adverse effects, the 872.3275(b) entry, ISO 9917-1, synonyms and three discussions. Set to PROPOSED.'
+- timestamp: '2026-11-30T01:22:26+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review notes from #84: added methods quotes for the population and comparator of three performance rows (PMID:9065982, PMID:10399410, PMID:12816140) and the results and methods quotes for highest fatigue resistance (PMID:8598248); dropped the silver nanoparticle clause from fluoride release, which falls under the open scope question.'
 updated_date: '2026-11-30'
