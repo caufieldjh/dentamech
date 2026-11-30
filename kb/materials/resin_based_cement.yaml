@@ -332,6 +332,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: 'METHODS: A 12 year follow-up of a randomized split-mouth clinical trial initially including 48 patients was conducted.'
     explanation: The 12-year report's own count.
+  - reference: PMID:26971352
+    reference_title: 'Controlled, prospective, randomized, clinical split-mouth evaluation of partial ceramic crowns luted with a new, universal adhesive system/resin cement: results after 18 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Forty-eight patients were evaluated clinically according to FDI criteria at baseline and 6, 12 and 18 months.
+    explanation: The 48 patients evaluated at 18 months, the count the 12-year report starts from.
 - name: Survival of partial ceramic crowns luted with a self-adhesive cement, 39 months
   measure_type: SURVIVAL_RATE
   value: '69'
@@ -632,4 +638,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Carried the second review notes of PR #81: the 6.5-year row now gives the 68-restoration Kaplan-Meier basis and the authors'' conclusion, the 12.2-year row the 48-patient count, and the inlay row quotes the etch-and-rinse conclusion.'
+- timestamp: '2026-11-30T00:01:55+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Answered the review of PR #82: quoted the PMID:26971352 sentence that 48 patients were evaluated at 18 months, so the 12.2-year row''s link between the two counts is sourced.'
 updated_date: '2026-11-29'

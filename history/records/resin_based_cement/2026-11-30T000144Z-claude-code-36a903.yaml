@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_cement
+  path: kb/materials/resin_based_cement.yaml
+session:
+  id: 2026-11-30T000144Z-claude-code-36a903
+  timestamp: '2026-11-30T00:01:44Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Answered the review of PR #82 on Resin-based cement.'
+  details: The 12.2-year row says its report counts from the 48 patients evaluated at 18 months; the 18-month
+    half of that link is now quoted from PMID:26971352.
