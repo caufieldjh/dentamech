@@ -1,0 +1,33 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-11-30T204203Z-claude-code-e3d14d
+  timestamp: '2026-11-30T20:42:03Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - properties
+  summary: Fracture load of monolithic 3Y-TZP overlays by preparation design from DOI:10.1186/s12903-025-07456-3
+  details: 'Triaged 20 BMC Oral Health papers from local_full_text (DOIs 10.1186/s12903-025-06927-x to
+    -07487-w): 4 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
+    curcumin), 13 rejected (no dental material, or outcomes not attributable to one). The paper names
+    its IPS e.max ZirCAD as 3Y-TZP, quoted as the basis for this record. Fracture load is of the restored
+    tooth, so property_type OTHER. Inconsistencies recorded in the property: FCC SD 698 (abstract) vs
+    567.3 (results), ACC mean 4317 N once in discussion, and text vs table composition. No OHD procedure
+    term for onlay/overlay (CDT billing codes only), so procedure unset; site bound to UBERON:0003655
+    molar tooth. Yttrium oxide has no ChEBI term. Record stays DRAFT. CC BY 4.0. Quotes checked against
+    a local copy and the PDF text and signed; the manufacturer composition passage had math markup and
+    en dashes, normalised in the local copy to the PDF text, and the storage temperature, in math markup,
+    is elided from its quote. Group definitions, 32 molars, resin cement, the one significant pair and
+    the single pulp-involving failure are quoted.'

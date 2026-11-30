@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_composite
+  path: kb/materials/resin_based_composite.yaml
+session:
+  id: 2026-11-30T220325Z-claude-code-1572d5
+  timestamp: '2026-11-30T22:03:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: 'Review of #91: quote the profilometer'
+  details: Answered the automated review's note on unquoted test methods. Bundle re-signed.

@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: record
+  slug: hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material
+  path: kb/materials/hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material.yaml
+session:
+  id: 2026-11-30T221838Z-claude-code-72b702
+  timestamp: '2026-11-30T22:18:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  - notes
+  summary: 'Second review of #91: quote Collacone''s material; correct the notes'
+  details: 'The description''s ''porcine dermis collagen'' for Collacone is now quoted. The notes and
+    the 07487-w paper-log row said both left-out grafts were named only by brand; that holds for Bio-Oss
+    Collagen (the paper never says what Bio-Oss is) but not Collacone, whose material the paper gives.
+    Both now give the real reason Collacone was left out: it appears only as a comparison, and whether
+    a collagen cone is a bone grafting material was not decided. Bundle re-signed.'

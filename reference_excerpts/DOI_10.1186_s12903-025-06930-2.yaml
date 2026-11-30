@@ -1,0 +1,52 @@
+reference_id: DOI:10.1186/s12903-025-06930-2
+title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+source_char_count: 64389
+excerpts:
+- text: 60% Hydroxyapatite, 40% β-Tricalcium phosphate
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: Cell adhesion and viability on scaffolds were assessed after 1 day of cell seeding using a live/dead fluorescence staining.
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: HA/TCP scaffolds displayed with 99.4% a much better seeding efficiency when compared to PS and PCL scaffolds with a CSE of 58% and 42.5%, respectively
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: HA/TCP scaffolds exhibited superior cell distribution, growth and osteoblastic phenotype
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: Normal Human Osteoblasts (NHOst, CC-2538, Lonza)
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: ReproBone discs (synthetic resorbable bone graft substitute, HA/TCP)
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: We hypothesized that cell viability was compromised by lack of nutrients, specifically in the inner compartment of the scaffold.
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: this approach did not support long-term cell maintenance, as 17 days of static culture still led to reduced cell viability in both the center and surface of the scaffold
+  verification:
+    method: local_full_text
+    source_sha256: 51350bbae4bef3f73b22afc281dcdaa37308da2de028c2c53ffc0db865c3f398
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'

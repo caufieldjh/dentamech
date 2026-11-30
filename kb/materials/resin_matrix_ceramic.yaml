@@ -5,6 +5,150 @@ record_term:
   id: OHD:0001047
   label: resin matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+  - polymer-infiltrated ceramic network
+setting_mechanisms:
+  - MILLING
+composition:
+  - name: Feldspar ceramic network
+    role: FILLER
+    proportion: 86 wt% (VITA Enamic)
+    chemical:
+      preferred_term: feldspar
+      term:
+        id: CHEBI:48733
+        label: feldspar
+    description: A fine-structure feldspar ceramic network, as reported for VITA Enamic. Other products in the class may differ.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 14 wt % methacrylate polymer (urethane dimethacrylate and triethylene glycol dimethacrylate). 86 wt % fine-structure feldspar ceramic network
+        explanation: VITA Enamic's composition as given in the paper's materials table.
+  - name: Methacrylate polymer (UDMA and TEGDMA)
+    role: MATRIX
+    proportion: 14 wt% (VITA Enamic)
+    description: Urethane dimethacrylate and triethylene glycol dimethacrylate polymer infiltrating the ceramic network, as reported for VITA Enamic.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 14 wt % methacrylate polymer (urethane dimethacrylate and triethylene glycol dimethacrylate). 86 wt % fine-structure feldspar ceramic network
+        explanation: The polymer fraction and its monomers, from the same table entry.
+clinical_uses:
+  - name: Definitive fixed prostheses, CAD/CAM milled
+    use_context: INDIRECT_RESTORATION
+    description: Milled from CAD/CAM blocks for definitive fixed prostheses; the source names VITA Enamic as clinically established for this use.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: EN was selected for this study because it is clinically established as a polymer-network-based material suitable for the fabrication of definitive prostheses
+        explanation: The authors' statement of the established clinical use; the study itself is in vitro.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: one subtractively manufactured polymer-infiltrated ceramic, Vita enamic (EN)
+        explanation: The paper classes VITA Enamic as subtractively manufactured, which supports CAD/CAM milling.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were sectioned from CAD/CAM blocks of EN material
+        explanation: The material is supplied as CAD/CAM blocks.
+properties:
+  - name: Surface roughness after in-office bleaching (VITA Enamic)
+    property_type: OTHER
+    quality_term:
+      preferred_term: surface roughness
+      term:
+        id: PATO:0000700
+        label: rough
+    value: no significant change after bleaching
+    test_method: Noncontact profilometry
+    conditions: In vitro; polished 14 x 12 x 1 mm specimens cut from CAD/CAM blocks (n = 20); 38% hydrogen peroxide in-office bleaching gel applied in three LED-activated 15 min sessions (45 min total)
+    description: Surface roughness rose after bleaching but not significantly, and after bleaching it was lower than that of two 3D-printed resin-based composites tested alongside. The methods say specimens were kept in distilled water and the discussion says saline; the paper does not reconcile the two.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the EN group demonstrated a nonsignificant change in surface roughness.
+        explanation: Result for VITA Enamic after the bleaching protocol.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The tested additively manufactured resins had greater surface roughness than did the subtractively manufactured polymer-infiltrated ceramic, which was more resistant to roughening after all the in-office bleaching procedures were completed.
+        explanation: Comparison with the two 3D-printed resins tested alongside.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a higher fraction of inorganic fillers (86 wt%), a smaller particle size, and a more uniform dispersion of constituents
+        explanation: The authors' explanation of the lower roughness, offered in discussion, not tested.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This invitro study was executed on 60 specimens; the samples were evenly divided into three groups.
+        explanation: n = 20 per material, with three materials.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: rectangular samples measuring (14 mm in length × 12 mm in width × 1 mm in thickness)
+        explanation: Specimen size.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The samples were subjected to 38% HP gel (BMS White Pisa, Italy)
+        explanation: Bleaching agent and concentration.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: applied in three consecutive sessions of 15 min each (total 45 min)
+        explanation: Bleaching schedule.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The samples were then exposed to a LED power bleaching system
+        explanation: Light activation.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All the specimens were polished in the following order
+        explanation: Specimens were polished before bleaching.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: When not subjected to bleaching, the samples were preserved in distilled water at
+        explanation: The methods' storage medium.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In our research, all the samples were kept in saline at
+        explanation: The discussion's storage medium, which contradicts the methods.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: via a noncontact profilometer
+        explanation: The test method.
+products:
+  - name: VITA Enamic
+    manufacturer: VITA Zahnfabrik
+    description: Polymer-infiltrated ceramic network CAD/CAM block; its composition and bleaching result above are from DOI:10.1186/s12903-025-07454-5. No 510(k) record was looked up.
 parents:
   - OHD:0000135
 creation_date: '2026-09-04'
@@ -16,4 +160,137 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Resin_Matrix_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-11-30T20:33:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to composition[0].
+  - timestamp: '2026-11-30T20:33:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to composition[1].
+  - timestamp: '2026-11-30T20:33:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:33:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:33:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:33:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:33:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:41:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added synonyms (polymer-infiltrated ceramic network, PICN), MILLING, composition, a CAD/CAM clinical use, surface roughness after in-office bleaching and the VITA Enamic product, from DOI:10.1186/s12903-025-07454-5 (in vitro), quoted from its full text through signed excerpts. Composition is VITA Enamic''s and is labelled so.'
+  - timestamp: '2026-11-30T20:50:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:50:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:50:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:50:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:50:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:50:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:51:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T20:52:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Self-review: removed the coined synonym PICN; quoted the CAD/CAM block supply, polishing, bleaching protocol, n and specimen size.'
+  - timestamp: '2026-11-30T22:02:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T22:02:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T22:02:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[0].
+  - timestamp: '2026-11-30T22:02:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to record.
+  - timestamp: '2026-11-30T22:03:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #91: quoted both storage media (distilled water, saline) and dropped the unquoted 37 °C; quoted the profilometer and the full phrase behind the synonym.'
+updated_date: '2026-11-30'
+evidence:
+  - reference: DOI:10.1186/s12903-025-07454-5
+    reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: a subtractively manufactured polymer-infiltrated ceramic network material, Vita enamic (EN)
+    explanation: The paper's name for the class, recorded as the synonym polymer-infiltrated ceramic network.

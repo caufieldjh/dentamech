@@ -8,6 +8,135 @@ category: CERAMIC
 setting_mechanisms:
   - SINTERING
   - MILLING
+composition:
+  - name: Yttrium oxide
+    role: STABILIZER
+    proportion: 4-6% (IPS e.max ZirCAD, manufacturer's figure)
+    chemical:
+      preferred_term: yttria
+    description: Manufacturer's composition for one 3Y-TZP product, as reported in DOI:10.1186/s12903-025-07456-3, which gives 87-95% zirconium dioxide, 4-6% yttrium oxide and 1-5% hafnium dioxide in its text. The text does not say whether these percentages are by mass or mole. The paper's table gives a differing breakdown, not recorded here because the table text is garbled in the copy available.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Chemical composition of zirconia blanks as provided by the manufacturer (Zirconium Dioxide (ZrO2): 87% – 95%, Yttrium Oxide (Y2O3): 4% − 6%, Hafnium Dioxide (HfO2): 1% – 5%)'
+        explanation: Manufacturer's composition for IPS e.max ZirCAD, as the paper reports it in its text.
+clinical_uses:
+  - name: Monolithic overlay restorations on molars, CAD/CAM
+    use_context: INDIRECT_RESTORATION
+    description: Resin-bonded monolithic translucent 3Y-TZP overlays on mandibular molars, studied in vitro. OHD has no procedure term for onlays or overlays, so procedure is left unset.
+    anatomical_site:
+      preferred_term: mandibular molar
+      term:
+        id: UBERON:0003667
+        label: lower jaw molar
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: from monolithic translucent zirconia (3Y-TZP), (IPS e.max ZirCAD, Ivoclar-Vivadent, FL)
+        explanation: The paper names its overlay material as 3Y-TZP, which is the basis for placing this study on this record.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hypothesis of this in-vitro study was that both cusp design and margin design would affect fracture resistance of molars restored with monolithic translucent zirconia overlay restorations.
+        explanation: 'The use studied: monolithic overlays on molars.'
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Overlay restorations were CAD-CAM fabricated from 3Y-TZP translucent zirconia
+        explanation: CAD/CAM fabrication of the overlays.
+properties:
+  - name: Fracture load of resin-bonded monolithic overlays on molars, by preparation design
+    property_type: OTHER
+    value: 3483 to 4371 (group means)
+    unit: N
+    test_method: Compressive load to fracture in a universal testing machine
+    conditions: In vitro; 32 sound mandibular molars (n = 8 per group) restored with CAD/CAM overlays of monolithic translucent 3Y-TZP (IPS e.max ZirCAD) bonded with adhesive resin cement; four preparation designs (anatomic or flat cusp reduction, chamfer finish line or proximal steps); 45 days water storage at 37 °C, then 120,000 cycles of cyclic loading
+    description: Fracture load of the restored tooth, not of the material alone, so property_type is OTHER rather than a strength. Anatomic cusps with a chamfer finish line gave the highest mean (4371 ± 440 N) and flat cusps with proximal steps the lowest (3483 ± 567 N); only that pair differed significantly. The paper reports the FCC group's standard deviation as 698 in the abstract and 567.3 in the results (where FCS also has 567.3), and the ACC mean as 4317 N once in the discussion; the abstract's figures are used above. Failures were mostly catastrophic fractures without pulp involvement; one specimen fractured into the pulp.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Group ACC demonstrated the highest fracture resistance (4371 ± 440), followed by ACS group (3995 ± 274) and FCC group (3954 ± 698), FCS group showed the lowest fracture load (3483 ± 567).
+        explanation: Group means and standard deviations, in N, from the abstract.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No adhesive failure was observed, the main failure was catastrophic fracture among all groups (Type I), (Type II).
+        explanation: Failure modes after loading.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Both cusp design and margin design affected fracture resistance. Anatomical cusp with chamfer finish line showed the highest fracture resistance.
+        explanation: The paper's conclusion on preparation design.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water at 37 °C for 45 days then followed by cyclic loading fatigue for 120,000 cycles.
+        explanation: The aging protocol before fracture testing.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thirty-two sound mandibular molars were divided into four main groups
+        explanation: 32 molars; four groups, so n = 8 each.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cementation was performed using adhesive resin cement.
+        explanation: Luting.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: There was statistically significant difference between test groups (ACC, FCS
+        explanation: The one significant pairwise difference; the other five pairs were not significant.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: one specimen from test group (ACS) including anatomical cusp reduction and gingival steps exhibited type III failure pattern with pulp involvement.
+        explanation: The single pulp-involving fracture.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Group 1 anatomic cusps with chamfer finish line (ACC), group 2: flat cusp with chamfer finish line (FCC), group 3: anatomic cusp reduction with proximal steps (ACS), group 4: flat cups reduction with proximal steps (FCS).'
+        explanation: The four preparation designs and their abbreviations.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: showed the highest mean value of fracture load (4371 ± 440 N), followed by group ACS (3995 ± 274 N) and group FCC (3954 ± 567.3 N).
+        explanation: The results section's figures; FCC's standard deviation differs from the abstract's 698.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The lowest fracture load was recorded for group FCS
+        explanation: Lowest group, from the results.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Group ACC (anatomical cusp with chamfer finish line) exhibited the highest fracture resistance among all test groups (4317 N).
+        explanation: The discussion gives the ACC mean as 4317 N, not 4371 N.
+      - reference: DOI:10.1186/s12903-025-07456-3
+        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: specimens were fractured under compressive load in Newton (N) using a universal testing machine.
+        explanation: The test method.
 parents:
   - OHD:0001034
 creation_date: '2026-09-04'
@@ -19,4 +148,130 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry 3Y-TZP_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-11-30T20:34:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:35:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to composition[0].
+  - timestamp: '2026-11-30T20:35:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:35:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:35:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:35:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:35:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:41:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added yttria composition for IPS e.max ZirCAD, a monolithic overlay clinical use on molars and the fracture load of resin-bonded overlays by preparation design, from DOI:10.1186/s12903-025-07456-3 (in vitro), quoted from its full text through signed excerpts. The paper''s own 3Y-TZP statement is the basis for this record; its inconsistent figures are in the property description.'
+  - timestamp: '2026-11-30T20:50:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:50:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:50:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:50:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:50:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+  - timestamp: '2026-11-30T20:51:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T20:52:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Self-review: quoted the preparation groups, 32 molars, the resin cement, CAD/CAM fabrication, the one significant pair and the pulp-involving failure; clarified the composition units.'
+  - timestamp: '2026-11-30T22:02:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T22:02:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T22:02:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T22:02:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+  - timestamp: '2026-11-30T22:03:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #91: quoted the results figures (FCC 567.3) and the discussion''s 4317 N; removed the unquoted table breakdown; quoted the test machine; site narrowed to UBERON:0003667 lower jaw molar.'
+  - timestamp: '2026-11-30T22:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #91: quoted the storage sentence in full, 37 °C included, replacing the elided quote; conditions now say sound molars, as the paper does, not extracted.'
+updated_date: '2026-11-30'

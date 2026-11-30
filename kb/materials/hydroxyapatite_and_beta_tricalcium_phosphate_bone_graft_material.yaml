@@ -1,0 +1,425 @@
+id: dentamech:2133a87c-605a-4df7-850c-48d19869a530
+name: Hydroxyapatite and beta-tricalcium phosphate bone graft material
+description: A bone graft material made of hydroxyapatite and beta-tricalcium phosphate, two of the materials FDA names as bone grafting materials for filling, augmenting or reconstructing periodontal or bony defects of the oral and maxillofacial region. Two products are recorded, CeraForm (65/35) and ReproBone (60/40). In vitro, CeraForm has pores 100 to 500 µm across and kept its weight in buffer for 50 days, and osteoblasts seeded onto ReproBone far more efficiently than onto two polymer scaffolds. The evidence so far is two in vitro studies.
+status: DRAFT
+category: CERAMIC
+composition:
+  - name: Hydroxyapatite
+    role: CRYSTALLINE_PHASE
+    proportion: 60-65% (65% CeraForm, 60% ReproBone)
+    chemical:
+      preferred_term: hydroxyapatite
+      term:
+        id: CHEBI:52255
+        label: hydroxylapatite
+    description: Proportions as reported for two products, CeraForm (Teknimed) and ReproBone (Ceramisys); neither source says whether they are by mass. Other products may use another ratio.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (Teknimed; consisting of 65% hydroxyapatite and 35% β-tricalcium phosphate)
+        explanation: CeraForm's composition as the paper gives it.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CeraForm® (65% hydroxyapatite/35% β-tricalcium phosphate, Teknimed)
+        explanation: Ties CeraForm to its composition.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60% Hydroxyapatite, 40% β-Tricalcium phosphate
+        explanation: ReproBone's composition, from the paper's scaffold table.
+  - name: Beta-tricalcium phosphate
+    role: CRYSTALLINE_PHASE
+    proportion: 35-40% (35% CeraForm, 40% ReproBone)
+    chemical:
+      preferred_term: beta-tricalcium phosphate
+      term:
+        id: CHEBI:9679
+        label: tricalcium bis(phosphate)
+    description: The ChEBI term is tricalcium phosphate without a crystal phase; both sources specify the beta phase. Proportions as reported for CeraForm and ReproBone.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (Teknimed; consisting of 65% hydroxyapatite and 35% β-tricalcium phosphate)
+        explanation: The beta-tricalcium phosphate fraction, from the same passage.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60% Hydroxyapatite, 40% β-Tricalcium phosphate
+        explanation: ReproBone's beta-tricalcium phosphate fraction, from the same table cell.
+properties:
+  - name: Surface morphology and pore size (CeraForm)
+    property_type: OTHER
+    quality_term:
+      preferred_term: porosity
+      term:
+        id: PATO:0000973
+        label: porosity
+    value: rough surface with round, regularly shaped pores 100 to 500 µm across
+    unit: µm
+    test_method: Scanning electron microscopy
+    conditions: In vitro; dry CeraForm block, without platelet concentrate
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: comprising 65% hydroxyapatite and 35% β-tricalcium phosphate, features a rough surface with round, more regularly shaped pores, measuring 100 to 500 µm in diameter
+        explanation: SEM description of the untreated material.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface properties were examined by scanning electron microscopy
+        explanation: The test method.
+  - name: Weight stability in phosphate-buffered saline over 50 days (CeraForm)
+    property_type: OTHER
+    value: reached its maximum weight within 10 min and kept it for 50 days
+    test_method: Weighing during swelling (to 30 min) and degradation (to 50 days)
+    conditions: In vitro; samples trimmed to a 5 x 5 x 7 size reference, in PBS and in injectable platelet-rich fibrin (i-PRF)
+    description: The material did not lose weight in PBS over the 50 days. Impregnated with i-PRF, it lost the i-PRF's weight by about day 14 and then plateaued like the untreated material, so i-PRF did not change how the calcium phosphate itself degraded. The two collagen-containing grafts tested alongside degraded completely within 3 days (Collacone, porcine dermis collagen) or by day 35 (Bio-Oss Collagen).
+    evidence:
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TK reached its maximum weight after just 10 min in PBS and maintained this weight throughout the entire 50-day observation period.
+        explanation: Weight in PBS over the observation period.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while BT alone degraded completely within 3 days
+        explanation: The collagen cone tested alongside, for comparison.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A similar trend was seen for GS, which fully degraded by day 35 in the control group
+        explanation: Bio-Oss Collagen tested alongside, for comparison.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: i-PRF does not alter the degradation rate of calcium phosphate materials. This is evident in the TK material (composed of 65% hydroxyapatite and 35% β-tricalcium phosphate), where the final weight of the TK + i-PRF composite was comparable to that of the TK material alone.
+        explanation: i-PRF did not change the material's degradation.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BT- Biotiss, Collacone, GS – Geistlich, Bio-Oss® Collagen, TK – Teknimed, CeraForm
+        explanation: Key to the abbreviations BT, GS and TK.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the TK + i-PRF group, i-PRF degradation occurred around day 14, after which the weight plateaued, mirroring the behavior of untreated TK.
+        explanation: The time course with i-PRF.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The size reference (5 × 5 × 7) was based on the smallest material
+        explanation: Sample size reference.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were trimmed accordingly
+        explanation: The other materials, CeraForm among them, were trimmed to that reference.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The BT material, derived from porcine dermis collagen
+        explanation: What Collacone (BT) is made of, for the comparison in the description.
+  - name: Osteoblast seeding and growth on scaffolds (ReproBone)
+    property_type: BIOCOMPATIBILITY
+    value: 99.4% cell seeding efficiency, against 58% (polystyrene) and 42.5% (polycaprolactone) scaffolds
+    test_method: Cell seeding efficiency and live/dead staining of primary human osteoblasts (NHOst)
+    conditions: In vitro; commercial ReproBone discs compared with polystyrene and polycaprolactone scaffold inserts, then used as the bone component of a peri-implant tissue model
+    description: Osteoblasts seeded far more efficiently onto the hydroxyapatite and beta-tricalcium phosphate scaffold, and later showed better distribution, growth and osteoblastic phenotype than on the polymer scaffolds. In static culture for 17 days, viability still fell in the scaffold's center and surface, which the authors attribute to poor nutrient supply.
+    evidence:
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: HA/TCP scaffolds displayed with 99.4% a much better seeding efficiency when compared to PS and PCL scaffolds with a CSE of 58% and 42.5%, respectively
+        explanation: Seeding efficiency on the three scaffolds.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: HA/TCP scaffolds exhibited superior cell distribution, growth and osteoblastic phenotype
+        explanation: Later growth and phenotype.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: this approach did not support long-term cell maintenance, as 17 days of static culture still led to reduced cell viability in both the center and surface of the scaffold
+        explanation: The limitation in static culture.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: We hypothesized that cell viability was compromised by lack of nutrients, specifically in the inner compartment of the scaffold.
+        explanation: The authors' explanation.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Normal Human Osteoblasts (NHOst, CC-2538, Lonza)
+        explanation: The cells, and the meaning of NHOst.
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell adhesion and viability on scaffolds were assessed after 1 day of cell seeding using a live/dead fluorescence staining.
+        explanation: The viability method.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    device_class: CLASS_II
+    product_codes:
+      - LYC
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    approved_uses:
+      - name: Filling, augmenting or reconstructing periodontal or bony defects of the oral and maxillofacial region
+        use_context: SURGICAL
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation names hydroxyapatite and tricalcium phosphate as bone grafting materials. Class II applies to grafts without a therapeutic biologic; one that contains such a drug is class III (product codes NPZ, NQA). LYC is the synthetic bone grafting material code, as verified in docs/regulatory.md on 2026-11-24. ReproBone is described as synthetic in DOI:10.1186/s12903-025-06930-2; CeraForm's origin is not stated, and a hydroxyapatite of animal origin would fall under NPM instead. No 510(k) for a specific product was looked up, and whether either product is marketed in the United States was not checked.
+    evidence:
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+        explanation: Identification paragraph; names hydroxyapatite and tricalcium phosphate.
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II (special controls) for bone grafting materials that do not contain a drug that is a therapeutic biologic.
+        explanation: Classification paragraph (b)(1).
+      - reference: DOI:10.1186/s12903-025-06930-2
+        reference_title: Establishment of a three-dimensional in vitro peri-implant bone-mucosa composite model
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ReproBone discs (synthetic resorbable bone graft substitute, HA/TCP)
+        explanation: One product of the class is described as synthetic, the kind product code LYC covers.
+products:
+  - name: CeraForm
+    manufacturer: Teknimed
+    description: Hydroxyapatite and beta-tricalcium phosphate (65/35) graft, tested in vitro in DOI:10.1186/s12903-025-07487-w. Its origin, synthetic or not, is not stated there. No 510(k) record was looked up.
+  - name: ReproBone
+    manufacturer: Ceramisys
+    description: Synthetic resorbable hydroxyapatite and beta-tricalcium phosphate (60/40) bone graft substitute, used as discs in an in vitro bone model in DOI:10.1186/s12903-025-06930-2. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-hydroxyapatite-beta-tricalcium-phosphate-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~graft, l~hydroxyapatite and l~calcium phosphate find no material, searched 2026-11-30). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a second child of it: a synthetic graft of hydroxyapatite and beta-tricalcium phosphate. Its usual name in the literature is biphasic calcium phosphate, but neither source here uses that name (DOI:10.1186/s12903-025-07487-w only in titles of works it cites, DOI:10.1186/s12903-025-06930-2 not at all), so it is not recorded as a synonym; check it against a source before the request.'
+  - discussion_id: purpose-hydroxyapatite-beta-tricalcium-phosphate-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle the two together.
+  - discussion_id: evidence-hydroxyapatite-beta-tricalcium-phosphate-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only sources are two in vitro studies, each of one product: CeraForm, in a study whose main question was how injectable platelet-rich fibrin interacts with graft materials, and ReproBone, used as a scaffold in a peri-implant tissue model. No clinical use, performance, adverse effect or standard is recorded from the literature. Clinical studies of biphasic calcium phosphate grafts in socket preservation or sinus augmentation, and a product''s 510(k), would fill this.'
+    rationale: A record resting on two in vitro studies of two products says little about the class as used in patients.
+notes: Built from two in vitro studies, DOI:10.1186/s12903-025-07487-w (CC BY-NC-ND 4.0) and DOI:10.1186/s12903-025-06930-2 (CC BY 4.0), quoted from their full text through signed excerpts. The same study tested Bio-Oss Collagen and Collacone, which are not curated here. For Bio-Oss Collagen the paper gives only 90% Bio-Oss granules and 10% porcine collagen, and never says what Bio-Oss is. Collacone is a porcine dermis collagen, quoted on the weight-stability property, but the study reports it only as a comparison, and whether a collagen cone is a bone grafting material was not decided here. No parent record, since no record yet covers bone grafting materials; experimental is unset because CeraForm is a commercial product.
+creation_date: '2026-11-30'
+updated_date: '2026-11-30'
+curation_history:
+  - timestamp: '2026-11-30T20:37:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-11-30T20:39:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to composition[0].
+  - timestamp: '2026-11-30T20:39:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to composition[1].
+  - timestamp: '2026-11-30T20:39:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[0].
+  - timestamp: '2026-11-30T20:39:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T20:39:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T20:40:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T20:40:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T20:40:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-11-30T20:40:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-11-30T20:41:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Filled composition, two properties, FDA status under 21 CFR 872.3930, the CeraForm product and three discussions from DOI:10.1186/s12903-025-07487-w (in vitro), quoted from its full text through signed excerpts, and from CFR:872.3930.'
+  - timestamp: '2026-11-30T20:50:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to composition[0].
+  - timestamp: '2026-11-30T20:50:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T20:50:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to composition[0].
+  - timestamp: '2026-11-30T20:50:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to composition[1].
+  - timestamp: '2026-11-30T20:50:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to regulatory_status[0].
+  - timestamp: '2026-11-30T20:50:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:50:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:50:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:50:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:51:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:51:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-06930-2 to properties[2].
+  - timestamp: '2026-11-30T20:52:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added ReproBone (60/40) from DOI:10.1186/s12903-025-06930-2: composition range, an osteoblast seeding property, the product, and the synthetic description behind product code LYC. Quoted CeraForm by name and the BT/GS/TK key.'
+  - timestamp: '2026-11-30T22:02:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[0].
+  - timestamp: '2026-11-30T22:03:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #91: quoted the day-14 time course with i-PRF, the SEM method and the sample size reference; corrected the term proposal''s note on the name biphasic calcium phosphate for two sources.'
+  - timestamp: '2026-11-30T22:18:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #91: quoted Collacone as porcine dermis collagen, and corrected the notes, which wrongly said the paper names both left-out grafts only by brand.'
