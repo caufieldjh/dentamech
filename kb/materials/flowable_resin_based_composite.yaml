@@ -68,22 +68,6 @@ synonyms:
 setting_mechanisms:
 - LIGHT_CURED
 composition:
-- name: Methacrylate monomers
-  role: MATRIX
-  description: The resin matrix. Bis-GMA and TEGDMA were released from every flowable composite tested in one study; UDMA is named among the monomers resin materials can contain. Proportions are not stated.
-  evidence:
-  - reference: PMID:38360710
-    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
-    supports: PARTIAL
-    evidence_source: IN_VITRO
-    snippet: TEGDMA and Bis-GMA release was detected in all tested flowable composites at all time periods.
-    explanation: 'Release of Bis-GMA and TEGDMA from all flowable composites tested. PARTIAL: release, not composition, is measured.'
-  - reference: PMID:38360710
-    reference_title: Evaluation of the amount of residual monomer released from different flowable composite resins.
-    supports: PARTIAL
-    evidence_source: IN_VITRO
-    snippet: The materials can contain different types of monomers (Bis-GMA, UDMA, TEGDMA).
-    explanation: Monomers of resin materials generally, not flowables alone; PARTIAL for that reason.
 - name: Bis-GMA
   role: MATRIX
   chemical:
@@ -166,13 +150,13 @@ properties:
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: Eight flowable resin composites (Admira Flow, Filtek Supreme XT Flow, FlowLine, Grandio Flow, Point-4 Flowable, Premise Flowable, Revolution Formula 2, X-Flow) and four resin-based pit and fissure sealants (Clinpro, Delton FS(+), Estiseal F, Guardian Seal) were used in this study.
-    explanation: The materials tested.
+    explanation: 'The materials tested: eight flowable composites and four sealants.'
   - reference: PMID:22119547
     reference_title: Physical, mechanical and rheological characterization of resin-based pit and fissure sealants compared to flowable resin composites.
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: All the materials tested are non-Newtonian, shear thinning fluids.
-    explanation: Eight flowable composites and four sealants.
+    explanation: Shear-thinning behaviour.
 - name: Mechanical properties against conventional composite
   property_type: OTHER
   value: 60-90
@@ -252,10 +236,10 @@ properties:
   evidence:
   - reference: PMID:19907723
     reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: IN_VITRO
     snippet: All tested restorative materials exhibited higher fracture toughness than their low-viscosity variations.
-    explanation: Paste against flowable variant.
+    explanation: Paste against flowable variant, pooled over seven pairs that include an ormocer and a compomer, which are other classes.
   - reference: PMID:19907723
     reference_title: Mechanical properties and three-body wear of dental restoratives and their comparative flowable materials.
     supports: SUPPORT
@@ -586,10 +570,10 @@ clinical_performance:
     explanation: The three flowables.
   - reference: PMID:39147655
     reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: HUMAN_CLINICAL
     snippet: The retention rates (95 % confidence interval) were 89.4 % for LVM, 80.4 % for HVM, and 95.6 % for ORM, with a significant difference between HVM vs. LVM and HVM vs. ORM (p < 0.05).
-    explanation: Retention.
+    explanation: 'Retention. PARTIAL: the ormocer arm (95.6%) is an ormocer-based flowable, not a methacrylate resin-based composite.'
 - name: Retention of a flowable in NCCLs, 2 years
   measure_type: RETENTION_RATE
   value: '54'
@@ -663,11 +647,9 @@ clinical_performance:
     explanation: No difference.
 - name: Failure of Class II restorations with and without a flowable intermediate layer, 2 years
   measure_type: COMPLICATION_RATE
-  value: '2.2'
-  unit: '%'
   follow_up_years: 2.0
   comparator: Same nanofilled composite without the flowable layer; no difference
-  description: One failure in each group, 46 pairs evaluated. The rate is across both groups. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a failure rate.
+  description: 'One failure in each group, 46 pairs evaluated: a 2.2% failure rate across both groups, so no rate is recorded for the lined restorations alone. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a failure rate.'
   evidence:
   - reference: PMID:21104100
     reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
@@ -997,7 +979,7 @@ regulatory_status:
     snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
     explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
 standards:
-- identifier: ISO 4049:2019
+- identifier: ISO 4049
   title: Dentistry - Polymer-based restorative materials
   organization: ISO
 discussions:
@@ -1022,9 +1004,31 @@ discussions:
   - composition
   prompt: No source read gives the filler fraction range or monomer proportions of flowable composites, and measured filler contents differed from manufacturers' data (PMID:27820692). The class spans low-viscosity, highly filled, self-adhesive and bulk-fill flowables, and the clinical evidence for highly filled flowables in Class I and II rests on a limited number of trials (PMID:40731580).
   rationale: A materials-science review or manufacturers' safety data sheets would supply composition. Bulk-fill flowables have their own record; self-adhesive and highly filled flowables have no OHD term of their own.
+- discussion_id: flowable-sealant-regulation
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - regulatory_status
+  - clinical_uses
+  prompt: 'The record lists pit and fissure sealing as a use, but its only regulatory entry is 872.3690 (tooth shade resin material). 21 CFR 872.3765 covers pit and fissure sealants as a Class II device. Whether any flowable composite product is cleared under 872.3765 for sealing is not known: no 510(k) was looked up, and its product codes are not in docs/regulatory.md, so no second entry is recorded.'
+  rationale: A product's 510(k), and the product codes for 872.3765 from the FDA classification database, would settle it.
+  evidence:
+  - reference: CFR:872.3765
+    reference_title: 21 CFR 872.3765 Pit and fissure sealant and conditioner
+    supports: PARTIAL
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. A pit and fissure sealant and conditioner is a device composed of resin, such as polymethylmethacrylate, intended for use primarily in young children to seal pit and fissure depressions (faults in the enamel) in the biting surfaces of teeth to prevent cavities.
+    explanation: 'The sealant device type. PARTIAL: whether a flowable composite product used as a sealant is cleared under it depends on that product''s 510(k), which was not looked up.'
+- discussion_id: tegdma-chebi-term
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: TEGDMA (triethylene glycol dimethacrylate) is unbound. ChEBI searches for the exact name, partial labels (triethylene glycol dimethacrylate, triethyleneglycol, TEGDMA, dimethacrylate) and an IUPAC-style name found no term; the dimethacrylates found were other compounds. Find a term in ChEBI under another label or propose one, then bind it here and on the other records that leave TEGDMA unbound.
+  rationale: TEGDMA is a common diluent monomer, so a term would serve several records.
 notes: 'Setting mechanism. LIGHT_CURED only; no dual- or self-cured flowable was in the sources read.
 
-  Composition. TEGDMA is left unbound: a ChEBI search found no term for it. The monomers rest on release studies, so their evidence is PARTIAL.
+  Composition. TEGDMA is left unbound: ChEBI searches found no term for it (see the tegdma-chebi-term discussion). The monomers rest on release studies, so their evidence is PARTIAL.
 
   Scope. Bulk-fill flowable composites have their own record (bulk_filled_resin_based_composite); a trial of an SDR liner was left for it.
 
@@ -1048,4 +1052,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: description and evidence, synonyms, setting mechanism, composition (methacrylate monomers, Bis-GMA, TEGDMA, UDMA, inorganic filler), ten properties, nine clinical uses, twelve clinical performance rows, five adverse effects, the 872.3690 entry, ISO 4049 and three discussions. Set to PROPOSED.'
+- timestamp: '2026-11-30T02:17:33+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review notes from #87: ISO 4049 without an unsourced year; pooled fracture-toughness quote and the ormocer-including retention quote set to PARTIAL; value removed from the pooled 2.2% row; swapped explanations fixed; duplicate methacrylate item removed; a KNOWLEDGE_GAP quoting 21 CFR 872.3765 for sealant use; a CURATION_TODO for a TEGDMA ChEBI term.'
 updated_date: '2026-11-30'
