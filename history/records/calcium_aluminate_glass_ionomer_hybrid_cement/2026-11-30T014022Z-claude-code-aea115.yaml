@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: calcium_aluminate_glass_ionomer_hybrid_cement
+  path: kb/materials/calcium_aluminate_glass_ionomer_hybrid_cement.yaml
+session:
+  id: 2026-11-30T014022Z-claude-code-aea115
+  timestamp: '2026-11-30T01:40:22Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated calcium aluminate glass ionomer hybrid cement from stub to PROPOSED.
+  details: 'Filled description with evidence, synonyms, setting mechanisms (acid-base reaction, hydration),
+    two components, seventeen properties (compressive strength, film thickness, setting and working time,
+    hardness, expansion, crown retention, dentin and zirconia bonding, two microleakage studies, fracture
+    load, hydroxyapatite formation, antibacterial activity, demineralization inhibition, residual excess
+    cement), two luting uses, two clinical performance rows from the single 17-patient 3-year cohort,
+    post-cementation sensitivity, the 21 CFR 872.3275(b) entry, ISO 9917-1:2025 and four discussions (microleakage
+    controversy, thin clinical evidence, bioactivity, missing chemistry). Parent kept at OHD:0000000 after
+    term-parents and term-ancestors. just validate: 90 snippets checked, 1 skipped (url:), 0 issues. Paper
+    log: 14 ACCEPT, 10 DEFER, 7 REJECT.'
