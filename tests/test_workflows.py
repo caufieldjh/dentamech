@@ -62,6 +62,12 @@ def test_curation_prs_may_update_the_regulatory_table():
     assert "|docs/regulatory\\.md$)" in text
 
 
+def test_curation_prs_may_add_signed_excerpts():
+    """Quotes from a closed or full-text paper are signed into reference_excerpts/ with the record."""
+    text = (ROOT / ".github" / "workflows" / "qc.yaml").read_text(encoding="utf-8")
+    assert "|reference_excerpts/|" in text
+
+
 def _review_schema() -> dict:
     import json
 

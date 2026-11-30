@@ -13,7 +13,7 @@ its secrets, and adapting its prompt.
 
 | Workflow | What it does |
 |---|---|
-| `qc.yaml` | The required check. Runs `just qc`. On a pull request, also checks terms and quotes for the records it changes, fails a curation PR that touches other files (the `scope-override` label allows it), and warns when a changed record has no new history record. Also fails a PR that edits or removes an earlier row of `curation/paper_log.tsv`, and warns when a newly cited paper has no row there. |
+| `qc.yaml` | The required check. Runs `just qc`. On a pull request, also checks terms and quotes for the records it changes, fails a curation PR that touches files outside the curation paths (records, `history/`, `cache/`, `references_cache/`, `reference_excerpts/`, `curation/`, `research/` and `docs/regulatory.md`; the `scope-override` label allows it), and warns when a changed record has no new history record. Also fails a PR that edits or removes an earlier row of `curation/paper_log.tsv`, and warns when a newly cited paper has no row there. |
 
 ## No agent
 
