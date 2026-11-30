@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: metal_modified_glass_ionomer
+  path: kb/materials/metal_modified_glass_ionomer.yaml
+session:
+  id: 2026-11-30T012243Z-claude-code-4946f3
+  timestamp: '2026-11-30T01:22:43Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #84 review notes on Metal modified glass ionomer.'
+  details: 'Added seven quotes: methods sentences stating the population or comparator of three clinical
+    performance rows (caries-active children aged 4-7, PMID:9065982; matched pairs with Vitremer as comparator,
+    PMID:10399410; secondary school students in a split-mouth design, PMID:12816140), and the results
+    and methods sentences behind ''highest flexural fatigue resistance of four glass ionomers'' (PMID:8598248).
+    Dropped the silver nanoparticle clause from the fluoride release description, since nanoparticle additions
+    fall under the record''s open scope question. 82 quotes machine-checked. No new papers.'

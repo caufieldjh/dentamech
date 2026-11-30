@@ -358,3 +358,26 @@ DOI:10.3390/dj14070442	2026-11-29	ACCEPT	Systematic review of luting cements and
 DOI:10.1111/jerd.12504	2026-11-29	ACCEPT	Meta-analysis of selective enamel etching; cited in the selective etching discussion for finding no effect on longevity, not as an evidence item.	resin_based_cement	history/records/resin_based_cement/2026-11-29T214716Z-claude-code-cdca4f.yaml
 DOI:10.1016/j.prosdent.2018.12.006	2026-11-29	REJECT	One-year glass-ceramic meta-analysis; its no-difference finding adds nothing beyond the nine-trial review.		history/records/resin_based_cement/2026-11-29T214716Z-claude-code-cdca4f.yaml
 DOI:10.3389/froh.2026.1787202	2026-11-29	REJECT	Bond strength development on lithium disilicate; its abstract is cut before its results, so nothing can be quoted.		history/records/resin_based_cement/2026-11-29T214716Z-claude-code-cdca4f.yaml
+DOI:10.1038/sj.bdj.4800960	2026-11-30	ACCEPT	Hi-Dense condensable cermet in primary molars, 2-year survival and failure modes.	metal_modified_glass_ionomer	
+PMID:9065982	2026-11-30	ACCEPT	Ketac Silver in primary molars, 3-year success, abrasion and secondary caries.	metal_modified_glass_ionomer	
+DOI:10.1038/sj.bdj.4808867	2026-11-30	ACCEPT	Randomised trial, Ketac Silver against Ketac Fil in primary molars: failure rate and median survival.	metal_modified_glass_ionomer	
+PMID:2111833	2026-11-30	ACCEPT	Glass cermet against amalgam in primary molars.	metal_modified_glass_ionomer	
+PMID:2110027	2026-11-30	ACCEPT	Ketac Silver against amalgam in primary molars, fracture at 1 year.	metal_modified_glass_ionomer	
+DOI:10.1016/0300-5712(93)90148-j	2026-11-30	ACCEPT	Review judging cermets less successful than conventional glass ionomer in primary molars.	metal_modified_glass_ionomer	
+DOI:10.1016/s0300-5712(99)00004-4	2026-11-30	ACCEPT	Ketac-Silver against Vitremer in primary molars, 36-month failures and median survival.	metal_modified_glass_ionomer	
+DOI:10.3390/ma18133187	2026-11-30	ACCEPT	Systematic review: sintered silver reduces fluoride release.	metal_modified_glass_ionomer	
+DOI:10.1016/j.jdent.2026.106702	2026-11-30	ACCEPT	Systematic review of cytotoxicity with metallic additives; recorded as PARTIAL, its additives are wider than this material.	metal_modified_glass_ionomer	
+DOI:10.1016/j.jdent.2025.105892	2026-11-30	ACCEPT	Systematic review of antibacterial effect of metallic additives; recorded as PARTIAL for the same reason.	metal_modified_glass_ionomer	
+DOI:10.1016/j.jdent.2004.07.006	2026-11-30	ACCEPT	Randomised trial of Ketac Silver core build-ups against composite cores.	metal_modified_glass_ionomer	
+DOI:10.1016/0109-5641(91)90034-v	2026-11-30	ACCEPT	Composition (ceramic-coated silver, amalgam alloy) and compressive strength.	metal_modified_glass_ionomer	
+PMID:9823085	2026-11-30	ACCEPT	Status report naming the metal powders tried and the dispute over high-stress use.	metal_modified_glass_ionomer	
+DOI:10.6026/973206300200391	2026-11-30	ACCEPT	Riva Silver compressive and diametral tensile strength against Fuji II.	metal_modified_glass_ionomer	
+DOI:10.4103/0976-237x.149285	2026-11-30	ACCEPT	Silver cermet among five core build-up materials, mechanical properties.	metal_modified_glass_ionomer	
+DOI:10.1016/s0109-5641(96)80061-3	2026-11-30	ACCEPT	Static strength and fatigue resistance of metal-reinforced glass ionomers.	metal_modified_glass_ionomer	
+DOI:10.17796/1053-4625-44.3.3	2026-11-30	ACCEPT	Randomised ART trial, Miracle Mix against a high-strength glass ionomer, 18 months.	metal_modified_glass_ionomer	
+PMID:20830891	2026-11-30	ACCEPT	Cermet tunnel restorations in primary molars, 12 months.	metal_modified_glass_ionomer	
+DOI:10.1111/j.1752-7325.2003.tb03482.x	2026-11-30	ACCEPT	ART Class I restorations with cermet ionomer cements against amalgam, 3 years.	metal_modified_glass_ionomer	
+PMID:8941827	2026-11-30	ACCEPT	Marginal adaptation and porosity of two glass-cermets in primary molars.	metal_modified_glass_ionomer	
+DOI:10.1016/s0142-9612(02)00638-5	2026-11-30	REJECT	Abstract gives no result specific to Ketac Silver or Miracle Mix; only correlations across 15 materials.		
+DOI:10.1016/j.prosdent.2006.08.011	2026-11-30	REJECT	Abstract does not report alpha-Silver separately from the other conventional glass ionomers.		
+PMID:2978277	2026-11-30	DEFER	No abstract in PubMed; full text not held.		
