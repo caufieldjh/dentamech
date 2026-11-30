@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material
+  path: kb/materials/hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material.yaml
+session:
+  id: 2026-11-30T220327Z-claude-code-ec7112
+  timestamp: '2026-11-30T22:03:27Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  - discussions
+  summary: 'Review of #91: quote the i-PRF time course, SEM and sample size'
+  details: The day-14 i-PRF time course and the 5 x 5 x 7 size reference (both normalised from math markup
+    to the PDF text in the local copy) and SEM are quoted; conditions reworded to the size reference,
+    since CeraForm was trimmed from 5 x 5 x 20 mm. The CURATION_TODO now says neither source uses biphasic
+    calcium phosphate (07487-w only in cited titles). Bundle re-signed.

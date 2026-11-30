@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_matrix_ceramic
+  path: kb/materials/resin_matrix_ceramic.yaml
+session:
+  id: 2026-11-30T220325Z-claude-code-f589dc
+  timestamp: '2026-11-30T22:03:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  - evidence
+  summary: 'Review of #91: quote the storage media, profilometer and synonym'
+  details: 'Answered the automated review: the distilled water/saline contradiction is now quoted from
+    both sections (temperature dropped, being in math markup in the local copy); the noncontact profilometer
+    is quoted; a record-level quote carries the full phrase polymer-infiltrated ceramic network material
+    behind the synonym. Bundle re-signed.'

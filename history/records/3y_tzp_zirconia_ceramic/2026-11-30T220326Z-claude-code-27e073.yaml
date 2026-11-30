@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-11-30T220326Z-claude-code-27e073
+  timestamp: '2026-11-30T22:03:26Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/91
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - properties
+  summary: 'Review of #91: quote the inconsistent figures, drop the table breakdown, narrow the site'
+  details: The results sentence (normalised in the local copy from math markup to the PDF text) and the
+    discussion's 4317 N are quoted, so each inconsistency stated is sourced; the results also give FCS
+    567.3, now noted. The table's composition breakdown was removed rather than quoted, since its text
+    is interleaved in both the PDF text layer and the conversion. The universal testing machine is quoted.
+    Anatomical site rebound from UBERON:0003655 molar tooth to UBERON:0003667 lower jaw molar, found with
+    search-term after the reviewer asked. Bundle re-signed.

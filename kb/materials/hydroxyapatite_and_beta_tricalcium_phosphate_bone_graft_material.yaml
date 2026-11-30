@@ -73,11 +73,17 @@ properties:
         evidence_source: IN_VITRO
         snippet: comprising 65% hydroxyapatite and 35% β-tricalcium phosphate, features a rough surface with round, more regularly shaped pores, measuring 100 to 500 µm in diameter
         explanation: SEM description of the untreated material.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface properties were examined by scanning electron microscopy
+        explanation: The test method.
   - name: Weight stability in phosphate-buffered saline over 50 days (CeraForm)
     property_type: OTHER
     value: reached its maximum weight within 10 min and kept it for 50 days
     test_method: Weighing during swelling (to 30 min) and degradation (to 50 days)
-    conditions: In vitro; 5 x 5 x 7 mm samples in PBS, and in injectable platelet-rich fibrin (i-PRF)
+    conditions: In vitro; samples trimmed to a 5 x 5 x 7 size reference, in PBS and in injectable platelet-rich fibrin (i-PRF)
     description: The material did not lose weight in PBS over the 50 days. Impregnated with i-PRF, it lost the i-PRF's weight by about day 14 and then plateaued like the untreated material, so i-PRF did not change how the calcium phosphate itself degraded. The two collagen-containing grafts tested alongside degraded completely within 3 days (Collacone, porcine dermis collagen) or by day 35 (Bio-Oss Collagen).
     evidence:
       - reference: DOI:10.1186/s12903-025-07487-w
@@ -110,6 +116,24 @@ properties:
         evidence_source: IN_VITRO
         snippet: BT- Biotiss, Collacone, GS – Geistlich, Bio-Oss® Collagen, TK – Teknimed, CeraForm
         explanation: Key to the abbreviations BT, GS and TK.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the TK + i-PRF group, i-PRF degradation occurred around day 14, after which the weight plateaued, mirroring the behavior of untreated TK.
+        explanation: The time course with i-PRF.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The size reference (5 × 5 × 7) was based on the smallest material
+        explanation: Sample size reference.
+      - reference: DOI:10.1186/s12903-025-07487-w
+        reference_title: 'Material-dependent effects of injectable platelet rich-fibrin on growth factor release, inflammation, and osteoclast activity: an in vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were trimmed accordingly
+        explanation: The other materials, CeraForm among them, were trimmed to that reference.
   - name: Osteoblast seeding and growth on scaffolds (ReproBone)
     property_type: BIOCOMPATIBILITY
     value: 99.4% cell seeding efficiency, against 58% (polystyrene) and 42.5% (polycaprolactone) scaffolds
@@ -199,7 +223,7 @@ discussions:
   - discussion_id: ohd-term-hydroxyapatite-beta-tricalcium-phosphate-bone-graft-material
     kind: CURATION_TODO
     status: OPEN
-    prompt: 'OHD has no bone grafting material terms (l~graft, l~hydroxyapatite and l~calcium phosphate find no material, searched 2026-11-30). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a second child of it: a synthetic graft of hydroxyapatite and beta-tricalcium phosphate. Its usual name in the literature is biphasic calcium phosphate, but the one source here does not use that name, so it is not recorded as a synonym; check it against a source before the request.'
+    prompt: 'OHD has no bone grafting material terms (l~graft, l~hydroxyapatite and l~calcium phosphate find no material, searched 2026-11-30). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a second child of it: a synthetic graft of hydroxyapatite and beta-tricalcium phosphate. Its usual name in the literature is biphasic calcium phosphate, but neither source here uses that name (DOI:10.1186/s12903-025-07487-w only in titles of works it cites, DOI:10.1186/s12903-025-06930-2 not at all), so it is not recorded as a synonym; check it against a source before the request.'
   - discussion_id: purpose-hydroxyapatite-beta-tricalcium-phosphate-bone-graft-material
     kind: OPEN_QUESTION
     status: OPEN
@@ -351,3 +375,33 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added ReproBone (60/40) from DOI:10.1186/s12903-025-06930-2: composition range, an osteoblast seeding property, the product, and the synthetic description behind product code LYC. Quoted CeraForm by name and the BT/GS/TK key.'
+  - timestamp: '2026-11-30T22:02:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[1].
+  - timestamp: '2026-11-30T22:02:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07487-w to properties[0].
+  - timestamp: '2026-11-30T22:03:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #91: quoted the day-14 time course with i-PRF, the SEM method and the sample size reference; corrected the term proposal''s note on the name biphasic calcium phosphate for two sources.'

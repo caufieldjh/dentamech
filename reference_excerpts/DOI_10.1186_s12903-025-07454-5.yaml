@@ -122,3 +122,27 @@ excerpts:
     source_sha256: efaf29371146b089e747fa5895cf8edf5769893198604dd94d28150a32605043
     validator_version: 0.8.0
     verified_at: '2026-11-30'
+- text: In our research, all the samples were kept in saline at
+  verification:
+    method: local_full_text
+    source_sha256: efaf29371146b089e747fa5895cf8edf5769893198604dd94d28150a32605043
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: When not subjected to bleaching, the samples were preserved in distilled water at
+  verification:
+    method: local_full_text
+    source_sha256: efaf29371146b089e747fa5895cf8edf5769893198604dd94d28150a32605043
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: a subtractively manufactured polymer-infiltrated ceramic network material, Vita enamic (EN)
+  verification:
+    method: local_full_text
+    source_sha256: efaf29371146b089e747fa5895cf8edf5769893198604dd94d28150a32605043
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: via a noncontact profilometer
+  verification:
+    method: local_full_text
+    source_sha256: efaf29371146b089e747fa5895cf8edf5769893198604dd94d28150a32605043
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
