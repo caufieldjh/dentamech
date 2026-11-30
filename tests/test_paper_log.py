@@ -350,7 +350,7 @@ def test_cited_errors_uses_the_newest_row_per_record(tmp_path, monkeypatch):
         # accepted, then rejected for the same record: fails
         "DOI:10.1000/revoked\t2026-11-01\tACCEPT\tUsed.\tsome_cement\t",
         "DOI:10.1000/revoked\t2026-11-02\tREJECT\tWithdrawn.\tsome_cement\t",
-        # rejected, then accepted for the record: passes
+        # deferred, then accepted for the record: passes
         "DOI:10.1000/reaccepted\t2026-11-01\tDEFER\tNo access.\tsome_cement\t",
         "DOI:10.1000/reaccepted\t2026-11-02\tACCEPT\tRead it.\tsome_cement\t",
         # a later REJECT naming no record revokes nothing: passes
