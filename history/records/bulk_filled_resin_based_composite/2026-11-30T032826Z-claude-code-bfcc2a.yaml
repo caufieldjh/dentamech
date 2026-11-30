@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-11-30T032826Z-claude-code-bfcc2a
+  timestamp: '2026-11-30T03:28:26Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/86
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Carried the #86 review notes on Bulk-filled resin-based composite.'
+  details: Depth of cure quotes the methods sentence naming three high-viscosity products (PMID:24887360).
+    The 7-year flowable bulk-fill row is OTHER with no value, because the abstract reports no survival
+    rate. Two new DEFER rows name this record for PMID:42234256 and PMID:39462873, which the first DEFER
+    rows did not.
