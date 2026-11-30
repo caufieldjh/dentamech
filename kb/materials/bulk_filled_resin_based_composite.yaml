@@ -211,7 +211,7 @@ properties:
   property_type: POLYMERIZATION_SHRINKAGE
   value: 3.2 (flowable base), 1.9 (full-body)
   unit: '%'
-  description: 'From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%. The weighted-regression review (PMID:42642288) contradicts itself: its next sentence says the bulk-fills reached their lower shrinkage stress despite higher volume shrinkage than conventional composites.'
+  description: From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%.
   evidence:
   - reference: PMID:42642288
     reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
@@ -243,12 +243,6 @@ properties:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: Values for DC ranged between 19.41 and 93.71%, whereas polymerization shrinkage varied between 1.26 and 10.45%.
     explanation: Range for flowable products.
-  - reference: PMID:42642288
-    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
-    supports: REFUTE
-    evidence_source: SYSTEMATIC_REVIEW
-    snippet: The Flowable base bulk-fills achieved the significantly lowest shrinkage stress (2.4 MPa), followed by the Full-body bulk-fills (2.6 MPa), despite higher volume shrinkage compared to conventional composites.
-    explanation: 'The contradicting sentence. REFUTE: against the recorded values it says bulk-fill shrinks more than conventional composite.'
 - name: Polymerization shrinkage stress
   property_type: SHRINKAGE_STRESS
   value: 2.4 (flowable base), 2.6 (full-body)
@@ -519,12 +513,12 @@ clinical_performance:
     snippet: Across 6-, 12-, and 24-month follow-ups, no statistically significant differences were detected between bulk-fill techniques and incremental placement for the primary outcomes (marginal adaptation, fractures, and retention).
     explanation: No difference at 6, 12 and 24 months.
 - name: Failures in posterior permanent teeth, meta-analysis
-  measure_type: COMPLICATION_RATE
+  measure_type: OTHER
   value: '7.11'
   unit: '%'
   population: 11 randomized trials in posterior permanent teeth, average follow-up 40.36 months; 253 bulk-fill restorations
   comparator: Nanofill or nanohybrid composite, 5.18%; not significantly different
-  description: 18 of 253 bulk-fill restorations failed. The comparison had 24.38% statistical power. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a proportion failed.
+  description: '18 of 253 bulk-fill restorations failed. The comparison had 24.38% statistical power. Recorded as OTHER: the row is an overall failure proportion, and COMPLICATION_RATE is for a named complication.'
   evidence:
   - reference: PMID:35506964
     reference_title: 'Longevity of bulk fill and ormocer composites in permanent posterior teeth: Systematic review and meta-analysis.'
@@ -1027,7 +1021,7 @@ regulatory_status:
     snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
     explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
 standards:
-- identifier: ISO 4049:2019
+- identifier: ISO 4049
   title: Dentistry - Polymer-based restorative materials
   organization: ISO
 discussions:
@@ -1103,4 +1097,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review notes from #86: the shrinkage description names PMID:42642288 as the self-contradicting review; its ''higher volume shrinkage'' quote is now REFUTE against the recorded values; the matrix explanation says its monomer-system reading is an inference.'
+- timestamp: '2026-11-30T02:33:01+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fix from #86: withdrew the claim that PMID:42642288 contradicts itself on shrinkage. Its ''despite higher volume shrinkage'' clause compares across viscosity classes (flowable bulk-fill 3.2% against viscous conventional 2.3%), so the REFUTE quote was removed from Polymerization shrinkage; it stays on the shrinkage-stress property. The meta-analysis failure row is now OTHER, not COMPLICATION_RATE. ISO 4049 is given without an unsourced year.'
 updated_date: '2026-11-30'
