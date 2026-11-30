@@ -1,19 +1,1046 @@
 id: OHD:0001011
 name: Bulk-filled resin-based composite
-description: A resin-based composite dental restoration material that enables the restoration to be built up in thick layers of up to 4 mm and are recommended by manufacturers to simplify clinical technique and save time compared to traditional incremental placement.
+description: A resin-based composite placed as a single layer up to 4-5 mm thick, developed to avoid the time and trapped air bubbles of incremental placement. It differs from conventional composite mainly in its greater depth of cure, attributed largely to higher translucency. It comes in low-viscosity (flowable) and high-viscosity (sculptable) forms. In Class I and II restorations of permanent teeth its clinical outcomes have been similar to those of incrementally layered composite.
+description_evidence:
+- reference: PMID:36990756
+  reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Today, bulk-fill composites are used as a single layer with a thickness of up to 4-5 mm.
+  explanation: Single layer up to 4-5 mm.
+- reference: PMID:42934616
+  reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: 'Bulk-fill resin composites were developed to overcome limitations of incremental placement techniques: time consumption and air bubble entrapment.'
+  explanation: Why the material was developed.
+- reference: PMID:28443833
+  reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: This review revealed that bulk-fill composites differ most from conventional composites in their increased depth of cure, which could mainly be attributed to an increase in translucency.
+  explanation: Depth of cure as the main difference, attributed mainly to translucency. Narrative literature review; recorded as OTHER.
+- reference: PMID:42934616
+  reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: They are available in different viscosities, including high-viscosity (sculptable) and low-viscosity (flowable).
+  explanation: The two viscosity forms.
+- reference: PMID:37402908
+  reference_title: 'The clinical performance of bulk-fill versus the incremental layered application of direct resin composite restorations: a systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Randomized controlled clinical trials that involved the direct comparison of Class I and Class II resin composite restorations applied using incremental layering techniques versus bulk-filled in permanent teeth with an observation period of at least six months were considered.
+  explanation: Class I and II restorations in permanent teeth, bulk-filled against incremental layering.
+- reference: PMID:37402908
+  reference_title: 'The clinical performance of bulk-fill versus the incremental layered application of direct resin composite restorations: a systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Bulk filled resin composite restorations demonstrated clinical outcomes similar to those of incrementally layered resin composite restorations within a review interval of 6 months to 10 years.
+  explanation: Similar clinical outcomes.
 record_term:
   id: OHD:0001011
   label: bulk-filled resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+- bulk-fill composite
+- bulk-fill resin composite
+- bulk-fill resin-based composite
+- BFRC
+setting_mechanisms:
+- LIGHT_CURED
+- SELF_CURED
+composition:
+- name: Resin monomer matrix
+  role: MATRIX
+  description: A polymerizable monomer matrix. Deeper in a bulk increment, conversion was lower and monomer elution higher. Flowable bulk-fill products are described as a heterogeneous group, differing in composition; which monomers a product contains is not stated in the sources read.
+  evidence:
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In bulk-fill composites, DC decreased and monomer elution increased with increasing depth.
+    explanation: Monomer elution from bulk-fill composites, so the matrix is a monomer system.
+  - reference: PMID:37138762
+    reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: However, they comprise a heterogeneous group of materials, with important differences in composition and design.
+    explanation: 'Heterogeneous composition. PARTIAL: the review covers flowable products only.'
+- name: Inorganic filler
+  role: FILLER
+  description: Full-body products carry a high filler load. In an indentation study of bulk-fill products, measured properties depended strongly on the amount of filler and little on the material class.
+  evidence:
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In more extensive cavities, "full-body" bulk-fill composites with a high filler load are preferable.
+    explanation: High filler load of full-body products. Narrative review.
+  - reference: PMID:36431581
+    reference_title: 'Resin-Based Bulk-Fill Composites: Tried and Tested, New Trends, and Evaluation Compared to Human Dentin.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results underline the strong dependence of the measured properties on the amount of filler in contrast to the small influence of the material classes into which they are classified.
+    explanation: Properties follow filler amount.
+- name: Photoinitiator system
+  role: INITIATOR
+  description: Light-curing initiators; some products contain an alternative photoinitiator. The sources read do not name the initiators.
+  evidence:
+  - reference: PMID:30375146
+    reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Polywave LCUs were useful but not essential on polymerizing alternative photoinitiator-containing BFRC.
+    explanation: Products containing an alternative photoinitiator exist.
+properties:
+- name: Depth of cure
+  property_type: DEPTH_OF_CURE
+  description: Greater than that of conventional composite, but whether a 4 mm increment cures adequately depends on the material, the irradiance and the exposure time. In a systematic review, 10 of 21 microhardness studies found acceptable bottom/top ratios for every material tested, and favourable results came with at least 1000 mW/cm2 and 20 s. In another review, low-viscosity products cured better than high-viscosity ones. For three high-viscosity products, 20 s at moderate irradiance was recommended for 4 mm.
+  evidence:
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: This review revealed that bulk-fill composites differ most from conventional composites in their increased depth of cure, which could mainly be attributed to an increase in translucency.
+    explanation: Increased depth of cure over conventional composite.
+  - reference: PMID:30375146
+    reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: High depth of cure rates by BFRCs, depends on some factors as material, irradiance and exposure time.
+    explanation: Dependence on material, irradiance and exposure time.
+  - reference: PMID:30375146
+    reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: From 21 studies evaluating BFRCs microhardness, 10 showed acceptable bottom/top ratios (≥0.8) for all tested materials.
+    explanation: Microhardness ratios.
+  - reference: PMID:30375146
+    reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Favorable depth of cure results were observed with the use of LCUs emitting irradiance ≥1000 mW/cm2 and exposure times ≥20 seconds.
+    explanation: Curing conditions for favourable results.
+  - reference: PMID:28902239
+    reference_title: 'Efficiency of polymerization of bulk-fill composite resins: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Irrespective to the "in vitro" method performed, bulk fill RBCs were partially likely to fulfill the important requirement regarding properly curing in 4 mm of cavity depth measured by depth of cure and / or degree of conversion.
+    explanation: Only partly adequate at 4 mm.
+  - reference: PMID:28902239
+    reference_title: 'Efficiency of polymerization of bulk-fill composite resins: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In general, low viscosities BFCs performed better regarding polymerization efficiency compared to the high viscosities BFCs.
+    explanation: Low viscosity better.
+  - reference: PMID:24887360
+    reference_title: Curing behaviour of high-viscosity bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The high-viscosity bulk-fill RBCs respond heterogeneously to variations in curing conditions.
+    explanation: The study tested high-viscosity bulk-fill products.
+  - reference: PMID:24887360
+    reference_title: Curing behaviour of high-viscosity bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: An exposure time of 20s at moderate irradiance is recommended for all materials for a 4 mm bulk placement.
+    explanation: 20 s at moderate irradiance for 4 mm.
+- name: Degree of conversion
+  property_type: DEGREE_OF_CONVERSION
+  value: 66.73 (top), 63.87 (bottom)
+  unit: '%'
+  conditions: Average at 24 h across 28 in vitro studies; 59.09 and 57.14 at 0 h.
+  description: Within the range reported for earlier conventional composites, with flowable products tending to convert more than sculptable ones. In another review, 11 of 19 studies found acceptable conversion for every product tested. Values for flowable bulk-fill products ranged from 19.41 to 93.71%.
+  evidence:
+  - reference: PMID:39103073
+    reference_title: 'Comparison of degree of conversion performance of bulk-fill resin composites: A systematic review and network meta-analysis of in vitro studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A systematic search for in vitro studies of DC of bulk-fill composites was performed in PubMed, Web of Science, Scopus, and Open Grey.
+    explanation: In vitro studies.
+  - reference: PMID:39103073
+    reference_title: 'Comparison of degree of conversion performance of bulk-fill resin composites: A systematic review and network meta-analysis of in vitro studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of 28 studies were included in the quantitative analysis.
+    explanation: Number of studies.
+  - reference: PMID:39103073
+    reference_title: 'Comparison of degree of conversion performance of bulk-fill resin composites: A systematic review and network meta-analysis of in vitro studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The average DC values (%) for 0-h/top, 0-h/bottom, 24-h/top, and 24-h/bottom were 59.09, 57.14, 66.73, and 63.87, respectively.
+    explanation: Average values.
+  - reference: PMID:39103073
+    reference_title: 'Comparison of degree of conversion performance of bulk-fill resin composites: A systematic review and network meta-analysis of in vitro studies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: DC values of bulk-fill composites were within the range commonly reported for previous generations of "conventional" composites, with flowable composites tending to perform better than sculptable composites.
+    explanation: Comparison with conventional composites; flowable against sculptable.
+  - reference: PMID:30375146
+    reference_title: 'Depth of cure of bulk fill resin composites: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: From 19 studies that assessed DC, 11 showed acceptable results (≥50%) for all tested BFRCs, while 8 studies reported material-dependent outcomes.
+    explanation: Acceptable conversion in 11 of 19 studies.
+  - reference: PMID:37138762
+    reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Values for DC ranged between 19.41 and 93.71%, whereas polymerization shrinkage varied between 1.26 and 10.45%.
+    explanation: Range for flowable products.
+- name: Polymerization shrinkage
+  property_type: POLYMERIZATION_SHRINKAGE
+  value: 3.2 (flowable base), 1.9 (full-body)
+  unit: '%'
+  description: From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%.
+  evidence:
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Data analysis was performed using weighted regression.
+    explanation: Weighted regression.
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The polymerization shrinkage of 'Flowable base' bulk-fill materials (3.2%) was significantly lower than of conventional flowables (3.5%) and that of 'Full-body' bulk-fill composites (1.9%) was significantly lower than that of viscous universal composites (2.3%).
+    explanation: Values and comparators.
+  - reference: PMID:35784133
+    reference_title: Polymerization shrinkage and shrinkage stress of bulk-fill and non-bulk-fill resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Three bulk-fill RBCs and three conventional non-bulk-fill RBCs were selected.
+    explanation: Three bulk-fill products and three conventional ones.
+  - reference: PMID:35784133
+    reference_title: Polymerization shrinkage and shrinkage stress of bulk-fill and non-bulk-fill resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All PS results of bulk-fill RBCs were comparable to their conventional counterparts.
+    explanation: Comparable shrinkage.
+  - reference: PMID:37138762
+    reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Values for DC ranged between 19.41 and 93.71%, whereas polymerization shrinkage varied between 1.26 and 10.45%.
+    explanation: Range for flowable products.
+- name: Polymerization shrinkage stress
+  property_type: SHRINKAGE_STRESS
+  value: 2.4 (flowable base), 2.6 (full-body)
+  unit: MPa
+  description: Lower than viscous conventional composite (3.0 MPa) in a weighted regression of in vitro studies; the same abstract gives 2.6 MPa in its results and 2.7 MPa in its significance statement for full-body products. Most studies of flowable products reported 2-3 MPa, and a study of three bulk-fill products found stress comparable to conventional counterparts. A narrative review calls shrinkage stress tests inconsistent and their clinical relevance unclear.
+  evidence:
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The Flowable base bulk-fills achieved the significantly lowest shrinkage stress (2.4 MPa), followed by the Full-body bulk-fills (2.6 MPa), despite higher volume shrinkage compared to conventional composites.
+    explanation: Values in the results.
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: This review shows that the investigated 'Flowable base' and 'Full-body' bulk-fill composites had a flexural strength comparable to conventional composites and lower polymerization shrinkage and shrinkage stress ('Flowable base' bulk-fill 2.4 MPa, 'Full-body' bulk-fill 2.7 MPa, 'viscous conventional' 3.0 MPa).
+    explanation: The comparator, and 2.7 MPa for full-body.
+  - reference: PMID:37138762
+    reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Polymerization shrinkage stresses reported by most studies ranged between 2 and 3 MPa.
+    explanation: Flowable products.
+  - reference: PMID:35784133
+    reference_title: Polymerization shrinkage and shrinkage stress of bulk-fill and non-bulk-fill resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All SSs of bulk-fill RBCs were comparable to their conventional counterparts.
+    explanation: Comparable stress.
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Tests related to shrinkage stress induced by bulk-filling seem inconsistent and their clinical relevance is unclear.
+    explanation: Inconsistent tests.
+- name: Cuspal deflection
+  property_type: OTHER
+  description: 'Paste-like bulk-fill products deflected the cusps of premolars with large MOD cavities less than a conventional paste composite, and some flowable bulk-fill products deflected an aluminium-block MOD cavity less than incrementally placed conventional flowables. Recorded as OTHER: no PropertyTypeEnum value covers cuspal deflection.'
+  evidence:
+  - reference: PMID:31283421
+    reference_title: Volumetric Cuspal Deflection of Premolars Restored With Different Paste-like Bulk-fill Resin Composites Evaluated by Microcomputed Tomography.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Standardized large MOD cavities were prepared in each premolar with a bucco-lingual width of 4 mm and a cavity depth of 4 mm measured from the palatal cusp tip.
+    explanation: Premolar MOD cavities.
+  - reference: PMID:31283421
+    reference_title: Volumetric Cuspal Deflection of Premolars Restored With Different Paste-like Bulk-fill Resin Composites Evaluated by Microcomputed Tomography.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Paste-like bulk-fill resin composites had significantly lower cuspal deflection than the conventional paste-like resin composite tested.
+    explanation: Lower deflection.
+  - reference: PMID:32216724
+    reference_title: Simulated Cuspal Deflection and Flexural Properties of Bulk-Fill and Conventional Flowable Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Aluminium blocks with a mesio-occlusal-distal cavity were prepared and randomly divided into groups for each of the different measurement techniques and were further subdivided according to the type of flowable resin composite.
+    explanation: Aluminium block cavity.
+  - reference: PMID:32216724
+    reference_title: Simulated Cuspal Deflection and Flexural Properties of Bulk-Fill and Conventional Flowable Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: These results indicate that some bulk-fill flowable resin composites exhibit lower cuspal deflection with the bulk-filling technique than is shown by conventional flowable resin composites using the incremental filling technique.
+    explanation: Lower deflection for some flowable products.
+- name: Flexural strength
+  property_type: FLEXURAL_STRENGTH
+  value: '> 80'
+  unit: MPa
+  description: Well above 80 MPa for all bulk-fill composites in one review, which by ISO 4049 permits posterior use including occlusal surfaces, and above 80 MPa for most flowable products in another.
+  evidence:
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: All bulk-fill composites had a flexural strength well above 80 MPa and can therefore be used in the posterior region including occlusal surface in accordance with ISO 4049.
+    explanation: All bulk-fill composites above 80 MPa.
+  - reference: PMID:37138762
+    reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Flexural strength was above 80 MPa for most materials.
+    explanation: Most flowable products.
+- name: Indentation modulus
+  property_type: ELASTIC_MODULUS
+  description: Hardness comparable to dentin, but a much lower indentation modulus.
+  evidence:
+  - reference: PMID:36431581
+    reference_title: 'Resin-Based Bulk-Fill Composites: Tried and Tested, New Trends, and Evaluation Compared to Human Dentin.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The main difference of RBCs compared to dentin is a comparable hardness but a much lower indentation modulus, emphasizing further development potential.
+    explanation: Bulk-fill products against human dentin.
+- name: Translucency
+  property_type: TRANSLUCENCY
+  description: Increased translucency is the main source of the greater depth of cure. Translucency varies, which a review attributes to experimental designs and heterogeneous composition.
+  evidence:
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: This review revealed that bulk-fill composites differ most from conventional composites in their increased depth of cure, which could mainly be attributed to an increase in translucency.
+    explanation: Translucency and depth of cure.
+  - reference: PMID:38687139
+    reference_title: 'Translucency of bulk-fill composite materials: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: BF materials exhibit variability in translucency due to variations in experimental designs and the heterogeneous composition.
+    explanation: Variation.
+- name: Marginal integrity in Class II cavities
+  property_type: OTHER
+  description: 'Did not differ between flowable and packable bulk-fill products, and was comparable to incrementally placed conventional composite. Recorded as OTHER: no PropertyTypeEnum value covers marginal integrity.'
+  evidence:
+  - reference: PMID:31932546
+    reference_title: Marginal integrity of flowable and packable bulk fill materials used for class II restorations -A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The authors emphasized that marginal integrity in enamel and dentin does not significantly differ between flowable and packable bulk fill composites used for class II restorations.
+    explanation: Flowable against packable.
+  - reference: PMID:31932546
+    reference_title: Marginal integrity of flowable and packable bulk fill materials used for class II restorations -A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Moreover, their marginal integrity was comparable to conventional resin composites with incremental techniques.
+    explanation: Against incremental conventional composite.
+clinical_uses:
+- name: Class I and II restorations in permanent posterior teeth
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:29594349
+    reference_title: 'Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Only studies evaluating class I and II direct restorations in permanent teeth with a follow-up period of at least 1 year were included.
+    explanation: Class I and II in permanent teeth.
+  - reference: PMID:37402908
+    reference_title: 'The clinical performance of bulk-fill versus the incremental layered application of direct resin composite restorations: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Randomized controlled clinical trials that involved the direct comparison of Class I and Class II resin composite restorations applied using incremental layering techniques versus bulk-filled in permanent teeth with an observation period of at least six months were considered.
+    explanation: Class I and II, bulk-filled.
+- name: Flowable bulk-fill base under a conventional composite occlusal layer
+  use_context: DIRECT_RESTORATION
+  description: In one trial, a flowable product (SDR) filled the cavity to 2 mm short of the occlusal surface and a conventional composite completed it. A review suggests flowable base products for narrow cavities deeper than 4 mm.
+  evidence:
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Randomized, one of the cavities of each pair received the flowable bulk-filled resin composite (SDR), in increments up to 4mm as needed to fill the cavity 2mm short of the occlusal cavosurface.
+    explanation: SDR placed short of the occlusal surface.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The occlusal part was completed with the nano-hybrid resin composite (Ceram X mono+).
+    explanation: Occlusal layer of conventional composite.
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Flowable "base" bulk-fill composites seem most suitable for narrow cavities deeper than 4 mm, in particular when a higher adaptation potential thanks to better flowability in less accessible cavity configurations is desirable.
+    explanation: Indication for flowable base products.
+- name: Full-body bulk-fill restorations in extensive cavities
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:28443833
+    reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In more extensive cavities, "full-body" bulk-fill composites with a high filler load are preferable.
+    explanation: Indication for full-body products.
+- name: Class II restorations in primary molars
+  use_context: DIRECT_RESTORATION
+  description: In one trial a flowable bulk-fill product (Venus Bulk Fill) filled the whole cavity without a cover layer, as its manufacturer instructs.
+  evidence:
+  - reference: PMID:31093618
+    reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of a flowable bulk-fill composite vs a compomer in Class II cavities of primary molars.
+    explanation: Primary molars.
+  - reference: PMID:31093618
+    reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: According to the manufacturer's instructions, Venus Bulk Fill was used for the entire Class II cavity of primary molars without a cover layer.
+    explanation: No cover layer.
+clinical_performance:
+- name: Failure against conventional composite, meta-analysis
+  measure_type: OTHER
+  value: RR 1.49 (base/flowable), 1.89 (full-body/sculptable); not significant
+  population: Class I and II restorations in permanent teeth; ten studies, 941 restorations, mean follow-up 33.6 months (12-72)
+  comparator: Conventional resin composite
+  description: 'Relative risk of failure. Recorded as OTHER: no PerformanceMeasureEnum value covers a relative risk.'
+  evidence:
+  - reference: PMID:29594349
+    reference_title: 'Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Only studies evaluating class I and II direct restorations in permanent teeth with a follow-up period of at least 1 year were included.
+    explanation: Population.
+  - reference: PMID:29594349
+    reference_title: 'Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Ten articles were selected, comprising 941 analyzed restorations.
+    explanation: Number of studies and restorations.
+  - reference: PMID:29594349
+    reference_title: 'Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The mean follow-up period was 33.6 months (12-72 months).
+    explanation: Follow-up.
+  - reference: PMID:29594349
+    reference_title: 'Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: No statistically significant differences in the failure rate were observed between conventional and base/flowable bulk-fill resin composites (p = 0.31; RR 1.49; 95% CI 0.69-3.25) or full-body/sculptable bulk-fill resin composites (p = 0.12; RR 1.89; 95% CI 0.84-4.24).
+    explanation: Relative risks.
+- name: Mean annual failure rate across clinical trials
+  measure_type: ANNUAL_FAILURE_RATE
+  value: '0.8'
+  unit: '%/year'
+  population: 38 clinical trials of direct restorations in patients aged 18 and older, assessed by FDI or USPHS criteria
+  comparator: Conventional composites, 1.4%/year
+  evidence:
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The inclusion criteria required that studies were reported in English, involved clinical trials with patients aged 18 and older and assessed only direct restorations examined according to World Dental Federation (FDI) and/or US Public Health Service (USPHS) methodology.
+    explanation: Adults; FDI or USPHS criteria.
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Subsequently, n = 38 trials. were evaluated in terms of Esthetic, Functional and Biological properties and a calculation of the mean Annual Failure Rate (mAFR) was performed.
+    explanation: 38 trials.
+  - reference: PMID:42642288
+    reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Bulk-fill composites showed a lower mean mAFR (0.8%) than conventional composites (1.4%).
+    explanation: Rates.
+- name: Marginal adaptation, fracture and retention in Class II, up to 24 months
+  measure_type: OTHER
+  value: No significant difference
+  population: Class II posterior restorations; twelve randomized trials, network meta-analysis
+  comparator: Conventional incremental layering
+  description: 'Recorded as OTHER: the outcome is a set of relative risks for three criteria.'
+  evidence:
+  - reference: PMID:41287594
+    reference_title: 'Clinical Performance of Bulk-Fill Versus Incremental Layering Techniques in Class II Restorations: A Systematic Review and Network Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To compare and rank the clinical performance of bulk-fill and conventional incremental layering restoration techniques in Class II posterior restorations through a network meta-analysis (NMA).
+    explanation: Class II, network meta-analysis.
+  - reference: PMID:41287594
+    reference_title: 'Clinical Performance of Bulk-Fill Versus Incremental Layering Techniques in Class II Restorations: A Systematic Review and Network Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Twelve randomized clinical trials met the eligibility criteria.
+    explanation: Twelve trials.
+  - reference: PMID:41287594
+    reference_title: 'Clinical Performance of Bulk-Fill Versus Incremental Layering Techniques in Class II Restorations: A Systematic Review and Network Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Across 6-, 12-, and 24-month follow-ups, no statistically significant differences were detected between bulk-fill techniques and incremental placement for the primary outcomes (marginal adaptation, fractures, and retention).
+    explanation: No difference at 6, 12 and 24 months.
+- name: Failures in posterior permanent teeth, meta-analysis
+  measure_type: COMPLICATION_RATE
+  value: '7.11'
+  unit: '%'
+  population: 11 randomized trials in posterior permanent teeth, average follow-up 40.36 months; 253 bulk-fill restorations
+  comparator: Nanofill or nanohybrid composite, 5.18%; not significantly different
+  description: 18 of 253 bulk-fill restorations failed. The comparison had 24.38% statistical power. Recorded as COMPLICATION_RATE, the closest PerformanceMeasureEnum value to a proportion failed.
+  evidence:
+  - reference: PMID:35506964
+    reference_title: 'Longevity of bulk fill and ormocer composites in permanent posterior teeth: Systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To evaluate the clinical longevity of bulk-fill resins and ormocer composites compared to conventional nanofill and nanohybrid resins in posterior permanent teeth.
+    explanation: Posterior permanent teeth; comparator.
+  - reference: PMID:35506964
+    reference_title: 'Longevity of bulk fill and ormocer composites in permanent posterior teeth: Systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 11 randomized clinical trials were included, with an average follow-up time of 40.36 months.
+    explanation: Trials and follow-up.
+  - reference: PMID:35506964
+    reference_title: 'Longevity of bulk fill and ormocer composites in permanent posterior teeth: Systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'A total of 812 restorations were evaluated and 58 failures were analyzed: 18 of the 253 bulk-fill restorations (7.11%), 21 of the 173 (12.3%) ormocer restorations, and 20 of the 386 (5.18%) control group (nanofill or nanohybrid composites) restorations failed.'
+    explanation: Failures by group.
+  - reference: PMID:35506964
+    reference_title: 'Longevity of bulk fill and ormocer composites in permanent posterior teeth: Systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In the meta-analysis, there was no significant difference between the bulk-fill and the control group (statistical power = 24.38%; P= 0.206; IC = 95%); whereas, when comparing between ormocer and control group, the control group exhibited better performance (statistical power = 81.62%; P= 0.0042; IC = 95%).
+    explanation: No significant difference; power.
+- name: Flowable bulk-fill base (SDR) in Class I and II, 5 years
+  measure_type: ANNUAL_FAILURE_RATE
+  value: '1.1'
+  unit: '%/year'
+  follow_up_years: 5.0
+  population: 38 Class I and 62 Class II restoration pairs in 86 adults (44 male, 42 female)
+  comparator: Conventional composite in 2 mm increments, 1.3%/year (p=0.12)
+  description: 'For Class II alone, 1.4% against 2.1% a year. Ten restorations failed, all Class II: 4 bulk-fill and 6 conventional.'
+  evidence:
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 38 pairs Class I and 62 pairs Class II restorations were placed in 44 male and 42 female (mean age 52.4 years).
+    explanation: Population.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the other cavity, the resin composite-only (Ceram X mono+) was placed in 2mm increments.
+    explanation: Comparator.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The annual failure rate (AFR) for all restorations (Class I and II) was for the bulk-filled-1.1% and for the resin composite-only restorations 1.3% (p=0.12).
+    explanation: Annual failure rates.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the Class II restorations, the AFR was 1.4% and 2.1%, respectively.
+    explanation: Class II.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Ten restorations failed (5.5%), all Class II, 4 SDR-CeramX mono+ and 6 CeramX mono+-only restorations.
+    explanation: Failures.
+- name: Flowable bulk-fill base (SDR) in Class I and II, 6 years
+  measure_type: ANNUAL_FAILURE_RATE
+  value: '1.0'
+  unit: '%/year'
+  follow_up_years: 6.0
+  population: 38 Class II and 15 Class I restoration pairs in 38 adults
+  comparator: Composite in 2 mm increments, 1.0%/year
+  description: A separate trial from the 5-year one. Its 3-year report, of the same pairs, gave 0% a year for bulk-fill against 1.3% (not significant).
+  evidence:
+  - reference: PMID:28524243
+    reference_title: 'Bulk-filled posterior resin restorations based on stress-decreasing resin technology: a randomized, controlled 6-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirty-eight pairs of Class II restorations and 15 pairs of Class I restorations were placed in 38 adults.
+    explanation: Population.
+  - reference: PMID:28524243
+    reference_title: 'Bulk-filled posterior resin restorations based on stress-decreasing resin technology: a randomized, controlled 6-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the second cavity of each pair, the hybrid resin composite was placed in 2-mm increments.
+    explanation: Comparator.
+  - reference: PMID:28524243
+    reference_title: 'Bulk-filled posterior resin restorations based on stress-decreasing resin technology: a randomized, controlled 6-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Six failed Class II molar restorations, three in each group, were observed, resulting in a success rate of 93.9% for all restorations and an annual failure rate (AFR) of 1.0% for both groups.
+    explanation: Equal rates.
+  - reference: PMID:24958689
+    reference_title: A randomized controlled three year evaluation of "bulk-filled" posterior resin restorations based on stress decreasing resin technology.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirty-eight pairs Class II and 15 pairs Class I restorations were placed in 38 patients with a mean age of 55.3 years (range 32-87).
+    explanation: The same pairs at 3 years.
+  - reference: PMID:24958689
+    reference_title: A randomized controlled three year evaluation of "bulk-filled" posterior resin restorations based on stress decreasing resin technology.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: An annual failure rate of 1.3% was found for the resin composite only restorations and of 0% in the bulk-filled restorations (n.s.).
+    explanation: 3-year rates.
+- name: Full-body bulk-fill (Filtek Bulk Fill Posterior) in Class II, 5 years
+  measure_type: SURVIVAL_RATE
+  value: '92'
+  unit: '%'
+  follow_up_years: 5.0
+  population: 120 load-bearing Class II restorations in 60 patients, split-mouth
+  comparator: Filtek Supreme XTE, 92% (log-rank p=0.995)
+  evidence:
+  - reference: PMID:36410582
+    reference_title: 'Clinical evaluation of bulk-fill and universal nanocomposites in class II cavities: Five-year results of a randomized clinical split-mouth trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'A longitudinal, randomized, prospective split-mouth study with 60 patients (29 female, 31 male; mean age 44 y; range 20-77 y) and a total of 120 load-bearing class II restorations (TEST: n=60 Filtek Bulk Fill Posterior Restorative; CONTROL: n=60 Filtek Supreme XTE Universal Restorative) was conducted.'
+    explanation: Design and population.
+  - reference: PMID:36410582
+    reference_title: 'Clinical evaluation of bulk-fill and universal nanocomposites in class II cavities: Five-year results of a randomized clinical split-mouth trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The mean overall survival of restorations was 92% after 56.98±1.51 months in the TEST group (95 CI= 54.02;59.94) and 92% after 57.25±1.46 months (95 CI= 54.39; 60.12) in the CONTROL group (log-rank p=0.995).
+    explanation: Survival.
+- name: Flowable bulk-fill systems in Class II, 7 years
+  measure_type: SURVIVAL_RATE
+  value: No significant difference
+  follow_up_years: 7.0
+  population: Class II restorations in 159 teeth; 76 evaluated at 7 years
+  comparator: Conventional microhybrid composite
+  description: Two flowable bulk-fill systems, Filtek Bulk Fill Flow with Filtek Z350XT and SDR with TPH3. Both showed more marginal discoloration than the conventional composite.
+  evidence:
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Class II restorations were performed in 159 teeth according to the restorative systems: conventional microhybrid resin composite (PA - Peak Universal + Amelogen Plus, Ultradent); flowable bulk-fill and nanofilled resin composites (ABF - Adper Single Bond 2 + Filtek Bulk Fill Flow + Filtek Z350XT, Solventum); and flowable bulk-fill and microhybrid resin composites (XST - XP Bond + SDR + TPH3, Dentsply).'
+    explanation: The three systems.
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 76 restorations were evaluated after 7 years.
+    explanation: Restorations evaluated.
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant differences in survival were detected among the tested restorative systems after 7 years.
+    explanation: Survival.
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 7-year evaluation, both bulk-fill systems showed higher marginal discoloration than PA.
+    explanation: Marginal discoloration.
+- name: Annual failure rate in carious primary teeth, across trials
+  measure_type: ANNUAL_FAILURE_RATE
+  value: 0-16.9
+  unit: '%/year'
+  population: Randomised trials of restorations in carious primary teeth
+  description: The range across the trials of a systematic review for the EAPD guidelines. Most trials were at high risk of bias.
+  evidence:
+  - reference: PMID:35819627
+    reference_title: 'Clinical effectiveness of restorative materials for the restoration of carious primary teeth without pulp therapy: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: To systematically search the available evidence and evaluate the clinical effectiveness of restorative materials for restoration of carious primary teeth.
+    explanation: Carious primary teeth.
+  - reference: PMID:35819627
+    reference_title: 'Clinical effectiveness of restorative materials for the restoration of carious primary teeth without pulp therapy: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Annual failure rates were: Amalgam 1-28%; atraumatic restorative treatment 1.2-37.1%; glass-ionomer cement (GIC) 7.6-16.6%, metal-reinforced GIC 29.9%, resin-modified GIC 1.9-16.9%, high-viscosity GIC 2.9-25.6%; glass carbomer ≤ 46.2%; compomer 0-14.7%; composite resin (CR) 0-19.5%, bulk-fill CR 0-16.9%; zirconia crowns 3.3%, composite strip crowns 15%, and preformed metal crowns (Hall-Technique) 3.1%.'
+    explanation: The bulk-fill composite range.
+  - reference: PMID:35819627
+    reference_title: 'Clinical effectiveness of restorative materials for the restoration of carious primary teeth without pulp therapy: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Four studies were evaluated at unclear and 25 at high risk of bias.
+    explanation: Quality of the trials.
+- name: Class II restorations in primary molars, 1 year
+  measure_type: OTHER
+  value: No significant difference
+  follow_up_years: 1.0
+  population: Class II cavities in primary molars; 99 restorations re-evaluated at one year
+  comparator: Compomer (Dyract eXtra)
+  description: 'Venus Bulk Fill. Recorded as OTHER: the outcome is a comparison of criteria scores.'
+  evidence:
+  - reference: PMID:31093618
+    reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of a flowable bulk-fill composite vs a compomer in Class II cavities of primary molars.
+    explanation: Population and comparator.
+  - reference: PMID:31093618
+    reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After one year, 99 restorations were reevaluated; one tooth had exfoliated physiologically.
+    explanation: Restorations re-evaluated.
+  - reference: PMID:31093618
+    reference_title: One-year Clinical Performance of Flowable Bulk-fill Composite vs Conventional Compomer Restorations in Primary Molars.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There was no statistically significant difference between the performance of Venus Bulk Fill and Dyract eXtra for primary molars.
+    explanation: No difference.
+- name: Self-cured bulk-fill composite in Class I and II, 18 months
+  measure_type: OTHER
+  value: Comparable functional and biological performance
+  follow_up_years: 1.5
+  population: 165 Class I or II posterior restorations in 55 participants
+  comparator: Light-cured bulk-fill composite (Filtek One)
+  description: 'Stela, self-cured. Recorded as OTHER: the outcome is a comparison of criteria.'
+  evidence:
+  - reference: PMID:40818514
+    reference_title: 'Clinical evaluation of a new chemically-cured bulk-fill composite in posterior restorations: 18-Month multicenter double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of a novel self-cured bulk-fill composite (Stela Automix and Stela Capsule, SDI) with a light-cured bulk-fill composite (Filtek One, Solventum) after 12 and 18 months.
+    explanation: Products and comparator.
+  - reference: PMID:40818514
+    reference_title: 'Clinical evaluation of a new chemically-cured bulk-fill composite in posterior restorations: 18-Month multicenter double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 165 Class I or Class II posterior restorations were placed in 55 participants.
+    explanation: Population.
+  - reference: PMID:40818514
+    reference_title: 'Clinical evaluation of a new chemically-cured bulk-fill composite in posterior restorations: 18-Month multicenter double-blind randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 18 months, the self-cured composite (Stela), whether Automix or Capsule, showed comparable functional and biological performance to the light-cured bulk-fill composite.
+    explanation: Outcome.
+- name: Comparison among bulk-fill types
+  measure_type: OTHER
+  value: No significant difference
+  population: Six randomized trials in permanent posterior teeth
+  comparator: Conventional high-viscosity bulk-fill composite, against sonic-activated, preheated and flowable bulk-fill
+  description: 'Retention, surface texture, anatomic form, secondary caries and postoperative sensitivity did not differ; marginal adaptation trended slightly better for flowable or preheated products. Recorded as OTHER: the outcome is a qualitative comparison.'
+  evidence:
+  - reference: PMID:42934616
+    reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Consequently, this systematic review aimed to evaluate and compare the clinical performance of sonic-activated, preheated, and flowable bulk-fill resin composites versus conventional high-viscosity bulk-fill materials in permanent posterior teeth, regarding the following parameters: functional (retention, marginal adaptation, and anatomic form), esthetic (marginal discoloration, color match, and surface texture), and biological parameters (secondary caries and postoperative sensitivity).'
+    explanation: Types compared.
+  - reference: PMID:42934616
+    reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Out of 1041 records, 33 full-text articles were assessed for eligibility, with six randomized controlled trials (RCTs) finally included.
+    explanation: Six trials.
+  - reference: PMID:42934616
+    reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Overall, no significant differences were observed among bulk-fill resin composite types regarding retention, surface texture, anatomic form, secondary caries, or postoperative sensitivity.
+    explanation: No differences.
+  - reference: PMID:42934616
+    reference_title: 'Clinical performance of different types of posterior bulk-fill resin composite restorations in permanent teeth: a systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Some trends suggested slightly better marginal adaptation for flowable or preheated composites.
+    explanation: Marginal adaptation trend.
+- name: Restorative time
+  measure_type: OTHER
+  value: Shorter overall and for full-body; no difference for flowable
+  population: Class I or II cavities; three studies in a meta-analysis
+  comparator: Conventional resin composite
+  description: 'A trial of 295 posterior restorations also found bulk-fill less time consuming than incremental placement. Recorded as OTHER: no PerformanceMeasureEnum value covers chairside time.'
+  evidence:
+  - reference: PMID:31560449
+    reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Two reviewers identified eligible studies according to the inclusion criteria: bulk-fill compared to conventional resin in class I or II, and the restorative time as an outcome.'
+    explanation: Class I or II, against conventional resin.
+  - reference: PMID:31560449
+    reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: From the 662 eligible studies, 133 were selected for full-text analysis; three were included in the systematic review and in the meta-analysis.
+    explanation: Three studies.
+  - reference: PMID:31560449
+    reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Overall, the restorative time was lower when bulk-fill was used (P = .0007, Z = 3.37), as the subgroup full-body bulk-fill (P < .00001, Z = 21.00).
+    explanation: Shorter overall and for full-body.
+  - reference: PMID:31560449
+    reference_title: Do bulk-fill resins decrease the restorative time in posterior teeth? A systematic review and meta-analysis of in vitro studies.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: There was no difference in restorative time between flowable bulk-fill and conventional resins (P = .08, Z = 1.76).
+    explanation: No difference for flowable.
+  - reference: PMID:31531552
+    reference_title: 'Clinical time and postoperative sensitivity after use of bulk-fill (syringe and capsule) vs. incremental filling composites: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'A total of 295 posterior restorations were placed according to the following groups: SETB - self-etch/bulk-fill in syringe; SETC - self-etch/bulk-fill in capsules; SETI - self-etch/incremental; SEEB - selective enamel-etching/bulk-fill in syringe; SEEC - selective enamel-etching/bulk-fill in capsules; and SEEI - selective enamel-etching/incremental.'
+    explanation: 295 restorations.
+  - reference: PMID:31531552
+    reference_title: 'Clinical time and postoperative sensitivity after use of bulk-fill (syringe and capsule) vs. incremental filling composites: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The use of bulk-fill composite, presented in capsules or syringes, is less time consuming and does not increase the risk or intensity of postoperative sensitivity relative to the traditional incremental technique.
+    explanation: Less time consuming.
+adverse_effects:
+- name: Postoperative sensitivity
+  effect_category: PULPAL_RESPONSE
+  description: Not increased against incremental composite in two randomized trials, and none was reported in a 5-year trial of a flowable bulk-fill base.
+  evidence:
+  - reference: PMID:31531552
+    reference_title: 'Clinical time and postoperative sensitivity after use of bulk-fill (syringe and capsule) vs. incremental filling composites: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The use of bulk-fill composite, presented in capsules or syringes, is less time consuming and does not increase the risk or intensity of postoperative sensitivity relative to the traditional incremental technique.
+    explanation: No increase in risk or intensity.
+  - reference: PMID:38373222
+    reference_title: A Randomised Controlled Trial of Postoperative Sensitivity after Class II Restoration with Bulk-Fill vs Conventional Composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Participants requiring class II restoration of posterior teeth were randomised to bulk-fill (FU) (Coltene Fill-UpTM) or conventional, layered (BE) (Coltene Brilliant Everglow) composite.
+    explanation: Class II; Fill-Up against layered Brilliant Everglow.
+  - reference: PMID:38373222
+    reference_title: A Randomised Controlled Trial of Postoperative Sensitivity after Class II Restoration with Bulk-Fill vs Conventional Composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Within the study's limitations, post-operative sensitivity after class II posterior restorations was no different in bulk-fill restorations compared with conventional, incrementally cured composite.
+    explanation: No difference.
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No post-operative sensitivity was reported.
+    explanation: None at 5 years.
+- name: Restoration and tooth fracture
+  effect_category: MECHANICAL_FAILURE
+  description: Tooth fracture was the main reason for failure in the 5-year SDR trial and resin composite fracture in the 6-year one; chipping fractures and cracked-tooth syndrome were among the reasons in a 5-year full-body trial.
+  evidence:
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reasons for failure were tooth fracture (6) and secondary caries (4).
+    explanation: Tooth fracture, 6 failures.
+  - reference: PMID:28524243
+    reference_title: 'Bulk-filled posterior resin restorations based on stress-decreasing resin technology: a randomized, controlled 6-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reason for failure was resin composite fracture.
+    explanation: Resin composite fracture.
+  - reference: PMID:36410582
+    reference_title: 'Clinical evaluation of bulk-fill and universal nanocomposites in class II cavities: Five-year results of a randomized clinical split-mouth trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The most common reasons for failure were chipping-fractures, debonding, cracked-tooth-syndrome and recurrent decay.
+    explanation: Reasons for failure.
+- name: Secondary caries
+  effect_category: SECONDARY_CARIES
+  description: A reason for failure in 5-year trials of a flowable base and a full-body product.
+  evidence:
+  - reference: PMID:27238052
+    reference_title: 'Posterior bulk-filled resin composite restorations: A 5-year randomized controlled clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reasons for failure were tooth fracture (6) and secondary caries (4).
+    explanation: Secondary caries, 4 failures.
+  - reference: PMID:36410582
+    reference_title: 'Clinical evaluation of bulk-fill and universal nanocomposites in class II cavities: Five-year results of a randomized clinical split-mouth trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The most common reasons for failure were chipping-fractures, debonding, cracked-tooth-syndrome and recurrent decay.
+    explanation: Recurrent decay.
+- name: Marginal discoloration
+  effect_category: ESTHETIC
+  description: More with two flowable bulk-fill systems than with conventional composite at 7 years, which the authors read as an esthetic change rather than a functional failure.
+  evidence:
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 7-year evaluation, both bulk-fill systems showed higher marginal discoloration than PA.
+    explanation: At 7 years.
+  - reference: PMID:42716177
+    reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinicians should be aware of the increased risk of marginal discoloration in these restorative systems; however, it should be interpreted as an esthetic alteration rather than a functional failure.
+    explanation: Interpretation.
+- name: Cytotoxicity and genotoxicity of extracts
+  effect_category: TOXICITY
+  description: Extracts of three bulk-fill products were cytotoxic to mouse fibroblasts in a dose-dependent way, and the products differed in cytotoxicity and genotoxicity. In another study no composite tested was cytotoxic on day 1, and monomer elution rose with depth.
+  evidence:
+  - reference: PMID:37968357
+    reference_title: Biocompatibility of bulk-fill resins in vitro.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study aims to evaluate the cytotoxicity and genotoxicity of three different extracts obtained from Filtek™ One Bulk Fill, Tetric Evoceram® Bulk Fill and Coltene Fill-Up! resins.
+    explanation: Three bulk-fill products.
+  - reference: PMID:37968357
+    reference_title: Biocompatibility of bulk-fill resins in vitro.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The cytotoxicity of the resin extracts on 3T3 mouse fibroblasts was found to be dose-dependent with both the MTT and crystal violet assays.
+    explanation: Dose-dependent cytotoxicity.
+  - reference: PMID:37968357
+    reference_title: Biocompatibility of bulk-fill resins in vitro.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Coltene Fill-Up! resin extracts were the most cytotoxic and genotoxic, followed by Tetric Evoceram® Bulk Fill and Filtek™ One Bulk Fill.
+    explanation: Ranking of the three products.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: None of the composites were cytotoxic on day 1.
+    explanation: No cytotoxicity at day 1.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In bulk-fill composites, DC decreased and monomer elution increased with increasing depth.
+    explanation: Elution with depth.
+- name: Heat from high-intensity curing
+  effect_category: PULPAL_RESPONSE
+  description: A review of in vitro studies, with very low certainty of evidence, advises against high-intensity curing in deep cavities with reduced residual dentin, to avoid thermal damage.
+  evidence:
+  - reference: PMID:41497751
+    reference_title: 'Thermal Effects of Rapid High-Intensity Light Curing on Bulk-Fill Resin-Based Composites: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In vitro studies comparing the increase in temperature during high-intensity light curing and the standard protocol for bulk-fill RBCs were considered eligible.
+    explanation: In vitro studies of bulk-fill composites.
+  - reference: PMID:41497751
+    reference_title: 'Thermal Effects of Rapid High-Intensity Light Curing on Bulk-Fill Resin-Based Composites: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: However, in clinical situations involving deep cavities with reduced residual dentin thickness, the use of high-intensity curing should be avoided to minimize the risk of thermal damage.
+    explanation: Advice on deep cavities.
+  - reference: PMID:41497751
+    reference_title: 'Thermal Effects of Rapid High-Intensity Light Curing on Bulk-Fill Resin-Based Composites: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The certainty of the evidence was rated as very low.
+    explanation: Certainty.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  - OFW
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: The device type of the parent, resin-based composite. A bulk-fill composite is a resin restorative for carious lesions, which the identification covers; its wording names Bis-GMA only as an example, and no source read names the monomers of a bulk-fill product. No 510(k) was looked up to confirm the route for any marketed bulk-fill composite.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), quoted in full; the text in identification.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph; no 510(k) exemption is stated.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3690
+    reference_title: FDA Product Classification Database, regulation 872.3690
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
+    explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
+standards:
+- identifier: ISO 4049:2019
+  title: Dentistry - Polymer-based restorative materials
+  organization: ISO
+discussions:
+- discussion_id: depth-of-cure-4mm-bulk-fill
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties#Depth of cure
+  prompt: Does a 4 mm increment of bulk-fill composite cure adequately? A narrative review credits the class with increased depth of cure but calls the literature inconsistent on how to determine it (PMID:28443833). Systematic reviews found products only partly met the 4 mm requirement (PMID:28902239) and found depth of cure to depend on material, irradiance and exposure time (PMID:30375146). One in vitro study found the 4 mm ratio inadequate for every bulk-fill product it tested, with conversion falling and monomer elution rising with depth (PMID:36990756).
+  rationale: Single-increment placement, the defining use of the class, rests on this property, and the evidence is product- and protocol-dependent.
+- discussion_id: shrinkage-stress-bulk-fill
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - properties#Polymerization shrinkage stress
+  prompt: Do bulk-fill composites produce less polymerization shrinkage stress than conventional composite, and does it matter clinically? A weighted regression of in vitro studies found lower stress (PMID:42642288), one study of three products found it comparable (PMID:35784133), and a narrative review calls the tests inconsistent and their clinical relevance unclear (PMID:28443833). Lower cuspal deflection has been shown in vitro (PMID:31283421, PMID:32216724), while trials found no difference in postoperative sensitivity (PMID:31531552, PMID:38373222).
+  rationale: The link from laboratory stress to clinical outcome is not established in the sources read.
+- discussion_id: deep-large-restorations-bulk-fill
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: The clinical trials recorded here follow restorations for up to 7 years. A narrative review calls for clinical studies focused on bulk-filling deep and large restorations (PMID:28443833), and the bulk-fill against control comparison of PMID:35506964 had low statistical power.
+  rationale: Deep, large cavities are where the time saving and the depth-of-cure question both matter most.
+- discussion_id: composition-bulk-fill
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: No source read names the monomers, fillers, filler loading or photoinitiators of a commercial bulk-fill composite. Flowable products are described as heterogeneous in composition (PMID:37138762), and translucency variation is attributed in part to heterogeneous composition (PMID:38687139).
+  rationale: Manufacturers' safety data sheets or a materials-science review would allow components to be named and bound to CHEBI.
+notes: 'Setting mechanism. LIGHT_CURED for most products; SELF_CURED is recorded for the self-cured product Stela (PMID:40818514). Dual-cured bulk-fill products appear in search result titles but were not read.
+
+  Composition. No monomer, filler or initiator is bound to CHEBI, because no source read names them for bulk-fill products.
+
+  Trials. PMID:24958689 and PMID:28524243 report the same SDR trial at 3 and 6 years; PMID:27238052 is a separate, larger SDR trial by the same authors.
+
+  Products. SDR, Filtek Bulk Fill Posterior, Filtek Bulk Fill Flow, Filtek One, Tetric EvoCeram Bulk Fill, Tetric N-Ceram Bulk Fill, x-tra fil, SonicFill, Venus Bulk Fill, Fill-Up!, Beautifil-Bulk Restorative, Admira Fusion x-tra and Stela appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Parent evidence. The FDA product classification quote is a substring of the one on Resin-based composite; url: references are checked by people, not machines.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Bulk-filled_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Bulk-filled_Resin-based_Composite.
+- timestamp: '2026-11-30T01:39:24+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description, synonyms, setting mechanisms, composition (monomer matrix, filler, photoinitiator), nine properties, four clinical uses, thirteen clinical performance rows, six adverse effects, the 872.3690 entry, ISO 4049 and four discussions. Set to PROPOSED.'
+updated_date: '2026-11-30'

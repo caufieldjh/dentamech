@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-11-30T014008Z-claude-code-c0ace5
+  timestamp: '2026-11-30T01:40:08Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated bulk-filled resin-based composite from stub to PROPOSED.
+  details: 'Filled description with evidence, synonyms, setting mechanisms (light-cured, self-cured),
+    composition (monomer matrix, inorganic filler, photoinitiator; no CHEBI binding, as no source names
+    the components), nine properties (depth of cure, degree of conversion, polymerization shrinkage, shrinkage
+    stress, cuspal deflection, flexural strength, indentation modulus, translucency, marginal integrity),
+    four clinical uses, thirteen clinical performance rows (meta-analyses, SDR 5- and 6-year trials, Filtek
+    Bulk Fill Posterior 5-year, flowable systems 7-year, primary teeth, self-cured product, restorative
+    time), six adverse effects, the 21 CFR 872.3690 entry reused from compomer, ISO 4049 and four discussions
+    (depth of cure controversy, shrinkage stress open question, two knowledge gaps). 32 PubMed sources
+    cited. just validate: 124 snippets checked, 1 skipped (url: product codes, human-checked), 0 issues.'
