@@ -164,6 +164,12 @@ properties:
     evidence_source: IN_VITRO
     snippet: This study was designed to investigate the effect of thickness on the degree of conversion (DC) (n = 6), the elution of monomers (n = 6), depth of cure (DoC) (n = 10) and cytotoxicity (n = 6) of the bulk-fill composites SDR Flow Plus (SDR), SonicFill2 SingleFill (SF) and ACTIVA Bioactive Restorative (ACT) in comparison to the conventional G-aenial Posterior (GC).
     explanation: The three bulk-fill products tested, against one conventional composite.
+  - reference: PMID:24887360
+    reference_title: Curing behaviour of high-viscosity bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'METHODS: Three high-viscosity bulk-fill RBCs were investigated by assessing the variation in micromechanical properties in 200μm steps'
+    explanation: Three high-viscosity products.
 - name: Degree of conversion
   property_type: DEGREE_OF_CONVERSION
   value: 66.73 (top), 63.87 (bottom)
@@ -643,12 +649,11 @@ clinical_performance:
     snippet: The mean overall survival of restorations was 92% after 56.98±1.51 months in the TEST group (95 CI= 54.02;59.94) and 92% after 57.25±1.46 months (95 CI= 54.39; 60.12) in the CONTROL group (log-rank p=0.995).
     explanation: Survival.
 - name: Flowable bulk-fill systems in Class II, 7 years
-  measure_type: SURVIVAL_RATE
-  value: No significant difference
+  measure_type: OTHER
   follow_up_years: 7.0
   population: Class II restorations in 159 teeth; 76 evaluated at 7 years
   comparator: Conventional microhybrid composite
-  description: Two flowable bulk-fill systems, Filtek Bulk Fill Flow with Filtek Z350XT and SDR with TPH3. Both showed more marginal discoloration than the conventional composite.
+  description: 'Two flowable bulk-fill systems, Filtek Bulk Fill Flow with Filtek Z350XT and SDR with TPH3. Both showed more marginal discoloration than the conventional composite. Recorded as OTHER: the abstract reports no survival rate, only that survival did not differ among the three systems.'
   evidence:
   - reference: PMID:42716177
     reference_title: 'Long-term performance of flowable bulk-fill restorative systems in Class II restorations: a 7-year randomized clinical trial.'
@@ -1103,4 +1108,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fix from #86: withdrew the claim that PMID:42642288 contradicts itself on shrinkage. Its ''despite higher volume shrinkage'' clause compares across viscosity classes (flowable bulk-fill 3.2% against viscous conventional 2.3%), so the REFUTE quote was removed from Polymerization shrinkage; it stays on the shrinkage-stress property. The meta-analysis failure row is now OTHER, not COMPLICATION_RATE. ISO 4049 is given without an unsourced year.'
+- timestamp: '2026-11-30T03:26:43+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried review notes from #86: the depth-of-cure count of three high-viscosity products has its methods quote (PMID:24887360); the 7-year flowable bulk-fill row is OTHER with no value, since the abstract gives no survival rate.'
 updated_date: '2026-11-30'

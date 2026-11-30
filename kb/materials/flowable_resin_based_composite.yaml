@@ -262,16 +262,26 @@ properties:
     evidence_source: IN_VITRO
     snippet: Flowables show less resistance against wear and crack propagation because of their lower filler content.
     explanation: The attributed cause.
-- name: Flexural and bond strength soon after curing
+- name: Flexural properties soon after curing
   property_type: FLEXURAL_STRENGTH
-  description: Flexural properties and bond strength to enamel and dentin were much lower immediately after polymerization than at 24 hours, whatever the type of flowable composite.
+  description: Flexural properties were much lower immediately after polymerization than at 24 hours, whatever the type of flowable composite.
   evidence:
   - reference: PMID:34451153
     reference_title: Relationships between Flexural and Bonding Properties, Marginal Adaptation, and Polymerization Shrinkage in Flowable Composite Restorations for Dental Application.
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: The flexural properties, and bond strength of the flowable composites to enamel and dentin were much lower immediately after polymerization than at 24 h, regardless of the type of the composite.
-    explanation: Immediate against 24 h.
+    explanation: Immediate against 24 h, flexural properties.
+- name: Bond strength to enamel and dentin soon after curing
+  property_type: BOND_STRENGTH
+  description: Bond strength to enamel and dentin was much lower immediately after polymerization than at 24 hours, whatever the type of flowable composite.
+  evidence:
+  - reference: PMID:34451153
+    reference_title: Relationships between Flexural and Bonding Properties, Marginal Adaptation, and Polymerization Shrinkage in Flowable Composite Restorations for Dental Application.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural properties, and bond strength of the flowable composites to enamel and dentin were much lower immediately after polymerization than at 24 h, regardless of the type of the composite.
+    explanation: Immediate against 24 h, bond strength.
 - name: Surface microhardness
   property_type: HARDNESS
   description: Highest in the materials with the highest filler content, though filler content was not the only factor. Values were kept or increased after 720 days compared with initial values, except for one material.
@@ -767,7 +777,7 @@ clinical_performance:
   follow_up_years: 2.0
   population: Permanent molars with small cavities, children aged 7 to 15
   comparator: Conventional preventive resin technique; no significant difference
-  description: 49 of 58 teeth treated with flowable resin composite were complete at 24 months.
+  description: 49 of 58 teeth treated with flowable resin composite were complete at 24 months; the 84.5% is computed from those counts.
   evidence:
   - reference: PMID:16268391
     reference_title: Clinical evaluation of a flowable resin composite and flowable compomer for preventive resin restorations.
@@ -787,6 +797,8 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: There were no statistically significant differences in retention rates among all groups after 3, 6, 12, 18 or 24-months (p>0.05).
     explanation: No difference.
+  value: '84.5'
+  unit: '%'
 - name: Sealing occlusal caries in primary molars, 2 years
   measure_type: SUCCESS_RATE
   follow_up_years: 2.0
@@ -1083,4 +1095,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fixes from #87: the radiopacity range is PARTIAL, since its low end is a bulk-fill flowable and the set includes an ormocer; radiopacity gets its test method with two methods quotes; the liner explanation for PMID:16708724 says one of its two liners is ormocer-based.'
+- timestamp: '2026-11-30T03:26:43+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried review notes from #87: the flexural-and-bond-strength property is split into a FLEXURAL_STRENGTH and a BOND_STRENGTH item; the preventive resin restoration row records 84.5%, computed from the quoted 49 of 58.'
 updated_date: '2026-11-30'

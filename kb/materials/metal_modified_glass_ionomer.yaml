@@ -213,6 +213,12 @@ properties:
     evidence_source: IN_VITRO
     snippet: Compressive strength and three-point flexural strength of two different glass ionomers and two metal-reinforced glass ionomers were determined 1 d after the start of mixing.
     explanation: The four glass ionomers compared.
+  - reference: PMID:8598248
+    reference_title: Mechanical properties of glass ionomers under static and dynamic loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural fatigue resistance of these materials was measured in the load range of 650 g to 1050 g using a three-point bending machine, and fractured surfaces of the specimens were examined using SEM.
+    explanation: The fatigue test was flexural.
 - name: Fluoride release
   property_type: FLUORIDE_RELEASE
   description: Sintered silver reduces fluoride release, across the in vitro studies of one systematic review.
@@ -705,19 +711,19 @@ regulatory_status:
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
     snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
-    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02. The verification dates are inherited from Acid-base cement, not checked again for this record.
   - reference: CFR:872.3275
     reference_title: 21 CFR 872.3275 Dental cement
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
     snippet: (2) Classification. Class II.
-    explanation: Classification paragraph (b)(2), verified 2026-09-05.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05. The verification dates are inherited from Acid-base cement, not checked again for this record.
   - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
     reference_title: FDA Product Classification Database, regulation 872.3275
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
     snippet: EMA cement, dental Dental cement 872.3275 2
-    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it. The verification dates are inherited from Acid-base cement, not checked again for this record.
 standards:
 - identifier: ISO 9917-1:2025
   title: Dentistry - Water-based cements - Part 1 - Acid-base cements
@@ -787,4 +793,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review notes from #84: added methods quotes for the population and comparator of three performance rows (PMID:9065982, PMID:10399410, PMID:12816140) and the results and methods quotes for highest fatigue resistance (PMID:8598248); dropped the silver nanoparticle clause from fluoride release, which falls under the open scope question.'
+- timestamp: '2026-11-30T03:25:38+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: '#88: the three 872.3275(b) evidence explanations now say their verification dates are inherited from Acid-base cement, not checked again for this record. No regulatory content changed.'
+- timestamp: '2026-11-30T03:26:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried review note from #84: the fatigue property quotes the flexural fatigue test method, so ''flexural'' has a quote.'
 updated_date: '2026-11-30'

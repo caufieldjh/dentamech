@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_modified_glass_ionomer
+  path: kb/materials/resin_modified_glass_ionomer.yaml
+session:
+  id: 2026-11-30T032820Z-claude-code-a4e037
+  timestamp: '2026-11-30T03:28:20Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/88
+events:
+- type: EDIT
+  outcome: changed
+  summary: Marked the inherited 872.3275(b) verification dates (#88).
+  details: The three 21 CFR 872.3275(b) evidence explanations were copied from Acid-base cement with its
+    verification dates (2026-09-05, 2026-10-02, 2026-10-10). Each now says the dates are inherited from
+    Acid-base cement and were not checked again for this record, the wording Resin-based cement already
+    uses. No regulatory content changed.

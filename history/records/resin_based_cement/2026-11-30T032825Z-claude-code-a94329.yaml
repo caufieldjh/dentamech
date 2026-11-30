@@ -1,0 +1,18 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_cement
+  path: kb/materials/resin_based_cement.yaml
+session:
+  id: 2026-11-30T032825Z-claude-code-a94329
+  timestamp: '2026-11-30T03:28:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Carried the #82 review note on partial ceramic crown populations.'
+  details: The 12.2-year row quotes the 50 patients enrolled (PMID:26971352) beside the 48 evaluated at
+    18 months; the 39-month row quotes the 50 enrolled and the 31 evaluated (PMID:34624421). No new papers.

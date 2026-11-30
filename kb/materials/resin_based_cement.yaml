@@ -338,6 +338,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: Forty-eight patients were evaluated clinically according to FDI criteria at baseline and 6, 12 and 18 months.
     explanation: The 48 patients evaluated at 18 months, the count the 12-year report starts from.
+  - reference: PMID:26971352
+    reference_title: 'Controlled, prospective, randomized, clinical split-mouth evaluation of partial ceramic crowns luted with a new, universal adhesive system/resin cement: results after 18 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'MATERIAL AND METHODS: Three PCCs were placed in a split-mouth design in 50 patients.'
+    explanation: 50 patients enrolled; 48 of them were evaluated at 18 months.
 - name: Survival of partial ceramic crowns luted with a self-adhesive cement, 39 months
   measure_type: SURVIVAL_RATE
   value: '69'
@@ -359,6 +365,18 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: Clinically acceptable results were detected over time, except for "fracture of material and retention" (inacceptable fractures and debondings).
     explanation: Failure modes.
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Methods In a split-mouth design, each three CAD/CAM-PCCs (Vita Mark II, Cerec) were placed in 50 patients.
+    explanation: 50 patients enrolled.
+  - reference: PMID:34624421
+    reference_title: Randomized clinical split-mouth study on the performance of CAD/CAM-partial ceramic crowns luted with a self-adhesive resin cement or a universal adhesive and a conventional resin cement after 39 months.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Results 31 patients were evaluated clinically using FDI criteria at 39 months.
+    explanation: 31 evaluated at 39 months.
 - name: Retention of partial ceramic crowns luted with a self-adhesive cement, 18 months
   measure_type: RETENTION_RATE
   value: '75.6'
@@ -644,4 +662,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Answered the review of PR #82: quoted the PMID:26971352 sentence that 48 patients were evaluated at 18 months, so the 12.2-year row''s link between the two counts is sourced.'
-updated_date: '2026-11-29'
+- timestamp: '2026-11-30T03:26:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried review note from #82: the 12.2-year and 39-month partial ceramic crown rows now quote the 50 patients enrolled, and the 39-month row the 31 evaluated, beside the 48 evaluated at 18 months.'
+updated_date: '2026-11-30'
