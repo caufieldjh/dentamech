@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: flowable_resin_based_composite
+  path: kb/materials/flowable_resin_based_composite.yaml
+session:
+  id: 2026-11-30T025832Z-claude-code-999df2
+  timestamp: '2026-11-30T02:58:32Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/87
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #87 radiopacity review on Flowable resin-based composite.'
+  details: 'The radiopacity range quote (2.77-5.54 mm Al, PMID:42745317) is PARTIAL: its low end is Omnichroma
+    Flow Bulk, a bulk-fill flowable, and the six materials include an ormocer-based flowable; the description
+    says so. Radiopacity gets its test method (photostimulable phosphor radiography with a 21-step aluminium
+    step wedge, converted to mm Al), with two methods quotes. The liner explanation for PMID:16708724
+    notes that Admira Flow is ormocer-based and Filtek Flow resin-based. 124 quotes machine-checked. No
+    new papers.'

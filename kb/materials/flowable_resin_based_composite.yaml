@@ -292,7 +292,7 @@ properties:
   property_type: RADIOPACITY
   value: 2.77-5.54
   unit: mm Al
-  description: Six contemporary flowable composites, including universal injectable, bulk-fill, ormocer-based and short-fibre-reinforced types. All exceeded dentin and met the ISO 4049 minimum.
+  description: Six contemporary flowable composites, including universal injectable, bulk-fill, ormocer-based and short-fibre-reinforced types. The low end of the range is a bulk-fill flowable (Omnichroma Flow Bulk), which this record leaves to the bulk-fill record. All exceeded dentin and met the ISO 4049 minimum.
   evidence:
   - reference: PMID:42745317
     reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
@@ -302,16 +302,29 @@ properties:
     explanation: The materials.
   - reference: PMID:42745317
     reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: IN_VITRO
     snippet: GC G-ænial Universal Injectable exhibited the highest radiopacity (5.54 ± 0.09 mm Al), whereas Omnichroma Flow Bulk showed the lowest value (2.77 ± 0.09 mm Al).
-    explanation: The range.
+    explanation: 'The range. PARTIAL: it spans a bulk-fill flowable (the lowest value) and an ormocer-based flowable as well as resin-based flowables.'
   - reference: PMID:42745317
     reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: All tested composites exhibited mean radiopacity values above the dentin reference and met the minimum radiopacity requirement specified by ISO 4049.
     explanation: Against dentin and ISO 4049.
+  - reference: PMID:42745317
+    reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Disc-shaped specimens (5 mm × 2 mm) were prepared and radiographed using a photostimulable phosphor (PSP) system together with a 21-step aluminum step wedge and tooth sections containing enamel and dentin.
+    explanation: Test method.
+  - reference: PMID:42745317
+    reference_title: Radiopacity of contemporary flowable resin composites with different material formulations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mean gray values were measured using ImageJ software and converted to millimeter aluminum equivalent (mm Al) values.
+    explanation: Conversion to mm Al.
+  test_method: Photostimulable phosphor digital radiography with a 21-step aluminium step wedge; grey values converted to mm Al
 clinical_uses:
 - name: Restoration of non-carious cervical lesions
   use_context: DIRECT_RESTORATION
@@ -405,7 +418,7 @@ clinical_uses:
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
     snippet: In one of the two restorations in each patient, cavities were first lined with the flowable composite material Admira Flow or Filtek Flow after applying the two-step total-etch one-bottle adhesive (Admira Bond) or single bond adhesive (Single Bond).
-    explanation: Liner under occlusal restorations.
+    explanation: Liner under occlusal restorations. Of the two liners, Admira Flow is ormocer-based and Filtek Flow is resin-based; the quote shows only that flowables are used as liners.
 - name: Pit and fissure sealant
   use_context: PREVENTIVE
   evidence:
@@ -1064,4 +1077,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review note from #87: the 4-year lost-restoration count in Loss of retention set to PARTIAL, since it includes the ormocer arm, matching the retention row.'
+- timestamp: '2026-11-30T02:58:14+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes from #87: the radiopacity range is PARTIAL, since its low end is a bulk-fill flowable and the set includes an ormocer; radiopacity gets its test method with two methods quotes; the liner explanation for PMID:16708724 says one of its two liners is ormocer-based.'
 updated_date: '2026-11-30'
