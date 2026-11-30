@@ -96,7 +96,7 @@ composition:
 properties:
 - name: Depth of cure
   property_type: DEPTH_OF_CURE
-  description: Greater than that of conventional composite, but whether a 4 mm increment cures adequately depends on the material, the irradiance and the exposure time. In a systematic review, 10 of 21 microhardness studies found acceptable bottom/top ratios for every material tested, and favourable results came with at least 1000 mW/cm2 and 20 s. In another review, low-viscosity products cured better than high-viscosity ones. For three high-viscosity products, 20 s at moderate irradiance was recommended for 4 mm.
+  description: Greater than that of conventional composite, but whether a 4 mm increment cures adequately depends on the material, the irradiance and the exposure time. In a systematic review, 10 of 21 microhardness studies found acceptable bottom/top ratios for every material tested, and favourable results came with at least 1000 mW/cm2 and 20 s. In another review, low-viscosity products cured better than high-viscosity ones. For three high-viscosity products, 20 s at moderate irradiance was recommended for 4 mm. Against these, one study of three bulk-fill products found the 4 mm/0 mm ratio inadequate for every one of them, and the 2 mm ratio inadequate for ACTIVA.
   evidence:
   - reference: PMID:28443833
     reference_title: 'Bulk-Fill Composites: A Review of the Current Literature.'
@@ -146,6 +146,24 @@ properties:
     evidence_source: IN_VITRO
     snippet: An exposure time of 20s at moderate irradiance is recommended for all materials for a 4 mm bulk placement.
     explanation: 20 s at moderate irradiance for 4 mm.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The V4 mm/V0 mm ratios of all bulk-fill groups were not appropriate.
+    explanation: No bulk-fill product cured adequately at 4 mm.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The V2 mm/V0 mm DoC ratios of the composites except ACTs were appropriate according to the threshold.
+    explanation: At 2 mm, all but ACTIVA met the threshold.
+  - reference: PMID:36990756
+    reference_title: Effect of thickness on the degree of conversion, monomer elution, depth of cure and cytotoxicity of bulk-fill composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study was designed to investigate the effect of thickness on the degree of conversion (DC) (n = 6), the elution of monomers (n = 6), depth of cure (DoC) (n = 10) and cytotoxicity (n = 6) of the bulk-fill composites SDR Flow Plus (SDR), SonicFill2 SingleFill (SF) and ACTIVA Bioactive Restorative (ACT) in comparison to the conventional G-aenial Posterior (GC).
+    explanation: The three bulk-fill products tested, against one conventional composite.
 - name: Degree of conversion
   property_type: DEGREE_OF_CONVERSION
   value: 66.73 (top), 63.87 (bottom)
@@ -1073,4 +1091,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fixes from #86: added the day-7 ACTIVA cytotoxicity result and the products tested (PMID:36990756); said the restorative-time meta-analysis searched clinical and laboratory studies; narrowed the initiator description to light-cured products; noted the shrinkage contradiction in PMID:42642288.'
+- timestamp: '2026-11-30T02:14:18+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review note from #86: the Depth of cure property now carries the counter-finding of PMID:36990756 (4 mm ratio inadequate for all three bulk-fill products; 2 mm inadequate for ACTIVA), matching the depth-of-cure CONTROVERSY.'
 updated_date: '2026-11-30'
