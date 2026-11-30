@@ -18,7 +18,9 @@ events:
   - properties
   summary: Bleaching surface roughness of two 3D-printed definitive crown resins from DOI:10.1186/s12903-025-07454-5
   details: 'Triaged 20 BMC Oral Health papers from local_full_text (DOIs 10.1186/s12903-025-06927-x to
-    -07487-w): 3 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
-    curcumin), 14 rejected (no dental material, or outcomes not attributable to one). Added one property,
+    -07487-w): 4 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
+    curcumin), 13 rejected (no dental material, or outcomes not attributable to one). Added one property,
     scoped to VarseoSmile Crown plus and Crowntec (DLP-printed, 30-50 wt% filler) after 38% hydrogen peroxide,
-    45 min; full-text quotes signed. Record stays DRAFT.'
+    45 min; full-text quotes signed. Record stays DRAFT. The product names behind VS and CT, the DLP printer,
+    n, polishing and the bleaching protocol are quoted; the unquoted P value was dropped from value. Local
+    copy is CC BY 4.0.'

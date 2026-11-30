@@ -5,36 +5,48 @@ excerpts:
 - text: (Teknimed; consisting of 65% hydroxyapatite and 35% β-tricalcium phosphate)
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'
 - text: A similar trend was seen for GS, which fully degraded by day 35 in the control group
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'
 - text: TK reached its maximum weight after just 10 min in PBS and maintained this weight throughout the entire 50-day observation period.
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'
 - text: comprising 65% hydroxyapatite and 35% β-tricalcium phosphate, features a rough surface with round, more regularly shaped pores, measuring 100 to 500 µm in diameter
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'
 - text: i-PRF does not alter the degradation rate of calcium phosphate materials. This is evident in the TK material (composed of 65% hydroxyapatite and 35% β-tricalcium phosphate), where the final weight of the TK + i-PRF composite was comparable to that of the TK material alone.
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'
 - text: while BT alone degraded completely within 3 days
   verification:
     method: local_full_text
-    source_sha256: a3b4f77f5a291ae5682e41c909d07e03921d9d90d7d9198f3f5103f934306745
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: BT- Biotiss, Collacone, GS – Geistlich, Bio-Oss® Collagen, TK – Teknimed, CeraForm
+  verification:
+    method: local_full_text
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: CeraForm® (65% hydroxyapatite/35% β-tricalcium phosphate, Teknimed)
+  verification:
+    method: local_full_text
+    source_sha256: 993eb7a5f228802cb22b584a9be9912668cb892d2c7dc0a3a139c223f098a8d0
     validator_version: 0.8.0
     verified_at: '2026-11-30'

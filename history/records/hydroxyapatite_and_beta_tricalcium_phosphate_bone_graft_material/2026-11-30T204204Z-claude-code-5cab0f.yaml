@@ -22,12 +22,18 @@ events:
   - discussions
   summary: Minted record for hydroxyapatite/beta-TCP bone graft material from DOI:10.1186/s12903-025-07487-w
   details: 'Triaged 20 BMC Oral Health papers from local_full_text (DOIs 10.1186/s12903-025-06927-x to
-    -07487-w): 3 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
-    curcumin), 14 rejected (no dental material, or outcomes not attributable to one). From an in vitro
+    -07487-w): 4 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
+    curcumin), 13 rejected (no dental material, or outcomes not attributable to one). From an in vitro
     study of injectable PRF with three graft materials (CC BY-NC-ND 4.0; quotes signed within fair-use
     caps). Only CeraForm (65% HA / 35% beta-TCP) was curated: Bio-Oss Collagen and Collacone are named
     by brand only, with no statement of what Bio-Oss is. OHD has no graft terms (l~graft, l~hydroxyapatite,
     l~calcium phosphate); CURATION_TODO proposes it as a child of the parent requested in OHD #207. Regulatory
     status from CFR:872.3930 (names hydroxyapatite and tricalcium phosphate), product code LYC per docs/regulatory.md;
     no product 510(k) looked up. purpose unset, linked to the tooth-derived record''s open question. Not
-    called biphasic calcium phosphate because the source does not.'
+    called biphasic calcium phosphate because the source does not. Second source, DOI:10.1186/s12903-025-06930-2
+    (CC BY 4.0), first rejected on its abstract and re-read in full once this record existed: ReproBone,
+    a synthetic 60/40 HA/beta-TCP graft substitute, gave 99.4% osteoblast seeding efficiency against 58%
+    and 42.5% on polymer scaffolds; added as a BIOCOMPATIBILITY property and product, and its synthetic
+    description supports product code LYC (CeraForm''s origin is not stated). Passages with math markup
+    or altered dashes (CeraForm composition sentences, Fig. 4 key, the seeding sentence, ReproBone''s
+    name) were normalised in the local copies to the PDF text.'

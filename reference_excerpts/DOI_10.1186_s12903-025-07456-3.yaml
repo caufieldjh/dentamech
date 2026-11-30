@@ -44,3 +44,39 @@ excerpts:
     source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
     validator_version: 0.8.0
     verified_at: '2026-11-30'
+- text: Cementation was performed using adhesive resin cement.
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: 'Group 1 anatomic cusps with chamfer finish line (ACC), group 2: flat cusp with chamfer finish line (FCC), group 3: anatomic cusp reduction with proximal steps (ACS), group 4: flat cups reduction with proximal steps (FCS).'
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: Overlay restorations were CAD-CAM fabricated from 3Y-TZP translucent zirconia
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: There was statistically significant difference between test groups (ACC, FCS
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: Thirty-two sound mandibular molars were divided into four main groups
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'
+- text: one specimen from test group (ACS) including anatomical cusp reduction and gingival steps exhibited type III failure pattern with pulp involvement.
+  verification:
+    method: local_full_text
+    source_sha256: 2c8984706302ef5f114c45be25f954b849cda10eb826da80e583d21dd327f634
+    validator_version: 0.8.0
+    verified_at: '2026-11-30'

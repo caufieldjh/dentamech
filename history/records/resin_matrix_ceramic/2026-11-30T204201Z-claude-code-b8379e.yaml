@@ -23,11 +23,13 @@ events:
   - products
   summary: VITA Enamic composition, CAD/CAM use and bleaching roughness from DOI:10.1186/s12903-025-07454-5
   details: 'Triaged 20 BMC Oral Health papers from local_full_text (DOIs 10.1186/s12903-025-06927-x to
-    -07487-w): 3 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
-    curcumin), 14 rejected (no dental material, or outcomes not attributable to one). Bound to OHD:0001047
+    -07487-w): 4 accepted for 4 records, 3 deferred on scope (NHA toothpaste, CGF platelet concentrate,
+    curcumin), 13 rejected (no dental material, or outcomes not attributable to one). Bound to OHD:0001047
     rather than resin matrix glass ceramic (OHD:0001049), whose definition requires lithium disilicate
     or leucite filler; Enamic is a feldspar network infiltrated with polymer, which is 0001047''s definition.
-    Quotes checked against a local copy of the CC BY full text, cross-checked against pdftotext of the
-    PDF, and signed into reference_excerpts/. One conversion artifact in the local copy (dimeth-acrylate)
+    Quotes checked against a local copy of the CC BY 4.0 full text, cross-checked against pdftotext of
+    the PDF, and signed into reference_excerpts/. One conversion artifact in the local copy (dimeth-acrylate)
     was corrected to the PDF''s text. Roughness figures are only in tables and are not recorded. The paper
-    says distilled water in methods and saline in discussion; noted. Record stays DRAFT.'
+    says distilled water in methods and saline in discussion; noted. Record stays DRAFT. In review, the
+    coined synonym PICN was removed, and the bleaching protocol, n and specimen size were quoted (two
+    passages with math markup, 38% and 15/45 min, normalised in the local copy to the PDF text).'

@@ -210,9 +210,9 @@ properties:
       term:
         id: PATO:0000700
         label: rough
-    value: significant increase after bleaching (P < 0.001)
+    value: significant increase after bleaching
     test_method: Noncontact profilometry
-    conditions: In vitro; two DLP-printed resin-based composites for definitive fixed prostheses (VarseoSmile Crown plus, Crowntec), polished 14 x 12 x 1 mm specimens (n = 20 each); 38% hydrogen peroxide in-office bleaching gel applied in three LED-activated 15 min sessions (45 min total)
+    conditions: In vitro; two DLP-printed resin-based composites for definitive fixed prostheses (VarseoSmile Crown plus, Crowntec), polished specimens (n = 20 each); 38% hydrogen peroxide in-office bleaching gel applied in three LED-activated 15 min sessions (45 min total)
     description: Both printed resins roughened significantly, with no difference between them, and were rougher after bleaching than a milled polymer-infiltrated ceramic (VITA Enamic), which did not change significantly. The authors attribute the difference to the printed resins' less homogeneous filler distribution and layer-by-layer structure; the printed resins' stated inorganic filler content is 30-50 wt%.
     evidence:
       - reference: DOI:10.1186/s12903-025-07454-5
@@ -245,6 +245,48 @@ properties:
         evidence_source: IN_VITRO
         snippet: 'Total content of inorganic fillers: 30-50 wt%'
         explanation: Crowntec's stated filler content in the materials table; VarseoSmile Crown plus is listed with the same range.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Two additively manufactured resins, Varseosmile crown plus (VS) and Crowntec (CT)
+        explanation: Names the products abbreviated VS and CT.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: digital light processing (DLP) assisted 3D printer
+        explanation: The printing technology.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: to produce 20 samples from each material
+        explanation: n = 20 per printed resin.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The samples were subjected to 38% HP gel (BMS White Pisa, Italy)
+        explanation: Bleaching agent and concentration.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: applied in three consecutive sessions of 15 min each (total 45 min)
+        explanation: Bleaching schedule.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The samples were then exposed to a LED power bleaching system
+        explanation: Light activation.
+      - reference: DOI:10.1186/s12903-025-07454-5
+        reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All the specimens were polished in the following order
+        explanation: Specimens were polished before bleaching.
 clinical_performance:
   - name: Main reasons for failure, posterior restorations
     measure_type: COMPLICATION_RATE
@@ -559,4 +601,52 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added surface roughness after in-office bleaching for two DLP-printed definitive crown resins (VarseoSmile Crown plus, Crowntec) from DOI:10.1186/s12903-025-07454-5 (in vitro), quoted from its full text through signed excerpts.'
+  - timestamp: '2026-11-30T20:50:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:50:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:50:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:50:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:50:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:50:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:51:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s12903-025-07454-5 to properties[7].
+  - timestamp: '2026-11-30T20:52:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Self-review: quoted the product names behind VS and CT, the DLP printer, n, polishing and the bleaching protocol; dropped the unquoted P value and specimen size.'
 updated_date: '2026-11-30'
