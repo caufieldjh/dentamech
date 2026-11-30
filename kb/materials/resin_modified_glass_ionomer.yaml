@@ -145,7 +145,6 @@ composition:
     explanation: UDMA among the monomers extracted from commercial resin-modified glass ionomers.
 - name: Bis-EMA
   role: MATRIX
-  description: No CHEBI term was looked up for it, so no chemical is bound.
   evidence:
   - reference: PMID:16826288
     reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
@@ -155,7 +154,6 @@ composition:
     explanation: Bis-EMA among the monomers extracted from commercial resin-modified glass ionomers.
 - name: TEGDMA
   role: MATRIX
-  description: No CHEBI term was found for it, so no chemical is bound.
   evidence:
   - reference: PMID:16826288
     reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
@@ -180,7 +178,7 @@ composition:
     explanation: Camphorquinone and diphenyliodonium chloride as initiators.
 - name: 4-(dimethylamino)ethyl benzoate
   role: ACTIVATOR
-  description: Co-initiator. No CHEBI term was looked up for it, so no chemical is bound.
+  description: Co-initiator.
   evidence:
   - reference: PMID:16826288
     reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
@@ -188,9 +186,14 @@ composition:
     evidence_source: IN_VITRO
     snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
     explanation: Named as the co-initiator.
+  chemical:
+    preferred_term: ethyl 4-(dimethylamino)benzoate
+    term:
+      id: CHEBI:52073
+      label: parbenate
 - name: BHA
   role: INHIBITOR
-  description: Inhibitor. No CHEBI term was looked up for it, so no chemical is bound.
+  description: Inhibitor.
   evidence:
   - reference: PMID:16826288
     reference_title: Identification of organic extractables from commercial resin-modified glass-ionomers using HPLC-MS.
@@ -198,6 +201,11 @@ composition:
     evidence_source: IN_VITRO
     snippet: 'The main identified extractables were: Bis-GMA (bisphenol A glycidyl dimethacrylate), Bis-EMA (ethoxylated bisphenol A dimethacrylate), UDMA (urethane dimethacrylate), TEGDMA (triethylene glycol dimethacrylate), HEMA (2-hydroxyethyl methacrylate) as monomers and diphenyliodonium chloride, camphorquinone (initiators), BHA (inhibitor), 4-(dimethylamino) ethyl benzoate (co-initiator) as additives.'
     explanation: Named as the inhibitor.
+  chemical:
+    preferred_term: butylated hydroxyanisole
+    term:
+      id: CHEBI:76359
+      label: butylated hydroxyanisole
 properties:
 - name: Net setting time
   property_type: SETTING_TIME
@@ -321,8 +329,8 @@ clinical_uses:
     reference_title: Clinical Performance of Composite Restorations with Resin-modified Glass Ionomer Lining in Root Surface Carious Lesions.
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
-    snippet: At the end of 18 months, a total of five lined and three unlined restorations were lost.
-    explanation: Liner under composite in root surface caries lesions.
+    snippet: Lesions in the same patient were randomly divided into two groups, and the dentin surfaces were either lined with resin-modified glass ionomer liner (Glass Liner II) or left as they were.
+    explanation: Glass Liner II under composite in root surface caries lesions.
 - name: Liner in deep cavities
   use_context: LINER_OR_BASE
   evidence:
@@ -446,6 +454,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: Seventy-five percent of the RBC (n = 26) and 74% (n = 21) of the RMGIC restorations were fully retained.
     explanation: Retention.
+  - reference: PMID:38837034
+    reference_title: Long-term clinical comparison of a resin-based composite and resin modified glass ionomer in the treatment of cervical caries lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There were no significant differences between materials regarding retention and marginal adaptation (p > 0.05).
+    explanation: The comparator's no-difference finding.
 - name: Retention in non-carious cervical lesions, 18 months
   measure_type: RETENTION_RATE
   value: '90.91'
@@ -637,7 +651,9 @@ notes: 'Setting mechanism. ACID_BASE_REACTION and LIGHT_CURED are both recorded.
 
   Products. Vitremer, Fuji II LC, Ketac N100, Riva Light Cure, Advance and Protec-Cem appear in the sources, but no 510(k) was looked up, so no products are listed.
 
-  Parent evidence. The FDA guidance quotes are substrings of the quotes on Acid-base cement; url: references are checked by people, not machines.'
+  Parent evidence. The FDA guidance quotes are substrings of the quotes on Acid-base cement; url: references are checked by people, not machines.
+
+  Chemical terms. BHA is bound to CHEBI:76359 (butylated hydroxyanisole). The source names the co-initiator "4-(dimethylamino) ethyl benzoate"; it is bound to CHEBI:52073 (parbenate), whose CHEBI synonyms include ethyl 4-(dimethylamino)benzoate. Bis-EMA and TEGDMA are unbound: CHEBI searches for "Bis-EMA", "bisphenol A ethoxylate dimethacrylate" and the TEGDMA synonyms found nothing.'
 parents:
 - OHD:0001021
 creation_date: '2026-09-04'
@@ -655,4 +671,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: composition (glass-ionomer system, water, HEMA and other monomers, initiators), six properties, seven clinical uses, nine clinical performance rows from trials and systematic reviews, five adverse effects, the 872.3275(b) entry, ISO 9917-2, synonyms and three discussions. Set to PROPOSED.'
+- timestamp: '2026-11-29T23:56:52+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried the PR #80 review notes: quoted the PMID:26794189 methods sentence for the liner use and the PMID:38837034 no-difference sentence for the 72-month row; searched CHEBI and bound BHA (CHEBI:76359) and the co-initiator (CHEBI:52073); moved the remarks on unbound chemicals to notes.'
 updated_date: '2026-11-29'

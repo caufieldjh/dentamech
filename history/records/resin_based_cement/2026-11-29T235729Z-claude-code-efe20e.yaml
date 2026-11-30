@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_cement
+  path: kb/materials/resin_based_cement.yaml
+session:
+  id: 2026-11-29T235729Z-claude-code-efe20e
+  timestamp: '2026-11-29T23:57:29Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Carried the second review notes of PR #81 on Resin-based cement.'
+  details: The 6.5-year self-adhesive partial crown row now states that its survival figures rest on a
+    Kaplan-Meier analysis of all 68 restorations, not the 36 recalled, and quotes the authors' conclusion
+    that the two arms perform similarly. The 12.2-year row quotes the report's count of 48 initial patients.
+    The 5-year inlay row quotes the etch-and-rinse conclusion its description states.

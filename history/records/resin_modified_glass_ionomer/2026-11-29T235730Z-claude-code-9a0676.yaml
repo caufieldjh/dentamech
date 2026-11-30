@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_modified_glass_ionomer
+  path: kb/materials/resin_modified_glass_ionomer.yaml
+session:
+  id: 2026-11-29T235730Z-claude-code-9a0676
+  timestamp: '2026-11-29T23:57:30Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Carried the PR #80 review notes on Resin-modified glass ionomer.'
+  details: The liner use now quotes the PMID:26794189 methods sentence naming Glass Liner II. The 72-month
+    cervical row quotes the no-significant-difference sentence. A CHEBI search bound BHA to CHEBI:76359
+    and the co-initiator to CHEBI:52073 (parbenate, synonym ethyl 4-(dimethylamino)benzoate); Bis-EMA
+    has no CHEBI term. The remarks on unbound chemicals moved from component descriptions to notes.

@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: compomer_resin_based_composite
+  path: kb/materials/compomer_resin_based_composite.yaml
+session:
+  id: 2026-11-29T235728Z-claude-code-1b60f0
+  timestamp: '2026-11-29T23:57:28Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Correction to the curation history record for Compomer resin-based composite (from the PR
+    #79 review).'
+  details: The history record 2026-11-29T210738Z-claude-code-a337a6 says the clinical performance rows
+    come from trials, a retrospective study and a systematic review. The only retrospective study considered
+    (PMID:31053896) was logged REJECT and is not cited; the rows come from trials and systematic reviews
+    only. The record itself is unchanged.

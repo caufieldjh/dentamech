@@ -310,7 +310,7 @@ clinical_performance:
   value: '36.4'
   unit: '%'
   follow_up_years: 12.2
-  population: One split-mouth trial of CAD/CAM partial ceramic crowns, three per patient in 50 patients, with the same three luting arms; PMID:26971352, PMID:34624421 and PMID:41402152 report it at 18 months, 39 months and 12.2 years; at 12.2 years, 35 patients and 87 restorations entered the survival analysis
+  population: One split-mouth trial of CAD/CAM partial ceramic crowns, three per patient in 50 patients, with the same three luting arms; PMID:26971352, PMID:34624421 and PMID:41402152 report it at 18 months, 39 months and 12.2 years; at 12.2 years, 35 patients and 87 restorations entered the survival analysis; the 12.2-year report counts the trial from the 48 patients evaluated at 18 months
   comparator: 'Conventional resin cement with a universal adhesive: 60.7% without and 80.8% with selective enamel etching'
   description: RelyX Unicem (RXU) survived significantly worse than both adhesive approaches.
   evidence:
@@ -326,6 +326,18 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: RXU demonstrated significantly lower survival compared to both SBU-E (p = 0.034) and SBU+E (p = 0.001), while no significant difference was observed between SBU-E and SBU+E (p = 0.141).
     explanation: Significance.
+  - reference: PMID:41402152
+    reference_title: Randomized split-mouth clinical trial of CAD-CAM-partial ceramic crowns luted with a self-adhesive resin cement or with a conventional resin cement combined with a universal adhesive after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'METHODS: A 12 year follow-up of a randomized split-mouth clinical trial initially including 48 patients was conducted.'
+    explanation: The 12-year report's own count.
+  - reference: PMID:26971352
+    reference_title: 'Controlled, prospective, randomized, clinical split-mouth evaluation of partial ceramic crowns luted with a new, universal adhesive system/resin cement: results after 18 months.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Forty-eight patients were evaluated clinically according to FDI criteria at baseline and 6, 12 and 18 months.
+    explanation: The 48 patients evaluated at 18 months, the count the 12-year report starts from.
 - name: Survival of partial ceramic crowns luted with a self-adhesive cement, 39 months
   measure_type: SURVIVAL_RATE
   value: '69'
@@ -372,8 +384,14 @@ clinical_performance:
   value: '60'
   unit: '%'
   follow_up_years: 6.5
-  description: RelyX Unicem without (RXU) and with (RXU+E) selective enamel etching.
+  description: RelyX Unicem without (RXU) and with (RXU+E) selective enamel etching. Survival differed, but the authors conclude the two perform similarly clinically.
   evidence:
+  - reference: PMID:26891618
+    reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinical survival of all restorations (n=68) after 6.5 years was evaluated by Kaplan-Meier analysis.
+    explanation: The survival figures rest on all 68 restorations, not the 36 recalled.
   - reference: PMID:26891618
     reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
     supports: SUPPORT
@@ -386,7 +404,13 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: 'After 6.5 years, 18 patients (9 male, 9 female; median age 41, range 25 to 59 years) with 36 RXU and RXU+E restorations were available for clinical assessment (patient recall rate: 53%), with 13 RXU and 14 RXU+E PCCs placed in molars and 5 RXU and 4 RXU+E PCCs in premolars.'
     explanation: Recall.
-  population: 18 patients with 36 restorations at the 6.5-year recall (53% patient recall); a separate trial from the 50-patient one
+  - reference: PMID:26891618
+    reference_title: 'Self-adhesive Luting of Partial Ceramic Crowns: Selective Enamel Etching Leads to Higher Survival after 6.5 Years In Vivo.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'CONCLUSION: Clinically, RXU and RXU+E perform similarly.'
+    explanation: The authors' clinical conclusion, apart from survival.
+  population: Kaplan-Meier survival over all 68 restorations; 18 patients with 36 restorations at the 6.5-year clinical recall (53% patient recall). A separate trial from the 50-patient one
   comparator: The same cement with selective enamel etching, 82%
 - name: Resin composite inlays, 5 years
   measure_type: RETENTION_RATE
@@ -402,6 +426,12 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: The outcome of the clinical trial showed that, there was neither loss of restorations nor recurrent caries after 5 years for all luting cements groups.
     explanation: No losses in any group.
+  - reference: PMID:34233204
+    reference_title: 'Indirect Resin Composite Inlays Cemented with a Self-adhesive, Self-etch or a Conventional Resin Cement Luting Agent: A 5 Years Prospective Clinical Evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In time, etch-and-rinse resin cement group showed better clinical performance regarding marginal discoloration and marginal adaptation at 5-years recall period.
+    explanation: The etch-and-rinse advantage the description states.
 - name: Resin nanoceramic inlays and onlays luted with a self-adhesive cement after selective enamel etching, 18 months
   measure_type: SURVIVAL_RATE
   value: '94.3'
@@ -602,4 +632,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Answered the first review of PR #81. The 18-month, 39-month and 12.2-year partial crown reports are one trial; the CONTROVERSY and three rows now say so, and the controversy adds the nanoceramic trial in which a self-adhesive cement after selective etching matched a conventional one. Dropped 10-MDP as a component, as no source places it in the cement. Named the cements in the nanoceramic row. Restructured the 6.5-year row, marked two quotes PARTIAL, and noted that the regulatory verification dates are inherited.'
+- timestamp: '2026-11-29T23:56:52+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Carried the second review notes of PR #81: the 6.5-year row now gives the 68-restoration Kaplan-Meier basis and the authors'' conclusion, the 12.2-year row the 48-patient count, and the inlay row quotes the etch-and-rinse conclusion.'
+- timestamp: '2026-11-30T00:01:55+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Answered the review of PR #82: quoted the PMID:26971352 sentence that 48 patients were evaluated at 18 months, so the 12.2-year row''s link between the two counts is sourced.'
 updated_date: '2026-11-29'
