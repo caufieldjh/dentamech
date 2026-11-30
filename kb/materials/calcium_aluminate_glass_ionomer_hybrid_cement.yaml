@@ -1,19 +1,799 @@
 id: OHD:0001008
 name: Calcium aluminate glass ionomer hybrid cement
-description: A dental restoration material containing calcium aluminate, polyacrylic acid with basic ion-leachable glass particles as powder component with water as liquid component to complete the acid-base reaction of glass ionomer and hydration of calcium aluminate cement.
+description: A luting cement that is a hybrid of calcium aluminate and glass ionomer, used for permanent cementation of crowns and bridges; Ceramir C&B (Doxa Dental AB), formerly XeraCem, is the product studied. In one cohort of 38 crowns and bridge abutments in 17 patients, the restorations recalled at 3 years showed no loss of retention, secondary caries or subjective sensitivity. In vitro it formed hydroxyapatite in saliva and phosphate buffered saline, exceeded the ISO compressive strength minimum for water-based cements, and after long-term aging retained lithium disilicate crowns better than Ketac Cem Maxicap; its microleakage results conflict.
+description_evidence:
+- reference: PMID:20128321
+  reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The composition is a hybrid comprised of a calcium aluminate and a glass ionomer.
+  explanation: A hybrid of calcium aluminate and glass ionomer.
+- reference: PMID:23577551
+  reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A clinical validation study was conducted to determine the performance of a new bioactive dental cement (Ceramir C&B, Doxa Dental AB) for permanent cementation.
+  explanation: The product, its maker and its use for permanent cementation.
+- reference: PMID:22040467
+  reference_title: 'Prospective observation of a new bioactive luting cement: 2-year follow-up.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A pilot study was conducted to determine the 2-year clinical performance of a new bioactive dental cement (Ceramir C&B, formerly XeraCem) for permanent cementation.
+  explanation: Formerly XeraCem.
+- reference: PMID:23577551
+  reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A total of 38 crowns and bridges were cemented in 17 patients; 31 of the abutment teeth were vital and seven were non-vital.
+  explanation: The cohort.
+- reference: PMID:23577551
+  reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Three-year recall data yielded no loss of retention, no secondary caries, no marginal discolorations, and no subjective sensitivity.
+  explanation: Three-year outcome.
+- reference: PMID:23056955
+  reference_title: Hydroxyapatite formation on a novel dental cement in human saliva.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Ceramir Crown & Bridge, a bioceramic luting agent intended for permanent cementation of conventional oral prosthetics, was evaluated by immersing discs made from the cement in human saliva and phosphate buffered saline (PBS) for seven days, after which they were dried and analyzed.
+  explanation: Saliva and phosphate buffered saline.
+- reference: PMID:23056955
+  reference_title: Hydroxyapatite formation on a novel dental cement in human saliva.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: All results showed that HA was formed on the surfaces of samples stored in saliva as well as on samples stored in PBS.
+  explanation: Hydroxyapatite formation.
+- reference: PMID:24568170
+  reference_title: Physical properties and comparative strength of a bioactive luting cement.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: All luting cements tested demonstrated compressive strengths well in excess of the ISO requirement for water-based cements of no less than 50 MPa.
+  explanation: Above the ISO minimum of 50 MPa.
+- reference: PMID:33569887
+  reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Cements were Ceramir Crown & Bridge QuikCap (CM) and Ketac Cem Maxicap (KC).
+  explanation: The comparator was Ketac Cem Maxicap.
+- reference: PMID:33569887
+  reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Following long-term aging with monthly thermocycling, lithium disilicate crowns were best retained by CM cement, however both cements are capable of retaining lithium disilicate crowns with preparations of ideal taper and length.
+  explanation: Lithium disilicate crown retention after aging.
+- reference: PMID:20608305
+  reference_title: Sealing properties of a calcium aluminate luting agent.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: A statistical analysis demonstrated that the groups cemented with CM and RX showed no significant difference in microleakage patterns (P>0.05), while both recorded significantly lower microleakage scores (P<0.05) than the group cemented with KC.
+  explanation: Less microleakage than a glass ionomer cement in one study.
+- reference: PMID:34883731
+  reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Ceramir (2.563 ± 0.71) showed the highest microleakage compared to resin (0.70 ± 0.75) and ACTIVA (0.61 ± 0.56).
+  explanation: The highest microleakage of three cements in another.
 record_term:
   id: OHD:0001008
   label: calcium aluminate glass ionomer hybrid cement dental restoration material
 category: HYBRID
+synonyms:
+- calcium aluminate glass ionomer cement
+- calcium aluminate/glass ionomer hybrid
+- calcium aluminate/glass-ionomer cement
+- calcium aluminate-based luting agent
+- bioceramic luting agent
+setting_mechanisms:
+- ACID_BASE_REACTION
+- HYDRATION
+composition:
+- name: Calcium aluminate
+  role: POWDER
+  description: The calcium aluminate part of the hybrid. Recorded as POWDER, following OHD's definition, which puts calcium aluminate in the powder; the sources read name the component but not its form.
+  evidence:
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The composition is a hybrid comprised of a calcium aluminate and a glass ionomer.
+    explanation: Calcium aluminate as one part of the hybrid.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The cement is a new formulation class, which is a hybrid material comprised of calcium aluminate and glass-ionomer components.
+    explanation: Calcium aluminate and glass-ionomer components.
+- name: Glass ionomer component
+  role: POWDER
+  description: The glass ionomer part of the hybrid. Recorded as POWDER, following OHD's definition, which puts the polyacrylic acid and ion-leachable glass in the powder and water as the liquid; the sources read do not describe the glass, the polyacid or the proportions.
+  evidence:
+  - reference: PMID:22040467
+    reference_title: 'Prospective observation of a new bioactive luting cement: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The cement used in this study is a new formulation class, a hybrid material comprising calcium aluminate and glass ionomer.
+    explanation: Glass ionomer as one part of the hybrid.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The cement is a new formulation class, which is a hybrid material comprised of calcium aluminate and glass-ionomer components.
+    explanation: Glass-ionomer components.
+properties:
+- name: Compressive strength
+  property_type: COMPRESSIVE_STRENGTH
+  value: '160'
+  unit: MPa
+  test_method: ISO 9917:2003, slightly modified
+  conditions: 24 hours
+  description: 160 ± 27 MPa, significantly higher than RelyX Luting Cement (96 MPa) and not significantly different from Fuji Plus (138 MPa) or RelyX Unicem (157 MPa); all exceeded the ISO minimum of 50 MPa for water-based cements.
+  evidence:
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: CS was measured according to a slightly modified ISO 9917:2003 for the CC and B specimens.
+    explanation: The test method.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'For the CS, four groups were tested: Group 1-CC and B; Group 2-RelyX Luting Cement; Group 3-Fuji Plus; and Group 4-RelyX Unicem.'
+    explanation: The four cements compared.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The mean and standard deviation after 24 hours were expressed in MPa: Group 1 equals 160 plus or equal to 27; Group 2 equals 96 plus or equal to 10; Group 3 equals 138 plus or equal to 15; Group 4 equals 157 plus or equal to 10.'
+    explanation: Group 1 is Ceramir C&B.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ceramir C and B showed significantly higher CS than RelyX Luting Cement after 24 hours, but was not significantly higher than either Fuji Plus or RelyX Unicem.
+    explanation: The pairwise comparisons.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All luting cements tested demonstrated compressive strengths well in excess of the ISO requirement for water-based cements of no less than 50 MPa.
+    explanation: The ISO minimum.
+- name: Film thickness
+  property_type: FILM_THICKNESS
+  value: '16.8'
+  test_method: ISO 9917:2003
+  conditions: Tested 2 minutes after mixing
+  description: 16.8 ± 0.9, within the requirement of the standard. The abstract gives no unit, so none is recorded.
+  evidence:
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Only CCandB was tested for ST and FT according to ISO 9917:2003.
+    explanation: Tested to ISO 9917:2003.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The FT was tested 2 minutes after mixing.
+    explanation: Timing.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The FT was 16.8 plus or equal to 0.9 and the ST was 4.8 plus or equal to 0.1 min.
+    explanation: The value.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The ST and FT values of CC and B conform to and are within the boundaries of the requirements of the standard.
+    explanation: Within the standard.
+- name: Net setting time
+  property_type: SETTING_TIME
+  value: '4.8'
+  unit: min
+  test_method: ISO 9917:2003
+  description: 4.8 ± 0.1 min, within the requirement of the standard. Clinically, setting time was four minutes.
+  evidence:
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Only CCandB was tested for ST and FT according to ISO 9917:2003.
+    explanation: Tested to ISO 9917:2003.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The FT was 16.8 plus or equal to 0.9 and the ST was 4.8 plus or equal to 0.1 min.
+    explanation: Net setting time.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The ST and FT values of CC and B conform to and are within the boundaries of the requirements of the standard.
+    explanation: Within the standard.
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Working time (two minutes) and setting time (four minutes) were well within normal limits.
+    explanation: Clinical setting time.
+- name: Working time
+  property_type: WORKING_TIME
+  value: '2'
+  unit: min
+  description: Two minutes in clinical use, judged well within normal limits. Excess cement was very easy to remove.
+  evidence:
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Working time (two minutes) and setting time (four minutes) were well within normal limits.
+    explanation: Clinical working time.
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Cement removal was determined to be very easy.
+    explanation: Cement removal.
+- name: Vickers hardness
+  property_type: HARDNESS
+  value: '68.3'
+  unit: HV
+  description: 68.3 ± 17.2, significantly higher than a zinc phosphate cement (Fleck's, 51.4).
+  evidence:
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Vickers hardness for Ceramir C and B was 68.3 plus or equal to 17.2 and was statistically significantly higher (P less than 0.05) than Fleck's Zinc Phosphate cement at Vickers hardness of 51.4 plus or equal to 10.
+    explanation: Hardness against zinc phosphate.
+- name: Expansion
+  property_type: OTHER
+  description: 'No cracks from radial expansion were seen in feldspathic porcelain jacket crowns cemented with it. Recorded as OTHER: no PropertyTypeEnum value covers setting expansion.'
+  evidence:
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Expansion testing included evaluating potential cracks in feldspathic porcelain jacket crowns (PJCs).
+    explanation: The test.
+  - reference: PMID:24568170
+    reference_title: Physical properties and comparative strength of a bioactive luting cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: There was no evidence of cracks due to radial expansion in PJCs by the Ceramir C and B cement.
+    explanation: The result.
+- name: Retention of lithium disilicate crowns
+  property_type: OTHER
+  value: '1.93'
+  unit: MPa
+  conditions: Thermocycled 5000 cycles monthly for 6 months
+  description: 'Removal stress 1.93 MPa (261.4 N), higher than Ketac Cem Maxicap (1.06 MPa, 139.4 N; P < 0.001). This cement stayed mainly on the crown intaglio, Ketac Cem mostly on the prepared tooth. Recorded as OTHER: no PropertyTypeEnum value covers crown retention.'
+  evidence:
+  - reference: PMID:33569887
+    reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Cements were Ceramir Crown & Bridge QuikCap (CM) and Ketac Cem Maxicap (KC).
+    explanation: The cements compared; CM is Ceramir Crown & Bridge QuikCap.
+  - reference: PMID:33569887
+    reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Specimens thermocycled (5-55°C) 5000 cycles monthly for 6 months; otherwise stored in phosphate buffered saline solution.
+    explanation: The aging.
+  - reference: PMID:33569887
+    reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: CM removal stresses and forces (P < 0.001) were higher (1.93 MPa, 261.4 N) compared to KC (1.06 MPa, 139.4 N).
+    explanation: Removal stresses and forces.
+  - reference: PMID:33569887
+    reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: CM cement found principally on crown intaglio, KC found with most cement on prepared tooth.
+    explanation: Where the cement stayed.
+- name: Crown-coping retention
+  property_type: OTHER
+  description: 'Retentive forces comparable to other luting agents, for metal and all-ceramic restorative materials. Recorded as OTHER: no PropertyTypeEnum value covers crown retention.'
+  evidence:
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mean laboratory retentive forces measured for Ceramir C&B were comparable to other currently available luting agents for both metal and all-ceramic indirect restorative materials.
+    explanation: Laboratory retention.
+- name: Shear bond strength to dentin
+  property_type: BOND_STRENGTH
+  value: '4.87'
+  unit: MPa
+  description: Median 4.87 MPa on untreated dentin, against 14.13 MPa for a resin cement, 7.05 MPa for a resin-modified glass ionomer and 3.86 MPa for a glass ionomer cement. Grape seed extract pretreatment at 6.5% and 12.5% gave 6.21 and 5.40 MPa.
+  evidence:
+  - reference: PMID:31443373
+    reference_title: Comparison of the Effect of Proanthocyanidin Surface Treatments on Shear Bond Strength of Different Cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study aimed to compare the effect of proanthocyanidin-rich grape seed extract (Pa-rich GSE) in two different concentrations on the bond strength to dentin tissue for four different cement groups (resin cement (P), resin modified glass ionomer cement (K), calcium aluminate glass ionomer cement (C), glass ionomer cement (G)).
+    explanation: C is the calcium aluminate glass ionomer cement.
+  - reference: PMID:31443373
+    reference_title: Comparison of the Effect of Proanthocyanidin Surface Treatments on Shear Bond Strength of Different Cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Median shear bond strength (in MPa) of CP, CK, CC, CG groups were 14.13, 7.05, 4.87, 3.86; for the P6.5, G6.5, C6.5, K6.5 groups they were 13.98, 13.42, 6.21, 3.27; and for the P12.5, C12.5, K12.5, G12.5 groups they were 15.08, 5.40, 3.10, 0.00, respectively.
+    explanation: CC is its control group; C6.5 and C12.5 the pretreated groups.
+- name: Bond to zirconia, failure mode
+  property_type: BOND_STRENGTH
+  description: Failures of Ceramir bonded to zirconia were mixed. No strength value is given in the abstract.
+  evidence:
+  - reference: PMID:30505365
+    reference_title: Evaluation of the Effect of Glow Discharge Plasma Surface Treatment on Bonding Cements to Zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mixed failure was observed among the three specimen including Rely X Unicem 2, Multilink Auto-mix and Ceramir.
+    explanation: Failure mode.
+- name: Bacterial microleakage under gold copings
+  property_type: OTHER
+  conditions: Thermocycled 2000 times; bacterial leakage for 60 days
+  description: 'No different from a resin-modified glass ionomer (Rely X Luting Plus) and lower than a glass ionomer cement (Ketac-Cem). Recorded as OTHER: no PropertyTypeEnum value covers microleakage.'
+  evidence:
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Thirty teeth were randomly assigned to three groups of 10: Group 1: Ceramir C&B (CM), a calcium aluminate/glass ionomer hybrid (formerly XeraCem), Group 2: Ketac-Cem (KC), a glass-ionomer cement (control) and Group 3: Rely X Luting Plus (RX), a resin-modified glass-ionomer cement.'
+    explanation: The groups.
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Gold copings were fabricated in a Type III alloy using standardized laboratory methods.
+    explanation: Gold copings.
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After cementation the samples were allowed to bench set for 10 minutes, after which they were subjected to thermal cycling (x2000, between 5 and 55 degrees C, dwell time 35 seconds) and then stored in sterile phosphate buffer for 7 days at 37 degrees C.
+    explanation: Thermocycling.
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After sterilization the specimens were subjected to bacterial microleakage in a dual chamber apparatus for a period of 60 days.
+    explanation: The test.
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A statistical analysis demonstrated that the groups cemented with CM and RX showed no significant difference in microleakage patterns (P>0.05), while both recorded significantly lower microleakage scores (P<0.05) than the group cemented with KC.
+    explanation: The result.
+- name: Microleakage under all-ceramic crowns
+  property_type: OTHER
+  value: '2.563'
+  conditions: Thermocycled 30,000 cycles; micro-CT
+  description: '2.563 ± 0.71, the highest of three cements, against a resin cement (Multilink N, 0.70) and ACTIVA (0.61). The abstract gives no unit. Recorded as OTHER: no PropertyTypeEnum value covers microleakage.'
+  evidence:
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'All prepared specimens were randomly distributed to three groups (n = 20) based on the type of cement, Group 1: resin cement (Multilink N); Group 2: polymeric bioactive cement (ACTIVA); Group 3: polymeric bioactive cement (Ceramir).'
+    explanation: The groups.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All specimens were aged using thermocycling for 30,000 cycles (5-55 °C, dwell time 30 s).
+    explanation: The aging.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: These specimens were tested using the universal testing machine for fracture strength and with a micro-CT for microleakage.
+    explanation: Micro-CT.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ceramir (2.563 ± 0.71) showed the highest microleakage compared to resin (0.70 ± 0.75) and ACTIVA (0.61 ± 0.56).
+    explanation: The result.
+- name: Fracture load of cemented all-ceramic crowns
+  property_type: OTHER
+  value: '39.8'
+  description: '39.8 ± 9.16, the lowest of three cements; the resin cement was highest at 49.5. The abstract gives no unit. Recorded as OTHER: no PropertyTypeEnum value covers the fracture load of a cemented crown.'
+  evidence:
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Seventy-five extracted premolar teeth were tested for fracture loads and microleakage in all-ceramic crowns cemented with two types of polymeric bioactive cements and resin cements.
+    explanation: Premolars with all-ceramic crowns.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'All prepared specimens were randomly distributed to three groups (n = 20) based on the type of cement, Group 1: resin cement (Multilink N); Group 2: polymeric bioactive cement (ACTIVA); Group 3: polymeric bioactive cement (Ceramir).'
+    explanation: The groups.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The highest and lowest means for fracture loads were observed in resin cements (49.5 ± 8.85) and Ceramir (39.8 ± 9.16), respectively.
+    explanation: The result.
+- name: Hydroxyapatite formation
+  property_type: OTHER
+  description: 'Discs immersed for seven days in human saliva or phosphate buffered saline formed hydroxyapatite on their surfaces. Recorded as OTHER: no PropertyTypeEnum value covers bioactivity.'
+  evidence:
+  - reference: PMID:23056955
+    reference_title: Hydroxyapatite formation on a novel dental cement in human saliva.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ceramir Crown & Bridge, a bioceramic luting agent intended for permanent cementation of conventional oral prosthetics, was evaluated by immersing discs made from the cement in human saliva and phosphate buffered saline (PBS) for seven days, after which they were dried and analyzed.
+    explanation: The test.
+  - reference: PMID:23056955
+    reference_title: Hydroxyapatite formation on a novel dental cement in human saliva.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All results showed that HA was formed on the surfaces of samples stored in saliva as well as on samples stored in PBS.
+    explanation: The result.
+- name: Antibacterial activity against Streptococcus mutans
+  property_type: ANTIBACTERIAL_ACTIVITY
+  description: In a direct contact test, second strongest of six materials after a calcium aluminate reference cement, followed by RelyX Unicem; Ketac Cem and Harvard Cement were no better than the PMMA control. Basic materials were more antibacterial than acidic ones.
+  evidence:
+  - reference: PMID:22505901
+    reference_title: 'Antibacterial properties of dental luting agents: potential to hinder the development of secondary caries.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A modified direct contact test was used to evaluate the antibacterial properties of four commercially available dental luting agents (RelyX Unicem, Ketac Cem, Ceramir Crown & Bridge and Harvard Cement) and two reference materials (glass-ionomer cement and calcium aluminate cement) compared to a negative-control material (PMMA).
+    explanation: The materials.
+  - reference: PMID:22505901
+    reference_title: 'Antibacterial properties of dental luting agents: potential to hinder the development of secondary caries.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Streptococcus mutans bacteria were placed in direct contact with specimens that had been aged for 10 min, 1 day, and 7 days, in order to test the antibacterial properties of the materials.
+    explanation: The test.
+  - reference: PMID:22505901
+    reference_title: 'Antibacterial properties of dental luting agents: potential to hinder the development of secondary caries.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Strongest antibacterial properties were found for calcium aluminate cement, followed by Ceramir Crown & Bridge and RelyX Unicem.
+    explanation: The ranking.
+  - reference: PMID:22505901
+    reference_title: 'Antibacterial properties of dental luting agents: potential to hinder the development of secondary caries.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ketac Cem, Harvard Cement, and the reference glass-ionomer cement showed bacteria content either higher than or not significantly different from the PMMA control in all instances.
+    explanation: Ketac Cem and Harvard Cement.
+  - reference: PMID:22505901
+    reference_title: 'Antibacterial properties of dental luting agents: potential to hinder the development of secondary caries.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No correlation between either acidic materials or fluoride release and antibacterial properties could be seen; rather, basic materials showed stronger antibacterial properties.
+    explanation: Basic materials stronger.
+- name: Inhibition of root dentin demineralization
+  property_type: OTHER
+  value: '3800'
+  unit: μm2
+  conditions: 30 days of demineralization-remineralization cycling
+  description: 'Net inhibition area 3800 ± 1900 μm2, below a resin-modified glass ionomer (Rely X Luting Plus, 7700) and above a self-adhesive resin cement (Rely X Unicem 2, -2000). Recorded as OTHER: no PropertyTypeEnum value covers demineralization inhibition.'
+  evidence:
+  - reference: PMID:32820865
+    reference_title: Inhibition of root dentin demineralization by ion releasing cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Fifty molars were prepared at the cementum-enamel junction (n = 10) and restored with three bioactive cements (Activa Bioactive Cement, ACT; Ceramir Crown and Bridge, CER; and Theracem, THE), a self-adhesive resin cement (Rely X Unicem 2, UNI), and a RMGI cement (Rely X Luting Plus, LUT).
+    explanation: The materials; CER is Ceramir Crown and Bridge.
+  - reference: PMID:32820865
+    reference_title: Inhibition of root dentin demineralization by ion releasing cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Specimens were cycled for 30 days between a demineralization solution
+    explanation: The cycling.
+  - reference: PMID:32820865
+    reference_title: Inhibition of root dentin demineralization by ion releasing cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Significant differences were found between materials for "inhibition/wall lesion" areas in root dentin (P < .001) and ranked as (μm2 , mean ± SD): LUT (7700 ± 2500) > CER (3800 ± 1900), THE (2100 ± 2600), and ACT (1400 ± 700) > UNI (-2000 ± 1700).'
+    explanation: The areas.
+  - reference: PMID:32820865
+    reference_title: Inhibition of root dentin demineralization by ion releasing cements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bioactive cements showed net areas of demineralization inhibition albeit at a lower level than a reference RMGI cement.
+    explanation: Below the resin-modified glass ionomer.
+- name: Residual excess cement on implant crowns
+  property_type: OTHER
+  description: 'After cementing zirconia crowns on implant abutments, less excess cement remained than with zinc phosphate. Recorded as OTHER: no PropertyTypeEnum value covers residual excess cement.'
+  evidence:
+  - reference: PMID:33510129
+    reference_title: The influence of two different cements on remaining cement excess in cement-retained implant-supported zirconia crowns. An in vitro study.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Twenty zirconia crowns were cemented on dental implant abutments using a calcium aluminate glass ionomer cement (n = 10) and zinc phosphate cement (n = 10).
+    explanation: The test.
+  - reference: PMID:33510129
+    reference_title: The influence of two different cements on remaining cement excess in cement-retained implant-supported zirconia crowns. An in vitro study.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Zinc phosphate cement had a significantly greater amount of remaining cement excess than calcium aluminate glass ionomer cement in terms of total number of pixels (p = 0.002) and amount in grams (p = 0.005).
+    explanation: The result.
+clinical_uses:
+- name: Permanent cementation of crowns and bridges
+  use_context: LUTING
+  description: Used clinically for high-gold alloy and porcelain-fused-to-metal crowns and bridges, and tested in vitro under lithium disilicate and other all-ceramic crowns.
+  evidence:
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study examined the performance of Ceramir Crown & Bridge after cementation of high-gold alloy and porcelain-fused-to-metal (PFM) single crowns and bridges.
+    explanation: Gold alloy and PFM crowns and bridges.
+  - reference: PMID:23056955
+    reference_title: Hydroxyapatite formation on a novel dental cement in human saliva.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ceramir Crown & Bridge, a bioceramic luting agent intended for permanent cementation of conventional oral prosthetics, was evaluated by immersing discs made from the cement in human saliva and phosphate buffered saline (PBS) for seven days, after which they were dried and analyzed.
+    explanation: Intended for permanent cementation of prosthetics.
+  - reference: PMID:33569887
+    reference_title: Long-term retention of lithium disilicate crowns with a current bioactive cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Following long-term aging with monthly thermocycling, lithium disilicate crowns were best retained by CM cement, however both cements are capable of retaining lithium disilicate crowns with preparations of ideal taper and length.
+    explanation: Lithium disilicate crowns.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Seventy-five extracted premolar teeth were tested for fracture loads and microleakage in all-ceramic crowns cemented with two types of polymeric bioactive cements and resin cements.
+    explanation: All-ceramic crowns.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'All prepared specimens were randomly distributed to three groups (n = 20) based on the type of cement, Group 1: resin cement (Multilink N); Group 2: polymeric bioactive cement (ACTIVA); Group 3: polymeric bioactive cement (Ceramir).'
+    explanation: Ceramir is one of the cements.
+- name: Cementation of implant-supported crowns
+  use_context: LUTING
+  description: Proposed for cement-retained implant restorations because less excess cement remains; tested only in vitro.
+  evidence:
+  - reference: PMID:33510129
+    reference_title: The influence of two different cements on remaining cement excess in cement-retained implant-supported zirconia crowns. An in vitro study.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Twenty zirconia crowns were cemented on dental implant abutments using a calcium aluminate glass ionomer cement (n = 10) and zinc phosphate cement (n = 10).
+    explanation: Zirconia crowns on implant abutments.
+  - reference: PMID:33510129
+    reference_title: The influence of two different cements on remaining cement excess in cement-retained implant-supported zirconia crowns. An in vitro study.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Calcium aluminate glass ionomer cement may be a more suitable choice for cement-retained dental implant restorations, and possibly reduce the risk of complications related to cement excess such as peri-implant disease.
+    explanation: The proposal.
+clinical_performance:
+- name: Crowns and bridges, 3 years, retention
+  measure_type: RETENTION_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 3.0
+  population: 38 crowns and bridge abutments in 17 patients; 13 patients recalled at 3 years, with 14 crowns, four three-unit bridges (eight abutments) and one two-unit splint
+  description: No loss of retention, secondary caries, marginal discoloration or subjective sensitivity at 3 years; all restorations rated excellent for marginal integrity. The same cohort is reported at 1 year and 2 years, with no retentive failures at either recall; it is one cohort, not three.
+  evidence:
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 38 crowns and bridges were cemented in 17 patients; 31 of the abutment teeth were vital and seven were non-vital.
+    explanation: The cohort.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen of 17 subjects and 13 of 17 patients were also available for subsequent comprehensive 1- and 2-year recall examination, and 13 patients were available for a 3-year recall examination.
+    explanation: Patients at each recall.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Restorations available for the 3-year recall examination included 14 single-unit full-coverage crown restorations, four three-unit bridges comprising eight abutments, and one two-unit splint.
+    explanation: Restorations at 3 years.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Three-year recall data yielded no loss of retention, no secondary caries, no marginal discolorations, and no subjective sensitivity.
+    explanation: No loss of retention; recorded as 100% of those recalled.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All restorations rated excellent for marginal integrity.
+    explanation: Marginal integrity.
+  - reference: PMID:20162930
+    reference_title: One year clinical performance and post-operative sensitivity of a bioactive dental luting cement--a prospective clinical study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The study was performed on 38 crown and bridge abutments in 17 patients.
+    explanation: The same cohort size at 1 year.
+  - reference: PMID:20162930
+    reference_title: One year clinical performance and post-operative sensitivity of a bioactive dental luting cement--a prospective clinical study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 12 months no retentive failures were recorded and no subjective sensitivity reported.
+    explanation: No retentive failures at 12 months.
+  - reference: PMID:22040467
+    reference_title: 'Prospective observation of a new bioactive luting cement: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No retentive failures or sensitivity were recorded at 2-year recall.
+    explanation: No retentive failures at 2 years.
+- name: Crowns and bridges, tooth sensitivity and gingival index over 3 years
+  measure_type: OTHER
+  follow_up_years: 3.0
+  population: 38 crowns and bridge abutments in 17 patients
+  description: 'Mean VAS tooth sensitivity fell from 7.63 mm at baseline to 0.00 mm at 2 and 3 years; mean gingival index fell from 0.56 to 0.07 at 3 years. Recorded as OTHER: the source gives score trends, not a rate.'
+  evidence:
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Average visual analogue scale (VAS) score for tooth sensitivity decreased from 7.63 mm at baseline to 0.44 mm at 6-month recall, 0.20 mm at 1-year recall, and 0.00 mm at 2- and 3-year recall.
+    explanation: Sensitivity scores.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Average gingival index (GI) score for gingival inflammation decreased from 0.56 at baseline to 0.11 at 6-month recall, 0.16 at 1-year recall, 0.21 at 2-year recall, and 0.07 at 3-year recall.
+    explanation: Gingival index.
+  - reference: PMID:23577551
+    reference_title: A bioactive dental luting cement--its retentive properties and 3-year clinical findings.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 38 crowns and bridges were cemented in 17 patients; 31 of the abutment teeth were vital and seven were non-vital.
+    explanation: The cohort.
+adverse_effects:
+- name: Post-cementation sensitivity
+  effect_category: PULPAL_RESPONSE
+  frequency: 4 of 17 patients
+  description: 'Low-grade, reported after seven days, and transient: three cases followed hyperocclusion and went after adjustment, one followed pressure from a three-unit bridge and went without intervention.'
+  evidence:
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirteen of 17 patients reported no post-cementation sensitivity after seven days; four reported a low-grade sensitivity.
+    explanation: Frequency.
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of the four sensitivity cases, three were related to hyperocclusion, which disappeared spontaneously after adjustment.
+    explanation: Three cases from hyperocclusion.
+  - reference: PMID:20128321
+    reference_title: Clinical performance of a bioactive dental luting cement--a prospective clinical pilot study.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One case was due to post-cementation pressure from a three-unit bridge, which disappeared without intervention.
+    explanation: One from bridge pressure.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3275'
+  regulation_title: Dental cement other than zinc oxide-eugenol
+  device_class: CLASS_II
+  product_codes:
+  - EMA
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: Paragraph (b) of the regulation. Its device is every dental cement other than zinc oxide-eugenol intended, among other uses, to affix crowns or bridges, which by its wording covers a calcium aluminate glass ionomer luting cement. No regulation names calcium aluminate glass ionomer cement on its own, and no 510(k) was looked up to confirm how a product was cleared. MZW and NEA, also under 872.3275, are not dental restorative uses.
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class II.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMA cement, dental Dental cement 872.3275 2
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+standards:
+- identifier: ISO 9917-1:2025
+  title: Dentistry - Water-based cements - Part 1 - Acid-base cements
+  organization: ISO
+  url: https://www.iso.org/standard/76037.html
+discussions:
+- discussion_id: microleakage-calcium-aluminate-glass-ionomer
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: Under gold copings, bacterial microleakage was no different from a resin-modified glass ionomer and lower than a glass ionomer cement (PMID:20608305). Under all-ceramic crowns after 30,000 thermocycles, it had the highest microleakage of three cements (PMID:34883731). The crowns, the aging and the leakage tests differ.
+  rationale: Sealing is a main claim for a bioactive luting cement, and the two studies point opposite ways.
+  evidence:
+  - reference: PMID:20608305
+    reference_title: Sealing properties of a calcium aluminate luting agent.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A statistical analysis demonstrated that the groups cemented with CM and RX showed no significant difference in microleakage patterns (P>0.05), while both recorded significantly lower microleakage scores (P<0.05) than the group cemented with KC.
+    explanation: Lower leakage than a glass ionomer.
+  - reference: PMID:34883731
+    reference_title: 'Polymer-Based Bioactive Luting Agents for Cementation of All-Ceramic Crowns: An SEM, EDX, Microleakage, Fracture Strength, and Color Stability Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ceramir (2.563 ± 0.71) showed the highest microleakage compared to resin (0.70 ± 0.75) and ACTIVA (0.61 ± 0.56).
+    explanation: Highest leakage of three.
+- discussion_id: clinical-evidence-calcium-aluminate-glass-ionomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: The only clinical data found are one uncontrolled cohort of 38 abutments in 17 patients, reported at 6 months, 1, 2 and 3 years by the same authors (PMID:20128321, PMID:20162930, PMID:22040467, PMID:23577551). No randomised trial against another luting cement was found. A split-mouth trial of a "bioactive cement" for paediatric zirconia crowns (PMID:31845435) does not name its cement in the abstract, so it is not recorded here.
+  rationale: Retention, caries and sensitivity outcomes rest on a small cohort without a comparator.
+- discussion_id: bioactivity-calcium-aluminate-glass-ionomer
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: Ceramir Crown & Bridge formed hydroxyapatite in saliva and phosphate buffered saline (PMID:23056955). A study of an unnamed "bioceramic cement" for zirconia found no apatite in simulated body fluid after 30 days (PMID:31326146); its abstract does not say which product, so it is not recorded as evidence. Whether apatite forms at the cement-tooth interface in vivo is not shown by any source read.
+  rationale: The bioactive claim rests on one in vitro surface study.
+- discussion_id: chemistry-calcium-aluminate-glass-ionomer
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - setting_mechanisms
+  prompt: No source read describes the glass, the polyacid, the proportions of the two parts, the setting reactions, the pH during setting, solubility or cytotoxicity. The composition and setting mechanisms follow OHD's definition.
+  rationale: A manufacturer's safety data sheet or a materials-science paper on the hybrid would supply them.
+notes: 'Parent. OHD''s only is_a parent of OHD:0001008 is dental restoration material (OHD:0000000), checked with term-parents and term-ancestors; OHD does not place it under acid-base cement or glass ionomer cement, so the seeded parent is kept.
+
+  Setting mechanisms. ACID_BASE_REACTION and HYDRATION follow OHD''s definition (the glass ionomer acid-base reaction and the hydration of calcium aluminate); no source read describes the setting.
+
+  Chemicals. No CHEBI term for calcium aluminate was found with search-term, so the components are unbound.
+
+  Products. Ceramir Crown & Bridge (Ceramir C&B, formerly XeraCem) and Ceramir Crown & Bridge QuikCap, from Doxa Dental AB, appear in the sources, but no 510(k) was looked up, so no products are listed. Ceramir Protect LC and Ceramir Bioceramic Implant Cement also appear in the literature, but their abstracts do not say they are this hybrid, so they are not used.
+
+  Standards. Compressive strength, film thickness and setting time were tested to ISO 9917:2003 (PMID:24568170); ISO 9917-1:2025 is the current standard for acid-base cements.
+
+  Product code evidence. The FDA product classification quote is the one on Acid-base cement; url: references are checked by people, not machines.'
 parents:
-  - OHD:0000000
+- OHD:0000000
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Calcium_Aluminate_Glass_Ionomer_Hybrid_Cement.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Calcium_Aluminate_Glass_Ionomer_Hybrid_Cement.
+- timestamp: '2026-11-30T01:33:48+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description, synonyms, setting mechanisms, two components, seventeen properties, two clinical uses, two clinical performance rows from the one 3-year cohort, post-cementation sensitivity, the 872.3275(b) entry, ISO 9917-1 and four discussions. Parent kept at the root after checking OHD. Set to PROPOSED.'
+updated_date: '2026-11-30'

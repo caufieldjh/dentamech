@@ -381,3 +381,34 @@ PMID:8941827	2026-11-30	ACCEPT	Marginal adaptation and porosity of two glass-cer
 DOI:10.1016/s0142-9612(02)00638-5	2026-11-30	REJECT	Abstract gives no result specific to Ketac Silver or Miracle Mix; only correlations across 15 materials.		
 DOI:10.1016/j.prosdent.2006.08.011	2026-11-30	REJECT	Abstract does not report alpha-Silver separately from the other conventional glass ionomers.		
 PMID:2978277	2026-11-30	DEFER	No abstract in PubMed; full text not held.		
+PMID:20128321	2026-11-30	ACCEPT	Six-month pilot of the Ceramir C&B cohort; source for composition, handling times and post-cementation sensitivity.	calcium_aluminate_glass_ionomer_hybrid_cement	
+PMID:20162930	2026-11-30	ACCEPT	One-year report of the same 17-patient cohort; used for retention at 12 months.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1111/j.1532-849x.2011.00790.x	2026-11-30	ACCEPT	Two-year report of the same cohort; used for former name XeraCem and 2-year retention.	calcium_aluminate_glass_ionomer_hybrid_cement	
+PMID:23577551	2026-11-30	ACCEPT	Three-year report of the same cohort plus lab coping retention; main clinical performance source.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1111/jerd.12718	2026-11-30	ACCEPT	In vitro retention of lithium disilicate crowns after six months of aging, against a glass ionomer luting cement.	calcium_aluminate_glass_ionomer_hybrid_cement	
+PMID:20608305	2026-11-30	ACCEPT	Bacterial microleakage under gold copings against glass ionomer and resin-modified glass ionomer.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.5402/2012/624056	2026-11-30	ACCEPT	Surface hydroxyapatite formation in saliva and buffered saline.	calcium_aluminate_glass_ionomer_hybrid_cement	
+PMID:24568170	2026-11-30	ACCEPT	Compressive strength, film thickness, setting time, hardness and expansion to ISO 9917.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1155/2012/529495	2026-11-30	ACCEPT	Direct contact antibacterial test against S. mutans across luting agents.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.3390/polym13234227	2026-11-30	ACCEPT	Microleakage and fracture load of all-ceramic crowns; conflicts with the gold coping leakage study.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1111/jerd.12645	2026-11-30	ACCEPT	Root dentin demineralization inhibition at crown margins, ranked against RMGI and resin cements.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.2174/1874210601812010846	2026-11-30	ACCEPT	Zirconia bonding; used only for the failure mode of this cement.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1038/s41405-021-00063-8	2026-11-30	ACCEPT	Residual excess cement on implant-supported zirconia crowns against zinc phosphate.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.3390/ma12172676	2026-11-30	ACCEPT	Shear bond strength to dentin with grape seed extract pretreatment; control values used.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1111/ipd.12607	2026-11-30	DEFER	Paediatric zirconia crown trial of an unnamed bioactive cement; named in a discussion only, not used as evidence.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1016/j.prosdent.2019.04.016	2026-11-30	DEFER	Unnamed bioceramic cement on zirconia, no apatite in SBF; named in a discussion only until the product is confirmed.	calcium_aluminate_glass_ionomer_hybrid_cement	
+DOI:10.1007/s10266-025-01218-x	2026-11-30	DEFER	Implant cement removal with a Ceramir implant product; abstract does not say it is the calcium aluminate glass ionomer hybrid.		
+PMID:35799338	2026-11-30	REJECT	Pulp capping materials; the Ceramir product here is a light-cured liner, not this luting hybrid.		
+PMID:25283046	2026-11-30	REJECT	Case report with no abstract to quote.		
+PMID:24791298	2026-11-30	REJECT	Narrative article with no abstract to quote.		
+PMID:23931266	2026-11-30	REJECT	Case-based review of monolithic zirconia; abstract does not name or describe the cement.		
+DOI:10.3390/children13091187	2026-11-30	DEFER	Calibra Bio on preformed metal crowns; abstract calls it calcium aluminate but not a glass ionomer hybrid.		
+DOI:10.11607/ijp.5469	2026-11-30	DEFER	Finite element model with a calcium aluminate-based cement; unclear whether it is this hybrid, and properties are modelled.		
+DOI:10.1116/1.4862096	2026-11-30	DEFER	Electron tomography method paper on calcium aluminate and glass ionomer luting agents; no finding about this material.		
+DOI:10.1111/jerd.12069	2026-11-30	REJECT	Review part I on calcium silicate materials; not about this hybrid.		
+DOI:10.1111/jerd.12066	2026-11-30	DEFER	Review part II on calcium aluminate materials; abstract has no quotable finding, full text could describe composition.		
+DOI:10.4012/dmj.2016-369	2026-11-30	REJECT	Calcium aluminate as a filler in a resin sealant; a different material.		
+DOI:10.1007/s40368-024-00926-2	2026-11-30	DEFER	Paediatric zirconia crown tensile bond with an unnamed bioactive cement.		
+DOI:10.1007/s40368-024-00890-x	2026-11-30	DEFER	Paediatric zirconia crown tensile bond with an unnamed bioactive cement.		
+DOI:10.3390/medicina60101622	2026-11-30	DEFER	Osteoblast mineralization with a nano-integrated bioceramic cement; product not named in the abstract.		
+DOI:10.4047/jap.2015.7.1.21	2026-11-30	REJECT	Temporary cements only; this material is not tested.		
