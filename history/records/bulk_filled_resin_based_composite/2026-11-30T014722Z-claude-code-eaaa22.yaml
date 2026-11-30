@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-11-30T014722Z-claude-code-eaaa22
+  timestamp: '2026-11-30T01:47:22Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #86 review on Bulk-filled resin-based composite.'
+  details: 'Cytotoxicity adverse effect now reports both halves of PMID:36990756: no composite cytotoxic
+    on day 1, but ACTIVA Bioactive Restorative below 70% cell viability on day 7, with the methods sentence
+    naming the products. The restorative-time row says the meta-analysis (PMID:31560449) searched clinical
+    trials and laboratory studies and is not clinical evidence on its own. The initiator component is
+    narrowed to light-cured products. The shrinkage description notes PMID:42642288''s contradiction (lower
+    shrinkage, then ''despite higher volume shrinkage''). Correction to the earlier history record: the
+    872.3690 product-code quote was carried over from the Resin-based composite record, as the record''s
+    notes say, not from Compomer. 128 quotes machine-checked. No new papers.'
