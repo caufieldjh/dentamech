@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: flowable_resin_based_composite
+  path: kb/materials/flowable_resin_based_composite.yaml
+session:
+  id: 2026-11-30T022513Z-claude-code-a10777
+  timestamp: '2026-11-30T02:25:13Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/87
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the last #87 review note on Flowable resin-based composite.'
+  details: The 4-year lost-restoration quote (17 of 183, PMID:39147655) under the Loss of retention adverse
+    effect set to PARTIAL, because the total includes the ormocer-based flowable arm; this matches the
+    same trial's retention row. No new papers.

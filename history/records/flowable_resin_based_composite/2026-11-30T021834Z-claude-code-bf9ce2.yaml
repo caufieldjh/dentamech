@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: flowable_resin_based_composite
+  path: kb/materials/flowable_resin_based_composite.yaml
+session:
+  id: 2026-11-30T021834Z-claude-code-bf9ce2
+  timestamp: '2026-11-30T02:18:34Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #87 review notes on Flowable resin-based composite.'
+  details: 'Standard given as ISO 4049, without the 2019 edition no source names. The pooled fracture-toughness
+    quote (seven pairs including an ormocer and a compomer) and the 4-year retention quote (which includes
+    an ormocer arm) set to PARTIAL with reasons. Value removed from the 2.2% Class II row, which is pooled
+    across lined and unlined restorations. Swapped explanations in Viscosity and flow fixed. The general
+    methacrylate monomers item, which repeated the Bis-GMA, TEGDMA and UDMA items, removed. New KNOWLEDGE_GAP
+    quoting 21 CFR 872.3765 (pit and fissure sealant, Class II): no 510(k) or product code was looked
+    up, so no second regulatory entry. New CURATION_TODO for a TEGDMA ChEBI term: searches for the exact
+    name, partial labels and an IUPAC-style name found none. The CFR quote in the discussion was checked
+    against the cached eCFR text by hand, since just validate does not check discussion evidence. 122
+    quotes machine-checked. No new papers.'
