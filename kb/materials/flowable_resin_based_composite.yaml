@@ -823,10 +823,10 @@ adverse_effects:
     explanation: 183 restorations.
   - reference: PMID:39147655
     reference_title: 'Influence of different viscosity and chemical composition of flowable composite resins: A 48-month split-mouth double-blind randomized clinical trial.'
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: HUMAN_CLINICAL
     snippet: 'After 48 months, 17 restorations were lost: LVM 6, HVM 9, ORM 2.'
-    explanation: 4-year losses by material; HVM is the high-viscosity flowable.
+    explanation: '4-year losses by material; HVM is the high-viscosity flowable. PARTIAL: the total includes the ormocer-based flowable arm, not a methacrylate resin-based composite.'
 - name: Marginal staining and colour change
   effect_category: ESTHETIC
   description: Deterioration tended to be more along enamel than dentine margins at 5 years. A highly filled flowable had more colour-match changes than its paste counterpart at 2 years, with no significant difference. Clinical reports of wear and staining in highly filled flowables prompted a systematic review.
@@ -1058,4 +1058,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review notes from #87: ISO 4049 without an unsourced year; pooled fracture-toughness quote and the ormocer-including retention quote set to PARTIAL; value removed from the pooled 2.2% row; swapped explanations fixed; duplicate methacrylate item removed; a KNOWLEDGE_GAP quoting 21 CFR 872.3765 for sealant use; a CURATION_TODO for a TEGDMA ChEBI term.'
+- timestamp: '2026-11-30T02:24:57+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review note from #87: the 4-year lost-restoration count in Loss of retention set to PARTIAL, since it includes the ormocer arm, matching the retention row.'
 updated_date: '2026-11-30'
