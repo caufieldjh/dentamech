@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-11-30T022301Z-claude-code-0603ff
+  timestamp: '2026-11-30T02:23:01Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/86
+events:
+- type: EDIT
+  outcome: needs_followup
+  summary: Logged two papers considered for Bulk-filled resin-based composite.
+  details: 'Fetched PMID:42234256 (1-year RCT of self-cure, dual-cure and light-cure bulk-fill) and PMID:39462873
+    (10-year mapping review), which were seen only by title during curation, and logged both as DEFER.
+    Follow-up: read both in the next change to the record; the dual-cure arm could support DUAL_CURED.
+    The record itself is unchanged.'
