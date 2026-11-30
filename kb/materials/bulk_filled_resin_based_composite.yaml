@@ -60,7 +60,7 @@ composition:
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: In bulk-fill composites, DC decreased and monomer elution increased with increasing depth.
-    explanation: Monomer elution from bulk-fill composites, so the matrix is a monomer system.
+    explanation: Monomers elute from bulk-fill composites. That the matrix is a monomer system is inferred from this; no source read describes the matrix directly.
   - reference: PMID:37138762
     reference_title: 'Contemporary flowable bulk-fill resin-based composites: a systematic review.'
     supports: PARTIAL
@@ -211,7 +211,7 @@ properties:
   property_type: POLYMERIZATION_SHRINKAGE
   value: 3.2 (flowable base), 1.9 (full-body)
   unit: '%'
-  description: 'From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%. The same review contradicts itself: its next sentence says the bulk-fills reached their lower shrinkage stress despite higher volume shrinkage than conventional composites.'
+  description: 'From weighted regression across in vitro studies, both forms shrank significantly less than their conventional counterparts (conventional flowable 3.5%, viscous universal composite 2.3%). A study of three bulk-fill products found shrinkage comparable to their conventional counterparts. Flowable products ranged from 1.26 to 10.45%. The weighted-regression review (PMID:42642288) contradicts itself: its next sentence says the bulk-fills reached their lower shrinkage stress despite higher volume shrinkage than conventional composites.'
   evidence:
   - reference: PMID:42642288
     reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
@@ -245,10 +245,10 @@ properties:
     explanation: Range for flowable products.
   - reference: PMID:42642288
     reference_title: 'Mechanical properties and clinical survival of bulk-fill composites: A systematic review with mAFR analysis.'
-    supports: SUPPORT
+    supports: REFUTE
     evidence_source: SYSTEMATIC_REVIEW
     snippet: The Flowable base bulk-fills achieved the significantly lowest shrinkage stress (2.4 MPa), followed by the Full-body bulk-fills (2.6 MPa), despite higher volume shrinkage compared to conventional composites.
-    explanation: The contradicting sentence.
+    explanation: 'The contradicting sentence. REFUTE: against the recorded values it says bulk-fill shrinks more than conventional composite.'
 - name: Polymerization shrinkage stress
   property_type: SHRINKAGE_STRESS
   value: 2.4 (flowable base), 2.6 (full-body)
@@ -1097,4 +1097,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review note from #86: the Depth of cure property now carries the counter-finding of PMID:36990756 (4 mm ratio inadequate for all three bulk-fill products; 2 mm inadequate for ACTIVA), matching the depth-of-cure CONTROVERSY.'
+- timestamp: '2026-11-30T02:27:46+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review notes from #86: the shrinkage description names PMID:42642288 as the self-contradicting review; its ''higher volume shrinkage'' quote is now REFUTE against the recorded values; the matrix explanation says its monomer-system reading is an inference.'
 updated_date: '2026-11-30'

@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-11-30T022803Z-claude-code-94f06e
+  timestamp: '2026-11-30T02:28:03Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/86
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed further #86 review notes on Bulk-filled resin-based composite.'
+  details: The Polymerization shrinkage description now names PMID:42642288 as the review that contradicts
+    itself. Its 'despite higher volume shrinkage' quote is REFUTE, since against the recorded values it
+    says bulk-fill shrinks more. The matrix component's explanation says that reading the matrix as a
+    monomer system is an inference from monomer elution. No new papers; 131 quotes machine-checked.
