@@ -124,7 +124,7 @@ clinical_performance:
         reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
-        snippet: 'or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
+        snippet: 'overall mean MBL showed no statistically significant difference between groups at ... or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
         explanation: Overall (mean of mesial and distal) MBL at 12 months, PEEK against CoCr.
       - reference: DOI:10.1186/s40729-026-00690-6
         reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
@@ -193,7 +193,7 @@ clinical_performance:
         reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
-        snippet: 'and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
+        snippet: 'At baseline, the mean PD was ... and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
         explanation: PD at 12 months.
       - reference: DOI:10.1186/s40729-026-00690-6
         reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures

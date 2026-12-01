@@ -1,6 +1,6 @@
 id: dentamech:0e9516b8-8a48-498b-acf6-39ef4d46d847
 name: Calcium phosphate cement bone graft material
-description: "A calcium phosphate cement, mixed from a powder and a liquid, used as an artificial bone material. The one product recorded, BIOPEX-R Quick Type, has a powder mainly of alpha-tricalcium phosphate and a liquid of sodium chondroitin sulfate and other salts in water. On the bench it set in 217 seconds and reached 21.6 MPa in compression. Laboratory mixtures with 10 to 50 wt% beta-tricalcium phosphate granules were weaker and more porous, and at 30 and 50 wt% they formed more new bone than the cement alone in rat calvarial defects. The evidence so far is one bench and animal study."
+description: "A calcium phosphate cement, mixed from a powder and a liquid, used as an artificial bone material. The one product recorded, BIOPEX-R Quick Type, has a powder mainly of alpha-tricalcium phosphate and a liquid of sodium chondroitin sulfate and other salts in water. On the bench it set in 217 seconds and reached 21.6 MPa in compression. Laboratory mixtures with 10 to 50 wt% beta-tricalcium phosphate granules were weaker and more porous, and in rat calvarial defects the 30 wt% mixture formed significantly more new bone than the cement alone at 4 weeks, and the 50 wt% mixture at 8 weeks. The evidence so far is one bench and animal study."
 description_evidence:
   - reference: DOI:10.1186/s40729-026-00670-w
     reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules

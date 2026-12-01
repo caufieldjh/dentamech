@@ -1,0 +1,32 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-01T185019Z-claude-code-79d077
+  timestamp: '2026-12-01T18:50:19Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/98
+events:
+- type: REVIEW
+  outcome: changed
+  summary: 'Addressed the review notes on PR #98'
+  details: 'beta_tricalcium_phosphate: ReBOSORB evidence set to PARTIAL and its composition marked unconfirmed.
+    The manufacturer''s site lists ReBOSORB only as a brand name of ReBOSSIS-MT (approval 30300BZX0095A03)
+    with no composition; FDA GUDID lists the US ReBOSSIS line as beta-TCP with siloxane-containing vaterite
+    and PLGA or PLLA, so ReBOSORB may be a composite. Not recorded as its composition; the Japanese package
+    insert would settle it. calcium_phosphate_cement: description now states the significance as quoted
+    (30 wt% beat the cement alone at 4 weeks, 50 wt% at 8 weeks). cobalt_chromium_metal and polyether_ether_ketone:
+    the 12-month MBL and PD snippets now include the clause naming the outcome; DOI:10.1186/s40729-026-00690-6
+    re-signed from both records in one run with --prune, swapping only those two quotes. bovine_derived:
+    DBBM explained in notes rather than listed as a synonym. Not changed: the REJECT then ACCEPT rows
+    for DOI:10.1186/s40729-026-00689-z stay, as the paper log is append-only (src/dentamech/paper_log.py);
+    every ZLS performance entry already names VITA SUPRINITY in its name and population. Issues opened:
+    #99 (parents for graft and denture base records), #100 (sign-excerpts --prune and shared bundles).'

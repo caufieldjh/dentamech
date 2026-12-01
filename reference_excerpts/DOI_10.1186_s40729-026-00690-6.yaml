@@ -98,12 +98,6 @@ excerpts:
     source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
     validator_version: 0.8.0
     verified_at: '2026-12-01'
-- text: 'and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
-  verification:
-    method: local_full_text
-    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
-    validator_version: 0.8.0
-    verified_at: '2026-12-01'
 - text: 'and at 12 months (CoCr median: 1, range 0–2, mean 1.00 ± 0.63; PEEK median: 1, range 0–1, mean 0.83 ± 0.41; p = 0.598).'
   verification:
     method: local_full_text
@@ -111,12 +105,6 @@ excerpts:
     validator_version: 0.8.0
     verified_at: '2026-12-01'
 - text: none of the twenty-four implants showed any signs or ... symptoms of failure throughout the evaluation period (100% implant success rate).
-  verification:
-    method: local_full_text
-    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
-    validator_version: 0.8.0
-    verified_at: '2026-12-01'
-- text: 'or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
   verification:
     method: local_full_text
     source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
@@ -195,6 +183,18 @@ excerpts:
     validator_version: 0.8.0
     verified_at: '2026-12-01'
 - text: polyetheretherketone (PEEK), a high-performance thermoplastic, has emerged as a viable alternative for prosthetic frameworks
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'At baseline, the mean PD was ... and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'overall mean MBL showed no statistically significant difference between groups at ... or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
   verification:
     method: local_full_text
     source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
