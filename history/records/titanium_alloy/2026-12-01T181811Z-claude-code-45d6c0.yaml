@@ -1,0 +1,32 @@
+history_version: 1
+target:
+  kind: record
+  slug: titanium_alloy
+  path: kb/materials/titanium_alloy.yaml
+session:
+  id: 2026-12-01T181811Z-claude-code-45d6c0
+  timestamp: '2026-12-01T18:18:11Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: Untreated water contact angle of polished Ti6Al4V
+  details: 'Paper: DOI:10.1186/s40729-026-00685-3 (in vitro cold atmospheric plasma vs wettability; CC
+    BY 4.0). Specimens cut from a Ti6Al4V sheet, which fits OHD:0001087 (titanium with aluminium and vanadium
+    stabilisers). Added the untreated control water contact angle 68 +/- 4 degrees (n = 15, Ra 0.45 um).
+    Left out: plasma-treated values (procedure); no composition entry, since the paper gives only the
+    alloy designation; the implant RCT DOI:10.1186/s40729-026-00671-9 was not used here because it does
+    not state the implants'' alloy. Quotes signed. Local-copy passages normalised to the PDF text (math
+    markup, dropped umlauts/registered sign, hyphen for en dash): 00671-9 abstract results (follow-up,
+    84%/100%, 86%/85%), group sizes n = 31, evaluated n = 18/24 and observation time, 84%/100% survival
+    paragraph, P = 0.72, P = 0.13, occlusal wear paragraph and adjacent-teeth sentence, 3.5 mm base sentences
+    (two), anterior/posterior counts, Charite affiliation dash; 00685-3 Ra results sentences (two), Table
+    2 caption, Table 2 HTML rewritten as plain row lines from the PDF table, goniometer/KRUSS umlaut,
+    drop volume sentence, n = 15 sentence, Ti6Al4V specimen sentence (platelet size, ASTM, Moenchengladbach),
+    ENAMIC brand line (registered sign, Bad Saeckingen), cube size.'

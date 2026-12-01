@@ -1,0 +1,94 @@
+reference_id: DOI:10.1186/s40729-026-00697-z
+title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+source_char_count: 43506
+excerpts:
+- text: ATZ ceramic samples (Metoxit AG, Thayngen, Switzerland) were used in this study. According to DIN EN 60267, the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃.
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Because only qualitative methods were applied in this study, no quantitative conclusions can be drawn
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Cell viability in all groups exceeded 70% of the negative control
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Control ATZ samples underwent the same grit-blasting procedures but remained uncoated.
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: LDH release remained low and comparable across sample types, indicating minimal membrane damage
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: No dead cells were observed on the surface of either sample type, indicating good cytocompatibility
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: These analyses should be regarded as descriptive and explorative
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: and uncoated ATZ samples showed excellent cytocompatibility
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: blood was obtained from a single healthy donor per test
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: cells on the glass-coated ceramic were able to deposit mineralized matrix similarly to those on uncoated ceramic
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: neither the coated nor uncoated samples caused hemolysis
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: showed a good cell response on both the coated and the uncoated ATZ
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the coated and uncoated ATZ samples had no significant influence on hematological parameters
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the search for optimized biomaterials has spurred interest in ceramic implants as alternatives, particularly Alumina-Toughened Zirconia (ATZ) ceramics
+  verification:
+    method: local_full_text
+    source_sha256: 626b3d848b40de855c0a6fc883ff39166b402d6f3900281277c4ce847a2da67b
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

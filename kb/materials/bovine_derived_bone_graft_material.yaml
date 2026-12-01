@@ -1,0 +1,607 @@
+id: dentamech:f70b96c7-77d8-45ad-ab0b-0d48b54693e0
+name: Bovine-derived bone graft material
+description: Bone graft material made from bovine bone, used as particles alone or combined with collagen to fill bony defects such as extraction sockets. Its usual form, deproteinized bovine bone mineral (DBBM), is described as the standard xenograft for alveolar ridge preservation, chosen for its volume stability, though described as mainly osteoconductive and slow to degrade. As the control arm of a randomized trial in 25 patients, under a collagen membrane, it kept mid-socket width better than demineralized dentin matrix at 3 months and did not differ from it at 6 months, and its particles showed no evident resorption on histology. In beagle dogs, neither Bio-Oss nor four experimental injectable fillers of bovine bone particles and porcine collagen differed significantly from unfilled sockets in bone volume fraction at 12 weeks.
+description_evidence:
+  - reference: DOI:10.1186/s40729-026-00682-6
+    reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Currently, deproteinized bovine bone mineral (DBBM) is widely considered the gold standard xenograft for ARP due to its volume stability
+    explanation: "Background, citing other work. OTHER: background, not the trial's result."
+  - reference: DOI:10.1186/s40729-026-00682-6
+    reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: DBBM is primarily osteoconductive and exhibits a slow biodegradation rate
+    explanation: "Background. OTHER: background, not the trial's result."
+status: DRAFT
+category: OTHER
+composition:
+  - name: Bovine bone mineral
+    role: OTHER
+    description: Particles of bovine bone, the whole of a particulate graft such as Bio-Oss. One source calls it deproteinized and inorganic; the other, which tested lyophilized bovine bone particles of 0.12-0.18 mm in collagen-containing fillers, does not say whether they were deproteinized. OTHER, because ComponentRoleEnum has no role for a tissue-derived mineral.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The extraction sockets were grafted with deproteinized bovine bone mineral (DBBM; Bio-Oss®, Geistlich Pharma AG, Wolhusen, Switzerland).
+        explanation: 'Methods: Bio-Oss is deproteinized bovine bone mineral.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: DBBM, serving as a purely osteoconductive inorganic xenograft, undergoes negligible resorption
+        explanation: 'Discussion, citing other work: the material is inorganic. OTHER: background.'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Lyophilized bovine bone particles (0.12–0.18 mm) combined with porcine collagen (M2L, Geistlich), reconstituted with autologous blood.
+        explanation: 'Methods, test group T1: bovine bone particles and their size. OTHER: an animal study, for which EvidenceSourceEnum has no value (#63).'
+  - name: Porcine collagen
+    role: OTHER
+    description: Combined with the bovine bone particles in the injectable fillers of one animal study, lyophilized or pre-hydrated; the proportion is not given. Not part of a plain particulate graft. OTHER, because ComponentRoleEnum has no role for a carrier or binder.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: A pre-hydrated material containing bovine bone particles (0.12–0.18 mm) and porcine collagen (M2rtu, Geistlich).
+        explanation: 'Methods, test group T3. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Lyophilized bovine bone particles (0.12–0.18 mm) combined with porcine collagen (M4L, Geistlich), reconstituted with saliva.
+        explanation: 'Methods, test group T4. OTHER: an animal study (#63).'
+properties:
+  - name: Bone volume fraction in a canine ridge preservation model at 12 weeks
+    property_type: OTHER
+    value: 76.5% with Bio-Oss; 64.6% to 69.0% with four bovine bone and porcine collagen fillers; 79.8% in unfilled sockets; no significant difference among groups
+    unit: '%'
+    test_method: Micro-computed tomography (BV/TV) of a standardized volume at the buccal aspect of the socket
+    conditions: Distal sockets of hemisected mandibular premolars in nine beagle dogs, 12 weeks after grafting, with primary closure over grafted sockets but not unfilled ones; 46 sockets analyzed (7 Bio-Oss, 7 to 9 per filler, 7 unfilled)
+    description: Neither the particulate graft nor the injectable fillers differed significantly from unfilled sockets in any volumetric or linear measure, so no ridge preservation effect over spontaneous healing was detected in this model; no sample size calculation was possible. The running text does not say whether the group values are means or medians. Sites healed uneventfully. The fillers are described as novel and experimental; the study was funded by their manufacturer.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Mandibular premolars (P2, P3, P4) were bilaterally extracted in nine beagle dogs.
+        explanation: 'Abstract, methods: the model. OTHER: an animal study, for which EvidenceSourceEnum has no value (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The lowest BV/TV values were measured in the T1 group (64.6%) and highest in the N group (79.8%), followed by the C group (76.5%). In the T2, T3, and T4 groups the corresponding values were 68.2%, 69.0%, and 66.5%, respectively.
+        explanation: 'Results: bone volume fraction; C is Bio-Oss, N unfilled sockets, T1-T4 the fillers. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: No statistically significant differences were detected among the groups for any of the volumetric parameters.
+        explanation: 'Results. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: No statistically significant differences were detected among the groups for any of the linear measurements.
+        explanation: 'Results. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Particulated xenogeneic bone substitute material (Bio-Oss®, Geistlich).
+        explanation: 'Methods: the control group C. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'Negative Control (N): Spontaneous healing of the extraction socket without augmentation.'
+        explanation: 'Methods: group N. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'A total of 46 sockets were available for analysis, distributed across the groups as follows: C (n = 7), N (n = 7), T1 (n = 8), T2 (n = 8), T3 (n = 9), and T4 (n = 7).'
+        explanation: 'Statistical analysis: sockets per group. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The animals were euthanized 12 weeks after surgery.
+        explanation: 'Methods: healing time. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'Bone volume fraction (BV/TV, %): ratio of bone volume to total VOI'
+        explanation: 'Methods: the measure. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: All treated sites healed uneventfully.
+        explanation: 'Results, clinical observations. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: four novel experimental injectable bone fillers
+        explanation: 'Introduction: how the study describes the fillers. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The study was funded by Geistlich Pharma, Wolhusen, Switzerland.
+        explanation: 'Funding: the maker of the fillers and of Bio-Oss. OTHER: a declaration.'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Primary wound closure was achieved in all groups except for N.
+        explanation: 'Abstract, methods: unfilled sockets healed open. OTHER: an animal study (#63).'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Determining the required sample size was not possible due to a lack of sufficient reference data in the literature regarding these ARP protocols.
+        explanation: 'Methods, sample size. OTHER: an animal study (#63).'
+clinical_uses:
+  - name: Extraction socket grafting (alveolar ridge preservation)
+    use_context: SURGICAL
+    anatomical_site:
+      preferred_term: extraction socket
+      term:
+        id: UBERON:0003686
+        label: tooth socket
+    description: Filling the socket at extraction to limit the loss of ridge width and height that follows. Deproteinized bovine bone mineral is described as the usual comparator for this use; one randomized trial used it, under a resorbable collagen membrane, as the control arm against demineralized dentin matrix.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Currently, deproteinized bovine bone mineral (DBBM) is widely considered the gold standard xenograft for ARP due to its volume stability
+        explanation: "Background, citing other work: the use. OTHER: background, not the trial's result."
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: Fifty patients requiring single-tooth extraction were randomized to receive ARP with either DDM (test group, n = 25) or DBBM (control group, n = 25).
+        explanation: 'Abstract, methods: the bovine graft as control arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In both groups, the graft material was covered with a resorbable collagen membrane (Bio-Gide®, Geistlich Pharma AG, Wolhusen, Switzerland)
+        explanation: 'Methods: the membrane over both arms.'
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The respective test and control materials were placed into the distal extraction sockets, ensuring complete but not excessive filling up to the crestal bone level.
+        explanation: 'Methods: socket grafting in dogs. OTHER: an animal study (#63).'
+clinical_performance:
+  - name: Alveolar ridge dimensional change after socket grafting (comparator arm)
+    measure_type: OTHER
+    value: 'Reduction at 6 months: buccal height 1.72 ± 0.84 mm, lingual height 1.21 ± 0.68 mm; width 1.95 ± 1.59 mm (coronal), 1.14 ± 0.74 mm (middle), 0.73 ± 0.51 mm (apical). At 3 months, mid-socket width 0.44 ± 0.45 mm'
+    unit: mm
+    follow_up_years: 0.5
+    population: 25 patients each with a single non-restorable premolar or molar, the control arm of a randomized trial; China; CBCT at baseline, 3 and 6 months
+    comparator: Autogenous demineralized dentin matrix (25 patients), which lost more mid-socket width at 3 months (p = 0.006) and did not differ at 6 months
+    description: The bovine graft (Bio-Oss) was the trial's control, not its subject, and the graft was covered with a resorbable collagen membrane (Bio-Gide), so the values are for graft plus membrane. The trial had no ungrafted arm.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: The extraction sockets were grafted with deproteinized bovine bone mineral (DBBM; Bio-Oss®, Geistlich Pharma AG, Wolhusen, Switzerland).
+        explanation: "Methods: the bovine graft was the control arm (n = 25). PARTIAL: a comparator, not the trial's subject."
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: buccal height reduction (2.12 ± 1.30 mm vs. 1.72 ± 0.84 mm; p = 0.205) and lingual height reduction (1.47 ± 0.83 mm vs. 1.21 ± 0.68 mm; p = 0.238)
+        explanation: "Results, 6 months: test (dentin) vs control (bovine); the second value of each pair is this record's, as the column order of Table 2 (test, then control) confirms. PARTIAL: comparator arm."
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: at the coronal level (75%) was similar between the test and control groups (2.10 ± 1.71 mm vs. 1.95 ± 1.59 mm; p = 0.628), as was the reduction at the middle level (50%) (1.42 ± 1.10 mm vs. 1.14 ± 0.74 mm; p = 0.426) and the apical level (25%) (0.85 ± 0.49 mm vs. 0.73 ± 0.51 mm; p = 0.118).
+        explanation: 'Results, 6 months: width reduction at coronal (first pair), middle and apical levels, test vs control. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: The test group exhibited significantly greater bone loss (0.77 ± 0.59 mm) compared with the control group (0.44 ± 0.45 mm) in this region.
+        explanation: 'Results, 3 months, mid-socket width. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: At 3 months post-surgery, the test group exhibited significantly greater horizontal bone resorption at the mid-socket level (50%) compared with the control group (p = 0.006).
+        explanation: 'Abstract, results: the 3-month difference. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: Presence of a single non-restorable premolar or molar
+        explanation: Methods, inclusion criteria.
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: However, at 6 months, no statistically significant differences were observed between the two groups regarding horizontal width reduction at any level (coronal, middle, apical) or vertical height reduction (p > 0.05).
+        explanation: 'Abstract, results: no difference from the dentin arm at 6 months. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In both groups, the graft material was covered with a resorbable collagen membrane (Bio-Gide®, Geistlich Pharma AG, Wolhusen, Switzerland)
+        explanation: 'Methods: the values are for graft plus membrane.'
+  - name: Histology of the grafted socket at 6 months (comparator arm)
+    measure_type: OTHER
+    value: New bone formed along the surfaces of the graft particles, with no evident particle resorption; particles still distinct from bone on CBCT
+    follow_up_years: 0.5
+    population: Bone core biopsies from 5 patients of the bovine graft arm of the same trial, taken at implant placement
+    comparator: Demineralized dentin matrix (5 biopsies), whose particles were being remodeled
+    description: Qualitative histology; no histomorphometric values are reported.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: Histological bone core biopsies were harvested from 10 representative patients (5 in the DDM group and 5 in the DBBM group) who provided additional consent.
+        explanation: 'Results: the biopsies. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: the control group (DBBM) showed new bone (NB) formation primarily along the surface of the DBBM particles (BP)
+        explanation: 'Results, histology. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: DBBM particles were primarily surrounded by new bone trabeculae or bridged by connective tissue, with no evident signs of particle resorption
+        explanation: 'Discussion, describing the histology. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: In the 6-month CBCT images, DBBM particles presented as clear, high-density radiopaque structures with distinct boundaries from the surrounding bone.
+        explanation: 'Discussion: radiographic appearance at 6 months. PARTIAL: comparator arm.'
+      - reference: DOI:10.1186/s40729-026-00682-6
+        reference_title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In the test group (DDM), HE staining demonstrated that the residual graft particles were undergoing active remodeling.
+        explanation: 'Results, histology: the dentin comparator.'
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    device_class: CLASS_II
+    product_codes:
+      - NPM
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    approved_uses:
+      - name: Filling, augmenting or reconstructing periodontal or bony defects of the oral and maxillofacial region
+        use_context: SURGICAL
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation's identification lists materials only by example ("such as") and names neither bovine bone nor xenografts, though it names collagen; a bovine graft falls under it by its intended use, to fill bony defects of the oral and maxillofacial region. NPM is the class II code for bone grafting material of animal source, as verified in docs/regulatory.md on 2026-11-24. Class II applies to grafts without a therapeutic biologic. No 510(k) for Bio-Oss or any other product was looked up, and the status is the device type's, not a product's.
+    evidence:
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+        explanation: 'Identification paragraph: names materials by example, collagen among them but not bovine bone; the device type is defined by intended use.'
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II (special controls) for bone grafting materials that do not contain a drug that is a therapeutic biologic.
+        explanation: Classification paragraph (b)(1).
+      - reference: DOI:10.1186/s40729-026-00673-7
+        reference_title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Lyophilized bovine bone particles (0.12–0.18 mm) combined with porcine collagen (M2L, Geistlich), reconstituted with autologous blood.
+        explanation: 'Animal source of the material, which places it under product code NPM rather than LYC (synthetic) or NUN (human). OTHER: an animal study (#63).'
+products:
+  - name: Bio-Oss
+    manufacturer: Geistlich Pharma AG
+    description: Deproteinized bovine bone mineral, used particulate as the control graft in a human ridge preservation trial (DOI:10.1186/s40729-026-00682-6) and in a canine one (DOI:10.1186/s40729-026-00673-7), which calls it a particulated xenogeneic bone substitute. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-bovine-derived-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~graft, l~bovine, l~xeno and l~bone mineral find no material; checked 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as another child of it: a graft material made from bovine bone, with or without added collagen. Deproteinized bovine bone mineral (DBBM) is its usual and narrower name, recorded here as a synonym, but the collagen-containing fillers of DOI:10.1186/s40729-026-00673-7 are never called deproteinized, so the term is set at the broader grain. Whether OHD would rather have a xenograft parent, covering porcine and equine grafts too, is for OHD to decide.'
+  - discussion_id: purpose-bovine-derived-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle the bone graft records together.
+  - discussion_id: evidence-bovine-derived-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The sources are a canine study of injectable bovine bone and collagen fillers, funded by their maker, with Bio-Oss as control, and the control arm of a 6-month human trial of demineralized dentin matrix. No study here has a bovine graft as its subject in people, nor an ungrafted control in people. No composition beyond bovine bone and porcine collagen, no physical property, no adverse effect and no product 510(k) is recorded. Clinical studies of deproteinized bovine bone mineral against spontaneous healing in ridge preservation and in sinus augmentation, a source on how the bone is deproteinized, and a 510(k) for Bio-Oss would fill this.'
+    rationale: A record resting on comparator and animal data says little about the material as the subject of clinical study.
+notes: 'Built from two CC BY 4.0 papers quoted from their full text through signed excerpts: a beagle study of injectable bone fillers (DOI:10.1186/s40729-026-00673-7) and a randomized trial in which deproteinized bovine bone mineral was the control (DOI:10.1186/s40729-026-00682-6). Animal results carry evidence_source OTHER, since EvidenceSourceEnum has no value for an animal study (#63). The four injectable fillers of the beagle study (M2L reconstituted with blood or saliva, M2rtu pre-hydrated, M4L reconstituted with saliva, all from Geistlich) are not recorded as products: the study calls them novel and experimental, and gives M2L and M4L the same description, so it never says how they differ. Bovine origin of the particles is stated, deproteinization is not. Left out of the beagle study: its trabecular, defect-volume and linear values, whose text and table disagree in places (the VBH range is given as T1 to T1; abstract BC/TV for BV/TV), and the share of sites with graft particles outside the socket, whose percentages differ between text and table. experimental is unset, because Bio-Oss is a commercial product. No parent record, since no record yet covers bone grafting materials in general; the tooth-derived and hydroxyapatite and beta-tricalcium phosphate graft records are siblings, not parents.'
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:17:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:19:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to composition[0].
+  - timestamp: '2026-12-01T18:19:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to composition[0].
+  - timestamp: '2026-12-01T18:19:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to composition[0].
+  - timestamp: '2026-12-01T18:19:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to composition[1].
+  - timestamp: '2026-12-01T18:19:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to composition[1].
+  - timestamp: '2026-12-01T18:19:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:19:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:19:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:19:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:19:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:19:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:19:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:19:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:19:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:19:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:19:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:19:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:19:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:19:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:19:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to description.
+  - timestamp: '2026-12-01T18:19:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to description.
+  - timestamp: '2026-12-01T18:20:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:20:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00682-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:20:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Curated from DOI:10.1186/s40729-026-00673-7 (beagle study, OTHER as animal evidence) and the comparator arm of DOI:10.1186/s40729-026-00682-6 (PARTIAL): synonyms, composition, a canine bone volume property, the ridge preservation use, two comparator performance entries, FDA status under 21 CFR 872.3930 (NPM), the Bio-Oss product, and discussions for the OHD term, purpose and evidence. Quotes signed in reference_excerpts/.'
+  - timestamp: '2026-12-01T18:24:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:24:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00673-7 to properties[0].
+  - timestamp: '2026-12-01T18:25:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Self-review: unfilled sockets in the canine study healed without primary closure, and no sample size calculation was possible (both quoted); worded the canine result as no difference detected; described osteoconductivity and slow degradation as drawbacks, as the source does; extended the width quote to carry the test and control order.'
+  - timestamp: '2026-12-01T18:36:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Removed the synonyms deproteinized bovine bone mineral and DBBM: they name a narrower material than this record, and one source's bovine particles are not said to be deproteinized. The description still names DBBM as the usual form."

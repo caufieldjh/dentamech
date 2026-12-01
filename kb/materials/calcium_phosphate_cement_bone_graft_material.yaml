@@ -1,0 +1,747 @@
+id: dentamech:0e9516b8-8a48-498b-acf6-39ef4d46d847
+name: Calcium phosphate cement bone graft material
+description: "A calcium phosphate cement, mixed from a powder and a liquid, used as an artificial bone material. The one product recorded, BIOPEX-R Quick Type, has a powder mainly of alpha-tricalcium phosphate and a liquid of sodium chondroitin sulfate and other salts in water. On the bench it set in 217 seconds and reached 21.6 MPa in compression. Laboratory mixtures with 10 to 50 wt% beta-tricalcium phosphate granules were weaker and more porous, and at 30 and 50 wt% they formed more new bone than the cement alone in rat calvarial defects. The evidence so far is one bench and animal study."
+description_evidence:
+  - reference: DOI:10.1186/s40729-026-00670-w
+    reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two new commercially available artificial bone materials were used in this study.
+    explanation: The cement (and the granules) as commercial artificial bone materials.
+status: DRAFT
+category: CEMENT
+synonyms:
+  - CPC
+composition:
+  - name: Alpha-tricalcium phosphate
+    role: POWDER
+    chemical:
+      preferred_term: alpha-tricalcium phosphate
+      term:
+        id: CHEBI:9679
+        label: tricalcium bis(phosphate)
+    description: The main powder component of BIOPEX-R Quick Type; no proportion is given. The ChEBI term is tricalcium phosphate without a crystal phase; the source specifies the alpha phase.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder mainly consists of α-tricalcium phosphate (α-TCP) with other components including tetracalcium phosphate (TTCP), calcium hydrogen phosphate (DCPA), hydroxyapatite and magnesium phosphate.
+        explanation: BIOPEX-R Quick Type powder; alpha-tricalcium phosphate is the main component.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The CPC used in this study was BIOPEX®-R Quick Type (HOYA Technosurgical Corporation, Tokyo, Japan). It consists of a mixture of powder and liquid.
+        explanation: The product the composition describes.
+  - name: Tetracalcium phosphate
+    role: POWDER
+    chemical:
+      preferred_term: tetracalcium phosphate
+    description: A minor powder component of BIOPEX-R Quick Type; no proportion given. No ChEBI term was found (tetracalcium phosphate, l~tetracalcium).
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder mainly consists of α-tricalcium phosphate (α-TCP) with other components including tetracalcium phosphate (TTCP), calcium hydrogen phosphate (DCPA), hydroxyapatite and magnesium phosphate.
+        explanation: Tetracalcium phosphate among the other powder components.
+  - name: Calcium hydrogen phosphate (DCPA)
+    role: POWDER
+    chemical:
+      preferred_term: calcium hydrogen phosphate, anhydrous
+      term:
+        id: CHEBI:32596
+        label: calcium hydrogenphosphate
+    description: A minor powder component of BIOPEX-R Quick Type; no proportion given.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder mainly consists of α-tricalcium phosphate (α-TCP) with other components including tetracalcium phosphate (TTCP), calcium hydrogen phosphate (DCPA), hydroxyapatite and magnesium phosphate.
+        explanation: Calcium hydrogen phosphate (DCPA, the anhydrous salt) among the other powder components.
+  - name: Hydroxyapatite
+    role: POWDER
+    chemical:
+      preferred_term: hydroxyapatite
+      term:
+        id: CHEBI:52255
+        label: hydroxylapatite
+    description: A minor powder component of BIOPEX-R Quick Type; no proportion given.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder mainly consists of α-tricalcium phosphate (α-TCP) with other components including tetracalcium phosphate (TTCP), calcium hydrogen phosphate (DCPA), hydroxyapatite and magnesium phosphate.
+        explanation: Hydroxyapatite among the other powder components.
+  - name: Magnesium phosphate
+    role: POWDER
+    chemical:
+      preferred_term: magnesium phosphate
+    description: A minor powder component of BIOPEX-R Quick Type; no proportion given. Unbound, since the source does not say which magnesium phosphate.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder mainly consists of α-tricalcium phosphate (α-TCP) with other components including tetracalcium phosphate (TTCP), calcium hydrogen phosphate (DCPA), hydroxyapatite and magnesium phosphate.
+        explanation: Magnesium phosphate among the other powder components.
+  - name: Sodium chondroitin sulfate
+    role: LIQUID
+    chemical:
+      preferred_term: sodium chondroitin sulfate
+      term:
+        id: CHEBI:81720
+        label: Sodium chondroitin sulfate
+    description: In the mixing liquid of BIOPEX-R Quick Type; no proportion given.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid is mainly composed of sodium chondroitin sulfate, disodium succinate anhydrous, sodium hydrogen sulfite, and water.
+        explanation: Liquid component.
+  - name: Disodium succinate, anhydrous
+    role: LIQUID
+    chemical:
+      preferred_term: disodium succinate, anhydrous
+    description: In the mixing liquid of BIOPEX-R Quick Type; no proportion given. Left unbound; the ChEBI candidate (sodium succinate) gives no definition to confirm it is the disodium salt.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid is mainly composed of sodium chondroitin sulfate, disodium succinate anhydrous, sodium hydrogen sulfite, and water.
+        explanation: Liquid component.
+  - name: Sodium hydrogen sulfite
+    role: LIQUID
+    chemical:
+      preferred_term: sodium hydrogen sulfite
+      term:
+        id: CHEBI:26709
+        label: sodium hydrogensulfite
+    description: In the mixing liquid of BIOPEX-R Quick Type; no proportion given.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid is mainly composed of sodium chondroitin sulfate, disodium succinate anhydrous, sodium hydrogen sulfite, and water.
+        explanation: Liquid component.
+  - name: Water
+    role: LIQUID
+    chemical:
+      preferred_term: water
+      term:
+        id: CHEBI:15377
+        label: water
+    description: In the mixing liquid of BIOPEX-R Quick Type.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid is mainly composed of sodium chondroitin sulfate, disodium succinate anhydrous, sodium hydrogen sulfite, and water.
+        explanation: Liquid component.
+properties:
+  - name: Setting time (BIOPEX-R Quick Type alone)
+    property_type: SETTING_TIME
+    value: 217 ± 22.5 s (manufacturer states about 4 min)
+    unit: s
+    test_method: Needle indentation (flat 2 mm needle, 300 g), based on ISO 9597 and ISO 9917-1; mean of 5 measurements
+    conditions: In vitro; cement without beta-tricalcium phosphate (group C0)
+    description: The source first printed the manufacturer's figure as about 7 min and corrected it to about 4 min (DOI:10.1186/s40729-026-00677-3); the corrected wording is quoted.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The setting time of the CPC (C0) was 217 ± 22.5 s. The setting time with additional β-TCP was 217 ± 35.8 s for C10, 216 ± 8.2 s for C30, and 290 ± 46.4 s for C50.
+        explanation: Measured setting time of the cement alone (C0).
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The setting time was defined as the time at which no indent was formed by the needle (300 g in weight). Measurements were carried out 5 times and the values were averaged.
+        explanation: Test method.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Biopex®-R reportedly sets in approximately 4 minutes according to manufacturer information
+        explanation: The manufacturer's figure, as the paper relays it (corrected wording).
+      - reference: DOI:10.1186/s40729-026-00677-3
+        reference_title: 'Correction to: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The original publication of this article contained an error in the setting time of Biopex®-R.
+        explanation: "Correction notice: the manufacturer's setting time was first printed wrongly; the corrected value is about 4 min."
+  - name: Setting time with beta-tricalcium phosphate granules (laboratory mixtures, 10-50 wt%)
+    property_type: SETTING_TIME
+    value: 217 ± 35.8 s (10 wt%), 216 ± 8.2 s (30 wt%), 290 ± 46.4 s (50 wt%)
+    unit: s
+    test_method: Needle indentation (flat 2 mm needle, 300 g), based on ISO 9597 and ISO 9917-1; mean of 5 measurements
+    conditions: In vitro; BIOPEX-R Quick Type mixed in the laboratory with SUPERPORE beta-tricalcium phosphate granules at 10, 30 and 50 wt% (C10, C30, C50); not commercial products. Above 50 wt% the mixture did not form a coherent composite.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The setting time of the CPC (C0) was 217 ± 22.5 s. The setting time with additional β-TCP was 217 ± 35.8 s for C10, 216 ± 8.2 s for C30, and 290 ± 46.4 s for C50.
+        explanation: Setting times of the mixtures.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Test materials with different blending ratios of β-TCP to CPC (C0, C10, C30 and C50, with blending ratios of β-TCP of 0, 10, 30 and 50 wt%, respectively) were prepared
+        explanation: The mixtures and their ratios, made in the laboratory.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: at β-TCP contents above 50 wt%, the material failed to form a coherent and stable composite with CPC
+        explanation: Upper limit of the mixing ratio.
+  - name: Compressive strength (BIOPEX-R Quick Type alone)
+    property_type: COMPRESSIVE_STRENGTH
+    value: '21.6'
+    unit: MPa
+    test_method: Universal testing machine, based on ISO 13175-3; n = 5
+    conditions: In vitro; set cement stored in distilled water at 37 °C for 24 h (group C0)
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mean compressive strengths of C0, C10, and C30 were 21.6, 4.9, and 1.5 MPa, respectively.
+        explanation: Compressive strength of the cement alone (C0).
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: based on the principles of ISO 13175-3
+        explanation: Test method.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: incubated at 37 ± 1 °C for 24 h,
+        explanation: Storage before testing.
+  - name: Compressive strength with beta-tricalcium phosphate granules (laboratory mixtures, 10-50 wt%)
+    property_type: COMPRESSIVE_STRENGTH
+    value: 4.9 MPa (10 wt%), 1.5 MPa (30 wt%); 50 wt% too fragile to measure
+    unit: MPa
+    test_method: Universal testing machine, based on ISO 13175-3; n = 5
+    conditions: In vitro; laboratory mixtures of BIOPEX-R Quick Type with SUPERPORE granules (C10, C30, C50), stored in distilled water at 37 °C for 24 h
+    description: Strength fell significantly as the beta-tricalcium phosphate content rose. The authors note the low strength and say it is not yet known whether the material can withstand vertical and horizontal jawbone augmentation.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mean compressive strengths of C0, C10, and C30 were 21.6, 4.9, and 1.5 MPa, respectively. As β-TCP content increased, the compressive strength significantly decreased.
+        explanation: Compressive strength of the mixtures.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: C50 was too fragile to measure.
+        explanation: The 50 wt% mixture.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Its compressive strength was low; therefore, it is necessary to examine whether the material can withstand the vertical and horizontal augmentation of the jawbone.
+        explanation: The authors' caveat.
+  - name: Total porosity (BIOPEX-R Quick Type alone)
+    property_type: OTHER
+    quality_term:
+      preferred_term: porosity
+      term:
+        id: PATO:0000973
+        label: porosity
+    value: '31'
+    unit: '%'
+    test_method: Calculated from dry weight and volume against the theoretical density of hydroxyapatite; n = 5
+    conditions: In vitro; set cement (group C0)
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The average porosity rate of C0, C10, C30, and C50 were 31%, 38%, 45%, and 68%, respectively.
+        explanation: Porosity of the cement alone (C0).
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This value was divided by the theoretical density of hydroxyapatite
+        explanation: Method.
+  - name: Total porosity with beta-tricalcium phosphate granules (laboratory mixtures, 10-50 wt%)
+    property_type: OTHER
+    quality_term:
+      preferred_term: porosity
+      term:
+        id: PATO:0000973
+        label: porosity
+    value: 38% (10 wt%), 45% (30 wt%), 68% (50 wt%)
+    unit: '%'
+    test_method: Calculated from dry weight and volume against the theoretical density of hydroxyapatite; n = 5
+    conditions: In vitro; laboratory mixtures of BIOPEX-R Quick Type with SUPERPORE granules (C10, C30, C50)
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The average porosity rate of C0, C10, C30, and C50 were 31%, 38%, 45%, and 68%, respectively.
+        explanation: Porosity of the mixtures.
+  - name: Dye penetration (BIOPEX-R Quick Type alone)
+    property_type: OTHER
+    value: unstained interior remained after 20 min and after 24 h
+    test_method: Set specimen immersed in red propylene glycol solution for 20 min and 24 h, then sectioned; stained area measured
+    conditions: In vitro; set cement (group C0)
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the C0 samples, unstained areas were present at both 20 min and 24 h, and no red staining was observed within the interior of the hardened composite cross-section.
+        explanation: Dye penetration of the cement alone.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each hardened body was immersed in a red propylene glycol solution for 20 min and for 24 h
+        explanation: Method.
+  - name: Dye penetration with beta-tricalcium phosphate granules (laboratory mixtures, 10-50 wt%)
+    property_type: OTHER
+    value: 10 wt% fully stained only at 24 h; 30 and 50 wt% stained to the center at 20 min
+    test_method: Set specimen immersed in red propylene glycol solution for 20 min and 24 h, then sectioned; stained area measured
+    conditions: In vitro; laboratory mixtures of BIOPEX-R Quick Type with SUPERPORE granules (C10, C30, C50)
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the C10 samples, unstained areas were observed only after 20 min.
+        explanation: 10 wt% mixture.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In both C30 and C50 samples, the red dye solution reached the center of the hardened body at all immersion times
+        explanation: 30 and 50 wt% mixtures.
+  - name: New bone formation in rat calvarial defects (BIOPEX-R Quick Type alone)
+    property_type: OTHER
+    value: 5.22 ± 4.21% new bone area at 4 weeks, 4.73 ± 3.58% at 8 weeks (empty defects 8.12 ± 12.39% and 2.35 ± 4.70%)
+    unit: '%'
+    test_method: Histomorphometry of H&E sections, new bone area as a percentage of the defect
+    conditions: Animal study; 4.5 mm calvarial defects in male Wistar rats, n = 5 per group and time point
+    description: New bone was limited and lay mainly near the periosteum and next to the material; material remained at both times.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the mean values of bone formation were 5.22 ± 4.21% for C0, 7.39 ± 7.12% for C10, 25.92 ± 7.17% for C30, 13.23 ± 7.92% for C50, and 8.12 ± 12.39% for the control.
+        explanation: New bone area at 4 weeks. Animal study (EvidenceSourceEnum has no animal-study value).
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the mean values of bone formation were 4.73 ± 3.58% for C0, 6.17 ± 3.95% for C10, 14.43 ± 6.25% for C30, 18.96 ± 7.57% for C50, and 2.35 ± 4.70% for the control
+        explanation: New bone area at 8 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In contrast, in the C0 and C10 groups, new bone formation was limited and mainly observed around the periosteum and adjacent to the material at both time points.
+        explanation: Histology of the cement alone. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: At both 4 and 8 weeks, remaining material was observed in all material-implanted groups
+        explanation: Material remained. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: New bone formation was evaluated by histological and histopathological analysis after 4 and 8 weeks of implantation into the calvarial bone of Wistar rats.
+        explanation: The animal model.
+  - name: New bone formation in rat calvarial defects with beta-tricalcium phosphate granules (laboratory mixtures, 10-50 wt%)
+    property_type: OTHER
+    value: 'new bone area at 4 and 8 weeks: 7.39% and 6.17% (10 wt%), 25.92% and 14.43% (30 wt%), 13.23% and 18.96% (50 wt%)'
+    unit: '%'
+    test_method: Histomorphometry of H&E sections, new bone area as a percentage of the defect
+    conditions: Animal study; laboratory mixtures of BIOPEX-R Quick Type with SUPERPORE granules (C10, C30, C50) in 4.5 mm calvarial defects of male Wistar rats, n = 5 per group and time point
+    description: At 30 and 50 wt%, new bone formed mainly in the center of the defect. At 4 weeks the 30 wt% mixture formed significantly more bone than the cement alone; at 8 weeks the 50 wt% mixture did. Material remained in every group at 8 weeks. The authors suggest the 70:30 mixture may suit the maxillofacial region, pending its low compressive strength.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the mean values of bone formation were 5.22 ± 4.21% for C0, 7.39 ± 7.12% for C10, 25.92 ± 7.17% for C30, 13.23 ± 7.92% for C50, and 8.12 ± 12.39% for the control.
+        explanation: New bone area at 4 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the mean values of bone formation were 4.73 ± 3.58% for C0, 6.17 ± 3.95% for C10, 14.43 ± 6.25% for C30, 18.96 ± 7.57% for C50, and 2.35 ± 4.70% for the control
+        explanation: New bone area at 8 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In the C30 and C50 groups, new bone formation was predominantly observed in the central region of the defect at both 4 and 8 weeks after implantation.
+        explanation: Histology. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: At 4 weeks, the C30 group showed significantly greater bone formation compared with the C0, C10, and control groups.
+        explanation: Significance at 4 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: while the C50 group exhibited significantly higher bone formation than the C0, C10, and control groups
+        explanation: Significance at 8 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: At both 4 and 8 weeks, remaining material was observed in all material-implanted groups
+        explanation: Material remained. Animal study.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Based on these findings, the CPC/β-TCP composite with a ratio of 70:30 may be suitable for clinical application in the maxillofacial region, at least up to 8 weeks after implantation, in terms of bone replacement rate and mechanical strength.
+        explanation: The authors' conclusion on the 30 wt% mixture.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Test materials with different blending ratios of β-TCP to CPC (C0, C10, C30 and C50, with blending ratios of β-TCP of 0, 10, 30 and 50 wt%, respectively) were prepared
+        explanation: The mixtures and their ratios.
+regulatory_status:
+  - agency: FDA
+    status: UNKNOWN
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation defines a bone grafting material by its intended use and lists example materials; it does not name calcium phosphate cement, though it names tricalcium phosphate and hydroxyapatite, both in this cement's powder. Whether a calcium phosphate cement for oral bone defects has been cleared under it, and under which product code, was not checked, so no class, product code or pathway is recorded. Whether BIOPEX-R Quick Type is marketed in the United States was not checked.
+    evidence:
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+        explanation: Identification paragraph; defines the device by intended use and lists example materials, not calcium phosphate cement.
+products:
+  - name: BIOPEX-R Quick Type
+    manufacturer: HOYA Technosurgical Corporation
+    description: Quick-setting calcium phosphate cement, powder and liquid, tested alone and mixed with SUPERPORE beta-tricalcium phosphate granules in DOI:10.1186/s40729-026-00670-w. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-calcium-phosphate-cement-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~calcium phosphate, l~tricalcium, l~apatite and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a self-setting calcium phosphate cement, powder and liquid, used to fill bone defects. Mixtures with beta-tricalcium phosphate granules are recorded here as properties, not proposed as a term.'
+  - discussion_id: purpose-calcium-phosphate-cement-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+  - discussion_id: evidence-calcium-phosphate-cement-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only source is one study of one product, BIOPEX-R Quick Type, on the bench and in rat calvarial defects up to 8 weeks. setting_mechanisms is unset because the source does not say how the cement sets; its background says only that the cement precipitates as hydroxyapatite in vivo. No proportions are given for any component. No clinical use, performance, adverse effect or standard is recorded. Clinical studies of a calcium phosphate cement in oral bone defects, the manufacturer''s instructions for use, and a 510(k) would fill this.'
+    rationale: A record resting on one bench and rat study of one product says little about the class as used in patients.
+notes: Built from DOI:10.1186/s40729-026-00670-w (CC BY 4.0), quoted from its full text through signed excerpts, with its correction DOI:10.1186/s40729-026-00677-3 on the manufacturer's setting time. The study's subject is the cement mixed with beta-tricalcium phosphate granules at 0 to 50 wt%. The 0 wt% group is the cement itself; the mixtures were prepared in the laboratory and are recorded as properties scoped to their mixing ratio, not as a material of their own. Values the paper quotes from the authors' earlier study of another cement (Cerapaste with Cerabeta granules) are not recorded. Rat findings are cited as evidence_source OTHER, as EvidenceSourceEnum has no animal-study value. Category CEMENT, since it is a powder and liquid that set. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material. experimental is unset because the cement is commercial.
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:14:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:18:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[0].
+  - timestamp: '2026-12-01T18:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[0].
+  - timestamp: '2026-12-01T18:18:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[1].
+  - timestamp: '2026-12-01T18:18:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[2].
+  - timestamp: '2026-12-01T18:18:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[3].
+  - timestamp: '2026-12-01T18:18:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[4].
+  - timestamp: '2026-12-01T18:18:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[5].
+  - timestamp: '2026-12-01T18:18:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[6].
+  - timestamp: '2026-12-01T18:18:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[7].
+  - timestamp: '2026-12-01T18:18:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[8].
+  - timestamp: '2026-12-01T18:18:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[0].
+  - timestamp: '2026-12-01T18:18:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[0].
+  - timestamp: '2026-12-01T18:18:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[0].
+  - timestamp: '2026-12-01T18:18:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00677-3 to properties[0].
+  - timestamp: '2026-12-01T18:18:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[1].
+  - timestamp: '2026-12-01T18:18:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[1].
+  - timestamp: '2026-12-01T18:18:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[1].
+  - timestamp: '2026-12-01T18:18:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[2].
+  - timestamp: '2026-12-01T18:18:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[2].
+  - timestamp: '2026-12-01T18:18:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[2].
+  - timestamp: '2026-12-01T18:18:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[3].
+  - timestamp: '2026-12-01T18:18:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[3].
+  - timestamp: '2026-12-01T18:18:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[3].
+  - timestamp: '2026-12-01T18:19:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[4].
+  - timestamp: '2026-12-01T18:19:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[4].
+  - timestamp: '2026-12-01T18:19:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[5].
+  - timestamp: '2026-12-01T18:19:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[6].
+  - timestamp: '2026-12-01T18:19:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[6].
+  - timestamp: '2026-12-01T18:19:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[7].
+  - timestamp: '2026-12-01T18:19:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[7].
+  - timestamp: '2026-12-01T18:19:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[8].
+  - timestamp: '2026-12-01T18:19:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[8].
+  - timestamp: '2026-12-01T18:19:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[8].
+  - timestamp: '2026-12-01T18:19:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[8].
+  - timestamp: '2026-12-01T18:19:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[8].
+  - timestamp: '2026-12-01T18:19:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[9].
+  - timestamp: '2026-12-01T18:19:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:23:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to description.
+  - timestamp: '2026-12-01T18:24:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition of BIOPEX-R Quick Type, ten properties (setting time, compressive strength, porosity, dye penetration and rat calvarial bone formation, each for the cement alone and for laboratory mixtures with 10-50 wt% beta-tricalcium phosphate granules), FDA status UNKNOWN under 21 CFR 872.3930, the product and three discussions, from DOI:10.1186/s40729-026-00670-w and its correction DOI:10.1186/s40729-026-00677-3 through signed excerpts."

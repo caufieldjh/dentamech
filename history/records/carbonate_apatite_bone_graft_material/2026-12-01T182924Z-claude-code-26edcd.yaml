@@ -1,0 +1,36 @@
+history_version: 1
+target:
+  kind: record
+  slug: carbonate_apatite_bone_graft_material
+  path: kb/materials/carbonate_apatite_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182924Z-claude-code-26edcd
+  timestamp: '2026-12-01T18:29:24Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - discussions
+  summary: Minted carbonate apatite bone graft material from DOI:10.1186/s40729-026-00687-1
+  details: 'Paper: 10.1186/s40729-026-00687-1 (single-arm prospective GBR study, 16 patients, 18 sites,
+    6 months; CC BY 4.0); quotes signed. All outcomes are for Cytrans Granules with a Cytrans Elashield
+    PLCL membrane, so clinical evidence is PARTIAL and the membrane is not curated (barrier membranes
+    are an open scope question). Table 3 labels crestal width in cm though the inclusion criterion is
+    4 mm; values recorded without a unit and an OPEN_QUESTION opened. Histology figures in the discussion
+    come from cited studies and are left out. The paper''s statement that carbonate apatite is clinically
+    approved in Japan names no regulator, so it is quoted at the description (OTHER), not recorded as
+    a regulatory status; FDA 872.3930 recorded UNKNOWN with no class or product code. ChEBI and OHD lack
+    carbonate apatite; anatomical site UBERON:0004103. No parent. Local copy normalised to the PDF text
+    in: inclusion criterion (4 mm, 3 mm), Cytrans Granules® name, 6 ± 1 month CT, dehiscence rates, both
+    P < 0.01 sentences.'

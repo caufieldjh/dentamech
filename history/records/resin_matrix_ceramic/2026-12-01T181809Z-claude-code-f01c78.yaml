@@ -1,0 +1,39 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_matrix_ceramic
+  path: kb/materials/resin_matrix_ceramic.yaml
+session:
+  id: 2026-12-01T181809Z-claude-code-f01c78
+  timestamp: '2026-12-01T18:18:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  - clinical_performance
+  - properties
+  - products
+  summary: VITA Enamic implant-supported crown outcomes (12-month RCT) and untreated water contact angle
+  details: 'Papers: DOI:10.1186/s40729-026-00671-9 (12-month RCT, PICN VITA Enamic vs ZLS VITA SUPRINITY
+    implant-supported single crowns on Straumann BLT and CAMLOG Promote plus titanium implants; CC BY
+    4.0) and DOI:10.1186/s40729-026-00685-3 (in vitro cold atmospheric plasma vs wettability; CC BY 4.0).
+    Added clinical use (OHD:0000297), survival 84% (n = 18 evaluated of 31), debonding 14%, maximal occlusal
+    wear 0.45 +/- 0.38 mm (n = 10), each with population, comparator and follow-up; added the untreated
+    control water contact angle 82 +/- 10 degrees (n = 15, PATO:0001886 hydrophilicity as the broad quality).
+    Left out: all plasma-treated contact angles and the plasma effect (a procedure); the background elastic
+    modulus 30-37 GPa (cited secondary claim, primary source He and Swain 2011 not fetched); implant-system
+    and titanium-base findings kept only as context in descriptions. Quotes signed in reference_excerpts.
+    Local-copy passages normalised to the PDF text (math markup, dropped umlauts/registered sign, hyphen
+    for en dash): 00671-9 abstract results (follow-up, 84%/100%, 86%/85%), group sizes n = 31, evaluated
+    n = 18/24 and observation time, 84%/100% survival paragraph, P = 0.72, P = 0.13, occlusal wear paragraph
+    and adjacent-teeth sentence, 3.5 mm base sentences (two), anterior/posterior counts, Charite affiliation
+    dash; 00685-3 Ra results sentences (two), Table 2 caption, Table 2 HTML rewritten as plain row lines
+    from the PDF table, goniometer/KRUSS umlaut, drop volume sentence, n = 15 sentence, Ti6Al4V specimen
+    sentence (platelet size, ASTM, Moenchengladbach), ENAMIC brand line (registered sign, Bad Saeckingen),
+    cube size.'

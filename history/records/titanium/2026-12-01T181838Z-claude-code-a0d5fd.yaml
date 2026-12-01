@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: titanium
+  path: kb/materials/titanium.yaml
+session:
+  id: 2026-12-01T181838Z-claude-code-a0d5fd
+  timestamp: '2026-12-01T18:18:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  summary: Added milled frameworks for resin-veneered implant-supported fixed complete dentures as a clinical
+    use, from DOI:10.1186/s40729-026-00689-z
+  details: 'Retrospective cohort (CC BY 4.0) of 91 implant-supported fixed complete dentures, 2003-2023,
+    up to 17 years. Only its statement that the resin-veneered titanium frameworks were milled and screw-retained
+    is recorded, as a use, at Harry''s request. No outcome is credited to titanium: veneer fractures drive
+    the results, the veneering resin is unnamed, framework and veneer change together between groups (titanium-resin
+    vs metal-ceramic), and framework fractures are not broken down by material. Quote checked against
+    pdftotext of the PDF; signed into reference_excerpts.'

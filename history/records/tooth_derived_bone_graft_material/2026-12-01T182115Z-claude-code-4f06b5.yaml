@@ -1,0 +1,50 @@
+history_version: 1
+target:
+  kind: record
+  slug: tooth_derived_bone_graft_material
+  path: kb/materials/tooth_derived_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182115Z-claude-code-4f06b5
+  timestamp: '2026-12-01T18:21:15Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - clinical_uses
+  - clinical_performance
+  - discussions
+  - notes
+  summary: 'Added demineralized dentin matrix (DDM) clinical evidence from two IJID 2026 papers: sinus
+    floor elevation and ridge preservation uses, five performance entries, new description and knowledge
+    gap.'
+  details: 'Papers: DOI:10.1186/s40729-026-00681-7 (retrospective series, 55 implants, DDM at the implant
+    apex in transcrestal sinus floor elevation) and DOI:10.1186/s40729-026-00682-6 (RCT, 50 patients,
+    DDM vs deproteinized bovine bone mineral in ridge preservation), both CC BY 4.0, quoted from local
+    full text and signed into reference_excerpts/. Grain: DDM recorded under this record, since 00681-7
+    calls DDM an autogenous tooth graft material; no child term proposed. Extended clinical_uses[0] (socket
+    grafting, now ridge preservation in people) and added clinical_uses[1] (sinus floor elevation, UBERON:0001764
+    maxillary sinus as the sinus floor has no term). Added clinical_performance: implant survival 100%
+    at mean 48.1 months; vertical bone gain 1.91 mm (results value; the abstract says 1.97); sinus complications
+    3.6% transient congestion, scoped to the intact-membrane inclusion criterion; ridge dimensional change
+    vs DBBM at 3 and 6 months; qualitative histology at 6 months (5 biopsies). Preparation of each paper
+    (off-site HCl demineralization at Korea Tooth Bank vs chairside partial demineralization) quoted in
+    description_evidence; Korea Tooth Bank conflict of interest quoted. Left out: subgroup analyses of
+    protrusion and sinus width (procedure and anatomy, not material), Landry healing scores, immunohistochemistry,
+    and the authors'' claims of superior osteoinduction, which the trial did not measure. Noted inconsistencies
+    in 00681-7 (abstract vs results means, 46+19 not 55, median width 16.8 vs 16.4 mm). Passages normalised
+    in local_full_text to the PDF text (LaTeX markup, straight to curly apostrophes and quotes, hyphen
+    to en dash): 00681-7 ''DDM is derived from the patient’s own extracted teeth''; ''crushed into granules
+    sized 300–800 μm ... 0.6 N hydrochloric acid.''; ''with a mean follow-up time of 48.1 ± 32.7 months.
+    All 55 implants ... 100% survival rate''; ''Two patients (3.6%)''; ''The mean implant protrusion at
+    placement was 3.42 ± 1.27 mm ... 1.91 ± 1.18 mm.''; ''a mean “bone fill” percentage of approximately
+    61.5%''; ''mean bone gain at the sinus floor was 1.97 ± 1.18 mm.''; ''(range, 8–120 months)''. 00682-6
+    ''dentin particles (400–800 μm) ... manufacturer’s protocol.''; abstract ''Fifty patients ... (control
+    group, n = 25).''; ''(p = 0.006). However, at 6 months''; ''(p > 0.05).''; ''(0.77 ± 0.59 mm) ...
+    (0.44 ± 0.45 mm)''; ''buccal height reduction (2.12 ± 1.30 mm ...) and lingual height reduction (...
+    p = 0.238)''; ''(2.10 ± 1.71 mm vs. 1.95 ± 1.59 mm; p = 0.628) ... p = 0.118).'''

@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-01T180808Z-claude-code-e3b269
+  timestamp: '2026-12-01T18:08:08Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: GENERAL
+  outcome: changed
+  summary: Triaged 36 International Journal of Implant Dentistry papers from local_full_text (DOIs 10.1186/s40729-025-00660-4
+    to 10.1186/s40729-026-00705-2)
+  details: 'Read title, abstract and, where the verdict turned on it, Methods of all 36 papers (folders
+    extracted in the primary checkout''s local_full_text/). 22 rejected as out of scope (implant geometry,
+    finite element inputs, surgical technique, scanning and imaging accuracy, surveys, economics, diet,
+    esthetic scoring, UV photofunctionalization, a retraction notice) or because no outcome is credited
+    to an identified material (00691-5 sinus grafts named by brand only). 2 deferred on open scope questions,
+    filed as issues: barrier membranes (00669-3, #96; its platelet concentrates are #93) and resorbable
+    scaffolds and meshes (00679-1, #97). 12 accepted for curation into 14 records (8 existing, 6 newly minted);
+    each record''s own history record lists what was taken from which paper. 00689-z was first rejected
+    (outcomes belong to framework-and-veneer combinations with an unnamed resin) and then accepted, at
+    Harry''s request, only for the use of milled titanium frameworks. Surface treatments (cold plasma,
+    UV, coatings) were treated as procedures: their effect is not recorded, only the untreated material''s
+    measured values.'

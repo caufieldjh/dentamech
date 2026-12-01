@@ -1,0 +1,100 @@
+reference_id: DOI:10.1186/s40729-026-00693-3
+title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+source_char_count: 32973
+excerpts:
+- text: 0.139 ± 0.020 ... 0.143 ± 0.156 ... 0.233 ± 0.110
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: At PO16W, the AB group (1.088 ± 0.09 mm3) continued to show significantly greater BV than the OCPC, β-TCP, and AAS groups (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: At PO8W, most β-TCP granules remained intact without any evidence of new bone deposition, and the intergranular spaces were filled with fibrous tissue. At PO12W, no bone formation was observed, with abundant residual granules surrounded by fibrous tissue. At PO16W, the granules were still not resorbed
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Ten-week-old, male, Wistar rats
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: alternative graft materials, such as alloplastic and composite biomaterials, have been developed and introduced. Among them, beta-tricalcium phosphate (β-TCP) exhibits good biocompatibility and biodegradability
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: showed moderate bone formation, mainly localised around the periphery of the graft particles
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: whereas no significant temporal changes were observed in the β-TCP and AAS groups.
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: β-tricalcium phosphate with a cotton-like structure (β-TCP group; ReBOSORB®, ORTHOREBIRTH; n = 3)
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 0.137 ± 0.025 ... 0.313 ± 0.029 ... 0.576 ± 0.046
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: At PO8W, residual graft material was still present, and little new bone formation was observed. By PO12W, the graft material was almost completely resorbed, with an increase in fibrous connective tissue. At PO16W, partial new bone formation was noted
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: No significant differences were observed among the OCPC, β-TCP, and AAS groups
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The OCPC group demonstrated a significant increase in BV compared to PO8W
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The OCPC group showed a higher BV than the β-TCP and AAS groups, although this difference was not statistically significant.
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The collagen matrix may enhance this effect by serving as a scaffold
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: octacalcium phosphate collagen composite (OCPC group; Bonarc®, TOYOBO; n = 3)
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: octacalcium phosphate combined with collagen composites (OCPC) show promising osteoinductive properties by mimicking early biological apatite formation
+  verification:
+    method: local_full_text
+    source_sha256: 1e44f722d71cd8e8b13b7f8332d7cf3ce065dfb00d5bdffced5b528ba947bf97
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

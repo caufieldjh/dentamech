@@ -5,6 +5,277 @@ record_term:
   id: OHD:0001054
   label: lithia based synthetic glass matrix ceramic dental restoration material
 category: CERAMIC
+setting_mechanisms:
+  - MILLING
+clinical_uses:
+  - name: Implant-supported single crowns on titanium bases, CAD/CAM milled (zirconia-reinforced lithium silicate)
+    use_context: IMPLANT
+    description: Monolithic screw-retained single crowns milled from VITA SUPRINITY blocks, crystallization-fired, glazed and adhesively cemented onto prefabricated titanium bases, on two titanium implant systems, in a randomized clinical trial. Outcomes are under clinical_performance.
+    procedure:
+      preferred_term: ceramic implant crown attachment
+      term:
+        id: OHD:0000297
+        label: ceramic dental implant crown attachement procedure
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: screw-retained CAD-CAM ISCs were fabricated from PICN (n = 31) or ZLS (n = 31) and cemented onto stock titanium base abutments.
+        explanation: 'The use studied: screw-retained implant-supported single crowns cemented on titanium bases.'
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: or a ZLS (VITA SUPRINITY, Vita Zahnfabrik H. Rauter GmbH & Co. KG, Germany)
+        explanation: The ZLS in this trial is VITA SUPRINITY.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: All ISCs were milled from either PICN or ZLS blocks with the same milling unit
+        explanation: CAD/CAM milling from blocks.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: ZLS on the other hand required firing for crystallization. Following crystallization, ZLS ISCs were glazed and, successively, again fired.
+        explanation: Crystallization firing and glazing after milling.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: This prospective randomized trial evaluated 12-month survival of PICN- and ZLS-ISCs supported by Straumann Bone Level Tapered (BLT) and CAMLOG Promote plus (PP) titanium implants.
+        explanation: Study design and the two titanium implant systems.
+properties:
+  - name: Water contact angle, polished and untreated (IPS e.max CAD)
+    property_type: OTHER
+    quality_term:
+      preferred_term: wettability (water contact angle)
+      term:
+        id: PATO:0001886
+        label: hydrophilicity
+    value: 47 ± 7 (range 35-58)
+    unit: degree
+    test_method: Sessile drop of 3 µL distilled water, goniometer (KRÜSS DSA100E)
+    conditions: In vitro; 10 mm CAD/CAM-milled cubes, crystallized per the manufacturer's instructions, polished with diamond pads to 800 grit and cleaned with alcohol and distilled water (mean Ra 0.25 ± 0.05 µm); untreated control group, n = 15
+    description: The untreated control of a study of cold atmospheric pressure plasma; the plasma-treated values are not recorded here. Lower contact angles mean better wetting. Under the same protocol the lithium disilicate had the lowest untreated contact angle of the four materials tested (Ti6Al4V 68°, 3Y-TZP zirconia and a polymer-infiltrated ceramic network both 82°) and the lowest roughness.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Table 2 Contact angle values (°) of different materials after CAP treatment. Values are presented as mean ± standard deviation (minimum–maximum)
+        explanation: What the table values are; the 0 s column is the untreated control.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Material 0s 5s 10 s 20 s 30 s ... Lithium disilicate N = 15 47° ± 7° (35°–58°)
+        explanation: The lithium disilicate row, 0 s (untreated) column.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Titanium N = 15 68° ± 4° (64°–75°) ... Zirconia N = 15 82° ± 10° (61°–95°) ... PICN N = 15 82° ± 10° (61°–93°)
+        explanation: The untreated values of the other three materials, for comparison.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The 5 groups included a control group (no CAP treatment)
+        explanation: The 0 s group is the untreated control.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens of each material were divided into 5 groups (each n = 15) according to the CAP exposure time.
+        explanation: n = 15 per group.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: lithium disilicate (IPS e.max CAD, Ivoclar Vivadent, Ellwangen, Germany)
+        explanation: The lithium disilicate tested is IPS e.max CAD.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: using subtractive CAD/CAM milling. The samples were designed as cubes (10 mm x 10 mm x 10 mm).
+        explanation: Specimen fabrication and shape.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the lithium disilicate samples were crystallized in the Programat EP 5010 furnace according to the manufacturer’s instructions
+        explanation: Crystallization after milling.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All samples were then polished using diamond grinding pads with grit sizes of 50, 100, 200, 400 and 800 grit under water cooling and cleaned with alcohol and distilled water.
+        explanation: Surface preparation.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while lithium disilicate exhibited the lowest mean roughness (0.25 ± 0.05 μm)
+        explanation: Roughness of the polished specimens, the lowest of the four materials.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A goniometer (Drop Shape Analyzer DSA100E, KRÜSS GmbH, Hamburg, Germany) was used to determine the CA of the materials.
+        explanation: The instrument.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a 3 µL drop of water was applied to the surface
+        explanation: Drop volume.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Distilled water was drawn into a 0.1 ml syringe
+        explanation: Test liquid.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: with lower values indicating improved wetting behaviour
+        explanation: How to read a contact angle; background.
+clinical_performance:
+  - name: Survival of implant-supported single crowns at 12 months (VITA SUPRINITY)
+    measure_type: SURVIVAL_RATE
+    value: 100%
+    unit: percent
+    follow_up_years: 1
+    population: Randomized trial at one German university clinic; screw-retained CAD/CAM single crowns cemented on titanium bases over Straumann BLT or CAMLOG Promote plus titanium implants, mostly posterior; 31 zirconia-reinforced lithium silicate (VITA SUPRINITY) crowns randomized, 24 evaluated at a mean 409.5 days
+    comparator: Polymer-infiltrated ceramic network (VITA Enamic) crowns, 84% survival
+    description: No catastrophic fractures occurred in this group. The difference from the polymer-infiltrated ceramic network group was not significant (P = 0.16). Eighteen of the 61 patients were lost to follow-up, mostly under COVID-19 restrictions.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Differently, no catastrophic fractures were observed for ZLS, yielding a 100% survival rate. However, the difference in survival rates between PICN and ZLS did not reach statistical significance (P = 0.16)
+        explanation: The 12-month survival of the VITA SUPRINITY crowns and the non-significant difference.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Two catastrophic crown fractures (Fig. 6) were observed, both occurred in the PICN group, leading to a survival rate of 84% for this material (Table 4).
+        explanation: The comparator.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: were evaluated (PICN n = 18; ZLS n = 24), as shown in Fig. 5. The mean observation time was 409.5 ± 102.6 days.
+        explanation: Crowns evaluated and follow-up time.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: From sixty-one recruited patients, eighteen were lost to follow-up at the 1-year mark, primarily because of the restrictions due to the ongoing Covid-19 pandemic
+        explanation: Loss to follow-up.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Three implants (4.8%) were placed in the anterior region, while 59 (95.2%) were in posterior sites.
+        explanation: Mostly posterior sites.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: were screened at the Department of Prosthodontics, Geriatric Dentistry and Craniomandibular Disorders of Charité – University Medicine Berlin
+        explanation: Single-centre setting.
+  - name: Debonding from the titanium base at 12 months (VITA SUPRINITY)
+    measure_type: COMPLICATION_RATE
+    value: 15% (3 crowns)
+    unit: percent
+    follow_up_years: 1
+    population: Same trial; 24 VITA SUPRINITY implant-supported single crowns evaluated
+    comparator: Polymer-infiltrated ceramic network (VITA Enamic) crowns, 14% (2 crowns)
+    description: Loss of retention from the titanium base was the only technical complication in either group; no chipping or screw loosening occurred. The difference between materials was not significant (P = 0.72).
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In five patients, debonding from the titanium base was observed
+        explanation: Debonding from the titanium base.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: This complication occurred in 2 PICN (14% complication rate) and 3 ZLS restorations (15% complication rate; Fig. 9 and Table 5). The difference in terms of debonding rate between the 2 materials did not reach statistical significance (P = 0.72).
+        explanation: Debonding rates by material and the non-significant difference.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In the present study, debonding between ISCs and the titanium base was the only technical complication
+        explanation: Debonding was the only technical complication.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: No screw loosening occurred
+        explanation: No screw loosening.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Chipping episodes were not observed
+        explanation: No chipping.
+  - name: Maximal occlusal wear of implant-supported single crowns at 12 months (VITA SUPRINITY)
+    measure_type: OTHER
+    value: 0.16 ± 0.05
+    unit: mm
+    follow_up_years: 1
+    population: Same trial; 11 VITA SUPRINITY crowns with baseline and follow-up intraoral scans
+    comparator: Polymer-infiltrated ceramic network (VITA Enamic) crowns, 0.45 ± 0.38 mm (P = 0.03)
+    description: Maximum wear depth from superimposed intraoral scans. Wear of these crowns did not differ significantly from that of their adjacent teeth (0.18 ± 0.08 mm). Antagonist wear was not measured.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'Occlusal wear was assessed for 21 ISCs (PICN: n = 10; ZLS: n = 11) (Table 6). Significantly greater maximal occlusal wear was reported in the PICN group (0.45 mm ± 0.38 mm) compared to the ZLS group (0.16 mm ± 0.05 mm; P = 0.03)'
+        explanation: Wear values, n and the comparison.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: whereas no statistically significant difference was found between the ZLS-ISCs and their adjacent teeth (0.18 mm ± 0.08 mm; P = 0.51)
+        explanation: Comparison with adjacent teeth.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Maximum wear depth was calculated by superimposing intraoral scans taken at the day of prosthetic delivery (after definitive intraoral adjustments) with those obtained at the 12-month follow-up.
+        explanation: The wear measurement method.
+      - reference: DOI:10.1186/s40729-026-00671-9
+        reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Antagonist wear was not analyzed.
+        explanation: Antagonist wear was not measured.
+products:
+  - name: VITA SUPRINITY
+    manufacturer: VITA Zahnfabrik H. Rauter GmbH & Co. KG
+    description: Zirconia-reinforced lithium silicate CAD/CAM block, milled and then fired for crystallization; its 12-month results as implant-supported crowns are from DOI:10.1186/s40729-026-00671-9. No 510(k) record was looked up.
+  - name: IPS e.max CAD
+    manufacturer: Ivoclar Vivadent
+    description: Lithium disilicate CAD/CAM block, crystallized after milling; its untreated water contact angle is from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
+notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there.
+discussions:
+  - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for zirconia-reinforced lithium silicate (ZLS), so VITA SUPRINITY, which DOI:10.1186/s40729-026-00671-9 calls ZLS and not lithium disilicate, is recorded here on OHD:0001054 as a broad fit (see notes). Decide whether to propose ZLS to OHD as a child of OHD:0001054 or as a sibling under synthetic glass matrix ceramic (OHD:0001052): OHD:0001054''s definition names a lithium disilicate system, and whether ZLS''s lithium silicate crystal phase falls inside that is a question for OHD. If a term is added, move VITA SUPRINITY and its evidence to a record for it.'
 parents:
   - OHD:0001052
 creation_date: '2026-09-04'
@@ -16,4 +287,245 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Lithia_Based_Synthetic_Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-01T18:15:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:15:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:15:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:15:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:15:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:15:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:15:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:15:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:15:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:15:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:15:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:15:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:15:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:15:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:15:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:15:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[0].
+  - timestamp: '2026-12-01T18:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00671-9 to record.
+  - timestamp: '2026-12-01T18:15:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to record.
+  - timestamp: '2026-12-01T18:17:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added products VITA SUPRINITY (zirconia-reinforced lithium silicate, a broad fit explained in notes) and IPS e.max CAD (lithium disilicate); MILLING; implant-supported single crowns (OHD:0000297) with 12-month survival (100%), debonding (15%) and occlusal wear (0.16 mm) from the RCT DOI:10.1186/s40729-026-00671-9; untreated water contact angle of IPS e.max CAD (47 degrees) from DOI:10.1186/s40729-026-00685-3. Quoted from full text through signed excerpts.'
+  - timestamp: '2026-12-01T18:36:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added a CURATION_TODO discussion for the missing OHD term for zirconia-reinforced lithium silicate.
+updated_date: '2026-12-01'
+evidence:
+  - reference: DOI:10.1186/s40729-026-00671-9
+    reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Zirconia-Reinforced Lithium Silicate Ceramic (ZLS) is a rather novel iteration of this class of materials, attempting to combine the advantageous aesthetic features of lithium silicate with the mechanical properties of zirconia restorations
+    explanation: 'How the trial describes ZLS: lithium silicate combined with zirconia; the basis for placing VITA SUPRINITY on this lithia-based record as a broad fit (see notes).'
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: lithium disilicate (IPS e.max CAD, Ivoclar Vivadent, Ellwangen, Germany)
+    explanation: IPS e.max CAD is a lithium disilicate, matching this term’s definition.

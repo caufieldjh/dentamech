@@ -1,0 +1,34 @@
+history_version: 1
+target:
+  kind: record
+  slug: octacalcium_phosphate_collagen_composite_bone_graft_material
+  path: kb/materials/octacalcium_phosphate_collagen_composite_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182457Z-claude-code-825064
+  timestamp: '2026-12-01T18:24:57Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - composition
+  - properties
+  - regulatory_status
+  - products
+  - discussions
+  summary: Minted octacalcium phosphate collagen composite bone graft material from DOI:10.1186/s40729-026-00693-3
+  details: 'Paper: 10.1186/s40729-026-00693-3 (rat mandibular shell model, n=3 per group and time point,
+    8/12/16 weeks; CC BY 4.0); quotes signed. Minted because the paper tests Bonarc as one of its four
+    arms, names both components (octacalcium phosphate, collagen matrix) and gives a clear outcome (bone
+    volume rising significantly from 8 to 16 weeks, resorption by 12 weeks), the same bar the beta-TCP
+    arm meets. No proportions or collagen origin given; components unbound (no ChEBI or OHD terms). The
+    Discussion''s claim of significantly more bone than beta-TCP is not recorded, as the Results report
+    no significant difference at 8 or 12 weeks. FDA 872.3930 UNKNOWN. Category HYBRID. Atelocollagen sponge
+    (TERUPLUG) and autogenous bone arms not curated. No parent. Local copy of 10.1186/s40729-026-00693-3
+    normalised to the PDF text in: the graft-group sentence (restored ® on Bonarc and ReBOSORB, ORTHOREBIRTH
+    unbroken, beta markup); the 8-week beta-TCP histology sentence; the PO8W no-difference sentence; the
+    PO12W OCPC sentence; the PO16W sentence on AB vs other groups and on temporal changes.'

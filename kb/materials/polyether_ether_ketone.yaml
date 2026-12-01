@@ -1,0 +1,452 @@
+id: dentamech:4c2f3e04-4e4a-4d96-a016-5888cb49f948
+name: Polyether ether ketone
+description: Polyether ether ketone (PEEK) is a high-performance thermoplastic used for prosthetic frameworks. In one pilot randomized trial, frameworks with integrated secondary telescopic crowns milled from unfilled medical-grade PEEK, retaining two-implant mandibular overdentures in six patients, gave marginal bone loss, probing depth and plaque index around the implants over 12 months no different from cobalt-chromium crowns. That small trial is the only evidence recorded so far.
+description_evidence:
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: polyetheretherketone (PEEK), a high-performance thermoplastic, has emerged as a viable alternative for prosthetic frameworks
+    explanation: What PEEK is and its use, from the introduction.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Over 12 months, no statistically significant differences in marginal bone loss, probing depth, or plaque accumulation were observed between CAD/CAM-milled PEEK and CoCr secondary telescopic crowns
+    explanation: The trial's conclusion.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: polyether ether ketone (PEEK) secondary telescopic crowns
+    explanation: The name polyether ether ketone, and the synonym PEEK.
+status: DRAFT
+category: POLYMER
+synonyms:
+  - PEEK
+  - polyetheretherketone
+parents:
+  - OHD:0000000
+composition:
+  - name: Polyether ether ketone
+    role: MATRIX
+    proportion: unfilled (no filler stated)
+    chemical:
+      preferred_term: polyether ether ketone
+    description: The material in the one study recorded here is unfilled, medical-grade PEEK, milled from a block. ChEBI has no term for PEEK (l~polyetheretherketone, l~polyether ether ketone, l~ether ether, l~PEEK and l~polyaryletherketone find nothing, searched 2026-12-01); its closest class, poly(ether) macromolecule (CHEBI:53223), is too broad to bind, so the chemical is left unbound.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The framework with integrated secondary telescopic crowns was milled from unfilled medical-grade PEEK
+        explanation: The PEEK used is unfilled and medical grade.
+properties:
+  - name: Elastic modulus (manufacturer's value)
+    property_type: ELASTIC_MODULUS
+    value: ~4
+    unit: GPa
+    test_method: Not stated; the manufacturer's figure, as reported in the study's methods
+    conditions: Unfilled medical-grade PEEK block (Glorious Dental Materials)
+    description: Not measured in the study; the paper reports the manufacturer's figure.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: elastic modulus ~ 4 GPa per manufacturer
+        explanation: The manufacturer's value, reported in the methods; not measured in the study.
+clinical_uses:
+  - name: Milled secondary telescopic crowns and framework of an implant-retained mandibular overdenture
+    use_context: PROSTHODONTIC
+    anatomical_site:
+      preferred_term: mandible (edentulous, two canine-region implants)
+      term:
+        id: UBERON:0001684
+        label: mandible
+    description: The overdenture framework, with its secondary telescopic crowns built in, is CAD/CAM-milled from a PEEK block and fits over titanium primary crowns on two implants; the framework is then picked up into the patient's existing complete denture. The study's authors suggest PEEK where a metal-free prosthesis is wanted.
+    indications:
+      - Metal-free requirement (allergy, esthetics, thin biotypes), as the authors suggest
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'PEEK Group: The framework with integrated secondary telescopic crowns was milled from unfilled medical-grade PEEK'
+        explanation: 'The use: a milled framework with integrated secondary telescopic crowns.'
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Frameworks in the CoCr group were milled from CoCr alloy blocks, whereas those in the PEEK group were milled from PEEK blocks.
+        explanation: Milled from blocks.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: PEEK is indicated for metal-free requirements (allergy, esthetics, thin biotypes)
+        explanation: The authors' suggested indication, from the discussion; not tested in the study.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the framework was chairside picked up using autopolymerizing acrylic resin (Unifast Trad, GC, Japan), converting the denture into an implant-retained overdenture
+        explanation: How the framework joins the denture.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: All patients received two internal-connection implants (Superline II, Dentium, Korea; 3.6 × 14 mm) in the mandibular canine regions
+        explanation: Two implants in the mandibular canine regions.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: standard titanium conical primary crowns (abutments) with a 2° taper were CAD/CAM milled
+        explanation: The primary crowns the PEEK secondary crowns fit over.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Twelve completely edentulous patients received two implants each.
+        explanation: Edentulous patients.
+clinical_performance:
+  - name: Marginal bone loss around implants under PEEK secondary telescopic crowns, 12 months
+    measure_type: OTHER
+    value: 0.45 ± 0.16
+    unit: mm
+    follow_up_years: 1.0
+    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures; patient as the unit of analysis
+    comparator: CoCr secondary telescopic crowns, 6 patients (0.48 ± 0.15 mm; p = 0.735)
+    description: Mean of mesial and distal bone loss, measured on standardized periapical radiographs from loading. No difference from CoCr at 6, 9 or 12 months. Bone loss increased significantly within the PEEK group from 6 to 9 and from 9 to 12 months. None of the 24 implants in the trial failed. The trial was not powered to detect small differences.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
+        explanation: Overall (mean of mesial and distal) MBL at 12 months, PEEK against CoCr.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The overall mean MBL showed no statistically significant difference between groups at 6 months
+        explanation: No difference at any time point.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: secondary crowns were fabricated from milled CoCr (n = 6 patients) or PEEK (n = 6 patients)
+        explanation: Group sizes.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: A sample size of six patients per group (12 implants per group) was chosen to provide preliminary data on feasibility, safety, and effect size for future definitive trials.
+        explanation: Pilot sample size, implants per group.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Statistical analysis used the patient as the unit of analysis.
+        explanation: Unit of analysis.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Standardized, parallel-technique periapical radiographs were taken at loading and each follow-up
+        explanation: How MBL was measured.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: In the PEEK group, there was a statistically significant change in MBL by time
+        explanation: Within-group change over time.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the PEEK group exhibited significant bone loss during both the 6–9 and 9–12 month intervals, while the CoCr group reached significance only between 9–12 months
+        explanation: Time course in each group.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: underpowered to detect small, potentially clinically relevant differences
+        explanation: The pilot was not powered for small differences.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: none of the twenty-four implants showed any signs or ... symptoms of failure throughout the evaluation period (100% implant success rate).
+        explanation: No implant failed in either group.
+  - name: Peri-implant probing depth under PEEK secondary telescopic crowns, 12 months
+    measure_type: OTHER
+    value: 2.33 ± 0.41
+    unit: mm
+    follow_up_years: 1.0
+    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
+    comparator: CoCr secondary telescopic crowns, 6 patients (2.58 ± 0.58 mm; p = 0.411)
+    description: Probing depth rose from 1.58 ± 0.38 mm at baseline in the PEEK group, with no difference from CoCr at any time point.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
+        explanation: PD at 12 months.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: At baseline, the mean PD was 1.50 ± 0.45 mm in the CoCr group and 1.58 ± 0.38 mm in the PEEK group
+        explanation: Baseline PD.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: PD increased over time within groups but remained comparable between groups
+        explanation: No between-group difference.
+  - name: Plaque index around implants under PEEK secondary telescopic crowns, 12 months
+    measure_type: OTHER
+    value: median 1 (range 0 to 1), mean 0.83 ± 0.41
+    unit: modified Silness and Löe index (0 to 3)
+    follow_up_years: 1.0
+    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
+    comparator: CoCr secondary telescopic crowns, 6 patients (median 1, range 0 to 2; mean 1.00 ± 0.63; p = 0.598)
+    description: Plaque index rose from 0 at baseline in both groups, with no difference between them at any time point.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'and at 12 months (CoCr median: 1, range 0–2, mean 1.00 ± 0.63; PEEK median: 1, range 0–1, mean 0.83 ± 0.41; p = 0.598).'
+        explanation: PI at 12 months.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: At baseline, the median PI score was 0 (range 0–0) in both groups (p = 1.000).
+        explanation: Baseline PI.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: PI scores also showed no significant inter-group differences
+        explanation: No between-group difference.
+      - reference: DOI:10.1186/s40729-026-00690-6
+        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: PI was assessed using the modified Silness & Löe index (0–3).
+        explanation: The index.
+products:
+  - name: Unfilled medical-grade PEEK block (Glorious Dental Materials)
+    manufacturer: Glorious Dental Materials Co., Ltd.
+    description: Milling block used for the PEEK frameworks in DOI:10.1186/s40729-026-00690-6, which does not give a trade name; its elastic modulus, as the manufacturer states it, is under properties. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-polyether-ether-ketone
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for PEEK or any polymer restoration material (l~ketone, l~PEEK, l~polyether and l~polymer find nothing, searched 2026-12-01). Propose polyether ether ketone dental restoration material to OHD, at this grain. Its parent is open: OHD has dental restoration material (OHD:0000000) and no polymer branch; a polymer restoration material parent would also hold denture base polymer (proposed as oral-health-and-disease-ontologies/ohd-ontology#206). Until then this record''s parent is dental restoration material.'
+  - discussion_id: evidence-polyether-ether-ketone
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only source is one pilot randomized trial (DOI:10.1186/s40729-026-00690-6): 6 patients per group, 12 months, peri-implant outcomes only, retrospectively registered, and not powered to find small differences. It reports no retention force, wear or fracture of the PEEK crowns. Mechanical properties measured on dental PEEK, other uses (removable partial denture frameworks, abutments, fixed prostheses), longer clinical follow-up, adverse effects, and the FDA classification of a PEEK dental product are all missing.'
+    rationale: One small, short trial of one use of one product says little about PEEK as a dental material.
+notes: Built from one CC BY 4.0 paper, DOI:10.1186/s40729-026-00690-6, quoted from a local copy of its full text through signed excerpts. Parent is dental restoration material (OHD:0000000), the only OHD-keyed ancestor that fits; denture base polymer was considered and rejected, because PEEK here is a prosthetic framework and telescopic crown, not a denture base. purpose is left unset (optional for a commercial material); experimental is unset because the PEEK used is a commercial milling block. No regulatory_status is recorded, as none of the 21 CFR part 872 sections already verified in docs/regulatory.md or cached here names PEEK, and no regulation was guessed. A PEEK dental product's 510(k) would show which regulation applies.
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:10:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:11:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to composition[0].
+  - timestamp: '2026-12-01T18:11:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to properties[0].
+  - timestamp: '2026-12-01T18:11:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:11:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:12:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:12:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:12:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:12:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:12:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:12:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:12:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:13:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+  - timestamp: '2026-12-01T18:13:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:13:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
+  - timestamp: '2026-12-01T18:13:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
+  - timestamp: '2026-12-01T18:13:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
+  - timestamp: '2026-12-01T18:14:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Wrote the record from DOI:10.1186/s40729-026-00690-6 (pilot RCT, 12 months) - composition, the manufacturer's elastic modulus, one clinical use, three clinical performance entries against CoCr, the product, synonyms, parent, description, a CURATION_TODO proposing an OHD term and a KNOWLEDGE_GAP. ChEBI and OHD have no PEEK term. Quotes signed into reference_excerpts.
+  - timestamp: '2026-12-01T18:36:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Removed the unquoted ISO certification claims from the product description.

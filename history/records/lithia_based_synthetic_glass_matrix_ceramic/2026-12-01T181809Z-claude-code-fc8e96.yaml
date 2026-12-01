@@ -1,0 +1,44 @@
+history_version: 1
+target:
+  kind: record
+  slug: lithia_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/lithia_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-01T181809Z-claude-code-fc8e96
+  timestamp: '2026-12-01T18:18:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - setting_mechanisms
+  - clinical_uses
+  - clinical_performance
+  - properties
+  - products
+  - notes
+  - evidence
+  summary: VITA SUPRINITY (ZLS) and IPS e.max CAD bound to OHD:0001054; ZLS crown outcomes and lithium
+    disilicate contact angle
+  details: 'Papers: DOI:10.1186/s40729-026-00671-9 (12-month RCT, ZLS VITA SUPRINITY vs PICN VITA Enamic
+    implant-supported single crowns) and DOI:10.1186/s40729-026-00685-3 (in vitro plasma vs wettability,
+    IPS e.max CAD lithium disilicate). OHD:0001054 is defined as a synthetic glass matrix ceramic with
+    a lithium disilicate system (SiO2-Li2O-...-[ZrO2]); IPS e.max CAD fits directly; VITA SUPRINITY, which
+    the paper calls zirconia-reinforced lithium silicate, is placed here as the most specific lithia-based
+    term, a broad fit stated in notes (OHD has no ZLS term). Added MILLING, clinical use (OHD:0000297),
+    ZLS survival 100% (n = 24 of 31), debonding 15%, occlusal wear 0.16 +/- 0.05 mm (n = 11), the untreated
+    e.max CAD contact angle 47 +/- 7 degrees (n = 15), two products and record evidence for the classification.
+    Left out: plasma-treated values (procedure); crystallization firing has no SettingMechanismEnum value,
+    so it is described in products and clinical use instead. Description left as OHD''s definition. Quotes
+    signed. Local-copy passages normalised to the PDF text (math markup, dropped umlauts/registered sign,
+    hyphen for en dash): 00671-9 abstract results (follow-up, 84%/100%, 86%/85%), group sizes n = 31,
+    evaluated n = 18/24 and observation time, 84%/100% survival paragraph, P = 0.72, P = 0.13, occlusal
+    wear paragraph and adjacent-teeth sentence, 3.5 mm base sentences (two), anterior/posterior counts,
+    Charite affiliation dash; 00685-3 Ra results sentences (two), Table 2 caption, Table 2 HTML rewritten
+    as plain row lines from the PDF table, goniometer/KRUSS umlaut, drop volume sentence, n = 15 sentence,
+    Ti6Al4V specimen sentence (platelet size, ASTM, Moenchengladbach), ENAMIC brand line (registered sign,
+    Bad Saeckingen), cube size.'

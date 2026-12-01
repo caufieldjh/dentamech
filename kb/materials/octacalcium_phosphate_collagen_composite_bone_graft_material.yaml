@@ -1,0 +1,201 @@
+id: dentamech:9a016384-f835-434c-89e6-14cb547557da
+name: Octacalcium phosphate collagen composite bone graft material
+description: "A bone graft material of octacalcium phosphate combined with collagen. In a rat mandibular shell model, the one product recorded, Bonarc, was almost completely resorbed by 12 weeks, and newly formed bone volume rose significantly from 8 to 16 weeks while staying below that of autogenous bone. The evidence so far is that one animal study, with three animals per group and time point."
+status: DRAFT
+category: HYBRID
+composition:
+  - name: Octacalcium phosphate
+    role: OTHER
+    chemical:
+      preferred_term: octacalcium phosphate
+    description: The mineral phase of the composite. No ChEBI term was found (l~octacalcium, searched 2026-12-01). The source gives no proportion.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: octacalcium phosphate collagen composite (OCPC group; Bonarc®, TOYOBO; n = 3)
+        explanation: The product, named as an octacalcium phosphate collagen composite. Methods of an animal study (EvidenceSourceEnum has no animal-study value).
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: octacalcium phosphate combined with collagen composites (OCPC) show promising osteoinductive properties by mimicking early biological apatite formation
+        explanation: 'Background: octacalcium phosphate combined with collagen.'
+  - name: Collagen
+    role: MATRIX
+    chemical:
+      preferred_term: collagen
+    description: The collagen matrix of the composite. The source gives neither its proportion nor its animal origin. Unbound, as ChEBI has no collagen material term (searched 2026-12-01).
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: octacalcium phosphate collagen composite (OCPC group; Bonarc®, TOYOBO; n = 3)
+        explanation: Collagen as the second component.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The collagen matrix may enhance this effect by serving as a scaffold
+        explanation: The collagen is a matrix (discussion).
+properties:
+  - name: New bone formation in a rat mandibular shell model (Bonarc)
+    property_type: OTHER
+    value: newly formed bone volume 0.137 ± 0.025 mm3 at 8 weeks, 0.313 ± 0.029 at 12 weeks, 0.576 ± 0.046 at 16 weeks
+    unit: mm3
+    test_method: Micro-CT bone volume in the gap between a fixed cortical bone plate and the mandibular body, with histology (H&E, elastica van Gieson, Masson)
+    conditions: Animal study; male Wistar rats, n = 3 per group at each time point; graft used alone, compared with autogenous bone, beta-tricalcium phosphate and an atelocollagen sponge
+    description: Bone volume rose significantly from 8 to 16 weeks but stayed below autogenous bone's at every time point. Histologically, graft material remained at 8 weeks with little new bone, was almost completely resorbed by 12 weeks with more fibrous connective tissue, and partial new bone had formed by 16 weeks. The Results report no significant difference from beta-tricalcium phosphate at 8 or 12 weeks; the Discussion's claim of significantly more bone than beta-tricalcium phosphate is not recorded.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 0.137 ± 0.025 ... 0.313 ± 0.029 ... 0.576 ± 0.046
+        explanation: 'Table 1, OCPC row: newly formed bone volume (mm3, mean ± SD) at 8, 12 and 16 weeks. Animal study.'
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The OCPC group demonstrated a significant increase in BV compared to PO8W
+        explanation: Increase from 8 to 16 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: At PO16W, the AB group (1.088 ± 0.09 mm3) continued to show significantly greater BV than the OCPC, β-TCP, and AAS groups (p < 0.05).
+        explanation: Below autogenous bone. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: At PO8W, residual graft material was still present, and little new bone formation was observed. By PO12W, the graft material was almost completely resorbed, with an increase in fibrous connective tissue. At PO16W, partial new bone formation was noted
+        explanation: Histology of the OCPC group (the AAS group's text repeats the first two sentences; this span ends with OCPC's own 16-week finding). Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The OCPC group showed a higher BV than the β-TCP and AAS groups, although this difference was not statistically significant.
+        explanation: No significant difference from beta-tricalcium phosphate at 12 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Ten-week-old, male, Wistar rats
+        explanation: The animal model.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: No significant differences were observed among the OCPC, β-TCP, and AAS groups
+        explanation: No significant difference from beta-tricalcium phosphate at 8 weeks. Animal study.
+regulatory_status:
+  - agency: FDA
+    status: UNKNOWN
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation defines a bone grafting material by its intended use and names collagen, one of this composite's two components, but not octacalcium phosphate. Whether an octacalcium phosphate collagen composite has been cleared in the United States, and under which product code (collagen of animal origin may point to NPM rather than LYC), was not checked, so no class, product code or pathway is recorded.
+products:
+  - name: Bonarc
+    manufacturer: TOYOBO
+    description: Octacalcium phosphate collagen composite, used alone as a graft in a rat mandibular shell model in DOI:10.1186/s40729-026-00693-3. No regulatory record was looked up.
+discussions:
+  - discussion_id: ohd-term-octacalcium-phosphate-collagen-composite-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~octacalcium, l~calcium phosphate and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a composite of octacalcium phosphate in a collagen matrix. Check the composition against a manufacturer document first; the one source here names the two components without proportions or the collagen''s origin.'
+  - discussion_id: purpose-octacalcium-phosphate-collagen-composite-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+  - discussion_id: evidence-octacalcium-phosphate-collagen-composite-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only source is one rat study with three animals per group and time point, which names the components without proportions. No composition detail, physical property, clinical use, performance, adverse effect or standard is recorded. The manufacturer''s instructions for use and clinical studies of octacalcium phosphate collagen composite in alveolar bone or socket grafting would fill this.'
+    rationale: A record resting on one small animal study says little about the material as used in patients.
+notes: Built from DOI:10.1186/s40729-026-00693-3 (CC BY 4.0), quoted from its full text through signed excerpts. Animal findings are cited as evidence_source OTHER, as EvidenceSourceEnum has no animal-study value. Category HYBRID, as a calcium phosphate in a collagen matrix. The same study's atelocollagen absorbable sponge (TERUPLUG, GC) and autogenous bone are not curated, the first because whether a collagen sponge is a bone grafting material was not decided, the second because it is the patient's own tissue. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material. experimental is unset because the product is commercial.
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:14:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:22:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to composition[0].
+  - timestamp: '2026-12-01T18:22:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to composition[0].
+  - timestamp: '2026-12-01T18:22:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to composition[1].
+  - timestamp: '2026-12-01T18:22:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to composition[1].
+  - timestamp: '2026-12-01T18:22:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:22:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[0].
+  - timestamp: '2026-12-01T18:24:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, a rat mandibular shell model bone formation property, FDA status UNKNOWN under 21 CFR 872.3930, the Bonarc product and three discussions, from DOI:10.1186/s40729-026-00693-3 through signed excerpts."

@@ -1,0 +1,112 @@
+reference_id: DOI:10.1186/s40729-026-00673-7
+title: 'The efficacy of injectable bone fillers for alveolar ridge preservation: a microcomputed tomographic analysis'
+source_char_count: 34349
+excerpts:
+- text: A pre-hydrated material containing bovine bone particles (0.12–0.18 mm) and porcine collagen (M2rtu, Geistlich).
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'A total of 46 sockets were available for analysis, distributed across the groups as follows: C (n = 7), N (n = 7), T1 (n = 8), T2 (n = 8), T3 (n = 9), and T4 (n = 7).'
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: All treated sites healed uneventfully.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'Bone volume fraction (BV/TV, %): ratio of bone volume to total VOI'
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Lyophilized bovine bone particles (0.12–0.18 mm) combined with porcine collagen (M2L, Geistlich), reconstituted with autologous blood.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Lyophilized bovine bone particles (0.12–0.18 mm) combined with porcine collagen (M4L, Geistlich), reconstituted with saliva.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Mandibular premolars (P2, P3, P4) were bilaterally extracted in nine beagle dogs.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'Negative Control (N): Spontaneous healing of the extraction socket without augmentation.'
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: No statistically significant differences were detected among the groups for any of the linear measurements.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: No statistically significant differences were detected among the groups for any of the volumetric parameters.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Particulated xenogeneic bone substitute material (Bio-Oss®, Geistlich).
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The animals were euthanized 12 weeks after surgery.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The lowest BV/TV values were measured in the T1 group (64.6%) and highest in the N group (79.8%), followed by the C group (76.5%). In the T2, T3, and T4 groups the corresponding values were 68.2%, 69.0%, and 66.5%, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The respective test and control materials were placed into the distal extraction sockets, ensuring complete but not excessive filling up to the crestal bone level.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The study was funded by Geistlich Pharma, Wolhusen, Switzerland.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: four novel experimental injectable bone fillers
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Determining the required sample size was not possible due to a lack of sufficient reference data in the literature regarding these ARP protocols.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Primary wound closure was achieved in all groups except for N.
+  verification:
+    method: local_full_text
+    source_sha256: 8d47f9326f31431bc3a506faa15618060955a455449800df978fb8bc0bd5f662
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

@@ -1,6 +1,6 @@
 id: OHD:0001046
 name: Alumina toughened zirconia ceramic
-description: A polycrystalline composite ceramic dental restoration material that combine alumina to increase materials strength and toughness.
+description: A zirconia ceramic toughened with alumina, of interest for ceramic dental implants as an alternative to titanium. One product, from Metoxit AG, is 76% zirconium dioxide, 20% aluminium oxide and 4% yttrium oxide. In vitro, grit-blasted disks of it were not cytotoxic to L929 fibroblasts, let human dental pulp cells form mineralized matrix, and caused no hemolysis and no significant change in blood counts in whole blood from a single donor. The evidence so far is one in vitro study.
 record_term:
   id: OHD:0001046
   label: alumina toughened zirconia ceramic dental restoration material
@@ -8,8 +8,174 @@ category: CERAMIC
 setting_mechanisms:
   - SINTERING
   - MILLING
+composition:
+  - name: Zirconium dioxide
+    role: CRYSTALLINE_PHASE
+    proportion: 76% (one product, Metoxit AG; basis not stated)
+    chemical:
+      preferred_term: zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    description: Composition of the ATZ ceramic supplied by Metoxit AG, as DOI:10.1186/s40729-026-00697-z reports it with reference to DIN EN 60267. The paper does not say whether the percentages are by mass or mole. Other ATZ products may differ.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ATZ ceramic samples (Metoxit AG, Thayngen, Switzerland) were used in this study. According to DIN EN 60267, the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃.
+        explanation: 'Methods: the composition of the ATZ disks tested, as the paper states it.'
+  - name: Aluminium oxide
+    role: CRYSTALLINE_PHASE
+    proportion: 20% (one product, Metoxit AG; basis not stated)
+    chemical:
+      preferred_term: alumina
+      term:
+        id: CHEBI:30187
+        label: aluminium oxide
+    description: The alumina phase that toughens the zirconia, giving the material its name. Proportion as reported for the Metoxit AG material.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃
+        explanation: 'Methods: 20% alumina in the ATZ tested.'
+  - name: Yttrium oxide
+    role: STABILIZER
+    proportion: 4% (one product, Metoxit AG; basis not stated)
+    chemical:
+      preferred_term: yttria
+    description: No ChEBI term for yttrium oxide was found (searched yttrium oxide and l~yttri, 2026-12-01), so the term is left unset, as on the 3Y-TZP record. Proportion as reported for the Metoxit AG material.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃
+        explanation: 'Methods: 4% yttria in the ATZ tested.'
+clinical_uses:
+  - name: Ceramic dental implants
+    use_context: IMPLANT
+    procedure:
+      preferred_term: dental implant procedure
+      term:
+        id: OHD:0000248
+        label: dental implant procedure
+    description: ATZ is of interest as a material for ceramic dental implants, an alternative to titanium. Stated in the background of an in vitro study; the study itself tested disks, not implants.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the search for optimized biomaterials has spurred interest in ceramic implants as alternatives, particularly Alumina-Toughened Zirconia (ATZ) ceramics
+        explanation: 'Background: ATZ as a material for ceramic dental implants, an alternative to titanium.'
+properties:
+  - name: Cytocompatibility with L929 fibroblasts, direct contact and extracts (grit-blasted ATZ)
+    property_type: BIOCOMPATIBILITY
+    value: no dead cells in direct contact; cell viability in extracts above 70% of the negative control, with low LDH release
+    test_method: Live/dead staining (fluorescein diacetate and propidium iodide) of L929 cells cultured on the disks for 24 h; XTT and LDH assays of L929 cells in 72 h extracts, per EN ISO 10993-5
+    conditions: In vitro; ATZ disks (Metoxit AG, 13 mm diameter, 1.5 mm thick) grit-blasted with 110 µm alumina, without coating, as the control for glass-solder-coated disks; two independent experiments
+    description: The uncoated control disks were not as-sintered; they went through the same grit-blasting as the coated disks. Viability above 70% meets the ISO 10993-5 criterion for non-cytotoxicity.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Control ATZ samples underwent the same grit-blasting procedures but remained uncoated.
+        explanation: 'Methods: the uncoated ATZ was grit-blasted, so these values are for grit-blasted ATZ.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No dead cells were observed on the surface of either sample type, indicating good cytocompatibility
+        explanation: 'Results: L929 live/dead staining in direct contact, coated and uncoated disks.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: and uncoated ATZ samples showed excellent cytocompatibility
+        explanation: 'Results: XTT and LDH assays of extracts.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell viability in all groups exceeded 70% of the negative control
+        explanation: 'Results: XTT viability, all groups including uncoated ATZ.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: LDH release remained low and comparable across sample types, indicating minimal membrane damage
+        explanation: 'Results: LDH assay of extracts.'
+  - name: Osteogenic differentiation of human dental pulp cells (grit-blasted ATZ)
+    property_type: BIOCOMPATIBILITY
+    value: mineralized matrix formed, no toxic effects seen in live/dead staining
+    test_method: OsteoImage mineralization staining after 14 days in osteogenic medium, with parallel live/dead staining
+    conditions: In vitro; primary human dental pulp cells on grit-blasted, uncoated ATZ disks (Metoxit AG); qualitative only; two independent experiments
+    description: The readout was qualitative staining only, so the authors draw no quantitative conclusion about osteogenic activity; it shows the surface permits differentiation, not that it stimulates it.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: showed a good cell response on both the coated and the uncoated ATZ
+        explanation: 'Results: differentiation assays and OsteoImage staining with primary HDPCs.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: cells on the glass-coated ceramic were able to deposit mineralized matrix similarly to those on uncoated ceramic
+        explanation: 'Discussion: mineralized matrix formed on the uncoated ATZ.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Because only qualitative methods were applied in this study, no quantitative conclusions can be drawn
+        explanation: 'Results: the limit of the osteogenic readout.'
+  - name: Hemocompatibility with human whole blood (grit-blasted ATZ)
+    property_type: BIOCOMPATIBILITY
+    value: no hemolysis and no significant change in hematological parameters
+    test_method: Whole blood rotated with two disks in a coated PVC tube loop at 37 °C for 60 min, per DIN EN ISO 10993-4; free hemoglobin, blood counts, hemoglobin, hematocrit, MCV and MPV
+    conditions: In vitro; grit-blasted, uncoated ATZ disks (Metoxit AG); blood from one healthy donor; two independent experiments
+    description: The authors treat these single-donor analyses as descriptive and exploratory, not as statistically robust across donors.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: neither the coated nor uncoated samples caused hemolysis
+        explanation: 'Results: hemolysis assay.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the coated and uncoated ATZ samples had no significant influence on hematological parameters
+        explanation: 'Results: blood counts and indices.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: blood was obtained from a single healthy donor per test
+        explanation: 'Discussion: limitation of the hemocompatibility test.'
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: These analyses should be regarded as descriptive and explorative
+        explanation: "Discussion: the authors' own framing of the blood results."
+products:
+  - name: ATZ ceramic (Metoxit AG)
+    manufacturer: Metoxit AG
+    description: ATZ disks supplied by Metoxit AG (Thayngen, Switzerland) for the in vitro study DOI:10.1186/s40729-026-00697-z, which gives the material's composition but no trade name. The name here is descriptive, not a brand. No 510(k) record was looked up.
 parents:
   - OHD:0001040
+discussions:
+  - discussion_id: atz-clinical-evidence
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only source is one in vitro study of disks from one supplier (DOI:10.1186/s40729-026-00697-z). No mechanical property, clinical performance, adverse effect, regulatory status or standard is recorded. Its background cites a fall in ATZ implant fracture rates from 3.4% (2004) to 0.2% (2017) (its reference 3) and German implant guidelines accepting one-piece ceramic implants (references 4, 5); fetch those primary sources before recording either.'
+notes: 'Built from DOI:10.1186/s40729-026-00697-z (CC BY 4.0), quoted from its full text through signed excerpts. The study''s subject was a silica-based glass-solder coating (Estetic Ceram AG) spray-coated and sintered onto grit-blasted ATZ; the coating is a surface treatment and its effects are not recorded here. Only the uncoated control disks, which were grit-blasted with 110 µm alumina but not coated, are recorded as ATZ properties. The paper gives the supplier, Metoxit AG, but no trade name; the products entry name is descriptive. DIN EN 60267 is named only as the basis for the composition and is not recorded as a standard.'
 creation_date: '2026-09-04'
 status: DRAFT
 curation_history:
@@ -19,4 +185,106 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Alumina_Toughened_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-01T18:12:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to composition[0].
+  - timestamp: '2026-12-01T18:12:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to composition[1].
+  - timestamp: '2026-12-01T18:12:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to composition[2].
+  - timestamp: '2026-12-01T18:13:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to clinical_uses[0].
+  - timestamp: '2026-12-01T18:13:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[0].
+  - timestamp: '2026-12-01T18:13:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[0].
+  - timestamp: '2026-12-01T18:13:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[0].
+  - timestamp: '2026-12-01T18:13:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[0].
+  - timestamp: '2026-12-01T18:13:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[0].
+  - timestamp: '2026-12-01T18:13:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[1].
+  - timestamp: '2026-12-01T18:13:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[1].
+  - timestamp: '2026-12-01T18:13:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[1].
+  - timestamp: '2026-12-01T18:13:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[2].
+  - timestamp: '2026-12-01T18:13:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[2].
+  - timestamp: '2026-12-01T18:13:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[2].
+  - timestamp: '2026-12-01T18:13:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00697-z to properties[2].
+  - timestamp: '2026-12-01T18:14:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Wrote composition, a ceramic implant clinical use, three in vitro biocompatibility properties of grit-blasted uncoated ATZ, a Metoxit AG products entry, a knowledge-gap discussion, notes and a new description, from DOI:10.1186/s40729-026-00697-z; the glass-solder coating's effects are left out as a surface treatment.
+updated_date: '2026-12-01'

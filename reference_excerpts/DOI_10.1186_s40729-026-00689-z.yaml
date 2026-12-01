@@ -1,0 +1,10 @@
+reference_id: DOI:10.1186/s40729-026-00689-z
+title: 'Technical and biological complications of implant-supported fixed complete dentures: a retrospective cohort study with up to 17 years of follow-up'
+source_char_count: 46303
+excerpts:
+- text: Exclusively screw-retained restorations were delivered. All resin-veneered titanium frameworks in this study were milled and all IFCDs were either screwed directly onto the implant or onto a multi-unit abutment.
+  verification:
+    method: local_full_text
+    source_sha256: 52631ee82d197e05a6e96ac0d6b03eeabdf5eb8b582fd9a5974fdaf7c3576844
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
