@@ -1,0 +1,48 @@
+history_version: 1
+target:
+  kind: record
+  slug: bovine_derived_bone_graft_material
+  path: kb/materials/bovine_derived_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182116Z-claude-code-7453cb
+  timestamp: '2026-12-01T18:21:16Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - composition
+  - properties
+  - clinical_uses
+  - clinical_performance
+  - regulatory_status
+  - products
+  - discussions
+  - notes
+  summary: Minted a bovine-derived bone graft material record from a beagle study of injectable bovine
+    bone and collagen fillers and the DBBM control arm of a ridge preservation RCT.
+  details: 'Papers: DOI:10.1186/s40729-026-00673-7 (beagle dogs, ridge preservation with four Geistlich
+    injectable fillers of lyophilized or pre-hydrated bovine bone particles and porcine collagen vs particulate
+    Bio-Oss vs empty sockets; micro-CT at 12 weeks, no significant differences; funded by Geistlich) and
+    DOI:10.1186/s40729-026-00682-6 (DBBM, Bio-Oss, as control arm vs demineralized dentin matrix; all
+    its evidence PARTIAL). Both CC BY 4.0, quoted from local full text and signed into reference_excerpts/.
+    Grain: bovine-derived rather than DBBM, because 00673-7 never calls its bovine particles deproteinized;
+    DBBM and deproteinized bovine bone mineral recorded as synonyms. Category OTHER (no source calls it
+    ceramic); no parent (no general bone graft record exists; tooth-derived and HA/beta-TCP records are
+    siblings); purpose and experimental unset. Animal evidence is evidence_source OTHER (#63). Regulatory:
+    21 CFR 872.3930, class II, product code NPM (animal source) from docs/regulatory.md; the CFR text
+    names collagen but not bovine bone or xenografts, said so in notes; no 510(k) looked up. Product:
+    Bio-Oss only. Left out: M2L, M2rtu, M4L as products (described as novel experimental, and M2L and
+    M4L described identically); 00673-7 trabecular, defect-volume and linear values and particles-outside-socket
+    percentages (text and table disagree, typos BC/TV and T1-T1 VBH range); 00682-6 Landry scores and
+    immunohistochemistry beyond the quiescent histology. Passages normalised in local_full_text to the
+    PDF text: 00673-7 T3 and T4 group lines ''(0.12–0.18 mm)''; control line ''Bio-Oss®'' restored; BV/TV
+    results passage ''The lowest BV/TV values ... 66.5%, respectively.''; ''C (n = 7), N (n = 7), ...
+    T4 (n = 7).''; ''Bone volume fraction (BV/TV, %): ratio''. 00682-6 passages as listed in the tooth_derived_bone_graft_material
+    history of the same session.'

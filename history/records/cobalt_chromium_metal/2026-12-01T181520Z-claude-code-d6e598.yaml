@@ -1,0 +1,37 @@
+history_version: 1
+target:
+  kind: record
+  slug: cobalt_chromium_metal
+  path: kb/materials/cobalt_chromium_metal.yaml
+session:
+  id: 2026-12-01T181520Z-claude-code-d6e598
+  timestamp: '2026-12-01T18:15:20Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - clinical_uses
+  - clinical_performance
+  - products
+  summary: Clinical use and 12-month peri-implant outcomes of milled CoCr secondary telescopic crowns,
+    from one pilot RCT
+  details: 'Paper: DOI:10.1186/s40729-026-00690-6 (El Asfahani et al. 2026, Int J Implant Dent, CC BY
+    4.0), pilot RCT, 12 edentulous patients, two-implant mandibular overdentures, CoCr (n=6) vs PEEK (n=6)
+    milled secondary telescopic crowns, 12 months. Added one clinical use (mandible, UBERON:0001684),
+    three clinical_performance entries (MBL 0.48 ± 0.15 mm, PD 2.58 ± 0.58 mm, PI median 1 / mean 1.00
+    ± 0.63, each with PEEK as comparator and the pilot''s limits), product Magnum H60 (MESA ITALIA), and
+    two description sentences, all quoted and signed into reference_excerpts/DOI_10.1186_s40729-026-00690-6.yaml.
+    Left out: alloy composition (the paper does not give Magnum H60''s composition); regulatory_status
+    (21 CFR 872.3710 base metal alloy is verified in docs/regulatory.md but this paper says nothing about
+    it, so not added in this pass); adverse effects (none reported); the authors'' mechanism discussion.
+    The seeded description sentence from OHD was kept unchanged. Normalised in the local (gitignored)
+    .md to the PDF text: the PEEK elastic modulus clause (~ 4 GPa), the 12-month overall MBL clause, the
+    baseline and 12-month PD clauses, the baseline and 12-month PI clauses (en dashes, ±), the implant
+    clause (3.6 × 14 mm), the primary crown clause (2° taper, 25 Ncm), and Silness & Löe index (0–3) (md
+    had Loe, 0-3).'

@@ -1,0 +1,37 @@
+history_version: 1
+target:
+  kind: record
+  slug: calcium_phosphate_cement_bone_graft_material
+  path: kb/materials/calcium_phosphate_cement_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182455Z-claude-code-e31249
+  timestamp: '2026-12-01T18:24:55Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - composition
+  - properties
+  - regulatory_status
+  - products
+  - discussions
+  summary: Minted calcium phosphate cement bone graft material from DOI:10.1186/s40729-026-00670-w and
+    its correction
+  details: 'Papers: 10.1186/s40729-026-00670-w (BIOPEX-R Quick Type with SUPERPORE beta-TCP at 0/10/30/50
+    wt%; bench n=5, rat calvaria n=5 at 4 and 8 weeks) and its correction 10.1186/s40729-026-00677-3 (manufacturer
+    setting time about 4 min, not 7); both CC BY 4.0, quotes signed. Composition from the product description,
+    with ChEBI terms where verified; tetracalcium phosphate, magnesium phosphate and disodium succinate
+    left unbound. Each measure recorded twice: cement alone (C0) and laboratory mixtures scoped to their
+    ratios; experimental not set. Earlier-study values (Cerapaste/Cerabeta) left out. setting_mechanisms
+    unset: the paper does not say how it sets (KNOWLEDGE_GAP). FDA 872.3930 recorded UNKNOWN with no class
+    or product code, since the regulation does not name CPC and no clearance was checked. Category CEMENT.
+    No parent. Local copy of 10.1186/s40729-026-00670-w normalised to the PDF text (math markup, dashes)
+    in: BIOPEX-R powder sentence; SUPERPORE granule and porosity sentences; the C0-C50 blending-ratio
+    sentence and the above-50 wt% sentence; setting-time results; compressive strength results; 37 °C
+    storage; porosity results; dye immersion method; C0 and C10 dye results; 4- and 8-week bone formation
+    values. The corrected 4-minute manufacturer sentence was already present in both the PDF and the .md.'

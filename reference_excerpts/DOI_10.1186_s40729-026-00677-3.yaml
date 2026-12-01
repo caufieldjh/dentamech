@@ -1,0 +1,10 @@
+reference_id: DOI:10.1186/s40729-026-00677-3
+title: 'Correction to: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules'
+source_char_count: 2469
+excerpts:
+- text: The original publication of this article contained an error in the setting time of Biopex®-R.
+  verification:
+    method: local_full_text
+    source_sha256: 75989517cf9b20d26a9f347ce13063654aa2971c8e5a2b1aea7425556f243505
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

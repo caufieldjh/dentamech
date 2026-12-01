@@ -1,0 +1,46 @@
+history_version: 1
+target:
+  kind: record
+  slug: polyether_ether_ketone
+  path: kb/materials/polyether_ether_ketone.yaml
+session:
+  id: 2026-12-01T181521Z-claude-code-9593bf
+  timestamp: '2026-12-01T18:15:21Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - description
+  - composition
+  - properties
+  - clinical_uses
+  - clinical_performance
+  - products
+  - synonyms
+  - discussions
+  summary: New minted record for polyether ether ketone (PEEK) from one pilot RCT of milled secondary
+    telescopic crowns
+  details: 'Paper: DOI:10.1186/s40729-026-00690-6 (El Asfahani et al. 2026, Int J Implant Dent, CC BY
+    4.0), pilot RCT, 12 edentulous patients, CoCr (n=6) vs PEEK (n=6) milled secondary telescopic crowns
+    on two-implant mandibular overdentures, 12 months. OHD has no PEEK or polymer restoration term (l~ketone,
+    l~PEEK, l~polyether, l~polymer, 2026-12-01): minted id, parent OHD:0000000 (dental restoration material;
+    denture base polymer rejected as PEEK here is a framework/telescopic crown, not a denture base), CURATION_TODO
+    proposing an OHD term, KNOWLEDGE_GAP on the single small trial. ChEBI has no PEEK term (l~polyetheretherketone,
+    l~polyether ether ketone, l~ether ether, l~PEEK, l~polyaryletherketone); CHEBI:53223 poly(ether) macromolecule
+    judged too broad, so the composition chemical is unbound. purpose and experimental unset (commercial
+    block, Glorious Dental Materials). Added composition (unfilled medical-grade), the manufacturer''s
+    ~4 GPa elastic modulus (evidence_source OTHER, not measured), one clinical use, three clinical_performance
+    entries (MBL 0.45 ± 0.16 mm, PD 2.33 ± 0.41 mm, PI median 1 / mean 0.83 ± 0.41, CoCr as comparator),
+    product, synonyms PEEK and polyetheretherketone, description. Quotes signed into reference_excerpts.
+    No regulatory_status: no verified or cached 21 CFR 872 section names PEEK; nothing guessed. Left out:
+    the introduction''s cortical bone comparison and cushioning hypothesis, the in vitro bacterial adhesion
+    claim the paper cites, and the ISO 10993 biocompatibility certification beyond the product note. Normalised
+    in the local (gitignored) .md to the PDF text: the PEEK elastic modulus clause (~ 4 GPa), the 12-month
+    overall MBL clause, the baseline and 12-month PD clauses, the baseline and 12-month PI clauses (en
+    dashes, ±), the implant clause (3.6 × 14 mm), the primary crown clause (2° taper, 25 Ncm), and Silness
+    & Löe index (0–3) (md had Loe, 0-3).'

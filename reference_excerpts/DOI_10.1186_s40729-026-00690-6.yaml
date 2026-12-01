@@ -1,0 +1,202 @@
+reference_id: DOI:10.1186/s40729-026-00690-6
+title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+source_char_count: 36599
+excerpts:
+- text: A sample size of six patients per group (12 implants per group) was chosen to provide preliminary data on feasibility, safety, and effect size for future definitive trials.
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: All patients received two internal-connection implants (Superline II, Dentium, Korea; 3.6 × 14 mm) in the mandibular canine regions
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: At baseline, the mean PD was 1.50 ± 0.45 mm in the CoCr group and 1.58 ± 0.38 mm in the PEEK group
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: At baseline, the median PI score was 0 (range 0–0) in both groups (p = 1.000).
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'CoCr Group: The overdenture framework with integrated secondary telescopic crowns was milled from'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: CoCr remains preferred when long-term proven durability and cost-effectiveness are priorities
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Cobalt-chromium (CoCr) alloys have been the benchmark for metal frameworks for decades
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Over 12 months, no statistically significant differences in marginal bone loss, probing depth, or plaque accumulation were observed between CAD/CAM-milled PEEK and CoCr secondary telescopic crowns
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PD increased over time within groups but remained comparable between groups
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PI scores also showed no significant inter-group differences
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PI was assessed using the modified Silness & Löe index (0–3).
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Standardized, parallel-technique periapical radiographs were taken at loading and each follow-up
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Statistical analysis used the patient as the unit of analysis.
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The overall mean MBL showed no statistically significant difference between groups at 6 months
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Twelve completely edentulous patients received two implants each.
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: a cobalt-chromium alloy block (Magnum H60, MESA ITALIA).
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'and at 12 months (CoCr median: 1, range 0–2, mean 1.00 ± 0.63; PEEK median: 1, range 0–1, mean 0.83 ± 0.41; p = 0.598).'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: none of the twenty-four implants showed any signs or ... symptoms of failure throughout the evaluation period (100% implant success rate).
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: secondary crowns were fabricated from milled CoCr (n = 6 patients) or PEEK (n = 6 patients)
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: standard titanium conical primary crowns (abutments) with a 2° taper were CAD/CAM milled
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the PEEK group exhibited significant bone loss during both the 6–9 and 9–12 month intervals, while the CoCr group reached significance only between 9–12 months
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the framework was chairside picked up using autopolymerizing acrylic resin (Unifast Trad, GC, Japan), converting the denture into an implant-retained overdenture
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: underpowered to detect small, potentially clinically relevant differences
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Frameworks in the CoCr group were milled from CoCr alloy blocks, whereas those in the PEEK group were milled from PEEK blocks.
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In the PEEK group, there was a statistically significant change in MBL by time
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'PEEK Group: The framework with integrated secondary telescopic crowns was milled from unfilled medical-grade PEEK'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PEEK is indicated for metal-free requirements (allergy, esthetics, thin biotypes)
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The framework with integrated secondary telescopic crowns was milled from unfilled medical-grade PEEK
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: elastic modulus ~ 4 GPa per manufacturer
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: polyether ether ketone (PEEK) secondary telescopic crowns
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: polyetheretherketone (PEEK), a high-performance thermoplastic, has emerged as a viable alternative for prosthetic frameworks
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'At baseline, the mean PD was ... and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'overall mean MBL showed no statistically significant difference between groups at ... or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
+  verification:
+    method: local_full_text
+    source_sha256: 90fef76aa898d5643bd0def21a2c981155e0d3ac9eeda12975723e6a256405d8
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

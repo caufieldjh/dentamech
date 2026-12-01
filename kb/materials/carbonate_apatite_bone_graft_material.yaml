@@ -1,0 +1,300 @@
+id: dentamech:c1afedf8-7458-4a17-a09b-1a06fe510af3
+name: Carbonate apatite bone graft material
+description: "A synthetic bone graft material of carbonate apatite granules, said to be approved in Japan and used there for bone augmentation in implant dentistry. In one single-arm study of 16 patients (18 sites), the granules, mixed with saline and covered with a poly(lactic acid/caprolactone) membrane, significantly increased crestal bone width and cross-sectional bone area at 6 months. Early wound dehiscence occurred at a third of sites at 2 weeks, with no infection. The outcomes are for the graft with the membrane, not for the granules alone."
+description_evidence:
+  - reference: DOI:10.1186/s40729-026-00687-1
+    reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In Japan, carbonate apatite has been clinically approved and widely utilized in implant dentistry
+    explanation: The paper's statement that carbonate apatite is approved in Japan; not a regulatory document, so the description says 'said to be'.
+status: DRAFT
+category: CERAMIC
+composition:
+  - name: Carbonate apatite
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: carbonate apatite
+    description: The only constituent the source names, as granules (Cytrans Granules, S and M sizes). No ChEBI term was found (l~carbonate apatite, carbonate-apatite, l~carbonatoapatite, searched 2026-12-01). The source gives no carbonate content or purity.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: carbonate apatite granules (Cytrans Granules®; GC Corporation, Tokyo, Japan)
+        explanation: The product and its material.
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Carbonate apatite granules are synthetic bone graft materials designed to closely mimic the mineral composition of natural bone, particularly in terms of carbonate content
+        explanation: 'Background in the discussion: synthetic carbonate apatite.'
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Carbonate apatite granules are available in two particle sizes (S and M size).
+        explanation: Granule sizes.
+clinical_uses:
+  - name: Guided bone regeneration of deficient alveolar ridges, under a resorbable membrane
+    use_context: SURGICAL
+    anatomical_site:
+      preferred_term: alveolar ridge
+      term:
+        id: UBERON:0004103
+        label: alveolar ridge
+    indications:
+      - Bony concavity on the buccal or lingual side, with a crestal bone width of 4 mm or less or a vertical discrepancy of 3 mm or more between buccal and lingual cortical heights (the study's inclusion criteria)
+    description: Granules mixed with saline were packed over decorticated bone and covered with a poly(lactic acid/caprolactone) membrane (Cytrans Elashield), as a staged procedure before implant placement. The study excluded simultaneous implant placement.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: GBR was performed using carbonate apatite granules mixed with saline and covered with PLCL membranes.
+        explanation: The use studied, with the membrane stated.
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: alveolar ridges with a crestal bone width of ≤ 4 mm, or a vertical discrepancy of ≥ 3 mm between the buccal and lingual cortical bone heights
+        explanation: Inclusion criteria, recorded as indications.
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Patients undergoing simultaneous implant placement and GBR.
+        explanation: 'Exclusion criterion: a staged procedure.'
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In Japan, carbonate apatite granules have been used for bone augmentation in implant dentistry
+        explanation: Background on the use.
+clinical_performance:
+  - name: Crestal bone width after guided bone regeneration, with a PLCL membrane
+    measure_type: OTHER
+    value: 3.4 (SD 1.0) before, 8.2 (SD 2.8) after; P < 0.01
+    follow_up_years: 0.5
+    population: 16 adults, 18 grafted sites (5 maxillary, 13 mandibular), single-arm prospective study in Japan
+    comparator: Preoperative CT at the same site
+    description: 'Measured on aligned CT before and 6 months after surgery. The result is for the graft together with a poly(lactic acid/caprolactone) membrane, not for the granules alone. The paper''s Table 3 labels crestal bone width in cm, while its inclusion criterion is a width of 4 mm or less; the values are given here without a unit until that is resolved.'
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: 3.4 (1.0) ... 8.2 (2.8)
+        explanation: "Table 3, mean (SD) crestal bone width before and after. PARTIAL: graft with a PLCL membrane; the table's unit is cm, likely a misprint for mm."
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: Statistical analysis revealed that GBR using carbonate apatite granules and covered with PLCL membranes increased crestal bone width significantly (P < 0.01, paired t-test).
+        explanation: Significance; the combination is stated.
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: A single-arm interventional study was conducted involving 16 participants and 18 grafted sites.
+        explanation: Population.
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: A CT scan using the same radiopaque marker was performed at 6 ± 1 months after the GBR procedure to assess bone morphology.
+        explanation: Follow-up time.
+  - name: Cross-sectional bone area after guided bone regeneration, with a PLCL membrane
+    measure_type: OTHER
+    value: 125.5% (SD 24.2) of the preoperative area; P < 0.01
+    unit: '%'
+    follow_up_years: 0.5
+    population: 16 adults, 18 grafted sites, single-arm prospective study in Japan
+    comparator: Preoperative CT at the same site (100%)
+    description: The result is for the graft together with a poly(lactic acid/caprolactone) membrane, not for the granules alone.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: 125.5 (24.2)
+        explanation: 'Table 3, mean (SD) postoperative bone area as a percentage of preoperative. PARTIAL: graft with a PLCL membrane.'
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: CT-based evaluation of cross-sectional bone area demonstrated a significant increase postoperatively compared to baseline (P < 0.01, paired t-test).
+        explanation: Significance.
+adverse_effects:
+  - name: Wound dehiscence after guided bone regeneration, with a PLCL membrane
+    effect_category: OTHER
+    frequency: 6 of 18 sites (33.3%) at 2 weeks, 4 of 18 (22.2%) at 1 month, none at 3 and 6 months
+    description: Minor early wound dehiscence; no infection was seen at any visit. The procedure combined the granules with a membrane, so the dehiscence cannot be put down to the graft alone.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00687-1
+        reference_title: 'Preliminary clinical evaluation of guided bone regeneration using carbonate apatite granules and poly(lactic acid/caprolactone) membranes: a prospective interventional study'
+        supports: PARTIAL
+        evidence_source: HUMAN_CLINICAL
+        snippet: dehiscence was observed in 6 of 18 cases (33.3%) at 2 weeks postoperatively, and in 4 of 18 cases (22.2%) at 1 month. No cases of infection were observed at each time point. At 3 and 6 months postoperatively, neither dehiscence nor infection was observed in any of the 18 evaluated sites.
+        explanation: 'Dehiscence and infection rates. PARTIAL: after grafting with a PLCL membrane, so not attributable to the granules alone.'
+regulatory_status:
+  - agency: FDA
+    status: UNKNOWN
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation defines a bone grafting material by its intended use and lists example materials; it does not name carbonate apatite. Whether a carbonate apatite graft has been cleared in the United States, and under which product code, was not checked, so no class, product code or pathway is recorded.
+    evidence:
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+        explanation: Identification paragraph; defines the device by intended use and does not name carbonate apatite.
+products:
+  - name: Cytrans Granules
+    manufacturer: GC Corporation
+    description: Carbonate apatite granules in two particle sizes, S and M, used with the Cytrans Elashield poly(lactic acid/caprolactone) membrane in DOI:10.1186/s40729-026-00687-1 (S in most sites, M in five). No regulatory record was looked up.
+discussions:
+  - discussion_id: ohd-term-carbonate-apatite-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~apatite, l~carbonate, l~calcium phosphate and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a synthetic graft of carbonate apatite. ChEBI also lacks carbonate apatite, so the component is unbound.'
+  - discussion_id: purpose-carbonate-apatite-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+  - discussion_id: evidence-carbonate-apatite-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only source is one single-arm study of 16 patients over 6 months, in which every site also received a poly(lactic acid/caprolactone) membrane, so no outcome can be put down to the granules alone. It had no control group and no histology; the histological figures in its discussion come from earlier studies and are not recorded. Carbonate content, any other constituent, resorption time, implant survival in the grafted bone, and the Japanese approval itself (stated only in the paper''s background and discussion, so not recorded as a regulatory status) are not sourced. A controlled study of carbonate apatite against another graft under the same membrane, the earlier histology studies the paper cites, and the product''s approval record would fill this.'
+    rationale: A small uncontrolled study of a graft-and-membrane combination says little about the granules themselves.
+  - discussion_id: unit-crestal-bone-width-carbonate-apatite
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: DOI:10.1186/s40729-026-00687-1 Table 3 gives crestal bone width in cm (mean 3.4 before, 8.2 after), but its inclusion criterion is a width of 4 mm or less, so the unit is probably mm. The value is recorded without a unit. Settle from the authors or a later erratum.
+notes: Built from DOI:10.1186/s40729-026-00687-1 (CC BY 4.0), quoted from its full text through signed excerpts. Every outcome is for carbonate apatite granules together with a poly(lactic acid/caprolactone) membrane (Cytrans Elashield, GC), so clinical evidence is marked PARTIAL. The membrane is not curated; whether barrier membranes are in scope is an open question. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material. experimental is unset because the granules are a commercial product.
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:14:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:21:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to composition[0].
+  - timestamp: '2026-12-01T18:21:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to composition[0].
+  - timestamp: '2026-12-01T18:21:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to composition[0].
+  - timestamp: '2026-12-01T18:21:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:21:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:21:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:21:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_uses[0].
+  - timestamp: '2026-12-01T18:21:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:21:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:21:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:21:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[0].
+  - timestamp: '2026-12-01T18:21:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:21:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to clinical_performance[1].
+  - timestamp: '2026-12-01T18:21:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to adverse_effects[0].
+  - timestamp: '2026-12-01T18:21:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:21:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[1].
+  - timestamp: '2026-12-01T18:24:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, a guided bone regeneration use, two clinical performance rows and wound dehiscence (all PARTIAL, with a PLCL membrane), Japanese approval as the paper states it, FDA status UNKNOWN under 21 CFR 872.3930, the Cytrans Granules product and four discussions, from DOI:10.1186/s40729-026-00687-1 through signed excerpts."
+  - timestamp: '2026-12-01T18:28:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00687-1 to description.
+  - timestamp: '2026-12-01T18:29:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Removed the PMDA regulatory row: the paper only says carbonate apatite is clinically approved in Japan, naming no regulator, so the statement is now quoted at the description instead. Reworded the component description, which overstated the source."

@@ -1,0 +1,40 @@
+history_version: 1
+target:
+  kind: record
+  slug: beta_tricalcium_phosphate_bone_graft_material
+  path: kb/materials/beta_tricalcium_phosphate_bone_graft_material.yaml
+session:
+  id: 2026-12-01T182454Z-claude-code-379eff
+  timestamp: '2026-12-01T18:24:54Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - composition
+  - properties
+  - regulatory_status
+  - products
+  - discussions
+  summary: Minted beta-tricalcium phosphate bone graft material from DOI:10.1186/s40729-026-00670-w and
+    DOI:10.1186/s40729-026-00693-3
+  details: 'Papers: 10.1186/s40729-026-00670-w (bench and rat calvaria, CC BY 4.0), 10.1186/s40729-026-00693-3
+    (rat mandibular shell model, CC BY 4.0); quotes signed. OHD and ChEBI lack the material terms; CHEBI:9679
+    bound to the component with the beta phase in its description. SUPERPORE porosity recorded as the
+    paper''s product description (OTHER), not a measurement. ReBOSORB bone volume and histology from the
+    Results; the Discussion''s ''moderate bone formation'' and ''significantly higher'' OCPC claim conflict
+    with the Results and are noted, not adopted. Animal evidence is OTHER (no animal-study enum value).
+    FDA 872.3930 class II, LYC per docs/regulatory.md, synthetic shown by the paper calling beta-TCP alloplastic;
+    no 510(k) looked up. No parent, following the HA/beta-TCP record. CPC/beta-TCP mixtures left to calcium_phosphate_cement_bone_graft_material.
+    Local copy of 10.1186/s40729-026-00670-w normalised to the PDF text (math markup, dashes) in: BIOPEX-R
+    powder sentence; SUPERPORE granule and porosity sentences; the C0-C50 blending-ratio sentence and
+    the above-50 wt% sentence; setting-time results; compressive strength results; 37 °C storage; porosity
+    results; dye immersion method; C0 and C10 dye results; 4- and 8-week bone formation values. The corrected
+    4-minute manufacturer sentence was already present in both the PDF and the .md. Local copy of 10.1186/s40729-026-00693-3
+    normalised to the PDF text in: the graft-group sentence (restored ® on Bonarc and ReBOSORB, ORTHOREBIRTH
+    unbroken, beta markup); the 8-week beta-TCP histology sentence; the PO8W no-difference sentence; the
+    PO12W OCPC sentence; the PO16W sentence on AB vs other groups and on temporal changes.'

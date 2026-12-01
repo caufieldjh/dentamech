@@ -1,0 +1,41 @@
+history_version: 1
+target:
+  kind: record
+  slug: alumina_toughened_zirconia_ceramic
+  path: kb/materials/alumina_toughened_zirconia_ceramic.yaml
+session:
+  id: 2026-12-01T181426Z-claude-code-70c348
+  timestamp: '2026-12-01T18:14:26Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - properties
+  - products
+  - discussions
+  - notes
+  - description
+  summary: Curated ATZ composition, implant use and in vitro biocompatibility from one closed paper
+  details: 'Paper used: DOI:10.1186/s40729-026-00697-z (Fuest et al. 2026, IJID, CC BY 4.0), quoted from
+    local full text and signed into reference_excerpts/DOI_10.1186_s40729-026-00697-z.yaml. Added: composition
+    of the Metoxit AG ATZ (76% ZrO2, 20% Al2O3, 4% Y2O3; basis not stated; yttria left without a ChEBI
+    term, none found); clinical use as ceramic dental implants (background statement, evidence_source
+    OTHER); three BIOCOMPATIBILITY properties of the grit-blasted, uncoated control disks (L929 direct
+    and extract cytotoxicity, HDPC mineralisation, whole-blood hemocompatibility), each with its limits
+    (two experiments, qualitative osteogenic readout, single blood donor); a descriptive products entry
+    for Metoxit AG (the paper gives no trade name; products take no evidence, the supplier is quoted on
+    composition[0]); a KNOWLEDGE_GAP discussion; notes; new description. Left out: the glass-solder coating''s
+    effects (a surface treatment, mentioned only in notes); the 3.4% to 0.2% ATZ implant fracture-rate
+    figure and the German guideline statement (secondary citations, listed as leads); DIN EN 60267 as
+    a standard (only the basis of the composition); the RM-A hemolysis clause (contradicts the Methods''
+    distilled-water positive control). Normalised passages in local_full_text/DOI_10.1186_s40729-026-00697-z.md
+    to the PDF text: the Methods composition sentence (76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃), the Results
+    phrase ''exceeded 70% of the negative control'', and the Methods phrase ''sandblasting with 110 µm
+    alumina (Al₂O₃) grit at 2 bar pressure'' (normalised but not quoted). Status stays DRAFT.'

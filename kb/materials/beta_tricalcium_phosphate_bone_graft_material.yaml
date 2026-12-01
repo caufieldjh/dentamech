@@ -1,0 +1,257 @@
+id: dentamech:ce682f0d-e6df-449a-9a18-1f0ecb4c6e20
+name: Beta-tricalcium phosphate bone graft material
+description: "A bone graft material made of beta-tricalcium phosphate, one of the materials FDA names as bone grafting materials for filling, augmenting or reconstructing periodontal or bony defects of the oral and maxillofacial region. Two products are recorded, SUPERPORE, hollow porous granules 0.6 to 1.0 mm across with 75% porosity, and ReBOSORB, a cotton-like form. Used alone in a rat mandibular shell model, ReBOSORB, whose full composition is unconfirmed, was still not resorbed at 16 weeks and formed far less bone than autogenous bone. The evidence so far is one animal study and one paper's description of a product."
+status: DRAFT
+category: CERAMIC
+composition:
+  - name: Beta-tricalcium phosphate
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: beta-tricalcium phosphate
+      term:
+        id: CHEBI:9679
+        label: tricalcium bis(phosphate)
+    description: The only constituent either source names. The ChEBI term is tricalcium phosphate without a crystal phase; both sources specify the beta phase. Two products, SUPERPORE (granules 0.6 to 1.0 mm) and ReBOSORB (a cotton-like form); neither source gives a purity or any minor phase.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The β-TCP used in this study was SUPERPORE (HOYA Technosurgical Corporation, Tokyo, Japan), which consists of granules with a diameter of 0.6–1.0 mm.
+        explanation: SUPERPORE is beta-tricalcium phosphate granules.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: β-tricalcium phosphate with a cotton-like structure (β-TCP group; ReBOSORB®, ORTHOREBIRTH; n = 3)
+        explanation: The study labels ReBOSORB beta-tricalcium phosphate; from the methods of an animal study (EvidenceSourceEnum has no animal-study value). PARTIAL because the manufacturer states no composition for ReBOSORB and lists it as a brand name of ReBOSSIS-MT, whose product line may carry a polymer (see notes).
+properties:
+  - name: Porosity and pore size of the granules (SUPERPORE)
+    property_type: OTHER
+    quality_term:
+      preferred_term: porosity
+      term:
+        id: PATO:0000973
+        label: porosity
+    value: 75% (± 3%) porosity; macropores 50-300 µm or greater, micropores 10 µm or less; granules 0.6-1.0 mm, hollow and porous
+    unit: '%'
+    conditions: As the source describes the product it used; not measured in that study.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The granules are characterized by a hollow interior and porous structure. The porosity is 75% (± 3%), the macroporosity is 50–300 μm or greater, and the microporosity is 10 μm or less.
+        explanation: The paper's description of the SUPERPORE granules it used, not a measurement made in the study; OTHER for that reason.
+      - reference: DOI:10.1186/s40729-026-00670-w
+        reference_title: Evaluation of the composite materials mixed with calcium phosphate cement and β-tricalcium phosphate granules
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The β-TCP used in this study was SUPERPORE (HOYA Technosurgical Corporation, Tokyo, Japan), which consists of granules with a diameter of 0.6–1.0 mm.
+        explanation: Granule size.
+  - name: New bone formation in a rat mandibular shell model (ReBOSORB)
+    property_type: OTHER
+    value: newly formed bone volume 0.139 ± 0.020 mm3 at 8 weeks, 0.143 ± 0.156 at 12 weeks, 0.233 ± 0.110 at 16 weeks
+    unit: mm3
+    test_method: Micro-CT bone volume in the gap between a fixed cortical bone plate and the mandibular body, with histology (H&E, elastica van Gieson, Masson)
+    conditions: Animal study; male Wistar rats, n = 3 per group at each time point; graft used alone, compared with autogenous bone, an octacalcium phosphate collagen composite and an atelocollagen sponge
+    description: Histologically, the granules stayed largely intact with fibrous tissue between them, no bone formation was seen at 12 weeks, and the granules were still not resorbed at 16 weeks. Bone volume did not change significantly over time and was well below autogenous bone's at every time point. The paper's Discussion calls this moderate bone formation and says the octacalcium phosphate collagen composite formed significantly more bone than beta-tricalcium phosphate; its Results do not show that significance, so only the Results are recorded. The paper does not explain why micro-CT measured bone volume where histology found no bone. Evidence is PARTIAL because ReBOSORB may not be beta-tricalcium phosphate alone (see notes); if it is a composite, this outcome belongs to it, not to this record.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: 0.139 ± 0.020 ... 0.143 ± 0.156 ... 0.233 ± 0.110
+        explanation: 'Table 1, beta-tricalcium phosphate row: newly formed bone volume (mm3, mean ± SD) at 8, 12 and 16 weeks. Animal study.'
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: At PO8W, most β-TCP granules remained intact without any evidence of new bone deposition, and the intergranular spaces were filled with fibrous tissue. At PO12W, no bone formation was observed, with abundant residual granules surrounded by fibrous tissue. At PO16W, the granules were still not resorbed
+        explanation: Histology of the beta-tricalcium phosphate group at 8, 12 and 16 weeks. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: At PO16W, the AB group (1.088 ± 0.09 mm3) continued to show significantly greater BV than the OCPC, β-TCP, and AAS groups (p < 0.05).
+        explanation: Autogenous bone formed more bone than beta-tricalcium phosphate. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: whereas no significant temporal changes were observed in the β-TCP and AAS groups.
+        explanation: No significant change in bone volume over time. Animal study.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: Ten-week-old, male, Wistar rats
+        explanation: The animal model.
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: showed moderate bone formation, mainly localised around the periphery of the graft particles
+        explanation: The Discussion's account of the beta-tricalcium phosphate group, which the Results (no bone formation at 12 weeks, no significant change over time) do not bear out; kept for the discrepancy noted in the description.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3930'
+    regulation_title: Bone grafting material
+    device_class: CLASS_II
+    product_codes:
+      - LYC
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+    approved_uses:
+      - name: Filling, augmenting or reconstructing periodontal or bony defects of the oral and maxillofacial region
+        use_context: SURGICAL
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3930
+    notes: The regulation names tricalcium phosphate as a bone grafting material. Class II applies to grafts without a therapeutic biologic; one that contains such a drug is class III (product codes NPZ, NQA). LYC is the synthetic bone grafting material code, as verified in docs/regulatory.md on 2026-11-24; DOI:10.1186/s40729-026-00693-3 counts beta-tricalcium phosphate among alloplastic graft materials. No 510(k) for a specific product was looked up, and whether SUPERPORE or ReBOSORB is marketed in the United States was not checked.
+    evidence:
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Bone grafting material is a material such as hydroxyapatite, tricalcium phosphate, polylactic and polyglycolic acids, or collagen, that is intended to fill, augment, or reconstruct periodontal or bony defects of the oral and maxillofacial region.
+        explanation: Identification paragraph; names tricalcium phosphate.
+      - reference: CFR:872.3930
+        reference_title: 21 CFR 872.3930 Bone grafting material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II (special controls) for bone grafting materials that do not contain a drug that is a therapeutic biologic.
+        explanation: Classification paragraph (b)(1).
+      - reference: DOI:10.1186/s40729-026-00693-3
+        reference_title: 'Effects of graft materials on bone regeneration using the osseous shell technique: an experimental study in rats'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: alternative graft materials, such as alloplastic and composite biomaterials, have been developed and introduced. Among them, beta-tricalcium phosphate (β-TCP) exhibits good biocompatibility and biodegradability
+        explanation: 'Background: beta-tricalcium phosphate is an alloplastic (synthetic) graft, the kind product code LYC covers.'
+products:
+  - name: SUPERPORE
+    manufacturer: HOYA Technosurgical Corporation
+    description: Beta-tricalcium phosphate granules, 0.6 to 1.0 mm, hollow and porous (75% porosity as the source states it). Used in DOI:10.1186/s40729-026-00670-w mixed with a calcium phosphate cement; those mixtures are recorded on calcium_phosphate_cement_bone_graft_material. No 510(k) record was looked up.
+  - name: ReBOSORB
+    manufacturer: ORTHOREBIRTH
+    description: Called beta-tricalcium phosphate with a cotton-like structure by DOI:10.1186/s40729-026-00693-3, which used it alone as a graft in a rat mandibular shell model. The manufacturer lists ReBOSORB as a brand name of ReBOSSIS-MT (Japanese approval 30300BZX0095A03, 5 August 2022, for maxillofacial and plastic surgery) and states no composition for it; whether it contains anything besides beta-tricalcium phosphate is unconfirmed. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-beta-tricalcium-phosphate-bone-graft-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no bone grafting material terms (l~calcium phosphate, l~tricalcium, l~apatite and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a synthetic graft of beta-tricalcium phosphate alone. It is a sibling of hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material, not its parent or child.'
+  - discussion_id: purpose-beta-tricalcium-phosphate-bone-graft-material
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+  - discussion_id: evidence-beta-tricalcium-phosphate-bone-graft-material
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The only measured outcome is from one rat study with three animals per group and time point (ReBOSORB, DOI:10.1186/s40729-026-00693-3), whose Results and Discussion disagree on how much bone formed. SUPERPORE''s porosity is quoted from a paper describing the product, not measured. Neither source gives a full composition; whether ReBOSORB''s cotton-like form carries a polymer or other component besides beta-tricalcium phosphate is not stated by the study or the manufacturer (see notes); its Japanese package insert would settle it. No clinical use, performance, adverse effect, resorption time in patients or standard is recorded. Clinical studies of beta-tricalcium phosphate grafts in socket preservation, sinus or ridge augmentation, a product''s 510(k), and ISO 13175-3 would fill this.'
+    rationale: A record resting on one small animal study says little about the material as used in patients.
+notes: "Built from DOI:10.1186/s40729-026-00670-w and DOI:10.1186/s40729-026-00693-3 (both CC BY 4.0), quoted from their full text through signed excerpts. Animal findings are cited as evidence_source OTHER, as EvidenceSourceEnum has no animal-study value. The calcium phosphate cement and beta-tricalcium phosphate mixtures of DOI:10.1186/s40729-026-00670-w are recorded on calcium_phosphate_cement_bone_graft_material, not here, since the granules were never tested alone there. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material, since no record yet covers bone grafting materials in general. experimental is unset because both products are commercial. ReBOSORB: the study calls it beta-tricalcium phosphate, but the manufacturer's site (https://orthorebirth.com/products/rebossis/rebossis-mt/, read 2026-12-01) lists ReBOSORB only as a brand name of ReBOSSIS-MT and gives no composition; its homepage says only that the cotton-shaped line contains beta-tricalcium phosphate. FDA's GUDID lists US ReBOSSIS devices as beta-tricalcium phosphate with siloxane-containing vaterite and a poly(lactide) or PLGA polymer. That is a sister product, so it is not recorded as ReBOSORB's composition, but it is why the ReBOSORB evidence here is PARTIAL (PR #98 review). If ReBOSORB proves to be a composite, move its outcome to a record for that composite."
+creation_date: '2026-12-01'
+updated_date: '2026-12-01'
+curation_history:
+  - timestamp: '2026-12-01T18:14:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-01T18:16:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to composition[0].
+  - timestamp: '2026-12-01T18:16:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to composition[0].
+  - timestamp: '2026-12-01T18:16:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[0].
+  - timestamp: '2026-12-01T18:16:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00670-w to properties[0].
+  - timestamp: '2026-12-01T18:16:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:16:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3930 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:16:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00693-3 to regulatory_status[0].
+  - timestamp: '2026-12-01T18:24:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, two properties (SUPERPORE porosity as described; ReBOSORB bone formation in a rat mandibular shell model), FDA status under 21 CFR 872.3930 (class II, LYC), products SUPERPORE and ReBOSORB, and CURATION_TODO, OPEN_QUESTION and KNOWLEDGE_GAP discussions, from DOI:10.1186/s40729-026-00670-w and DOI:10.1186/s40729-026-00693-3 through signed excerpts."
+  - timestamp: '2026-12-01T18:29:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Reworded the component description (the only constituent the sources name, not the whole material) and added the missing full composition to the KNOWLEDGE_GAP."
+  - timestamp: '2026-12-01T18:49:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "ReBOSORB evidence set to PARTIAL and its composition marked unconfirmed: the manufacturer lists it as a brand name of ReBOSSIS-MT and gives no composition, and the ReBOSSIS line may carry a polymer (PR #98 review)."

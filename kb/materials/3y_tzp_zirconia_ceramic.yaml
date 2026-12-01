@@ -137,6 +137,107 @@ properties:
         evidence_source: IN_VITRO
         snippet: specimens were fractured under compressive load in Newton (N) using a universal testing machine.
         explanation: The test method.
+  - name: Water contact angle, polished and untreated (IPS e.max ZirCAD LT)
+    property_type: OTHER
+    quality_term:
+      preferred_term: wettability (water contact angle)
+      term:
+        id: PATO:0001886
+        label: hydrophilicity
+    value: 82 ± 10 (range 61-95)
+    unit: degree
+    test_method: Sessile drop of 3 µL distilled water, goniometer (KRÜSS DSA100E)
+    conditions: In vitro; 10 mm CAD/CAM-milled cubes, sintered per the manufacturer's instructions, polished with diamond pads to 800 grit and cleaned with alcohol and distilled water (mean Ra 0.60 ± 0.05 µm); untreated control group, n = 15
+    description: The untreated control of a study of cold atmospheric pressure plasma; the plasma-treated values are not recorded here. Lower contact angles mean better wetting. Under the same protocol a polymer-infiltrated ceramic network gave the same mean, lithium disilicate 47° and Ti6Al4V 68°.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Table 2 Contact angle values (°) of different materials after CAP treatment. Values are presented as mean ± standard deviation (minimum–maximum)
+        explanation: What the table values are; the 0 s column is the untreated control.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The 5 groups included a control group (no CAP treatment)
+        explanation: The 0 s group is the untreated control.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens of each material were divided into 5 groups (each n = 15) according to the CAP exposure time.
+        explanation: n = 15 per group.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A goniometer (Drop Shape Analyzer DSA100E, KRÜSS GmbH, Hamburg, Germany) was used to determine the CA of the materials.
+        explanation: The instrument.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a 3 µL drop of water was applied to the surface
+        explanation: Drop volume.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Distilled water was drawn into a 0.1 ml syringe
+        explanation: Test liquid.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: with lower values indicating improved wetting behaviour
+        explanation: How to read a contact angle; background.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Material 0s 5s 10 s 20 s 30 s ... Zirconia N = 15 82° ± 10° (61°–95°)
+        explanation: The zirconia row, 0 s (untreated) column.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Titanium N = 15 68° ± 4° (64°–75°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°) ... PICN N = 15 82° ± 10° (61°–93°)
+        explanation: The untreated values of the other three materials, for comparison.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: zirconia 3Y-TZP (IPS e.max ZirCAD LT, Ivoclar Vivadent, Ellwangen, Germany)
+        explanation: The zirconia tested is 3Y-TZP, IPS e.max ZirCAD LT.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: using subtractive CAD/CAM milling. The samples were designed as cubes (10 mm x 10 mm x 10 mm).
+        explanation: Specimen fabrication and shape.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The zirconia samples were sintered in the Programat S1 furnace
+        explanation: Sintering after milling.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All samples were then polished using diamond grinding pads with grit sizes of 50, 100, 200, 400 and 800 grit under water cooling and cleaned with alcohol and distilled water.
+        explanation: Surface preparation.
+      - reference: DOI:10.1186/s40729-026-00685-3
+        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: followed by zirconia (0.60 ± 0.05 μm)
+        explanation: Roughness of the polished zirconia specimens.
+products:
+  - name: IPS e.max ZirCAD
+    manufacturer: Ivoclar Vivadent
+    description: 3Y-TZP zirconia CAD/CAM blank, milled and then sintered. The translucent overlays above are from DOI:10.1186/s12903-025-07456-3, and the untreated water contact angle of its LT grade from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
 parents:
   - OHD:0001034
 creation_date: '2026-09-04'
@@ -274,4 +375,94 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Second review of #91: quoted the storage sentence in full, 37 °C included, replacing the elided quote; conditions now say sound molars, as the paper does, not extracted.'
-updated_date: '2026-11-30'
+  - timestamp: '2026-12-01T18:16:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:16:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+  - timestamp: '2026-12-01T18:17:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added the untreated water contact angle of IPS e.max ZirCAD LT (82 degrees) from the in vitro DOI:10.1186/s40729-026-00685-3, plasma-treated values not recorded, and an IPS e.max ZirCAD product entry. Quoted from full text through signed excerpts.'
+updated_date: '2026-12-01'

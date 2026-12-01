@@ -1,0 +1,160 @@
+reference_id: DOI:10.1186/s40729-026-00682-6
+title: 'Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial'
+source_char_count: 42961
+excerpts:
+- text: At 3 months post-surgery, the test group exhibited significantly greater horizontal bone resorption at the mid-socket level (50%) compared with the control group (p = 0.006).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: DBBM particles were primarily surrounded by new bone trabeculae or bridged by connective tissue, with no evident signs of particle resorption
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Fifty patients requiring single-tooth extraction were randomized to receive ARP with either DDM (test group, n = 25) or DBBM (control group, n = 25).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Histological bone core biopsies were harvested from 10 representative patients (5 in the DDM group and 5 in the DBBM group) who provided additional consent.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: However, at 6 months, no statistically significant differences were observed between the two groups regarding horizontal width reduction at any level (coronal, middle, apical) or vertical height reduction (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In both groups, the graft material was covered with a resorbable collagen membrane (Bio-Gide®, Geistlich Pharma AG, Wolhusen, Switzerland)
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In the test group (DDM), HE staining demonstrated that the residual graft particles were undergoing active remodeling.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Presence of a single non-restorable premolar or molar
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The extraction sockets were grafted with deproteinized bovine bone mineral (DBBM; Bio-Oss®, Geistlich Pharma AG, Wolhusen, Switzerland).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The test group exhibited significantly greater bone loss (0.77 ± 0.59 mm) compared with the control group (0.44 ± 0.45 mm) in this region.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the control group (DBBM) showed new bone (NB) formation primarily along the surface of the DBBM particles (BP)
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Currently, deproteinized bovine bone mineral (DBBM) is widely considered the gold standard xenograft for ARP due to its volume stability
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: DBBM is primarily osteoconductive and exhibits a slow biodegradation rate
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: DBBM, serving as a purely osteoconductive inorganic xenograft, undergoes negligible resorption
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In the 6-month CBCT images, DBBM particles presented as clear, high-density radiopaque structures with distinct boundaries from the surrounding bone.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: at the coronal level (75%) was similar between the test and control groups (2.10 ± 1.71 mm vs. 1.95 ± 1.59 mm; p = 0.628), as was the reduction at the middle level (50%) (1.42 ± 1.10 mm vs. 1.14 ± 0.74 mm; p = 0.426) and the apical level (25%) (0.85 ± 0.49 mm vs. 0.73 ± 0.51 mm; p = 0.118).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: buccal height reduction (2.12 ± 1.30 mm vs. 1.72 ± 0.84 mm; p = 0.205) and lingual height reduction (1.47 ± 0.83 mm vs. 1.21 ± 0.68 mm; p = 0.238)
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: It was then processed using a specialized autogenous tooth bone graft material preparation system (TSBK-ATB-01, Beijing Topstissue Biotechnology Co., Ltd., Beijing, China) to obtain dentin particles (400–800 μm).
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Postoperative healing was uneventful in both groups, with no signs of severe infection or graft rejection.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The particles underwent partial demineralization and sterilization according to the manufacturer’s protocol.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The prepared DDM was densely packed into the socket
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The sockets were grafted with autogenous DDM derived from the extracted teeth.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The tooth was processed into a particulate graft using the Chairside DDM device.
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: buccal height reduction (2.12 ± 1.30 mm vs. 1.72 ± 0.84 mm; p = 0.205)
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: osteoclastic lacunae were visible on the surface of some particles
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the reduction at the middle level (50%) (1.42 ± 1.10 mm vs. 1.14 ± 0.74 mm; p = 0.426)
+  verification:
+    method: local_full_text
+    source_sha256: 7ac46f59043f46e051c2c2306c74a9ab007b3728d80046cd8251d841f70ac4ed
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

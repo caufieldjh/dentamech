@@ -1,0 +1,178 @@
+reference_id: DOI:10.1186/s40729-026-00685-3
+title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+source_char_count: 28918
+excerpts:
+- text: A goniometer (Drop Shape Analyzer DSA100E, KRÜSS GmbH, Hamburg, Germany) was used to determine the CA of the materials.
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: All samples were then polished using diamond grinding pads with grit sizes of 50, 100, 200, 400 and 800 grit under water cooling and cleaned with alcohol and distilled water.
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Distilled water was drawn into a 0.1 ml syringe
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Material 0s 5s 10 s 20 s 30 s ... PICN N = 15 82° ± 10° (61°–93°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PICN showed the highest mean surface roughness (1.85 ± 0.18 μm)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Table 2 Contact angle values (°) of different materials after CAP treatment. Values are presented as mean ± standard deviation (minimum–maximum)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The 5 groups included a control group (no CAP treatment)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The specimens of each material were divided into 5 groups (each n = 15) according to the CAP exposure time.
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Titanium N = 15 68° ± 4° (64°–75°) ... Zirconia N = 15 82° ± 10° (61°–95°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: a 3 µL drop of water was applied to the surface
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: a polymer-infiltrated hybrid ceramic network (PICN) (ENAMIC®, VITA-Zahnfabrik
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: using subtractive CAD/CAM milling. The samples were designed as cubes (10 mm x 10 mm x 10 mm).
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: with lower values indicating improved wetting behaviour
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Material 0s 5s 10 s 20 s 30 s ... Lithium disilicate N = 15 47° ± 7° (35°–58°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Titanium N = 15 68° ± 4° (64°–75°) ... Zirconia N = 15 82° ± 10° (61°–95°) ... PICN N = 15 82° ± 10° (61°–93°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: lithium disilicate (IPS e.max CAD, Ivoclar Vivadent, Ellwangen, Germany)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: the lithium disilicate samples were crystallized in the Programat EP 5010 furnace according to the manufacturer’s instructions
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: while lithium disilicate exhibited the lowest mean roughness (0.25 ± 0.05 μm)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Material 0s 5s 10 s 20 s 30 s ... Zirconia N = 15 82° ± 10° (61°–95°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: The zirconia samples were sintered in the Programat S1 furnace
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Titanium N = 15 68° ± 4° (64°–75°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°) ... PICN N = 15 82° ± 10° (61°–93°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: followed by zirconia (0.60 ± 0.05 μm)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: zirconia 3Y-TZP (IPS e.max ZirCAD LT, Ivoclar Vivadent, Ellwangen, Germany)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In the present study, common materials for single implant crowns were selected.
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Material 0s 5s 10 s 20 s 30 s ... Titanium N = 15 68° ± 4° (64°–75°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Seventy-five platelets (20 mm x 20 mm x 5 mm) were cut out of a titanium sheet (Ti6Al4V
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: These were manually polished in two stages using pumice powder followed by a polishing brush. After polishing, the specimens were cleaned using alcohol and distilled water.
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Zirconia N = 15 82° ± 10° (61°–95°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°) ... PICN N = 15 82° ± 10° (61°–93°)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: and titanium (0.45 ± 0.12 μm)
+  verification:
+    method: local_full_text
+    source_sha256: 874784ba85b95f86c74a7fbcaae0a25d57866ad6eb984ee9344901a0e64a7b58
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'

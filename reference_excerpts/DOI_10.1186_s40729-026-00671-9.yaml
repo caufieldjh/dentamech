@@ -1,0 +1,172 @@
+reference_id: DOI:10.1186/s40729-026-00671-9
+title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'
+source_char_count: 43068
+excerpts:
+- text: After milling, PICN restorations were finished by polishing.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: All ISCs were milled from either PICN or ZLS blocks with the same milling unit
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Antagonist wear was not analyzed.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Both crown fractures occurred on BLT implants (82% survival), whereas PP implants showed 100% survival.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Both failed crowns presented a 3.5 mm height titanium base.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Chipping episodes were not observed
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Differently, no catastrophic fractures were observed for ZLS, yielding a 100% survival rate. However, the difference in survival rates between PICN and ZLS did not reach statistical significance (P = 0.16)
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: From sixty-one recruited patients, eighteen were lost to follow-up at the 1-year mark, primarily because of the restrictions due to the ongoing Covid-19 pandemic
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: ISCs were fabricated from either a PICN with a ceramic–polymer structure (VITA ENAMIC, Vita Zahnfabrik
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In five patients, debonding from the titanium base was observed
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: In the present study, debonding between ISCs and the titanium base was the only technical complication
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Maximum wear depth was calculated by superimposing intraoral scans taken at the day of prosthetic delivery (after definitive intraoral adjustments) with those obtained at the 12-month follow-up.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Nevertheless, no statistical significance was observed between the 2 implant systems (P = 0.13).
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: No screw loosening occurred
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: 'Occlusal wear was assessed for 21 ISCs (PICN: n = 10; ZLS: n = 11) (Table 6). Significantly greater maximal occlusal wear was reported in the PICN group (0.45 mm ± 0.38 mm) compared to the ZLS group (0.16 mm ± 0.05 mm; P = 0.03)'
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: PICN-based ISCs showed significantly higher wear compared to their adjacent teeth (0.13 mm ± 0.04 mm; P = 0.01)
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: This complication occurred in 2 PICN (14% complication rate) and 3 ZLS restorations (15% complication rate; Fig. 9 and Table 5). The difference in terms of debonding rate between the 2 materials did not reach statistical significance (P = 0.72).
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: This prospective randomized trial evaluated 12-month survival of PICN- and ZLS-ISCs supported by Straumann Bone Level Tapered (BLT) and CAMLOG Promote plus (PP) titanium implants.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Three implants (4.8%) were placed in the anterior region, while 59 (95.2%) were in posterior sites.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Two catastrophic crown fractures (Fig. 6) were observed, both occurred in the PICN group, leading to a survival rate of 84% for this material (Table 4).
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: but no significant correlation was found between titanium base height and failure rate (P = 0.99).
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: screw-retained CAD-CAM ISCs were fabricated from PICN (n = 31) or ZLS (n = 31) and cemented onto stock titanium base abutments.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: were evaluated (PICN n = 18; ZLS n = 24), as shown in Fig. 5. The mean observation time was 409.5 ± 102.6 days.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: were screened at the Department of Prosthodontics, Geriatric Dentistry and Craniomandibular Disorders of Charité – University Medicine Berlin
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: ZLS on the other hand required firing for crystallization. Following crystallization, ZLS ISCs were glazed and, successively, again fired.
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: Zirconia-Reinforced Lithium Silicate Ceramic (ZLS) is a rather novel iteration of this class of materials, attempting to combine the advantageous aesthetic features of lithium silicate with the mechanical properties of zirconia restorations
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: or a ZLS (VITA SUPRINITY, Vita Zahnfabrik H. Rauter GmbH & Co. KG, Germany)
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
+- text: whereas no statistically significant difference was found between the ZLS-ISCs and their adjacent teeth (0.18 mm ± 0.08 mm; P = 0.51)
+  verification:
+    method: local_full_text
+    source_sha256: adc5dcc9c77d23f16c80221f4d9a1f3c76ba3c647c09e4c2a796daf98be13243
+    validator_version: 0.8.0
+    verified_at: '2026-12-01'
