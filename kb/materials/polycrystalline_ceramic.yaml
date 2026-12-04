@@ -212,7 +212,7 @@ properties:
         explanation: Submicron experimental aluminas reach porcelain translucency.
   - name: Low-temperature degradation
     property_type: OTHER
-    description: Zirconia slowly transforms from the tetragonal to the monoclinic phase under stress in a humid environment (low-temperature degradation, or hydrothermal aging). 3Y-TZP is susceptible; zirconias with more yttria are much more resistant; adding a second phase (ZTA, ATZ) limits the transformation in laboratory aging. Laboratory aging may underestimate degradation in the mouth.
+    description: Zirconia slowly transforms from the tetragonal to the monoclinic phase under stress in a humid environment (low-temperature degradation, or hydrothermal aging). 3Y-TZP is susceptible; zirconias with 4 mol% yttria or more show significant resistance; adding a second phase (ZTA, ATZ) limits the transformation in laboratory aging. Laboratory aging may underestimate degradation in the mouth.
     evidence:
       - reference: DOI:10.3390/ma16247541
         reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
@@ -321,6 +321,12 @@ adverse_effects:
         evidence_source: OTHER
         snippet: The primary technical complication reported for porcelain fused to 3Y-TZP framework reconstructions is the chipping of the veneer material (up to 18% after 10 years)
         explanation: Veneer chipping and its frequency.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: To eliminate the possibility of chipping, the indication of zirconia in its monolithic form led to significant efforts to improve the esthetic appearance of the material.
+        explanation: Chipping of veneered zirconia led to monolithic zirconia.
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -626,4 +632,16 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Second review of PR #108. Split the zirconia fracture toughness measurement (PMID:12901984) into its own property with value, unit, test method and conditions, leaving the class-level strength and toughness claim on its own.
+  - timestamp: '2026-12-04T23:01:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to adverse_effects[0].
+  - timestamp: '2026-12-04T23:01:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Third review of PR #108. Quoted the review for veneer chipping leading to monolithic zirconia, and softened the low-temperature degradation wording for higher-yttria zirconias to match its quote.
 updated_date: '2026-12-04'

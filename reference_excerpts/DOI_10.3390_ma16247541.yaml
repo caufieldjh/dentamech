@@ -104,3 +104,9 @@ excerpts:
     source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
     validator_version: 0.8.0
     verified_at: '2026-12-04'
+- text: To eliminate the possibility of chipping, the indication of zirconia in its monolithic form led to significant efforts to improve the esthetic appearance of the material.
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
