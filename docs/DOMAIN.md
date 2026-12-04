@@ -172,9 +172,17 @@ the case, and a material with neither may still be in scope.
   clinic (#92). The project's expert treats them as cosmetics, outside a
   dental materials knowledge base.
 - Autologous biomaterials, prepared from the patient's own tissue or blood,
-  such as platelet-rich fibrin, injectable PRF and concentrated growth
-  factor (#93), modified with an additive or not. A graft record may still
-  report an outcome measured with one, as long as the outcome is the graft's.
+  whether processed or not:
+  - blood preparations such as platelet-rich fibrin, injectable PRF and
+    concentrated growth factor (#93), modified with an additive or not;
+  - grafts made from the patient's own tooth or bone, such as autogenous
+    demineralized dentin matrix or particulate autogenous bone. The
+    tooth-derived bone graft record was removed for this reason (#102).
+
+  A manufactured graft record may still report an outcome measured with one,
+  as a comparator or mixed in, as long as the outcome is the manufactured
+  graft's. A paper whose material is autologous is `REJECT`ed, not
+  `DEFER`red.
 - Antimicrobial, phytochemical and other active agents as records of their
   own: curcumin, chlorhexidine, antibiotics, photosensitizers (#94). They
   may appear in the `composition` of a material that is in scope.
@@ -184,15 +192,17 @@ the case, and a material with neither may still be in scope.
 - Brand-level detail beyond a regulatory decision worth recording.
 
 **Under review.** Barrier membranes (#96), resorbable scaffolds and meshes
-(#97), and the bone grafting materials already curated (#99; #69 put them
-in scope) are with the project's expert. Leave papers on membranes and
+(#97), and manufactured bone grafting materials (synthetic, or from animal
+or human donor tissue), which #69 put in scope (#99), are with the project's
+expert. Leave papers on membranes and
 scaffolds as `DEFER` until the expert answers, and do not add new bone graft
 records meanwhile.
 
 **Kinds of evidence.** For now the knowledge base centres on what
 manufacturers, regulators and standards bodies say about a material:
 instructions for use, FDA classifications and clearances, and ISO and ADA
-standards, alongside the literature. Wider clinical observation, such as how
+standards (cited as `docs/CURATION.md` says: an ISO text as `ISO.`, an ADA
+standard as `url:` to its catalogue entry), alongside the literature. Wider clinical observation, such as how
 clinical grading systems, standards of care or a material's share of use
 change over time, is not being added under the current plan.
 `clinical_performance` and `adverse_effects` stay as they are.

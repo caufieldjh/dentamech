@@ -160,11 +160,11 @@ discussions:
   - discussion_id: ohd-term-carbonate-apatite-bone-graft-material
     kind: CURATION_TODO
     status: OPEN
-    prompt: 'OHD has no bone grafting material terms (l~apatite, l~carbonate, l~calcium phosphate and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a synthetic graft of carbonate apatite. ChEBI also lacks carbonate apatite, so the component is unbound.'
+    prompt: 'OHD has no bone grafting material terms (l~apatite, l~carbonate, l~calcium phosphate and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material. Propose this as a child of it: a synthetic graft of carbonate apatite. ChEBI also lacks carbonate apatite, so the component is unbound.'
   - discussion_id: purpose-carbonate-apatite-bone-graft-material
     kind: OPEN_QUESTION
     status: OPEN
-    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+    prompt: 'purpose is unset. A bone graft restores bone, not tooth structure, so RESTORATIVE does not fit as defined; it becomes part of the patient, so AUXILIARY does not fit; and it is not PREVENTIVE, though it is placed to prevent bone loss after an extraction. Does MaterialPurposeEnum need a value for grafting or regenerative materials? For the project''s dental materials expert, as in #50. Settle the bone graft records together.'
   - discussion_id: evidence-carbonate-apatite-bone-graft-material
     kind: KNOWLEDGE_GAP
     status: OPEN
@@ -176,7 +176,7 @@ discussions:
     prompt: DOI:10.1186/s40729-026-00687-1 Table 3 gives crestal bone width in cm (mean 3.4 before, 8.2 after), but its inclusion criterion is a width of 4 mm or less, so the unit is probably mm. The value is recorded without a unit. Settle from the authors or a later erratum.
 notes: Built from DOI:10.1186/s40729-026-00687-1 (CC BY 4.0), quoted from its full text through signed excerpts. Every outcome is for carbonate apatite granules together with a poly(lactic acid/caprolactone) membrane (Cytrans Elashield, GC), so clinical evidence is marked PARTIAL. The membrane is not curated; whether barrier membranes are in scope is an open question. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material. experimental is unset because the granules are a commercial product.
 creation_date: '2026-12-01'
-updated_date: '2026-12-01'
+updated_date: '2026-12-04'
 curation_history:
   - timestamp: '2026-12-01T18:14:26+00:00'
     curator: claude-code
@@ -298,3 +298,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Removed the PMDA regulatory row: the paper only says carbonate apatite is clinically approved in Japan, naming no regulator, so the statement is now quoted at the description instead. Reworded the component description, which overstated the source."
+  - timestamp: '2026-12-04T21:00:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "The tooth-derived bone graft record was removed as out of scope (autologous material, PR #102). Moved the reason purpose is unset into this record's purpose discussion, which pointed at that record's, and dropped the mention of it from the OHD term discussion."

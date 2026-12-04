@@ -1,0 +1,32 @@
+history_version: 1
+target:
+  kind: record
+  slug: tooth_derived_bone_graft_material
+  path: kb/materials/tooth_derived_bone_graft_material.yaml
+session:
+  id: 2026-12-04T203101Z-claude-code-ed9967
+  timestamp: '2026-12-04T20:31:01Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/99
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/102
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Removed the tooth-derived bone graft record: a graft made from the patient''s own tooth is
+    an autologous biomaterial, out of scope since 2026-12-03.'
+  details: 'Removed at the maintainer''s request in review of PR #102, so curator agents do not use it
+    as a model. The scope check in docs/DOMAIN.md now names grafts from the patient''s own tooth or bone
+    as autologous, and so out of scope. Removed kb/materials/tooth_derived_bone_graft_material.yaml and
+    the signed excerpt bundles for DOI:10.1007/s12663-024-02311-4 and DOI:10.1186/s40729-026-00681-7,
+    which no other record cites; re-logged both papers as REJECT. Kept the bundle for DOI:10.1186/s40729-026-00682-6,
+    which bovine_derived_bone_graft_material cites, unpruned because of #100. Moved the purpose open question
+    into the six manufactured graft records that pointed at this one, and dropped their mention of it
+    from the OHD term discussions. Left undone: oral-health-and-disease-ontologies/ohd-ontology#207 still
+    proposes a tooth-derived bone grafting material term; whether to withdraw that part is for the maintainer.'
