@@ -74,12 +74,6 @@ excerpts:
     source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
     validator_version: 0.8.0
     verified_at: '2026-12-04'
-- text: novel zirconia materials and polycrystalline ceramic composites have been developed as promising alternatives to the previous generations of dental zirconias
-  verification:
-    method: local_full_text
-    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
-    validator_version: 0.8.0
-    verified_at: '2026-12-04'
 - text: the trade-off between optical and mechanical properties is challenging in the development of zirconia materials
   verification:
     method: local_full_text
@@ -93,6 +87,18 @@ excerpts:
     validator_version: 0.8.0
     verified_at: '2026-12-04'
 - text: there is currently no commercially available material that is strong, esthetic, and hydrothermally stable for the manufacture of long-span prostheses
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Considering the evolution of polycrystalline ceramics in recent years, an update to this classification seems necessary and is presented in Figure 1. Following the logic of the original proposal, zirconia materials have been classified according to its composition and clinical applications.
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Due to its allotropic behavior, pure zirconia presents three distinct temperature-dependent crystalline structures
   verification:
     method: local_full_text
     source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22

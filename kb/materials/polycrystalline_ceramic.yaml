@@ -56,8 +56,14 @@ composition:
         reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
         supports: SUPPORT
         evidence_source: OTHER
-        snippet: novel zirconia materials and polycrystalline ceramic composites have been developed as promising alternatives to the previous generations of dental zirconias
-        explanation: Zirconia as the main crystalline phase of the class, across several generations.
+        snippet: Considering the evolution of polycrystalline ceramics in recent years, an update to this classification seems necessary and is presented in Figure 1. Following the logic of the original proposal, zirconia materials have been classified according to its composition and clinical applications.
+        explanation: Places the zirconia materials within the polycrystalline ceramics.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Due to its allotropic behavior, pure zirconia presents three distinct temperature-dependent crystalline structures
+        explanation: Zirconia's crystalline phases (monoclinic, tetragonal, cubic).
   - name: Aluminium oxide
     role: CRYSTALLINE_PHASE
     chemical:
@@ -139,7 +145,7 @@ clinical_uses:
         explanation: The limit of the class for long-span prostheses.
   - name: Implant abutment
     use_context: IMPLANT
-    description: Abutments for implant-supported prostheses, including an alumina-toughened zirconia composite.
+    description: Abutments for implant-supported prostheses, including an alumina-toughened zirconia composite; its clinical survival is recorded on Alumina toughened zirconia ceramic (OHD:0001046).
     evidence:
       - reference: DOI:10.3390/ma16247541
         reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
@@ -149,7 +155,7 @@ clinical_uses:
         explanation: An alumina-toughened zirconia, co-doped with yttria and niobium, used for implant abutments.
   - name: Orthodontic bracket
     use_context: ORTHODONTIC
-    description: Coarse-grained polycrystalline alumina, too weak for restorations, is used for orthodontic brackets.
+    description: Coarse-grained polycrystalline alumina, too weak for restorations, is used for orthodontic brackets. This use falls outside the restorative scope of the bound OHD term, which names a dental restoration material; it is kept because the material is the same.
     evidence:
       - reference: PMID:28977778
         reference_title: Novel Translucent and Strong Submicron Alumina Ceramics for Dental Restorations.
@@ -279,19 +285,6 @@ clinical_performance:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Lithium-disilicate and zirconia-based all-ceramic SCs achieve five-year survival rates comparable to metal-ceramic crowns.
         explanation: The review's own comparison of zirconia crowns with metal-ceramic crowns.
-  - name: Survival of alumina-toughened zirconia implant abutments
-    measure_type: SURVIVAL_RATE
-    value: '97'
-    unit: '%'
-    follow_up_years: 7
-    description: An alumina-toughened zirconia co-doped with yttria and niobium, used for implant abutments, as reported by a narrative review.
-    evidence:
-      - reference: DOI:10.3390/ma16247541
-        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
-        supports: SUPPORT
-        evidence_source: OTHER
-        snippet: an ATZ composed of tetragonal zirconia co-doped with yttria and niobium ... was introduced in dentistry almost a decade ago for the manufacture of abutments for implant-supported prostheses and has demonstrated a high probability of survival (97%) in up to 7 years of follow-up
-        explanation: Seven-year survival of ATZ abutments, as reported by the review.
   - name: Long-term evidence for monolithic zirconia
     measure_type: OTHER
     description: Medium- and long-term survival data for monolithic zirconia fixed dental prostheses are lacking, and no commercial polycrystalline material yet combines the strength, esthetics and hydrothermal stability needed for long-span prostheses.
@@ -601,4 +594,22 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Curated the class from the stub. Rewrote the description; added composition, clinical uses, properties, clinical performance, veneer chipping, FDA 872.6660, standards, synonyms and two open discussions (an OHD term for pure alumina, and knowledge gaps). After self-review, dropped a composition entry for the absent glass phase and a zirconia-only toughness value, and trimmed unquoted claims. Set status to PROPOSED.
+  - timestamp: '2026-12-04T22:26:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[0].
+  - timestamp: '2026-12-04T22:26:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[0].
+  - timestamp: '2026-12-04T22:27:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Addressed review of PR #108. Replaced the zirconia composition quote with two that place zirconia within the class and name its crystal phases; moved the ATZ abutment survival figure to Alumina toughened zirconia ceramic; noted that the bracket use is outside the term's restorative scope.
 updated_date: '2026-12-04'
