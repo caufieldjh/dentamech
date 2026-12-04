@@ -417,10 +417,61 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Antagonist wear was not analyzed.
         explanation: Antagonist wear was not measured.
+adverse_effects:
+  - name: Wear of opposing enamel (BRILLIANT Crios overlays, 2 years)
+    effect_category: ANTAGONIST_WEAR
+    description: 'In a randomized trial of overlays on endodontically treated posterior teeth (11 patients a group), opposing enamel against milled BRILLIANT Crios overlays lost a mean 0.41 ± 0.27 mm linear and 0.13 ± 0.06 mm³ volumetric over 2 years, measured by intraoral scanning and 3D superimposition; neither differed significantly from direct bulk-fill composite (Filtek One Bulk Fill) overlays.'
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the Intervention Group (G1), which received indirect milled resin-matrix ceramic overlays (BRILLIANT Crios), and the Comparator Group (G2), which received direct bulk-fill resin composite overlays (Filtek™ One Bulk Fill)
+        explanation: The two products compared.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Eleven patients in each group received treatment for a total of 22 restorations.
+        explanation: Population.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: tooth enamel wear was assessed intraorally at baseline (T0), 12 months (T12), and 24 months (T24)
+        explanation: Follow-up.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The mean linear wear ( ± SD) for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
+        explanation: Mean linear wear of the opposing enamel in each arm.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the mean volumetric wear was 0.13 ± 0.06 mm³ for the indirect group and 0.12 ± 0.08 mm³ for the direct group, with no significant difference between them (p = 1)
+        explanation: Mean volumetric wear in each arm.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'Organic Matrix: Dimethacrylates (20–25 wt%). Inorganic Fillers: Silanized ceramic (Barium glass, SiO₂) and ytterbium trifluoride (75–80 wt%).'
+        explanation: 'Table 1, BRILLIANT Crios row: what the block is made of. Its filler matches none of the resin matrix ceramic subtypes clearly, which is why this entry and the product sit on the parent record (see notes).'
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Using intraoral scanners and three-dimensional surface-based superimposition software, tooth enamel wear was assessed intraorally
+        explanation: How wear was measured.
 products:
   - name: VITA Enamic
     manufacturer: VITA Zahnfabrik
     description: Polymer-infiltrated ceramic network CAD/CAM block; its composition and bleaching result above are from DOI:10.1186/s12903-025-07454-5, its 12-month results as implant-supported crowns from DOI:10.1186/s40729-026-00671-9, and its untreated water contact angle from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
+  - name: BRILLIANT Crios
+    manufacturer: Coltène
+    description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. No 510(k) record was looked up.
+notes: BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly.
 parents:
   - OHD:0000135
 creation_date: '2026-09-04'
@@ -786,7 +837,73 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added implant-supported single crowns (OHD:0000297), 12-month survival (84%), debonding (14%) and occlusal wear (0.45 mm) of VITA Enamic crowns from the RCT DOI:10.1186/s40729-026-00671-9, and the untreated water contact angle (82 degrees) from the in vitro DOI:10.1186/s40729-026-00685-3; plasma-treated values not recorded. Quoted from full text through signed excerpts.'
-updated_date: '2026-12-01'
+  - timestamp: '2026-12-04T21:12:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:12:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:12:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:12:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:12:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added a 2-year antagonist enamel wear entry for milled BRILLIANT Crios overlays and the product (DOI:10.1038/s41405-026-00400-9); the block sits on this parent record because its filler fits no subtype clearly.'
+  - timestamp: '2026-12-04T21:24:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added notes explaining why BRILLIANT Crios is on this parent record.'
+  - timestamp: '2026-12-04T21:33:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #105: quoted BRILLIANT Crios''s materials-table row, and made the product description and notes name the same fillers.'
+  - timestamp: '2026-12-04T21:41:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:41:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #105: the linear wear quote now starts with what it measures, and the scanning method is quoted.'
+updated_date: '2026-12-04'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5
     reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses

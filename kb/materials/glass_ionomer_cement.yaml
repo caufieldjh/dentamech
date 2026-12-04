@@ -99,10 +99,44 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: EMA Cement, dental 2 872.3275
         explanation: Product code EMA, class 2, on 2026-09-04.
+adverse_effects:
+  - name: Environmental impact
+    effect_category: ENVIRONMENTAL
+    description: A 2026 systematic review of 21 studies of amalgam and its alternatives found glass ionomer cement, like amalgam and resin-based composite, associated with environmental impact; confidence is limited by heterogeneous designs and outcomes and little comparative data. The abstract does not say what the impact is.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Alternative dental restorative materials include resin-based composite (RBC) and glass-ionomer cement (GIC), but both have uncertain environmental impacts.
+        explanation: 'Introduction (background, so OTHER): the alternatives to amalgam, and why the review asked.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Twenty-one studies ( n = 22 study reports) were included.
+        explanation: Size of the review.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Materials included dental amalgam, RBC and GIC. Studies were highly heterogenous which limited the scope for synthesis of findings. All materials were associated with environmental impact.
+        explanation: RBC and GIC among the materials associated with environmental impact.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data
+        explanation: The review's caveat.
 standards:
   - identifier: ISO 9917-1
     title: Dentistry - Water-based cements - Part 1 - Powder/liquid acid-base cements
     organization: ISO
+discussions:
+  - discussion_id: environmental-impact-glass-ionomer-cement
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The environmental impact entry quotes only the abstract of a systematic review (DOI:10.1038/s41405-026-00399-z), which does not say what the impact is. The review is CC BY 4.0; its Results should be read and the specific impacts it reports (and the studies behind them) quoted.'
 parents:
   - OHD:0001021
 creation_date: '2026-09-04'
@@ -120,4 +154,40 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 1 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text.'
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-04T21:14:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[0].
+  - timestamp: '2026-12-04T21:14:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[0].
+  - timestamp: '2026-12-04T21:14:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[0].
+  - timestamp: '2026-12-04T21:14:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[0].
+  - timestamp: '2026-12-04T21:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added an adverse_effects section with an environmental impact entry from a 2026 systematic review of amalgam and its alternatives (DOI:10.1038/s41405-026-00399-z).'
+  - timestamp: '2026-12-04T21:24:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Marked the review''s introduction quote OTHER (background) and added a KNOWLEDGE_GAP to quote the specific environmental impacts from its Results.'
+updated_date: '2026-12-04'

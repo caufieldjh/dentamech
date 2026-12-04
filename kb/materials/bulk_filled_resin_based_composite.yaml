@@ -987,6 +987,46 @@ adverse_effects:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: The certainty of the evidence was rated as very low.
     explanation: Certainty.
+- name: Wear of opposing enamel (Filtek One Bulk Fill overlays, 2 years)
+  effect_category: ANTAGONIST_WEAR
+  description: 'In a randomized trial of overlays on endodontically treated posterior teeth (11 patients a group), opposing enamel against direct Filtek One Bulk Fill overlays lost a mean 0.20 ± 0.05 mm linear and 0.12 ± 0.08 mm³ volumetric over 2 years, measured by intraoral scanning and 3D superimposition; neither differed significantly from milled resin-matrix ceramic (BRILLIANT Crios) overlays.'
+  evidence:
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: the Intervention Group (G1), which received indirect milled resin-matrix ceramic overlays (BRILLIANT Crios), and the Comparator Group (G2), which received direct bulk-fill resin composite overlays (Filtek™ One Bulk Fill)
+    explanation: The two products compared.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eleven patients in each group received treatment for a total of 22 restorations.
+    explanation: Population.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: tooth enamel wear was assessed intraorally at baseline (T0), 12 months (T12), and 24 months (T24)
+    explanation: Follow-up.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The mean linear wear ( ± SD) for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
+    explanation: Mean linear wear of the opposing enamel in each arm.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: the mean volumetric wear was 0.13 ± 0.06 mm³ for the indirect group and 0.12 ± 0.08 mm³ for the direct group, with no significant difference between them (p = 1)
+    explanation: Mean volumetric wear in each arm.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Using intraoral scanners and three-dimensional surface-based superimposition software, tooth enamel wear was assessed intraorally
+    explanation: How wear was measured.
 regulatory_status:
 - agency: FDA
   jurisdiction: US
@@ -1114,4 +1154,58 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Carried review notes from #86: the depth-of-cure count of three high-viscosity products has its methods quote (PMID:24887360); the 7-year flowable bulk-fill row is OTHER with no value, since the abstract gives no survival rate.'
-updated_date: '2026-11-30'
+- timestamp: '2026-12-04T21:12:38+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:12:41+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:12:42+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:12:44+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:12:46+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:15:39+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Added a 2-year antagonist enamel wear entry for direct Filtek One Bulk Fill overlays, the comparator arm of DOI:10.1038/s41405-026-00400-9.'
+- timestamp: '2026-12-04T21:34:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review of #105: restored the file''s original list indentation, which add-evidence had rewritten; content unchanged.'
+- timestamp: '2026-12-04T21:41:07+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:41:15+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of #105: the linear wear quote now starts with what it measures, and the scanning method is quoted.'
+updated_date: '2026-12-04'

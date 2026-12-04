@@ -365,6 +365,34 @@ adverse_effects:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Main reasons for failure were caries and fracture.
         explanation: Caries is named first among the failure reasons.
+  - name: Environmental impact
+    effect_category: ENVIRONMENTAL
+    description: A 2026 systematic review of 21 studies of amalgam and its alternatives found resin-based composite, like amalgam and glass ionomer cement, associated with environmental impact; confidence is limited by heterogeneous designs and outcomes and little comparative data. The abstract does not say what the impact is.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Alternative dental restorative materials include resin-based composite (RBC) and glass-ionomer cement (GIC), but both have uncertain environmental impacts.
+        explanation: 'Introduction (background, so OTHER): the alternatives to amalgam, and why the review asked.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Twenty-one studies ( n = 22 study reports) were included.
+        explanation: Size of the review.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Materials included dental amalgam, RBC and GIC. Studies were highly heterogenous which limited the scope for synthesis of findings. All materials were associated with environmental impact.
+        explanation: RBC and GIC among the materials associated with environmental impact.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data
+        explanation: The review's caveat.
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -421,6 +449,10 @@ discussions:
     rationale: docs/DOMAIN.md asks that a class be reported at the level of its term, naming subtypes without describing them in full. These nine entries describe a subtype in detail on the parent record. With a term, they move to a record of their own; without one, they may be folded into fewer entries here.
     posed_by: claude-code
     posed_date: '2026-11-18'
+  - discussion_id: environmental-impact-resin-based-composite
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'The environmental impact entry quotes only the abstract of a systematic review (DOI:10.1038/s41405-026-00399-z), which does not say what the impact is. The review is CC BY 4.0; its Results should be read and the specific impacts it reports (and the studies behind them) quoted.'
 notes: OHD has no term for 3D-printed (additively manufactured) resin-based composite, so the 3D-printed entries in clinical_uses, properties and clinical_performance sit on this broader record; each names 3D printing in its name and conditions or population.
 parents:
   - OHD:0000000
@@ -667,4 +699,40 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Review of #91: quoted the noncontact profilometer.'
-updated_date: '2026-11-30'
+  - timestamp: '2026-12-04T21:14:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[1].
+  - timestamp: '2026-12-04T21:14:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[1].
+  - timestamp: '2026-12-04T21:14:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[1].
+  - timestamp: '2026-12-04T21:14:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00399-z to adverse_effects[1].
+  - timestamp: '2026-12-04T21:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added an environmental impact entry from a 2026 systematic review of amalgam and its alternatives (DOI:10.1038/s41405-026-00399-z).'
+  - timestamp: '2026-12-04T21:24:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Marked the review''s introduction quote OTHER (background) and added a KNOWLEDGE_GAP to quote the specific environmental impacts from its Results.'
+updated_date: '2026-12-04'
