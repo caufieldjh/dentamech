@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: polycrystalline_ceramic
+  path: kb/materials/polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-04T224208Z-claude-code-27a63d
+  timestamp: '2026-12-04T22:42:08Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/108
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: 'Addressed second review of PR #108.'
+  details: 'Split the zirconia fracture toughness measurement (PMID:12901984, 4.9 MPa m^1/2 by SEPB/SEVNB)
+    into its own property with value, unit, test method and conditions, marked as one zirconia''s value
+    rather than the class''s. The class-level strength and toughness claim stays on its own. Left as is:
+    the first zirconia composition quote (the review has no sentence naming ZrO2 as the class''s crystalline
+    phase), and the bracket use (to move if a densely sintered alumina record is made).'

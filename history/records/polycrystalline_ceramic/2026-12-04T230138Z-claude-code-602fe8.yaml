@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: record
+  slug: polycrystalline_ceramic
+  path: kb/materials/polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-04T230138Z-claude-code-602fe8
+  timestamp: '2026-12-04T23:01:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/108
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - adverse_effects
+  - properties
+  summary: 'Addressed third review of PR #108.'
+  details: 'Added a quote from DOI:10.3390/ma16247541 (signed) for veneer chipping having led to monolithic
+    zirconia, on the chipping adverse effect. Softened the low-temperature degradation description to
+    say zirconias with 4 mol% yttria or more show significant resistance, matching the quote. Left for
+    a human reviewer: whether the orthodontic bracket use stays here. Stale indices in older per-evidence
+    history events left as is; history is append-only.'

@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: polycrystalline_ceramic
+  path: kb/materials/polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-04T222720Z-claude-code-a922eb
+  timestamp: '2026-12-04T22:27:20Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/108
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - clinical_performance
+  summary: 'Addressed review of PR #108.'
+  details: 'Zirconia composition evidence replaced with two quotes from DOI:10.3390/ma16247541 that place
+    zirconias in the polycrystalline class and name zirconia''s crystalline structures. The ATZ abutment
+    survival item was moved to alumina_toughened_zirconia_ceramic; the abutment use stays as a named use.
+    The bracket use now says it falls outside the term''s restorative scope. Left as is: toughness value
+    (note only), shifted indices in old history events, and the paper-log note (append-only).'
