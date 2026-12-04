@@ -16,7 +16,7 @@
 {%- macro toc_links() %}{% if body.map %}<a href="#map">Map</a>{% endif %}{% for s in body.sections %}<a href="#{{ s.key }}">{{ s.label }}{% if s.count %} <span class="count">{{ s.count }}</span>{% endif %}</a>{% endfor %}{% endmacro %}
 <body{% if toc %} class="has-toc"{% endif %}>
 <header>
-<nav><a href="../index.html">{{ site.title }}</a></nav>
+<nav><a href="../index.html">{{ site.title }}</a> · <a href="../products.html">Products</a></nav>
 <h1>{{ record.data.name }}</h1>
 <p class="meta">
 {%- if record.data.id and record.data.id | curie_url %}<a class="id" href="{{ record.data.id | curie_url }}">{{ record.data.id }}</a>

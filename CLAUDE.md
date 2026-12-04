@@ -43,6 +43,7 @@ just search-term PREFIX "text"  # search an ontology through its configured adap
 just term-ancestors CURIE       # where a term sits; use when an enum root rejects it
 just term-parents CURIE         # direct is-a parents
 just check-identity [FILE...]   # record ids follow the identity enum's rule (network, in qc-full)
+just products          # product dictionary from records' products (dry-run unless --apply; --check in qc)
 just report            # corpus statistics
 just compliance        # completeness per record, lowest first
 just export            # every format in conf/export.yaml, into build/export/, each read back

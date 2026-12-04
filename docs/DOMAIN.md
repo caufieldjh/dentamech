@@ -116,7 +116,7 @@ record is an open question (`docs/explanation/design-decisions.md`, section 10).
 | `clinical_performance` | none | Survival and failure outcomes, with populations |
 | `adverse_effects` | HP under `HP:0000118`, checked with `ols:hp`; MONDO under `MONDO:0000001`, checked with `ols:mondo` | What can go wrong. Example: oral lichenoid lesion |
 | `regulatory_status` | none | Classification of the device type, FDA first. See `docs/regulatory.md` |
-| `products` | none | Specific brands and their 510(k) or PMA submissions |
+| `products` | none | Specific brands, their other names (`synonyms`) and their 510(k) or PMA submissions. One brand per entry. A brand that belongs to several material types is listed on each of those records; `just products` joins them by name and synonym into `kb/product_dictionary.tsv`, and the record browser's Products page lists them by type |
 | `standards` | none | Standards it is tested or specified against. Example: ISO 4049 |
 | `mappings` | NCIT, MeSH, ChEBI and others; each prefix declared in the schema | Terms in other vocabularies, in SSSOM's fields (`predicate_id`, `object_id`, `mapping_justification`). `just export` writes them as one SSSOM mapping set. An agent's mapping is `semapv:UnspecifiedMatching`. See the `curate-mappings` skill |
 | `evidence` | PMID, DOI, url | Record-level citations |

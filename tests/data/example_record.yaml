@@ -49,6 +49,11 @@ adverse_effects:
       term:
         id: HP:0000118
         label: "Phenotypic abnormality"
+products:
+  - name: Example Brand
+    synonyms:
+      - EXB
+    manufacturer: Example Dental Co.
 discussions:
   - discussion_id: example-gap-1
     prompt: Which sources should seed this record?

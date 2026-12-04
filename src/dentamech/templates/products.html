@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products | {{ site.title }}</title>
+<link rel="stylesheet" href="style.css?v={{ css_version }}">
+</head>
+{#- Every curated product, two ways: grouped under each material type
+    (direct, then via a narrower type), and as one table. Built by
+    render.products_page from the same join as kb/product_dictionary.tsv. -#}
+{%- macro type_link(m) %}<a href="records/{{ m.stem }}.html">{{ m.name }}</a>{% endmacro %}
+{%- macro others(p, here=None) %}
+{%- set rest = p.materials | reject("equalto", here) | list %}
+{%- for mid in rest %}{{ type_link(materials[mid]) }}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+{%- macro names(p) %}{% for n in p.synonyms %}<span class="chip">{{ n }}</span> {% endfor %}{% endmacro %}
+<body>
+<header>
+<nav><a href="index.html">{{ site.title }}</a> · <a href="../index.html">Documentation</a> · <a href="{{ repo_url }}">Repository</a></nav>
+<h1>Products</h1>
+<p class="meta">{{ products | length }} product{{ "" if products | length == 1 else "s" }}
+ · {{ types | length }} material type{{ "" if types | length == 1 else "s" }}
+ · {{ multi }} under more than one type</p>
+</header>
+<main>
+<p class="help">Branded products curated on the {{ record_noun }} records, joined by name and synonym. A product
+listed on several records is under each of its material types. Under a broader type, products of its
+narrower types follow, marked with the type they come from. The same list, one row per name and type, is
+<a href="{{ repo_url }}/blob/main/kb/product_dictionary.tsv"><code>kb/product_dictionary.tsv</code></a>.</p>
+<div class="tabs" role="tablist" aria-label="View">
+<button type="button" role="tab" id="tab-types" aria-controls="by-type" aria-selected="true">By material type</button>
+<button type="button" role="tab" id="tab-all" aria-controls="all" aria-selected="false">All products</button>
+</div>
+<input id="filter" type="search" placeholder="Filter products, other names, manufacturers or types" aria-label="Filter">
+
+<section id="by-type" role="tabpanel" aria-labelledby="tab-types">
+{%- for t in types %}
+<div class="ptype" data-type="{{ t.material.name }}">
+<h2 id="type-{{ t.material.stem }}">{{ type_link(t.material) }}
+<span class="count">{{ t.direct | length + t.via | length }}</span></h2>
+{%- if t.material.term_label %}<p class="help">{{ t.material.id }} · {{ t.material.term_label }}</p>{% endif %}
+<div class="table-wrap">
+<table class="data products">
+<thead><tr><th>Product</th><th>Other names</th><th>Manufacturer</th><th>Also listed under</th></tr></thead>
+<tbody>
+{%- for p in t.direct %}
+<tr><td data-label="Product"><strong>{{ p.name }}</strong></td>
+<td data-label="Other names">{{ names(p) }}</td>
+<td data-label="Manufacturer">{{ p.manufacturers | join("; ") }}</td>
+<td data-label="Also listed under">{{ others(p, t.material.id) }}</td></tr>
+{%- endfor %}
+{%- for p, subs in t.via %}
+<tr class="via"><td data-label="Product">{{ p.name }}
+<span class="muted">via {% for s in subs %}{{ type_link(s) }}{% if not loop.last %}, {% endif %}{% endfor %}</span></td>
+<td data-label="Other names">{{ names(p) }}</td>
+<td data-label="Manufacturer">{{ p.manufacturers | join("; ") }}</td>
+<td data-label="Also listed under">{{ others(p) }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+</div>
+{%- endfor %}
+</section>
+
+<section id="all" role="tabpanel" aria-labelledby="tab-all" hidden>
+<div class="table-wrap">
+<table class="data products">
+<thead><tr><th>Product</th><th>Other names</th><th>Manufacturer</th><th>Material types</th></tr></thead>
+<tbody>
+{%- for p in products %}
+<tr><td data-label="Product"><strong>{{ p.name }}</strong></td>
+<td data-label="Other names">{{ names(p) }}</td>
+<td data-label="Manufacturer">{{ p.manufacturers | join("; ") }}</td>
+<td data-label="Material types">{{ others(p) }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+</section>
+<p id="none" class="muted" hidden>No product matches.</p>
+</main>
+<footer><p>{{ site.footer }}</p></footer>
+<script>
+const tabs = [...document.querySelectorAll(".tabs [role=tab]")];
+function show(id) {
+  for (const t of tabs) {
+    const on = t.getAttribute("aria-controls") === id;
+    t.setAttribute("aria-selected", on);
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  }
+  filter();
+}
+for (const t of tabs) t.addEventListener("click", () => {
+  const id = t.getAttribute("aria-controls");
+  history.replaceState(null, "", "#" + id);
+  show(id);
+});
+const box = document.getElementById("filter");
+function filter() {
+  const q = box.value.toLowerCase();
+  const panel = document.querySelector("[role=tabpanel]:not([hidden])");
+  let shown = 0;
+  for (const row of panel.querySelectorAll("tbody tr")) {
+    // A row matches on its own text or its material type's name.
+    const type = row.closest(".ptype")?.dataset.type.toLowerCase() || "";
+    row.hidden = !(row.textContent.toLowerCase().includes(q) || type.includes(q));
+    if (!row.hidden) shown++;
+  }
+  for (const g of panel.querySelectorAll(".ptype")) g.hidden = !g.querySelector("tbody tr:not([hidden])");
+  document.getElementById("none").hidden = shown > 0;
+}
+box.addEventListener("input", filter);
+show(location.hash === "#all" ? "all" : "by-type");
+</script>
+</body>
+</html>

@@ -247,6 +247,12 @@ paper-log-coverage *args:
 report *args:
     uv run python -m {{slug}}.report "$@"
 
+# The product dictionary, kb/product_dictionary.tsv: every curated product
+# name and synonym, linked to its material types (dry-run unless --apply;
+# --check fails when it is out of date, as QC does).
+products *args:
+    uv run python -m {{slug}}.products "$@"
+
 # Completeness score per record, lowest first; or what one record lacks.
 compliance *files:
     uv run python -m {{slug}}.compliance "$@"

@@ -21,6 +21,7 @@ OFFLINE = [
     ("history", ["just", "validate-history"]),
     ("paper log", ["just", "validate-paper-log"]),
     ("paper log: every cited paper", ["just", "paper-log-cited"]),
+    ("product dictionary", ["just", "products", "--check"]),
     ("tests", ["just", "test", "-q"]),
 ]
 NETWORK = [
