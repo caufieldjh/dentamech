@@ -36,7 +36,7 @@ composition:
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
         snippet: Multifunctional glass and S-PRG filler based on fluoro...aluminosilicate glass, pre-polymerized filler, nano filler
-        explanation: 'Table 1, Beautifil II LS row: the filler system. The joined spans skip a line-break hyphen whose reading in the PDF is ambiguous.'
+        explanation: 'Table 1, Beautifil II LS row: the filler system. The joined spans skip a line-break hyphen whose reading in the PDF is ambiguous; the word boro, in the description, is read from the PDF, which prints fluoro-boro and aluminosilicate across a line break.'
   - name: Resin matrix
     role: MATRIX
     description: A light-cured methacrylate resin holding the S-PRG particles. In Beautifil II LS it is a low-shrinkage urethane diacrylate with bis-MPEPP, bis-GMA and TEGDMA.
@@ -340,3 +340,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Completed the shrinkage and increment quotes through their figures, called the first increment a flowable composite as the source does, and noted that the review does not state the direction of its pooled fluoride difference.'
+  - timestamp: '2026-12-04T21:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #105: the S-PRG filler quote''s explanation now says the word boro in the description is read from the PDF.'

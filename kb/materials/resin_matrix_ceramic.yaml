@@ -452,14 +452,20 @@ adverse_effects:
         evidence_source: HUMAN_CLINICAL
         snippet: the mean volumetric wear was 0.13 ± 0.06 mm³ for the indirect group and 0.12 ± 0.08 mm³ for the direct group, with no significant difference between them (p = 1)
         explanation: Mean volumetric wear in each arm.
+      - reference: DOI:10.1038/s41405-026-00400-9
+        reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'Organic Matrix: Dimethacrylates (20–25 wt%). Inorganic Fillers: Silanized ceramic (Barium glass, SiO₂) and ytterbium trifluoride (75–80 wt%).'
+        explanation: 'Table 1, BRILLIANT Crios row: what the block is made of. Its filler matches none of the resin matrix ceramic subtypes clearly, which is why this entry and the product sit on the parent record (see notes).'
 products:
   - name: VITA Enamic
     manufacturer: VITA Zahnfabrik
     description: Polymer-infiltrated ceramic network CAD/CAM block; its composition and bleaching result above are from DOI:10.1186/s12903-025-07454-5, its 12-month results as implant-supported crowns from DOI:10.1186/s40729-026-00671-9, and its untreated water contact angle from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
   - name: BRILLIANT Crios
     manufacturer: Coltène
-    description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with barium glass and silica fillers, which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. No 510(k) record was looked up.
-notes: BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with barium glass, silica and ytterbium trifluoride fillers, which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly.
+    description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. No 510(k) record was looked up.
+notes: BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly.
 parents:
   - OHD:0000135
 creation_date: '2026-09-04'
@@ -867,6 +873,18 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added notes explaining why BRILLIANT Crios is on this parent record.'
+  - timestamp: '2026-12-04T21:33:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[0].
+  - timestamp: '2026-12-04T21:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #105: quoted BRILLIANT Crios''s materials-table row, and made the product description and notes name the same fillers.'
 updated_date: '2026-12-04'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5

@@ -316,7 +316,7 @@ discussions:
   - discussion_id: evidence-polyether-ether-ketone
     kind: KNOWLEDGE_GAP
     status: OPEN
-    prompt: 'Two small trials are the only sources. The first, a pilot randomized trial (DOI:10.1186/s40729-026-00690-6): 6 patients per group, 12 months, peri-implant outcomes only, retrospectively registered, and not powered to find small differences. It reports no retention force, wear or fracture of the PEEK crowns. Mechanical properties measured on dental PEEK, other uses (removable partial denture frameworks, abutments, fixed prostheses), longer clinical follow-up, adverse effects, and the FDA classification of a PEEK dental product are all missing.'
+    prompt: 'Two small trials are the only sources. The first, a pilot randomized trial (DOI:10.1186/s40729-026-00690-6): 6 patients per group, 12 months, peri-implant outcomes only, retrospectively registered, and not powered to find small differences. It reports no retention force, wear or fracture of the PEEK crowns. The second, a randomized clinical study of overdenture clips (DOI:10.1038/s41405-026-00419-y): 10 patients per group, one year, retention force of composite PEEK (BioHPP) clips against nylon only. It does not name BioHPP''s filler or give its proportion, and reports no wear, fracture or other complications of the clips or bar, and no peri-implant outcomes. Mechanical properties measured on dental PEEK, other uses (removable partial denture frameworks, abutments, fixed prostheses), longer clinical follow-up, adverse effects, and the FDA classification of a PEEK dental product are all missing.'
     rationale: One small, short trial of one use of one product says little about PEEK as a dental material.
   - discussion_id: composite-peek-polyether-ether-ketone
     kind: OPEN_QUESTION
@@ -578,3 +578,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Scoped the composition''s unfilled proportion to the telescopic crown block, added an OPEN_QUESTION on a separate record for filled PEEK, and updated the evidence KNOWLEDGE_GAP to name both trials.'
+  - timestamp: '2026-12-04T21:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #105: the evidence KNOWLEDGE_GAP now describes the second trial (BioHPP clips) and what it lacks.'
