@@ -1,0 +1,100 @@
+reference_id: DOI:10.3390/ma16247541
+title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+source_char_count: 50511
+excerpts:
+- text: Considering that the aging kinetics of zirconia can occur faster in the oral environment than in in vitro simulations, extrapolations to in vivo settings should be made with caution
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: From a materials science perspective, polycrystalline materials are solids comprising small crystals, also known as grains, that are separated by grain boundaries and present a random crystallographic orientation
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: In both scenarios, the addition of a disperse secondary phase has been shown to be efficient in limiting the progression of phase transformation under different laboratorial aging protocols
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: In general terms, polycrystalline ceramics are nonmetallic inorganic ceramic materials that do not contain a glass phase, providing a material with higher strength and fracture toughness relative to glass ceramics
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: The LTD of zirconia was first described in the early 1980s as a continued transformation from the tetragonal to the monoclinic phase due to a combination of stress and humid environment exposition
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: The primary technical complication reported for porcelain fused to 3Y-TZP framework reconstructions is the chipping of the veneer material (up to 18% after 10 years)
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: When more than 4 mol% of yttrium oxide is used to stabilize the zirconia’s cubic phase, more translucent and materials with reduced toughness are obtained
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: While framework and monolithic 3Y-TZP have been shown to be susceptible to hydrothermal degradation, zirconias with higher amounts of yttria (≥4Y-PSZ) have demonstrated significant resistance to LTD
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: an ATZ composed of tetragonal zirconia co-doped with yttria and niobium ... was introduced in dentistry almost a decade ago for the manufacture of abutments for implant-supported prostheses and has demonstrated a high probability of survival (97%) in up to 7 years of follow-up
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: as glass-infiltrated ceramics produced by slip-casting and pure alumina ceramics have been withdrawn from the market, both groups have been excluded in this update
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: depending on the predominant phase, these composites are named zirconia-toughened alumina (ZTA) and alumina-toughened Zirconia (ATZ)
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: lead to its broad application as an alternative to metallic frameworks to improve esthetics in both teeth- and implant-supported single and multiple units fixed dental prostheses (FDPs)
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: novel zirconia materials and polycrystalline ceramic composites have been developed as promising alternatives to the previous generations of dental zirconias
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: the trade-off between optical and mechanical properties is challenging in the development of zirconia materials
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: there is a lack of scientific information regarding survival rates on the medium- and long-term performance of monolithic zirconia FDPs
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: there is currently no commercially available material that is strong, esthetic, and hydrothermally stable for the manufacture of long-span prostheses
+  verification:
+    method: local_full_text
+    source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
