@@ -459,6 +459,7 @@ products:
   - name: BRILLIANT Crios
     manufacturer: Coltène
     description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with barium glass and silica fillers, which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. No 510(k) record was looked up.
+notes: BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with barium glass, silica and ytterbium trifluoride fillers, which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly.
 parents:
   - OHD:0000135
 creation_date: '2026-09-04'
@@ -860,6 +861,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added a 2-year antagonist enamel wear entry for milled BRILLIANT Crios overlays and the product (DOI:10.1038/s41405-026-00400-9); the block sits on this parent record because its filler fits no subtype clearly.'
+  - timestamp: '2026-12-04T21:24:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added notes explaining why BRILLIANT Crios is on this parent record.'
 updated_date: '2026-12-04'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5

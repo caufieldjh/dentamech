@@ -11,9 +11,6 @@ session:
     name: claude-code
     model: claude-opus-5-5
     agent_tool: claude-code
-links:
-  issues:
-  - https://github.com/caufieldjh/dentamech/issues/104
 events:
 - type: CREATE
   outcome: needs_followup
@@ -33,6 +30,7 @@ events:
     PARTIAL. Shrinkage figures are the manufacturer''s, as reported by the trial authors. Not done: regulatory_status
     (KNOWLEDGE_GAP; no 510(k) looked up), standards, mappings. Quotes from the full text are checked against
     local copies (gitignored) and signed into reference_excerpts/; each was also audited against pdftotext
-    of the PDF. The machine-converted .md had LaTeX in the abstracts, spelled Beautifil as Beautiful (the
-    PDF''s fi ligature), and once read glomer for giomer; those passages were normalised in the local
-    copy to the PDF text before quoting.'
+    of the PDF. The machine-converted .md had LaTeX in the abstract and in the shrinkage and increment
+    sentences, spelled Beautifil as Beautiful (the PDF''s fi ligature), and once read glomer for giomer;
+    those passages were normalised in the local copy to the PDF text before quoting. The review''s text
+    does not say which way its pooled fluoride difference runs, and the record says so.'

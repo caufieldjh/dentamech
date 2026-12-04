@@ -21,6 +21,6 @@ events:
   details: 'Source DOI:10.1038/s41405-026-00423-2 (BDJ Open RCT, 25 participants per arm): 96% success
     by revised FDI criteria and 0.038 mm mean occlusal wear at 12 months, neither different from Beautifil
     II LS. Quotes from the full text are checked against local copies (gitignored) and signed into reference_excerpts/;
-    each was also audited against pdftotext of the PDF. The machine-converted .md had LaTeX in the abstracts,
-    spelled Beautifil as Beautiful (the PDF''s fi ligature), and once read glomer for giomer; those passages
-    were normalised in the local copy to the PDF text before quoting.'
+    each was also audited against pdftotext of the PDF. The machine-converted .md had LaTeX in the abstract
+    and spelled Beautifil as Beautiful (the PDF''s fi ligature); those passages were normalised in the
+    local copy to the PDF text before quoting.'

@@ -16,8 +16,10 @@ events:
   outcome: changed
   sections:
   - adverse_effects
+  - discussions
   summary: Added environmental impact evidence from a 2026 systematic review of amalgam and its alternatives.
   details: 'Source DOI:10.1038/s41405-026-00399-z (BDJ Open systematic review, 21 studies), quoted from
     its abstract only: all materials (amalgam, resin-based composite, glass ionomer cement) were associated
     with environmental impact, with limited confidence. The full text, which may say what the impacts
-    are, was not curated.'
+    are, was not curated. Added a KNOWLEDGE_GAP to read and quote the review''s Results for what the impact
+    is.'

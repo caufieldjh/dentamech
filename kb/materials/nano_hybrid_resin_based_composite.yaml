@@ -32,6 +32,18 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Beautifil II LS restorations had a 4% lower risk of failure compared to Filtek Z250XT (ARR = 4.0 (95% CI −12.6 to 19.5, P > 0.05)).
         explanation: The difference is not significant.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Fifty participants with proximal caries in posterior teeth (n = 25) were recruited.
+        explanation: Population.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Clinical performance was assessed using revised FDI criteria at baseline, 6 and 12 months.
+        explanation: Assessment criteria and time points.
   - name: Occlusal wear at 12 months (Filtek Z250XT)
     measure_type: OTHER
     value: 0.038 ± 0.01 mm
@@ -53,6 +65,12 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: 'The difference between groups was minimal (0.0026 mm; 95% CI: –0.0271 to 0.0324) and not statistically significant (P = 0.8178).'
         explanation: No significant difference in wear.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Wear was assessed after 12 months by using 3D inspection and metrology software
+        explanation: How wear was measured.
 products:
   - name: Filtek Z250XT
     manufacturer: 3M ESPE
@@ -104,4 +122,22 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added 12-month success and occlusal wear of Filtek Z250XT, the comparator arm of a giomer trial (DOI:10.1038/s41405-026-00423-2), and the product.'
+  - timestamp: '2026-12-04T21:23:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:23:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:23:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
 updated_date: '2026-12-04'
