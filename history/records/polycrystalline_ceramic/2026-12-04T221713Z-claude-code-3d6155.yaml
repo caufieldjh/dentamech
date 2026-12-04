@@ -25,8 +25,8 @@ events:
   - standards
   - discussions
   summary: Curated Polycrystalline ceramic (OHD:0001033) from the stub to PROPOSED.
-  details: 'Main source: the open-access narrative review DOI:10.3390/ma16247541 (CC BY, the source of
-    OHD''s polycrystalline subtree), quoted from its Europe PMC full text and signed into reference_excerpts/.
+  details: 'Main source: the open-access narrative review DOI:10.3390/ma16247541 (CC BY; OHD cites it
+    as the definition source of sibling terms, and this term''s definition matches its wording), quoted from its Europe PMC full text and signed into reference_excerpts/.
     Also PMID:28977778 (alumina translucency, brackets), PMID:26268746 (resin bonding), PMID:25172234
     (CAD/CAM), PMID:12901984 (toughness), PMID:41489982 (crown survival), CFR:872.6660. Kept at class
     level; zirconia grades and ZTA/ATZ detail left to child records. Regulatory status bound to 872.6660/EIH
