@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: giomer
+  path: kb/materials/giomer.yaml
+session:
+  id: 2026-12-04T215627Z-claude-code-bf1427
+  timestamp: '2026-12-04T21:56:27Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: needs_followup
+  sections:
+  - discussions
+  summary: Filed the OHD new term request for giomer.
+  details: 'Filed https://github.com/oral-health-and-disease-ontologies/ohd-ontology/issues/209 (NTR:
+    giomer resin-based composite dental restoration material), approved by the maintainer before filing:
+    parent OHD:0000036, definition sourced from doi:10.1038/s41405-026-00423-2 and doi:10.1038/s41405-026-00442-z,
+    synonyms giomer and giomer resin composite, with open questions on grain, placement beside compomer,
+    and other S-PRG materials. The ohd-term-giomer discussion is now UNDER_DISCUSSION and cites the issue.
+    Follow-up: bind the record when the term reaches the OHD release.'

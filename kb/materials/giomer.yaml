@@ -184,8 +184,13 @@ products:
 discussions:
   - discussion_id: ohd-term-giomer
     kind: CURATION_TODO
-    status: OPEN
+    status: UNDER_DISCUSSION
     prompt: 'OHD has no term for giomer (l~giomer and l~pre-reacted find nothing, searched 2026-12-04). OHD has compomer resin-based composite (OHD:0001019) as a sibling under resin-based composite (OHD:0000036). Propose a term for giomer: a resin-based composite whose filler includes surface pre-reacted glass ionomer (S-PRG) particles. Its parent here is resin-based composite, the curator''s choice until a term exists.'
+    evidence:
+      - reference: url:https://github.com/oral-health-and-disease-ontologies/ohd-ontology/issues/209
+        reference_title: 'NTR: giomer resin-based composite dental restoration material'
+        supports: NO_EVIDENCE
+        explanation: The new term request filed on OHD for this record's term.
   - discussion_id: regulatory-giomer
     kind: KNOWLEDGE_GAP
     status: OPEN
@@ -352,3 +357,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Second review of #105: extended the first-increment quote back to its subject, the flowable composite; notes now say the local copy was normalised to the PDF and the brand quotes are signed against it.'
+  - timestamp: '2026-12-04T21:56:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Filed the term request on OHD (ohd-ontology#209, NTR: giomer resin-based composite dental restoration material); the ohd-term-giomer discussion is now UNDER_DISCUSSION and cites the issue.'
