@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_matrix_ceramic
+  path: kb/materials/resin_matrix_ceramic.yaml
+session:
+  id: 2026-12-04T211612Z-claude-code-1fbc0c
+  timestamp: '2026-12-04T21:16:12Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - adverse_effects
+  - products
+  - notes
+  summary: Added 2-year antagonist enamel wear for milled BRILLIANT Crios overlays.
+  details: 'Source DOI:10.1038/s41405-026-00400-9 (BDJ Open RCT, 11 patients per arm, overlays on endodontically
+    treated posterior teeth): opposing enamel lost 0.41 mm linear and 0.13 mm3 volumetric, not significantly
+    different from direct bulk-fill overlays. BRILLIANT Crios has a dimethacrylate matrix with barium
+    glass and silica filler, which fits none of OHD''s resin matrix ceramic subtypes clearly, so it is
+    on the parent. Quotes from the full text are checked against local copies (gitignored) and signed
+    into reference_excerpts/; each was also audited against pdftotext of the PDF. The machine-converted
+    .md had LaTeX in the abstract''s Results; that paragraph was normalised in the local copy to the PDF
+    text before quoting.'

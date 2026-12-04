@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: bulk_filled_resin_based_composite
+  path: kb/materials/bulk_filled_resin_based_composite.yaml
+session:
+  id: 2026-12-04T211612Z-claude-code-f7cd7f
+  timestamp: '2026-12-04T21:16:12Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - adverse_effects
+  summary: Added 2-year antagonist enamel wear for direct Filtek One Bulk Fill overlays.
+  details: 'Source DOI:10.1038/s41405-026-00400-9, the comparator arm: opposing enamel lost 0.20 mm linear
+    and 0.12 mm3 volumetric over 2 years, not significantly different from milled resin-matrix ceramic
+    overlays. Quotes from the full text are checked against local copies (gitignored) and signed into
+    reference_excerpts/; each was also audited against pdftotext of the PDF. The machine-converted .md
+    had LaTeX in the abstract''s Results; that paragraph was normalised in the local copy to the PDF text
+    before quoting.'

@@ -1,0 +1,112 @@
+reference_id: DOI:10.1038/s41405-026-00423-2
+title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+source_char_count: 52940
+excerpts:
+- text: At the 12-month follow-up, both Beautifil II LS and Filtek Z250XT exhibited high clinical success rates, with 100% and 96% success rates, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Beautifil II LS restorations had a 4% lower risk of failure compared to Filtek Z250XT (ARR = 4.0 (95% CI −12.6 to 19.5, P > 0.05)).
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Clinical performance was assessed using revised FDI criteria at baseline, 6 and 12 months.
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Fifty participants with proximal caries in posterior teeth (n = 25) were recruited.
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Giomers are considered true hybridization of glass ionomer and composite resin, containing surface pre-reacted glass ionomer (S-PRG) filler particles within a resin matrix
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Multifunctional glass and S-PRG filler based on fluoro...aluminosilicate glass, pre-polymerized filler, nano filler
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Teeth were restored with either conventional nano-hybrid composite (Filtek Z250XT, 3M ESPE, USA) or low-shrinkage giomer
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: 'The difference between groups was minimal (0.0026 mm; 95% CI: –0.0271 to 0.0324) and not statistically significant (P = 0.8178).'
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: The mean wear after 12 months was 0.036 ± 0.01 mm for Beautifil II LS and 0.038 ± 0.01 mm for Filtek Z250XT.
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: These S-PRG fillers allows the material to release fluoride and be recharged with fluoride, which in theory makes it able to release fluoride over long term
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: This was followed by light curing for 20 s of each increment till the whole cavity is filled
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: low-shrinkage urethane diacrylate, bis-MPEPP, bis-GMA, TEGDMA
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: this technology enables the controlled release of multiple therapeutic ions other than fluoride, including strontium, sodium, borate, aluminum, and silicate
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: According to the manufacturer, low-shrinkage giomer resin composite (LS-GRC) demonstrates volumetric shrinkage of 0.8% and polymerization shrinkage stress of 2.72 MPa
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Centripetal technique was performed to restore the proximal wall followed by oblique incrementation of ~2 mm thick composite resin on each cusp
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Universal adhesive (BeautiBond Xtreme, Shofu, Japan) was applied to the cavity walls for 10 s
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Wear was assessed after 12 months by using 3D inspection and metrology software
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Flowable composite (Beautifil Flow Plus X F03, Shofu Inc, Kyoto, Japan) was applied on the gingival seat as a first increment followed by low-shrinkage bioactive giomer material
+  verification:
+    method: local_full_text
+    source_sha256: 74b540a14b6266ef32428b2dc7364c15be6b76aa7510d712e66c605d5dde39bb
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'

@@ -1,10 +1,14 @@
 product	name	name_type	material_id	material_name	material_term_label	category	manufacturers	broader_material_ids	broader_material_names
 ATZ ceramic (Metoxit AG)	ATZ ceramic (Metoxit AG)	name	OHD:0001046	Alumina toughened zirconia ceramic	alumina toughened zirconia ceramic dental restoration material	CERAMIC	Metoxit AG	OHD:0001040|OHD:0001033|OHD:0000135|OHD:0000000	Polycrystalline composite ceramic|Polycrystalline ceramic|Ceramic|Dental restoration material
+Beautifil II LS	Beautifil II LS	name	dentamech:b7756840-4a55-489c-b676-d159b35d68c1	Giomer		HYBRID	Shofu	OHD:0000036|OHD:0000000	Resin-based composite|Dental restoration material
 Bio-Oss	Bio-Oss	name	dentamech:f70b96c7-77d8-45ad-ab0b-0d48b54693e0	Bovine-derived bone graft material		OTHER	Geistlich Pharma AG		
+BioHPP	BioHPP	name	dentamech:4c2f3e04-4e4a-4d96-a016-5888cb49f948	Polyether ether ketone		POLYMER	Bredent	OHD:0000000	Dental restoration material
 BIOPEX-R Quick Type	BIOPEX-R Quick Type	name	dentamech:0e9516b8-8a48-498b-acf6-39ef4d46d847	Calcium phosphate cement bone graft material		CEMENT	HOYA Technosurgical Corporation		
 Bonarc	Bonarc	name	dentamech:9a016384-f835-434c-89e6-14cb547557da	Octacalcium phosphate collagen composite bone graft material		HYBRID	TOYOBO		
+BRILLIANT Crios	BRILLIANT Crios	name	OHD:0001047	Resin matrix ceramic	resin matrix ceramic dental restoration material	CERAMIC	Coltène	OHD:0000135|OHD:0000000	Ceramic|Dental restoration material
 CeraForm	CeraForm	name	dentamech:2133a87c-605a-4df7-850c-48d19869a530	Hydroxyapatite and beta-tricalcium phosphate bone graft material		CERAMIC	Teknimed		
 Cytrans Granules	Cytrans Granules	name	dentamech:c1afedf8-7458-4a17-a09b-1a06fe510af3	Carbonate apatite bone graft material		CERAMIC	GC Corporation		
+Filtek Z250XT	Filtek Z250XT	name	OHD:0001018	Nano hybrid resin-based composite	nano hybrid resin-based composite dental restoration material	RESIN_COMPOSITE	3M ESPE	OHD:0000036|OHD:0000000	Resin-based composite|Dental restoration material
 Gluma Desensitizer	Gluma Desensitizer	name	OHD:0001082	Hydroxyethyl methacrylate	hydroxyethyl methacrylate dental restoration material	ADHESIVE		OHD:0000000	Dental restoration material
 IPS e.max CAD	IPS e.max CAD	name	OHD:0000135	Ceramic	ceramic dental restoration material	CERAMIC	Ivoclar Vivadent|Ivoclar Vivadent, Inc.	OHD:0000000	Dental restoration material
 IPS e.max CAD	IPS e.max CAD	name	OHD:0001054	Lithia based synthetic glass matrix ceramic	lithia based synthetic glass matrix ceramic dental restoration material	CERAMIC	Ivoclar Vivadent|Ivoclar Vivadent, Inc.	OHD:0001052|OHD:0001032|OHD:0000135|OHD:0000000	Synthetic glass matrix ceramic|Glass matrix ceramic|Ceramic|Dental restoration material

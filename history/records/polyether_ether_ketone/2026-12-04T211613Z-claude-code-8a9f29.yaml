@@ -1,0 +1,34 @@
+history_version: 1
+target:
+  kind: record
+  slug: polyether_ether_ketone
+  path: kb/materials/polyether_ether_ketone.yaml
+session:
+  id: 2026-12-04T211613Z-claude-code-8a9f29
+  timestamp: '2026-12-04T21:16:13Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  - clinical_performance
+  - products
+  - description
+  - composition
+  - discussions
+  summary: Added composite PEEK (BioHPP) bar-clip overdenture retention from a 1-year randomized study.
+  details: 'Source DOI:10.1038/s41405-026-00419-y (BDJ Open, 20 patients): pressed BioHPP clips on a milled
+    PEEK bar gave 27.69 N retention at one year against 27.13 N for nylon clips, no significant difference
+    at any time point. The paper calls BioHPP composite PEEK; the record''s composition entry (unfilled)
+    describes the other trial''s block and was left alone. The manufacturer is quoted as the PDF prints
+    it (Bredent Gmbh); the .md had GmbH. Quotes from the full text are checked against local copies (gitignored)
+    and signed into reference_excerpts/; each was also audited against pdftotext of the PDF. The machine-converted
+    .md had LaTeX in one abstract sentence and printed the manufacturer as Bredent GmbH where the PDF
+    has Gmbh; both were normalised in the local copy to the PDF text before quoting. Also added an OPEN_QUESTION
+    on whether filled PEEK needs its own record, scoped the composition entry''s unfilled proportion to
+    the telescopic crown block, and updated the evidence KNOWLEDGE_GAP to name both trials.'

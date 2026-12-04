@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-04T211626Z-claude-code-77c77d
+  timestamp: '2026-12-04T21:16:26Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/104
+events:
+- type: AUDIT
+  outcome: changed
+  summary: Triaged a batch of 81 BDJ Open papers (2025-2026) against the narrowed scope.
+  details: 'Five papers accepted into eight records (00399-z, 00400-9, 00419-y, 00423-2, 00442-z). Two
+    deferred: 00408-1 (intracanal medicaments, scope question #104) and 00435-y (alloplastic and biologic
+    sinus grafts; manufactured bone grafts under review, #99). The other 74 rejected: oral health epidemiology,
+    education, surveys, AI, procedures, lasers and irrigants, toothpastes and rinses (#92), a quercetin
+    study (#94), a curing-light review (equipment), implant and splint designs, practice polls and patient-preference
+    surveys (wider clinical observation), and corrections or comments on rejected papers.'
