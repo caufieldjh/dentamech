@@ -22,8 +22,10 @@ OHD or another ontology. A record says what the material is
 made of, how it sets, what it is used for, how it performs, what can go wrong,
 and how regulators classify it.
 
-Equipment such as curing lights and handpieces, procedures as such, and clinical
-guidance are not records. A specific brand is not a record either: it is an item
+Not every material used in the mouth is a dental material here: dentifrices,
+autologous biomaterials and active agents on their own are out of scope (see
+Scope check, below). Equipment such as curing lights and handpieces, procedures
+as such, and clinical guidance are not records. A specific brand is not a record either: it is an item
 under `products` on the record of its material. The knowledge base describes
 materials. It does not tell anyone what to put in a tooth.
 
@@ -136,9 +138,67 @@ ISO standard itself, cited as `ISO.<number>:<part>_<year>_<edition>` and quoted
 from a local copy through signed excerpts. OHD for the record
 set. Each source goes in `curation/source_queue.tsv` with its license.
 
-## Out of scope
+## Scope check
 
-Equipment, instruments and devices that are not materials (curing lights, handpieces), procedures as such, and clinical guidance, because the knowledge base describes materials. Brand-level detail beyond a regulatory decision worth recording. Purpose is not a boundary: preventive and auxiliary materials are in scope, as restorative ones are, and so are bone grafting materials.
+The scope was narrowed on 2026-12-03, after a meeting with the project's
+dental materials expert (`docs/explanation/design-decisions.md`, section 1).
+Before accepting a paper about a material that has no record yet, check it
+against this list. If none of it decides the case, log the paper `DEFER`
+and open a scope question with the `question`, `curation` and `needs-human`
+labels, as #92 to #97 did.
+
+**In scope.**
+
+- Materials a dentist places, bonds, cements, casts or forms in or for the
+  mouth: restorative materials, cements, adhesives and bonding agents,
+  denture base materials, impression materials, sealants and varnishes.
+  Commercial or experimental, with or without an OHD term.
+- Adhesives specifically, though OHD has no term for them yet; one may be
+  added to OHD soon. Until then, adhesive records use minted ids, as
+  `universal_adhesive` does, and are re-grounded when the term exists.
+- A material that contains an antimicrobial or other active agent, such as
+  a chlorhexidine-releasing composite. The record is the material; the agent
+  is a `composition` component.
+
+**A strong sign.** A material that an ISO standard specifies, or that FDA
+classifies as a dental device type (21 CFR part 872; see `docs/regulatory.md`),
+is likely in scope. This is a heuristic, not a rule: either one strengthens
+the case, and a material with neither may still be in scope.
+
+**Out of scope.**
+
+- Dentifrices, toothpastes and other oral care products a patient uses,
+  including remineralising pastes, even when a trial applies one in the
+  clinic (#92). The project's expert treats them as cosmetics, outside a
+  dental materials knowledge base.
+- Autologous biomaterials, prepared from the patient's own tissue or blood,
+  such as platelet-rich fibrin, injectable PRF and concentrated growth
+  factor (#93), modified with an additive or not. A graft record may still
+  report an outcome measured with one, as long as the outcome is the graft's.
+- Antimicrobial, phytochemical and other active agents as records of their
+  own: curcumin, chlorhexidine, antibiotics, photosensitizers (#94). They
+  may appear in the `composition` of a material that is in scope.
+- Equipment, instruments and devices that are not materials (curing lights,
+  handpieces), procedures as such, and clinical guidance, because the
+  knowledge base describes materials.
+- Brand-level detail beyond a regulatory decision worth recording.
+
+**Under review.** Barrier membranes (#96), resorbable scaffolds and meshes
+(#97), and the bone grafting materials already curated (#99; #69 put them
+in scope) are with the project's expert. Leave papers on membranes and
+scaffolds as `DEFER` until the expert answers, and do not add new bone graft
+records meanwhile.
+
+**Kinds of evidence.** For now the knowledge base centres on what
+manufacturers, regulators and standards bodies say about a material:
+instructions for use, FDA classifications and clearances, and ISO and ADA
+standards, alongside the literature. Wider clinical observation, such as how
+clinical grading systems, standards of care or a material's share of use
+change over time, is not being added under the current plan.
+`clinical_performance` and `adverse_effects` stay as they are.
+
+Purpose is still not a boundary: preventive and auxiliary materials are in
+scope, as restorative ones are.
 
 ## Related Mechs
 

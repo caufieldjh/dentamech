@@ -1,0 +1,36 @@
+history_version: 1
+target:
+  kind: other
+  slug: scope-narrowing
+  path: docs/DOMAIN.md
+session:
+  id: 2026-12-04T200343Z-claude-code-a1b8f4
+  timestamp: '2026-12-04T20:03:43Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/92
+  - https://github.com/caufieldjh/dentamech/issues/93
+  - https://github.com/caufieldjh/dentamech/issues/94
+  - https://github.com/caufieldjh/dentamech/issues/96
+  - https://github.com/caufieldjh/dentamech/issues/97
+  - https://github.com/caufieldjh/dentamech/issues/99
+events:
+- type: EDIT
+  outcome: needs_followup
+  summary: Recorded the 2026-12-03 scope narrowing in the curation docs and re-logged three deferred papers
+    as rejected.
+  details: 'From the maintainer''s notes of a 2026-12-03 meeting with the project''s dental materials
+    expert. Added a Scope check section to docs/DOMAIN.md and a narrowing entry to design-decisions section
+    1: dentifrices (#92), autologous biomaterials such as platelet concentrates (#93), and active agents
+    as records of their own (#94) are out; adhesives are in, pending an OHD term; an ISO standard or an FDA dental device classification is a
+    sign of scope, not a rule; no expansion into wider clinical observation under the current plan. Added
+    two open questions to section 10: the experimental-to-commercial transition and term chronology. Pointed
+    CLAUDE.md, CURATION.md and the curate-record skill at the scope check. Re-logged DOI:10.1186/s12903-025-07365-5,
+    DOI:10.1186/s12903-025-07440-x and DOI:10.1186/s12903-025-07074-z as REJECT. Left undone: barrier
+    membranes (#96), resorbable scaffolds (#97) and the bone graft records (#99) await the expert; no
+    record was changed.'

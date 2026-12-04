@@ -10,7 +10,13 @@ The decision register, in the style of [DisMech's](https://github.com/monarch-in
 
 **Rationale for the widening.** The project's dental materials expert answered issues #50 and #51: denture base materials are a class of materials specified by their own ISO standard, and experimental materials should be recorded, labelled as experimental and placed in a classification by purpose (section 11). Deferring every paper about a material OHD lacks left real literature unusable. The maintainer then widened the scope deliberately, in review of #53: the project is still in development, OHD is not comprehensive, and curating materials OHD lacks is how DentaMech will find the terms to request from OHD or elsewhere. The scope is broad on purpose; narrowing it later is a decision to record here.
 
-**Out of scope.** Equipment, instruments and devices that are not materials (curing lights, handpieces), procedures as such, and clinical guidance. Purpose is not a boundary. The knowledge base describes materials; it does not tell anyone what to put in a tooth.
+**Out of scope.** Dentifrices and other oral care products a patient uses, remineralising pastes included (#92). Autologous biomaterials, such as platelet concentrates (#93). Antimicrobial, phytochemical and other active agents as records of their own (#94); a material that contains one is still a record. Equipment, instruments and devices that are not materials (curing lights, handpieces), procedures as such, and clinical guidance. Purpose is not a boundary. The knowledge base describes materials; it does not tell anyone what to put in a tooth.
+
+**Narrowing, 2026-12-03.** After a meeting with the project's dental materials expert, the maintainer narrowed the scope. Toothpastes are cosmetics in the expert's view, not dental materials. Autologous biomaterials, and most other biomaterials, fall outside a dental materials knowledge base. Antimicrobials are not in scope by themselves. Adhesives are in scope, although OHD has no term for them yet; one may be added to OHD soon. A material an ISO standard specifies, or one FDA classifies as a dental device type, is more likely to be in scope: a heuristic, not a rule. The evidence centres on instructions for use, FDA decisions and standards, alongside the literature; wider clinical observation, such as how grading systems and standards of care change over time, is not being added under the current plan.
+
+**Rationale for the narrowing.** The widening above was deliberate, and so is this. The scope was already wide, and some of the questions it raised (#92 to #97) were about things that are not dental materials in the expert's sense: a consumer product, a preparation from the patient's own blood, a drug-like agent. Restricting the scope now keeps curation on materials that standards, regulators and manufacturers describe as dental materials.
+
+**Under review.** Barrier membranes (#96), resorbable scaffolds and meshes (#97), and the bone grafting materials curated since #69 (#99) are with the expert. Until they answer, papers on membranes and scaffolds stay `DEFER`, the bone graft records stay as they are, and no new bone graft record is added. `docs/DOMAIN.md`, Scope check, is the working list.
 
 ## 2. Anchor ontology
 
@@ -86,6 +92,8 @@ The decision register, in the style of [DisMech's](https://github.com/monarch-in
 - Whether the classification by purpose (section 11) should be set on every record, and how it relates to `category` once it is.
 - What evidence an experimental record needs: whether one in vitro or animal study is enough, or whether there is a minimum.
 - Whether `purpose` should allow more than one value, for a material that is, say, both restorative and preventive.
+- How to record a material's move from experimental to commercial: when a formulation reported in research becomes a product, whether its experimental record gains `products` and drops `experimental`, or a new record is made, and how the change is dated.
+- How to represent when a term or a class came into use. Some terms have a date of their own ("bioactive" spread around 2017 to 2018), and following them would show how much earlier literature describes what is now called by that name, and how many of those materials became products.
 
 - Whether product records should live in their own files once there are many.
 - Whether to model *material systems* (a bonding agent plus its composite) as a separate class.

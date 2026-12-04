@@ -13,7 +13,10 @@
    already: `just lookup-paper <DOI|PMID:NNN>`. Fetch every source you cite:
    `just fetch-reference PMID:NNN`. Read what came back. Log every paper
    you considered, whatever the verdict:
-   `just log-paper <DOI|PMID:NNN> ACCEPT|REJECT|DEFER --note "..." --apply`. For a thin record in a large literature,
+   `just log-paper <DOI|PMID:NNN> ACCEPT|REJECT|DEFER --note "..." --apply`.
+   A paper about a material with no record yet first passes the scope check
+   in `docs/DOMAIN.md`: `REJECT` it if the material is out of scope, `DEFER`
+   it if the material is under review or the list does not decide it. For a thin record in a large literature,
    `just research PROVIDER <stem>` writes a deep-research report to
    `research/`: a list of leads to check, never a source to cite.
 4. Write. Terms through `just search-term` and `just term-info`. Quotes
