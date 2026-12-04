@@ -156,8 +156,12 @@ just new-history --kind record --slug <stem> --event EDIT --outcome changed \
 
 Materials are seeded from OHD, so the record usually exists. If it doesn't,
 search OHD (`just search-term OHD "l~..."`) before deciding OHD lacks it. Don't
-invent a term. Every dental material is in scope, whatever its purpose and
-whether it is commercial or experimental. A material OHD lacks gets a minted
+invent a term. A dental material is in scope whatever its purpose and
+whether it is commercial or experimental, within the limits in
+`docs/DOMAIN.md`, Scope check: dentifrices, autologous biomaterials (including
+grafts from the patient's own tooth or bone) and active agents on their own are
+out, and membranes, scaffolds and manufactured bone grafts are under review
+(log those papers `DEFER`). A material OHD lacks gets a minted
 id (`just new-record --name "..." --category ...`, no `--id`), at the grain you would propose
 as a term: leave `record_term` unset, put the closest record in `parents`
 (OHD-keyed where one fits), and add a `CURATION_TODO` discussion proposing the

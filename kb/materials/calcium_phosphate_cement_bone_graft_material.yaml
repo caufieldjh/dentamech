@@ -449,11 +449,11 @@ discussions:
   - discussion_id: ohd-term-calcium-phosphate-cement-bone-graft-material
     kind: CURATION_TODO
     status: OPEN
-    prompt: 'OHD has no bone grafting material terms (l~calcium phosphate, l~tricalcium, l~apatite and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material, for the tooth-derived record. Propose this as a child of it: a self-setting calcium phosphate cement, powder and liquid, used to fill bone defects. Mixtures with beta-tricalcium phosphate granules are recorded here as properties, not proposed as a term.'
+    prompt: 'OHD has no bone grafting material terms (l~calcium phosphate, l~tricalcium, l~apatite and l~bone graft find no material, searched 2026-12-01). oral-health-and-disease-ontologies/ohd-ontology#207 already proposes a parent, dental bone grafting material. Propose this as a child of it: a self-setting calcium phosphate cement, powder and liquid, used to fill bone defects. Mixtures with beta-tricalcium phosphate granules are recorded here as properties, not proposed as a term.'
   - discussion_id: purpose-calcium-phosphate-cement-bone-graft-material
     kind: OPEN_QUESTION
     status: OPEN
-    prompt: purpose is unset, for the reason given on tooth_derived_bone_graft_material (purpose-tooth-derived-bone-graft-material) — no MaterialPurposeEnum value fits a bone graft. Settle them together.
+    prompt: 'purpose is unset. A bone graft restores bone, not tooth structure, so RESTORATIVE does not fit as defined; it becomes part of the patient, so AUXILIARY does not fit; and it is not PREVENTIVE, though it is placed to prevent bone loss after an extraction. Does MaterialPurposeEnum need a value for grafting or regenerative materials? For the project''s dental materials expert, as in #50. Settle the bone graft records together.'
   - discussion_id: evidence-calcium-phosphate-cement-bone-graft-material
     kind: KNOWLEDGE_GAP
     status: OPEN
@@ -461,7 +461,7 @@ discussions:
     rationale: A record resting on one bench and rat study of one product says little about the class as used in patients.
 notes: Built from DOI:10.1186/s40729-026-00670-w (CC BY 4.0), quoted from its full text through signed excerpts, with its correction DOI:10.1186/s40729-026-00677-3 on the manufacturer's setting time. The study's subject is the cement mixed with beta-tricalcium phosphate granules at 0 to 50 wt%. The 0 wt% group is the cement itself; the mixtures were prepared in the laboratory and are recorded as properties scoped to their mixing ratio, not as a material of their own. Values the paper quotes from the authors' earlier study of another cement (Cerapaste with Cerabeta granules) are not recorded. Rat findings are cited as evidence_source OTHER, as EvidenceSourceEnum has no animal-study value. Category CEMENT, since it is a powder and liquid that set. No parent record, as on hydroxyapatite_and_beta_tricalcium_phosphate_bone_graft_material. experimental is unset because the cement is commercial.
 creation_date: '2026-12-01'
-updated_date: '2026-12-01'
+updated_date: '2026-12-04'
 curation_history:
   - timestamp: '2026-12-01T18:14:24+00:00'
     curator: claude-code
@@ -745,3 +745,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Wrote description, composition of BIOPEX-R Quick Type, ten properties (setting time, compressive strength, porosity, dye penetration and rat calvarial bone formation, each for the cement alone and for laboratory mixtures with 10-50 wt% beta-tricalcium phosphate granules), FDA status UNKNOWN under 21 CFR 872.3930, the product and three discussions, from DOI:10.1186/s40729-026-00670-w and its correction DOI:10.1186/s40729-026-00677-3 through signed excerpts."
+  - timestamp: '2026-12-04T21:00:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "The tooth-derived bone graft record was removed as out of scope (autologous material, PR #102). Moved the reason purpose is unset into this record's purpose discussion, which pointed at that record's, and dropped the mention of it from the OHD term discussion."
