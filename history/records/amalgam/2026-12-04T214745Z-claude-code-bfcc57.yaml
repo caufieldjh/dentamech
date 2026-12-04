@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: amalgam
+  path: kb/materials/amalgam.yaml
+session:
+  id: 2026-12-04T214745Z-claude-code-bfcc57
+  timestamp: '2026-12-04T21:47:45Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/103
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - products
+  summary: World Work amalgam aliases moved to synonyms
+  details: Moved the eight parenthesized other names of World Work Dental Amalgam from the product name
+    into products[].synonyms. No name added or removed; the K223182 submission is unchanged.

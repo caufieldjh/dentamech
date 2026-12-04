@@ -951,9 +951,21 @@ standards:
     organization: ANSI/ADA
     url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=46037
 products:
-  - name: IPS e.max CAD / IPS e.max ZirCAD
+  - name: IPS e.max CAD
     manufacturer: Ivoclar Vivadent, Inc.
-    description: Lithium disilicate CAD blocks and zirconia CAD blanks, cleared together under the porcelain powder device type.
+    description: Lithium disilicate CAD blocks, cleared together with IPS e.max ZirCAD under the porcelain powder device type.
+    submissions:
+      - agency: FDA
+        submission_number: K051705
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2005-10-14'
+        product_code: EIH
+        regulation_number: '872.6660'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051705
+  - name: IPS e.max ZirCAD
+    manufacturer: Ivoclar Vivadent, Inc.
+    description: Zirconia CAD blanks, cleared together with IPS e.max CAD under the porcelain powder device type.
     submissions:
       - agency: FDA
         submission_number: K051705
@@ -990,7 +1002,7 @@ notes: |-
   The record description is the OHD definition of OHD:0000135, verbatim. Its processing facts are also quoted in description_evidence.
   Scope. OHD:0000135 is a class with 20 descendants, so every claim here is pitched at the level of ceramic as a restorative device type. Where the only measured values are subtype-specific they are recorded as bounds on the class with the subtype named in the property name or value, and the family-specific numbers are left to the children.
 
-  Regulatory. The material-level FDA device type is 872.6660 "Porcelain powder for clinical use" (product code EIH, Class II, 510(k)), and 872.3920 "Porcelain tooth" (ELL) is the downstream prefabricated-component device type that the regulation itself defines as being made of the 872.6660 material. 872.6660 has exactly one product code. The regulation's wording predates CAD/CAM and names only kaolin, felspar and quartz, but EIH is empirically the code modern ceramic blanks carry, which is why the three verified products below are all EIH. Two neighbouring device types are deliberately not recorded as this material's own status: the implant abutment device type, under which ceramic abutments clear but whose identification names no material, and the CAD/CAM system device type, which classifies the system rather than the ceramic. Their regulation numbers and product codes are not recorded because they have not been verified here.
+  Regulatory. The material-level FDA device type is 872.6660 "Porcelain powder for clinical use" (product code EIH, Class II, 510(k)), and 872.3920 "Porcelain tooth" (ELL) is the downstream prefabricated-component device type that the regulation itself defines as being made of the 872.6660 material. 872.6660 has exactly one product code. The regulation's wording predates CAD/CAM and names only kaolin, felspar and quartz, but EIH is empirically the code modern ceramic blanks carry, which is why the products below, three verified 510(k) clearances, are all EIH. Two neighbouring device types are deliberately not recorded as this material's own status: the implant abutment device type, under which ceramic abutments clear but whose identification names no material, and the CAD/CAM system device type, which classifies the system rather than the ceramic. Their regulation numbers and product codes are not recorded because they have not been verified here.
 
   Child entry. The FDA status of kb/materials/zirconia_polycrystalline_ceramic.yaml is tracked in https://github.com/caufieldjh/dentamech/issues/35.
 
@@ -1092,4 +1104,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 6 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text.'
-updated_date: '2026-11-17'
+  - timestamp: '2026-12-04T21:45:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Split the combined IPS e.max CAD / IPS e.max ZirCAD product into two entries, each carrying the shared K051705 clearance, so each name links to its own records in the product dictionary (#103); reworded the regulatory note''s count of products to count clearances.'
+updated_date: '2026-12-04'

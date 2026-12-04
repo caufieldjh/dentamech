@@ -90,6 +90,7 @@ The page frames are Jinja templates in `src/dentamech/templates/`:
 | File | Page |
 |---|---|
 | `index.html` | the front page table: sortable, filterable |
+| `products.html` | every curated product, by material type (direct, then via narrower types) and as one table; built by `render.products_page` from the join in `products.py` |
 | `record.html` | one record: header, overview, section menu (a row of links; on screens 64rem and wider, a sticky column on the left marking the section in view), sections |
 | `style.css` | the stylesheet; colors arrive as variables from `conf/site.yaml` |
 

@@ -1369,9 +1369,14 @@ classes:
       - evidence
 
   CommercialProduct:
-    description: A branded product that is an instance of this material type
+    description: >-
+      A branded product that is an instance of this material type. The same
+      product may be listed on more than one record, one per material type
+      it belongs to; `just products` joins them by name and synonym into
+      kb/product_dictionary.tsv.
     slots:
       - name
+      - synonyms
       - manufacturer
       - description
       - submissions
@@ -1379,6 +1384,15 @@ classes:
     slot_usage:
       name:
         required: true
+        description: >-
+          The product's brand name, one product per entry. Other names,
+          abbreviations and regional or relabelled names go in synonyms, not
+          in parentheses here.
+      synonyms:
+        description: >-
+          Other names the same product is sold, labelled or cited under:
+          abbreviations, regional names, relabelled brands named on the same
+          clearance. Each must name this product, not a related one.
 
   Standard:
     description: A technical standard or specification

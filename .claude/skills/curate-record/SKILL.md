@@ -217,6 +217,9 @@ regulatory_status:
 Use one entry per applicable regulation. If no regulation names the material,
 record `status: UNKNOWN` with `notes` explaining that, rather than guessing a
 class. A specific brand's K-number goes under `products`, not `regulatory_status`.
+One brand per `products` entry; its other names go in the entry's `synonyms`.
+After adding or renaming a product, run `just products --apply` and commit
+`kb/product_dictionary.tsv`, or QC fails.
 
 `evidence_source` describes the cited source: `HUMAN_CLINICAL`, `IN_VITRO`,
 `IN_SILICO`, `SYSTEMATIC_REVIEW`, `REGULATORY_DOCUMENT`, `STANDARD`,

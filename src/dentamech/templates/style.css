@@ -108,6 +108,14 @@ table.data tbody tr:hover { background: var(--plain-bg); }
 #records th button[data-dir=up]::after { content: " ↑"; opacity: 1; }
 #records th button[data-dir=down]::after { content: " ↓"; opacity: 1; }
 #records th button:focus-visible { outline: 2px solid var(--accent); }
+.tabs { display: flex; gap: .4rem; margin: 0 0 .8rem; }
+.tabs button { padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  color: var(--fg); font: inherit; font-size: .92rem; cursor: pointer; }
+.tabs button[aria-selected=true] { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+.tabs button:focus-visible { outline: 2px solid var(--accent); }
+.ptype h2 { display: flex; align-items: center; gap: .5rem; }
+table.products tr.via td { color: var(--muted); }
+table.products tr.via td a { color: var(--link); }
 .quotes { display: grid; gap: .5rem; margin-top: .6rem; }
 .quote { border-left: 3px solid var(--accent); padding: .1rem 0 .1rem .7rem; }
 .quote-head { font-size: .88rem; display: flex; flex-wrap: wrap; gap: .3rem .45rem; align-items: baseline; }
@@ -136,5 +144,6 @@ footer { color: var(--muted); font-size: .85rem; margin: 2.5rem auto 2rem; }
   table.data td[data-label]::before { content: attr(data-label); display: block; font-size: .75rem;
     color: var(--muted); font-weight: 600; }
   table.data td:empty { display: none; }
+  table.data tr[hidden] { display: none; }
   #records th button { display: none; }
 }

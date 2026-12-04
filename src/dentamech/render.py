@@ -5,7 +5,9 @@
 pages/ is not committed. `just docs-build` renders the same pages into the
 site under /records/, so the published browser always matches the records.
 Edit the templates in src/<slug>/templates/ or the layout rules below, never
-the files in pages/. Colors, title, columns and hidden sections come from
+the files in pages/. pages/products.html lists every curated product by
+material type, from the same join as kb/product_dictionary.tsv (see
+products.py). Colors, title, columns and hidden sections come from
 conf/site.yaml.
 
 A record page is laid out from the shape of the data, with names and help
@@ -43,6 +45,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
+from . import products as product_dictionary
 from . import site
 from .paths import MECH_NAME, PACKAGE_DIR, PAGES_DIR, RECORD_NOUN, REPO_ROOT, REPO_URL, SCHEMA_PATH, SLUG
 from .validate import box_errors, boxes, iter_records, load
@@ -436,8 +439,41 @@ def build() -> dict[Path, str]:
     for r in records:
         body = record_body(r["data"], settings["hidden_sections"], settings["map"])
         out[PAGES_DIR / "records" / f"{r['stem']}.html"] = tmpl.render(record=r, body=body, **ctx)
+    out[PAGES_DIR / "products.html"] = env.get_template("products.html").render(
+        **products_page(records), **ctx)
     out[PAGES_DIR / "style.css"] = css
     return out
+
+
+def products_page(records: list[dict]) -> dict:
+    """The products page: every product, and the products of each material type.
+
+    A product is under each record that lists it ("direct"), and also under
+    each record above those through `parents` ("via" the narrower type), so
+    a broad type such as ceramic gathers its subtypes' products. A product
+    listed on both a type and its parent shows once there, as direct.
+    """
+    found, mats = product_dictionary.build(records)
+    by_type: dict[str, dict] = {}
+
+    def slot(mid: str) -> dict:
+        m = mats[mid]
+        return by_type.setdefault(mid, {"material": m, "direct": [], "via": {}})
+
+    for i, p in enumerate(found):
+        for mid in p.materials:
+            slot(mid)["direct"].append(i)
+        for mid in p.materials:
+            for up in product_dictionary.ancestors(mid, mats):
+                if up not in p.materials:
+                    slot(up)["via"].setdefault(i, []).append(mats[mid])
+    types = []
+    for t in sorted(by_type.values(), key=lambda t: (t["material"].name.casefold(), t["material"].id)):
+        via = sorted(t["via"].items(), key=lambda kv: found[kv[0]].name.casefold())
+        types.append({"material": t["material"], "direct": [found[i] for i in t["direct"]],
+                      "via": [(found[i], subs) for i, subs in via]})
+    return {"products": found, "materials": mats, "types": types,
+            "multi": sum(len(p.materials) > 1 for p in found)}
 
 
 def main(argv: list[str] | None = None) -> int:

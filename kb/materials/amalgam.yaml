@@ -1186,7 +1186,16 @@ regulatory_status:
         snippet: dental amalgam may be used for dental treatment until 30 June 2026
         explanation: 'Article 10(2a), second subparagraph: the derogation for Member States meeting its conditions. Read 2026-11-24.'
 products:
-  - name: World Work Dental Amalgam (also Arial Dental, Mistral Dental Amalgam, BMS Non Gamma 2 Alloy, Flexi Alloy, Hi-S Alloy, WW Dental Amalgam, Hi-Mix, Non Gamma 2 Alloy)
+  - name: World Work Dental Amalgam
+    synonyms:
+      - Arial Dental
+      - Mistral Dental Amalgam
+      - BMS Non Gamma 2 Alloy
+      - Flexi Alloy
+      - Hi-S Alloy
+      - WW Dental Amalgam
+      - Hi-Mix
+      - Non Gamma 2 Alloy
     manufacturer: Worldwork S.R.L.
     description: Admixed spherical and lathe-cut alloy in two formulations.
     submissions:
@@ -1999,4 +2008,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added a 2026 systematic review of environmental impact (DOI:10.1038/s41405-026-00399-z) to the environmental release entry, and a sentence on it to the entry description.'
+  - timestamp: '2026-12-04T21:45:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Moved the eight other names of World Work Dental Amalgam out of the product name and into the new product synonyms field (#103). No names added or removed.'
 updated_date: '2026-12-04'

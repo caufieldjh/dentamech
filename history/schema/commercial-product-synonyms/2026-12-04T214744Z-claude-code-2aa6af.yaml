@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: schema
+  slug: commercial-product-synonyms
+  path: src/dentamech/schema/dentamech.yaml
+session:
+  id: 2026-12-04T214744Z-claude-code-2aa6af
+  timestamp: '2026-12-04T21:47:44Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/caufieldjh/dentamech/issues/103
+events:
+- type: EDIT
+  outcome: changed
+  summary: Product synonyms and the product dictionary
+  details: Added the synonyms slot to CommercialProduct, with a slot_usage saying one brand per entry
+    and other names in synonyms. Added src/dentamech/products.py and 'just products', which join products
+    across records by normalized name and synonym into kb/product_dictionary.tsv (one row per name and
+    material type, with broader types through parents); QC checks the file is current. The record browser
+    gains pages/products.html, products by material type and all products. Embeddings for literature processing
+    (#103) are not started.
