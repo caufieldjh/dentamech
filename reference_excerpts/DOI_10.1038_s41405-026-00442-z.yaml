@@ -1,0 +1,22 @@
+reference_id: DOI:10.1038/s41405-026-00442-z
+title: 'Fluoride release and mechanical properties of S-PRG fillers in dental materials: a systematic review and meta-analysis'
+source_char_count: 56628
+excerpts:
+- text: Most studies demonstrated a moderate risk of bias, and the certainty of evidence was low.
+  verification:
+    method: local_full_text
+    source_sha256: c06c5691ae0a1f326f2f92026c58c006fdfeb680011215170d617a05678708ad
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Surface pre-reacted glass ionomers (S-PRG) represent a more advanced technological leap in this domain, and their production involves the melting of mixtures of mullite, silica, boric acid, strontium fluoride, cryolite, and strontium carbonate
+  verification:
+    method: local_full_text
+    source_sha256: c06c5691ae0a1f326f2f92026c58c006fdfeb680011215170d617a05678708ad
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: 'The meta-analysis revealed an overall statistically significant difference between S-PRG-containing materials and comparators (mean difference: −3.21; 95% CI: −4.12 to −2.30; p < 0.01) with very high heterogeneity between studies (I² = 98%).'
+  verification:
+    method: local_full_text
+    source_sha256: c06c5691ae0a1f326f2f92026c58c006fdfeb680011215170d617a05678708ad
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'

@@ -5,6 +5,58 @@ record_term:
   id: OHD:0001018
   label: nano hybrid resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+clinical_performance:
+  - name: Success of proximal restorations at 12 months (Filtek Z250XT)
+    measure_type: SUCCESS_RATE
+    value: 96%
+    unit: percent
+    follow_up_years: 1
+    population: Randomized clinical trial of proximal restorations in posterior teeth with proximal caries; 25 of 50 participants received Filtek Z250XT, assessed with revised FDI criteria at baseline, 6 and 12 months
+    comparator: Low-shrinkage giomer (Beautifil II LS), 100% success; difference not significant
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Teeth were restored with either conventional nano-hybrid composite (Filtek Z250XT, 3M ESPE, USA) or low-shrinkage giomer
+        explanation: Filtek Z250XT is the trial's nano-hybrid arm.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: At the 12-month follow-up, both Beautifil II LS and Filtek Z250XT exhibited high clinical success rates, with 100% and 96% success rates, respectively.
+        explanation: Success rates of both arms at 12 months.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Beautifil II LS restorations had a 4% lower risk of failure compared to Filtek Z250XT (ARR = 4.0 (95% CI −12.6 to 19.5, P > 0.05)).
+        explanation: The difference is not significant.
+  - name: Occlusal wear at 12 months (Filtek Z250XT)
+    measure_type: OTHER
+    value: 0.038 ± 0.01 mm
+    unit: mm (mean wear)
+    follow_up_years: 1
+    population: The same trial; wear measured with 3D inspection and metrology software
+    comparator: Low-shrinkage giomer (Beautifil II LS), 0.036 ± 0.01 mm; difference not significant
+    description: 'Recorded as OTHER: the measure is the restoration''s own mean wear depth.'
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The mean wear after 12 months was 0.036 ± 0.01 mm for Beautifil II LS and 0.038 ± 0.01 mm for Filtek Z250XT.
+        explanation: Mean wear of both arms.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'The difference between groups was minimal (0.0026 mm; 95% CI: –0.0271 to 0.0324) and not statistically significant (P = 0.8178).'
+        explanation: No significant difference in wear.
+products:
+  - name: Filtek Z250XT
+    manufacturer: 3M ESPE
+    description: Nano-hybrid universal composite; its 12-month results as the comparator arm of a giomer trial are from DOI:10.1038/s41405-026-00423-2. No 510(k) record was looked up.
 parents:
   - OHD:0000036
 creation_date: '2026-09-04'
@@ -16,4 +68,40 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Nano_Hybrid_Resin-based_Composite.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-04T21:11:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:11:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:11:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:11:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
+  - timestamp: '2026-12-04T21:11:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
+  - timestamp: '2026-12-04T21:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Added 12-month success and occlusal wear of Filtek Z250XT, the comparator arm of a giomer trial (DOI:10.1038/s41405-026-00423-2), and the product.'
+updated_date: '2026-12-04'

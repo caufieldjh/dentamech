@@ -1,0 +1,288 @@
+id: dentamech:b7756840-4a55-489c-b676-d159b35d68c1
+name: Giomer
+description: A giomer is a light-cured resin-based composite whose filler includes surface pre-reacted glass ionomer (S-PRG) particles, which release fluoride and other ions and can be recharged with fluoride. In one randomized trial, a low-shrinkage giomer (Beautifil II LS) in proximal restorations of posterior teeth had 100% success at 12 months and wore no differently from a nanohybrid resin composite.
+description_evidence:
+  - reference: DOI:10.1038/s41405-026-00423-2
+    reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This was followed by light curing for 20 s of each increment till the whole cavity is filled
+    explanation: 'Methods, giomer arm: each increment is light-cured.'
+status: DRAFT
+category: HYBRID
+synonyms:
+  - giomer resin composite
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Surface pre-reacted glass ionomer (S-PRG) filler
+    role: FILLER
+    description: Glass filler whose surface has been pre-reacted to form a glass ionomer phase, made by melting mullite, silica, boric acid, strontium fluoride, cryolite and strontium carbonate. It is what makes a resin composite a giomer, and the source of its fluoride and other ion release. In Beautifil II LS it is based on a fluoro-boro-aluminosilicate glass, alongside a multifunctional glass, pre-polymerized filler and nano filler.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Giomers are considered true hybridization of glass ionomer and composite resin, containing surface pre-reacted glass ionomer (S-PRG) filler particles within a resin matrix
+        explanation: 'Introduction (background, so OTHER): S-PRG filler in a resin matrix defines a giomer.'
+      - reference: DOI:10.1038/s41405-026-00442-z
+        reference_title: 'Fluoride release and mechanical properties of S-PRG fillers in dental materials: a systematic review and meta-analysis'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Surface pre-reacted glass ionomers (S-PRG) represent a more advanced technological leap in this domain, and their production involves the melting of mixtures of mullite, silica, boric acid, strontium fluoride, cryolite, and strontium carbonate
+        explanation: 'Review introduction (background, so OTHER): how S-PRG filler is made.'
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Multifunctional glass and S-PRG filler based on fluoro...aluminosilicate glass, pre-polymerized filler, nano filler
+        explanation: 'Table 1, Beautifil II LS row: the filler system. The joined spans skip a line-break hyphen whose reading in the PDF is ambiguous.'
+  - name: Resin matrix
+    role: MATRIX
+    description: A light-cured methacrylate resin holding the S-PRG particles. In Beautifil II LS it is a low-shrinkage urethane diacrylate with bis-MPEPP, bis-GMA and TEGDMA.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: low-shrinkage urethane diacrylate, bis-MPEPP, bis-GMA, TEGDMA
+        explanation: 'Table 1, Beautifil II LS row: the resin monomers.'
+clinical_uses:
+  - name: Direct proximal restoration of posterior teeth
+    use_context: DIRECT_RESTORATION
+    description: Class II restorations of posterior teeth with proximal caries, placed over a universal adhesive with a flowable giomer as the first gingival increment, then in oblique increments of about 2 mm, each light-cured for 20 s.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Fifty participants with proximal caries in posterior teeth (n = 25) were recruited.
+        explanation: 'Indication in the trial: proximal caries in posterior teeth.'
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Centripetal technique was performed to restore the proximal wall followed by oblique incrementation of
+        explanation: 'Placement technique, giomer arm (the rest of the sentence: about 2 mm increments, each light-cured for 20 s).'
+properties:
+  - name: Fluoride release and recharge
+    property_type: FLUORIDE_RELEASE
+    description: S-PRG filler releases fluoride and can be recharged with it, along with strontium, sodium, borate, aluminium and silicate ions. A meta-analysis pooling seven in vitro studies found a significant overall difference in fluoride release between S-PRG-containing materials and comparators, with very high heterogeneity and low certainty; the pooled materials include sealants, denture base resins and coatings as well as giomer restoratives, and the comparators mix resin-based and glass ionomer-based materials.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: These S-PRG fillers allows the material to release fluoride and be recharged with fluoride, which in theory makes it able to release fluoride over long term
+        explanation: 'Introduction (background, so OTHER): release and recharge.'
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: this technology enables the controlled release of multiple therapeutic ions other than fluoride, including strontium, sodium, borate, aluminum, and silicate
+        explanation: 'Introduction (background, so OTHER): the other ions released.'
+      - reference: DOI:10.1038/s41405-026-00442-z
+        reference_title: 'Fluoride release and mechanical properties of S-PRG fillers in dental materials: a systematic review and meta-analysis'
+        supports: PARTIAL
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The meta-analysis revealed an overall statistically significant difference between S-PRG-containing materials and comparators (mean difference: −3.21; 95% CI: −4.12 to −2.30; p < 0.01) with very high heterogeneity between studies (I² = 98%).'
+        explanation: 'Pooled fluoride release, seven in vitro studies. PARTIAL: the S-PRG materials pooled are not all giomers, the comparators mix material classes, and the review rates the certainty low.'
+      - reference: DOI:10.1038/s41405-026-00442-z
+        reference_title: 'Fluoride release and mechanical properties of S-PRG fillers in dental materials: a systematic review and meta-analysis'
+        supports: PARTIAL
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Most studies demonstrated a moderate risk of bias, and the certainty of evidence was low.
+        explanation: The review's own rating of the evidence.
+  - name: Polymerization shrinkage and shrinkage stress (Beautifil II LS, manufacturer's figures)
+    property_type: POLYMERIZATION_SHRINKAGE
+    value: '0.8'
+    unit: percent (volumetric)
+    description: Volumetric shrinkage of 0.8% and polymerization shrinkage stress of 2.72 MPa, as the trial's authors report the manufacturer's figures. Not measured in the trial.
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: According to the manufacturer, low-shrinkage giomer resin composite (LS-GRC) demonstrates volumetric shrinkage of
+        explanation: "Introduction: the figures are the manufacturer's, reported by the trial authors (OTHER); the sentence continues 0.8% and 2.72 MPa."
+clinical_performance:
+  - name: Success of proximal restorations at 12 months (Beautifil II LS)
+    measure_type: SUCCESS_RATE
+    value: 100%
+    unit: percent
+    follow_up_years: 1
+    population: Randomized clinical trial of proximal restorations in posterior teeth with proximal caries; 25 of 50 participants received Beautifil II LS, assessed with revised FDI criteria at baseline, 6 and 12 months
+    comparator: Nanohybrid resin composite (Filtek Z250XT), 96% success; difference not significant
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: At the 12-month follow-up, both Beautifil II LS and Filtek Z250XT exhibited high clinical success rates, with 100% and 96% success rates, respectively.
+        explanation: Success rates of both arms at 12 months.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Beautifil II LS restorations had a 4% lower risk of failure compared to Filtek Z250XT (ARR = 4.0 (95% CI −12.6 to 19.5, P > 0.05)).
+        explanation: The difference is not significant.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Clinical performance was assessed using revised FDI criteria at baseline, 6 and 12 months.
+        explanation: Assessment criteria and time points.
+  - name: Occlusal wear at 12 months (Beautifil II LS)
+    measure_type: OTHER
+    value: 0.036 ± 0.01 mm
+    unit: mm (mean wear)
+    follow_up_years: 1
+    population: The same trial; wear measured with 3D inspection and metrology software
+    comparator: Nanohybrid resin composite (Filtek Z250XT), 0.038 ± 0.01 mm; difference not significant
+    description: 'Recorded as OTHER: the measure is the restoration''s own mean wear depth.'
+    evidence:
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The mean wear after 12 months was 0.036 ± 0.01 mm for Beautifil II LS and 0.038 ± 0.01 mm for Filtek Z250XT.
+        explanation: Mean wear of both arms.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: 'The difference between groups was minimal (0.0026 mm; 95% CI: –0.0271 to 0.0324) and not statistically significant (P = 0.8178).'
+        explanation: No significant difference in wear.
+products:
+  - name: Beautifil II LS
+    manufacturer: Shofu
+    description: Low-shrinkage giomer resin composite; composition from the trial's materials table (DOI:10.1038/s41405-026-00423-2). No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-giomer
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for giomer (l~giomer and l~pre-reacted find nothing, searched 2026-12-04). OHD has compomer resin-based composite (OHD:0001019) as a sibling under resin-based composite (OHD:0000036). Propose a term for giomer: a resin-based composite whose filler includes surface pre-reacted glass ionomer (S-PRG) particles. Its parent here is resin-based composite, the curator''s choice until a term exists.'
+  - discussion_id: regulatory-giomer
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'No regulatory_status is recorded. A giomer restorative is likely a tooth shade resin material (21 CFR 872.3690), but no source curated here says so; a 510(k) for a Beautifil product should be found and quoted before it is recorded.'
+notes: Built from two CC BY 4.0 BDJ Open papers, a one-year randomized trial of Beautifil II LS (DOI:10.1038/s41405-026-00423-2) and a systematic review of S-PRG-containing materials (DOI:10.1038/s41405-026-00442-z); quotes from their full text are checked against local copies and signed. The record is at the class level, giomer, not the low-shrinkage variant. category is HYBRID, as for compomer, because the sources describe giomer as a hybrid of glass ionomer and resin composite; the parent is resin-based composite (OHD:0000036). The machine-converted full text spells the brand "Beautiful"; the PDF prints Beautifil (with an fi ligature), which the abstract confirms, so quotes naming the brand are taken from the abstract.
+parents:
+  - OHD:0000036
+creation_date: '2026-12-04'
+updated_date: '2026-12-04'
+curation_history:
+  - timestamp: '2026-12-04T21:09:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-04T21:10:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to composition[0].
+  - timestamp: '2026-12-04T21:10:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00442-z to composition[0].
+  - timestamp: '2026-12-04T21:10:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to composition[0].
+  - timestamp: '2026-12-04T21:10:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to composition[1].
+  - timestamp: '2026-12-04T21:10:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_uses[0].
+  - timestamp: '2026-12-04T21:10:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_uses[0].
+  - timestamp: '2026-12-04T21:10:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to properties[0].
+  - timestamp: '2026-12-04T21:10:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to properties[0].
+  - timestamp: '2026-12-04T21:10:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to properties[1].
+  - timestamp: '2026-12-04T21:10:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:10:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:10:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[0].
+  - timestamp: '2026-12-04T21:10:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
+  - timestamp: '2026-12-04T21:10:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
+  - timestamp: '2026-12-04T21:11:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00442-z to properties[0].
+  - timestamp: '2026-12-04T21:11:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00442-z to properties[0].
+  - timestamp: '2026-12-04T21:11:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1038/s41405-026-00423-2 to description.
+  - timestamp: '2026-12-04T21:15:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Filled the scaffold from two BDJ Open papers (DOI:10.1038/s41405-026-00423-2, DOI:10.1038/s41405-026-00442-z): S-PRG filler and resin matrix, proximal posterior restorations, fluoride release and the manufacturer''s shrinkage figures, 12-month success and wear of Beautifil II LS, the product, a CURATION_TODO proposing an OHD term and a regulatory KNOWLEDGE_GAP; parent resin-based composite.'
