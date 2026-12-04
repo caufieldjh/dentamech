@@ -1013,7 +1013,7 @@ adverse_effects:
     reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
-    snippet: for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
+    snippet: The mean linear wear ( ± SD) for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
     explanation: Mean linear wear of the opposing enamel in each arm.
   - reference: DOI:10.1038/s41405-026-00400-9
     reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
@@ -1021,6 +1021,12 @@ adverse_effects:
     evidence_source: HUMAN_CLINICAL
     snippet: the mean volumetric wear was 0.13 ± 0.06 mm³ for the indirect group and 0.12 ± 0.08 mm³ for the direct group, with no significant difference between them (p = 1)
     explanation: Mean volumetric wear in each arm.
+  - reference: DOI:10.1038/s41405-026-00400-9
+    reference_title: A two year randomized clinical trial comparing opposing enamel wear from milled resin-matrix ceramic and direct bulk-fill composite overlays
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Using intraoral scanners and three-dimensional surface-based superimposition software, tooth enamel wear was assessed intraorally
+    explanation: How wear was measured.
 regulatory_status:
 - agency: FDA
   jurisdiction: US
@@ -1190,4 +1196,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review of #105: restored the file''s original list indentation, which add-evidence had rewritten; content unchanged.'
+- timestamp: '2026-12-04T21:41:07+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1038/s41405-026-00400-9 to adverse_effects[6].
+- timestamp: '2026-12-04T21:41:15+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of #105: the linear wear quote now starts with what it measures, and the scanning method is quoted.'
 updated_date: '2026-12-04'

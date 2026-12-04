@@ -8,12 +8,6 @@ excerpts:
     source_sha256: de62fb36231825209e1fe039139453a955c6f83c6d125d62ba4ff5026e0d68c5
     validator_version: 0.8.0
     verified_at: '2026-12-04'
-- text: for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
-  verification:
-    method: local_full_text
-    source_sha256: de62fb36231825209e1fe039139453a955c6f83c6d125d62ba4ff5026e0d68c5
-    validator_version: 0.8.0
-    verified_at: '2026-12-04'
 - text: the Intervention Group (G1), which received indirect milled resin-matrix ceramic overlays (BRILLIANT Crios), and the Comparator Group (G2), which received direct bulk-fill resin composite overlays (Filtek™ One Bulk Fill)
   verification:
     method: local_full_text
@@ -33,6 +27,18 @@ excerpts:
     validator_version: 0.8.0
     verified_at: '2026-12-04'
 - text: 'Organic Matrix: Dimethacrylates (20–25 wt%). Inorganic Fillers: Silanized ceramic (Barium glass, SiO₂) and ytterbium trifluoride (75–80 wt%).'
+  verification:
+    method: local_full_text
+    source_sha256: de62fb36231825209e1fe039139453a955c6f83c6d125d62ba4ff5026e0d68c5
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: The mean linear wear ( ± SD) for the indirect restorations was 0.41 ± 0.27 mm, compared to 0.20 ± 0.05 mm for the direct restorations; this difference was not statistically significant (p = 0.066)
+  verification:
+    method: local_full_text
+    source_sha256: de62fb36231825209e1fe039139453a955c6f83c6d125d62ba4ff5026e0d68c5
+    validator_version: 0.8.0
+    verified_at: '2026-12-04'
+- text: Using intraoral scanners and three-dimensional surface-based superimposition software, tooth enamel wear was assessed intraorally
   verification:
     method: local_full_text
     source_sha256: de62fb36231825209e1fe039139453a955c6f83c6d125d62ba4ff5026e0d68c5

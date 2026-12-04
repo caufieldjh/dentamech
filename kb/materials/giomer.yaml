@@ -74,7 +74,7 @@ clinical_uses:
         reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
-        snippet: was applied on the gingival seat as a first increment followed by low-shrinkage bioactive giomer material
+        snippet: Flowable composite (Beautifil Flow Plus X F03, Shofu Inc, Kyoto, Japan) was applied on the gingival seat as a first increment followed by low-shrinkage bioactive giomer material
         explanation: A flowable composite as the first gingival increment, then the giomer.
 properties:
   - name: Fluoride release and recharge
@@ -190,7 +190,7 @@ discussions:
     kind: KNOWLEDGE_GAP
     status: OPEN
     prompt: 'No regulatory_status is recorded. A giomer restorative is likely a tooth shade resin material (21 CFR 872.3690), but no source curated here says so; a 510(k) for a Beautifil product should be found and quoted before it is recorded.'
-notes: Built from two CC BY 4.0 BDJ Open papers, a one-year randomized trial of Beautifil II LS (DOI:10.1038/s41405-026-00423-2) and a systematic review of S-PRG-containing materials (DOI:10.1038/s41405-026-00442-z); quotes from their full text are checked against local copies and signed. The record is at the class level, giomer, not the low-shrinkage variant. category is HYBRID, as for compomer, because the sources describe giomer as a hybrid of glass ionomer and resin composite; the parent is resin-based composite (OHD:0000036). The machine-converted full text spells the brand "Beautiful"; the PDF prints Beautifil (with an fi ligature), which the abstract confirms, so quotes naming the brand are taken from the abstract.
+notes: Built from two CC BY 4.0 BDJ Open papers, a one-year randomized trial of Beautifil II LS (DOI:10.1038/s41405-026-00423-2) and a systematic review of S-PRG-containing materials (DOI:10.1038/s41405-026-00442-z); quotes from their full text are checked against local copies and signed. The record is at the class level, giomer, not the low-shrinkage variant. category is HYBRID, as for compomer, because the sources describe giomer as a hybrid of glass ionomer and resin composite; the parent is resin-based composite (OHD:0000036). The machine-converted full text spells the brand "Beautiful"; the PDF prints Beautifil (with an fi ligature), which the cached abstract confirms. The local copy was normalised to the PDF's spelling (and its LaTeX to the PDF text) in the passages quoted, and the quotes are signed against that copy.
 parents:
   - OHD:0000036
 creation_date: '2026-12-04'
@@ -346,3 +346,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Review of #105: the S-PRG filler quote''s explanation now says the word boro in the description is read from the PDF.'
+  - timestamp: '2026-12-04T21:41:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Second review of #105: extended the first-increment quote back to its subject, the flowable composite; notes now say the local copy was normalised to the PDF and the brand quotes are signed against it.'
