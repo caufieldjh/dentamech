@@ -1,6 +1,6 @@
 id: OHD:0001046
 name: Alumina toughened zirconia ceramic
-description: A zirconia ceramic toughened with alumina, of interest for ceramic dental implants as an alternative to titanium. One product, from Metoxit AG, is 76% zirconium dioxide, 20% aluminium oxide and 4% yttrium oxide. In vitro, grit-blasted disks of it were not cytotoxic to L929 fibroblasts, let human dental pulp cells form mineralized matrix, and caused no hemolysis and no significant change in blood counts in whole blood from a single donor. The evidence so far is one in vitro study.
+description: A zirconia ceramic toughened with alumina, of interest for ceramic dental implants as an alternative to titanium. One product, from Metoxit AG, is 76% zirconium dioxide, 20% aluminium oxide and 4% yttrium oxide. In vitro, grit-blasted disks of it were not cytotoxic to L929 fibroblasts, let human dental pulp cells form mineralized matrix, and caused no hemolysis and no significant change in blood counts in whole blood from a single donor. An ATZ co-doped with yttria and niobium has been used for implant abutments, with a reported survival of 97% over up to 7 years; that figure comes secondhand through a narrative review. The rest of the evidence is one in vitro study.
 record_term:
   id: OHD:0001046
   label: alumina toughened zirconia ceramic dental restoration material
@@ -329,4 +329,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added an implant abutment use and its 7-year survival, moved here from Polycrystalline ceramic in review of PR #108, quoted from the narrative review DOI:10.3390/ma16247541; updated the knowledge gap to ask for the primary study.
+  - timestamp: '2026-12-04T22:41:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Second review of PR #108. Updated the description for the implant abutment use and its secondhand 97% survival figure, and no longer calls one in vitro study the only evidence.
 updated_date: '2026-12-04'

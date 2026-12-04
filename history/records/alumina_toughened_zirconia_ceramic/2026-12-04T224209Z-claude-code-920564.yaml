@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: alumina_toughened_zirconia_ceramic
+  path: kb/materials/alumina_toughened_zirconia_ceramic.yaml
+session:
+  id: 2026-12-04T224209Z-claude-code-920564
+  timestamp: '2026-12-04T22:42:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/108
+events:
+- type: EDIT
+  outcome: needs_followup
+  sections:
+  - description
+  summary: 'Updated the ATZ description after the abutment move (second review of PR #108).'
+  details: The description now names the implant abutment use and its 97% survival over up to 7 years,
+    says the figure is secondhand through the narrative review DOI:10.3390/ma16247541, and no longer calls
+    one in vitro study the only evidence. follow_up_years stays 7, with 'up to' stated in the description,
+    until the primary study (reference 96 of the review) is fetched.
