@@ -1,17 +1,378 @@
 id: OHD:0001033
 name: Polycrystalline ceramic
-description: A ceramic dental restoration material that contains small crystals, also known as grains, that are separated by grain boundaries and present a random crystallographic orientation , that do not contain a glass phase.
+description: A ceramic dental restoration material made of small crystals, or grains, separated by grain boundaries, with no glass phase, which gives it higher strength and fracture toughness than glass ceramics. Current materials are zirconias and the zirconia-alumina composites (zirconia-toughened alumina and alumina-toughened zirconia); pure alumina ceramics have been withdrawn from the market. Polycrystalline restorations depend on CAD/CAM fabrication.
+description_evidence:
+  - reference: DOI:10.3390/ma16247541
+    reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: From a materials science perspective, polycrystalline materials are solids comprising small crystals, also known as grains, that are separated by grain boundaries and present a random crystallographic orientation
+    explanation: 'Grains separated by grain boundaries: the microstructure that names the class.'
+  - reference: DOI:10.3390/ma16247541
+    reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In general terms, polycrystalline ceramics are nonmetallic inorganic ceramic materials that do not contain a glass phase, providing a material with higher strength and fracture toughness relative to glass ceramics
+    explanation: No glass phase, and higher strength and fracture toughness than glass ceramics.
+  - reference: DOI:10.3390/ma16247541
+    reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: as glass-infiltrated ceramics produced by slip-casting and pure alumina ceramics have been withdrawn from the market, both groups have been excluded in this update
+    explanation: Pure alumina ceramics have been withdrawn from the market.
+  - reference: DOI:10.3390/ma16247541
+    reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: depending on the predominant phase, these composites are named zirconia-toughened alumina (ZTA) and alumina-toughened Zirconia (ATZ)
+    explanation: Names the zirconia-alumina composites as a subfamily.
+  - reference: PMID:25172234
+    reference_title: 'Ceramic dental biomaterials and CAD/CAM technology: state of the art.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The advent of polycrystalline ceramics is a direct result of CAD/CAM technology without which the fabrication would not have been possible.
+    explanation: Polycrystalline restorations depend on CAD/CAM fabrication.
 record_term:
   id: OHD:0001033
   label: polycrystalline ceramic dental restoration material
 category: CERAMIC
+synonyms:
+  - polycrystalline ceramics
+  - polycrystalline dental ceramic
 setting_mechanisms:
-  - SINTERING
   - MILLING
+  - SINTERING
+composition:
+  - name: Zirconium dioxide
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    description: The crystalline phase of the zirconia materials. Its grades (3Y-TZP, 4Y-PSZ, 5Y-PSZ, multichromatic, multilayered) are described in the child record Zirconia polycrystalline ceramic and its children.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Considering the evolution of polycrystalline ceramics in recent years, an update to this classification seems necessary and is presented in Figure 1. Following the logic of the original proposal, zirconia materials have been classified according to its composition and clinical applications.
+        explanation: Places the zirconia materials within the polycrystalline ceramics.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Due to its allotropic behavior, pure zirconia presents three distinct temperature-dependent crystalline structures
+        explanation: Zirconia's crystalline phases (monoclinic, tetragonal, cubic).
+  - name: Aluminium oxide
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: alumina
+      term:
+        id: CHEBI:30187
+        label: aluminium oxide
+    description: The crystalline phase of densely sintered alumina ceramics, now withdrawn from the restorative market, and the matrix or the dispersed phase of the zirconia-alumina composites (see Polycrystalline composite ceramic). Polycrystalline alumina remains in experimental restorative materials and in orthodontic brackets.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: as glass-infiltrated ceramics produced by slip-casting and pure alumina ceramics have been withdrawn from the market, both groups have been excluded in this update
+        explanation: Densely sintered pure alumina is no longer on the market.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: depending on the predominant phase, these composites are named zirconia-toughened alumina (ZTA) and alumina-toughened Zirconia (ATZ)
+        explanation: Alumina persists as a phase of the zirconia-alumina composites.
+      - reference: PMID:28977778
+        reference_title: Novel Translucent and Strong Submicron Alumina Ceramics for Dental Restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for polycrystalline alumina ceramics, an average grain size <1 µm coupled with a porosity level <0.7% could yield translucency values
+        explanation: Polycrystalline alumina in experimental restorative materials.
+  - name: Yttrium oxide
+    role: STABILIZER
+    description: Stabilizer of the zirconia materials. Yttria content indexes the zirconia families and trades translucency against toughness and resistance to low-temperature degradation; see the zirconia child records. No ChEBI term for yttrium oxide was found (searched l~yttri, 2026-12-04).
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: When more than 4 mol% of yttrium oxide is used to stabilize the zirconia’s cubic phase, more translucent and materials with reduced toughness are obtained
+        explanation: Yttria as the stabilizer of zirconia, and the trade-off its content sets.
+clinical_uses:
+  - name: Ceramic crown restoration
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic crown
+      term:
+        id: OHD:0000155
+        label: ceramic crown restoration procedure
+    anatomical_site:
+      preferred_term: tooth crown
+      term:
+        id: UBERON:0003675
+        label: tooth crown
+    description: Tooth- and implant-supported single crowns, veneered with porcelain or monolithic.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: lead to its broad application as an alternative to metallic frameworks to improve esthetics in both teeth- and implant-supported single and multiple units fixed dental prostheses (FDPs)
+        explanation: Tooth- and implant-supported single crowns.
+  - name: Fixed dental prosthesis, framework or monolithic
+    use_context: PROSTHODONTIC
+    procedure:
+      preferred_term: fixed partial denture
+      term:
+        id: OHD:0000313
+        label: fixed partial denture restoration procedure
+    description: Frameworks veneered with porcelain, and monolithic prostheses. Long-span prostheses remain a limit of the class.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: lead to its broad application as an alternative to metallic frameworks to improve esthetics in both teeth- and implant-supported single and multiple units fixed dental prostheses (FDPs)
+        explanation: Frameworks for fixed dental prostheses, replacing metal.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: there is currently no commercially available material that is strong, esthetic, and hydrothermally stable for the manufacture of long-span prostheses
+        explanation: The limit of the class for long-span prostheses.
+  - name: Implant abutment
+    use_context: IMPLANT
+    description: Abutments for implant-supported prostheses, including an alumina-toughened zirconia composite; its clinical survival is recorded on Alumina toughened zirconia ceramic (OHD:0001046).
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: an ATZ composed of tetragonal zirconia co-doped with yttria and niobium ... was introduced in dentistry almost a decade ago for the manufacture of abutments for implant-supported prostheses and has demonstrated a high probability of survival (97%) in up to 7 years of follow-up
+        explanation: An alumina-toughened zirconia, co-doped with yttria and niobium, used for implant abutments.
+  - name: Orthodontic bracket
+    use_context: ORTHODONTIC
+    description: Coarse-grained polycrystalline alumina, too weak for restorations, is used for orthodontic brackets. This use falls outside the restorative scope of the bound OHD term, which names a dental restoration material; it is kept because the material is the same.
+    evidence:
+      - reference: PMID:28977778
+        reference_title: Novel Translucent and Strong Submicron Alumina Ceramics for Dental Restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: However, the relatively low strength of this material has limited its clinical indications to structurally less demanding applications, such as orthodontic brackets.
+        explanation: Coarse-grained polycrystalline alumina is limited to orthodontic brackets.
+properties:
+  - name: Strength and fracture toughness relative to glass ceramics
+    property_type: FRACTURE_TOUGHNESS
+    description: Without a glass phase, polycrystalline ceramics are stronger and tougher than glass ceramics. A measured zirconia value is in the next property.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In general terms, polycrystalline ceramics are nonmetallic inorganic ceramic materials that do not contain a glass phase, providing a material with higher strength and fracture toughness relative to glass ceramics
+        explanation: States the class's strength and toughness advantage over glass ceramics.
+  - name: Fracture toughness, zirconia
+    property_type: FRACTURE_TOUGHNESS
+    value: '4.9'
+    unit: MPa m^1/2
+    test_method: Single edge precracked beam (SEPB) and single edge V-notch beam (SEVNB)
+    conditions: In vitro; one zirconia, measured beside glass-matrix ceramics by the same methods
+    description: One zirconia's value, given as an example, not a value for the whole class. In the same study, a lithium disilicate glass-ceramic measured 2.8 MPa m^1/2. More zirconia values belong on Zirconia polycrystalline ceramic (OHD:0001034).
+    evidence:
+      - reference: PMID:12901984
+        reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The third group KIc values were 2.8 MPa m(1/2) for a lithium disilicate glass-ceramic, 3.1 MPa m(1/2) for a glass-infused alumina, and 4.9 MPa m(1/2) for zirconia.
+        explanation: Zirconia, polycrystalline, against a lithium disilicate glass-ceramic. Glass-infused alumina has a glass phase and is not in this class.
+      - reference: PMID:12901984
+        reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fracture toughness (KIc) values were obtained using Single Edge Precracked Beam (SEPB) and Single Edge V-Notch Beam (SEVNB) methods.
+        explanation: Test methods for the value.
+  - name: Trade-off between translucency and strength
+    property_type: TRANSLUCENCY
+    description: Making zirconia more translucent has cost it mechanical properties. Submicron-grained experimental aluminas with very low porosity reach the translucency of high-translucency porcelain.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the trade-off between optical and mechanical properties is challenging in the development of zirconia materials
+        explanation: Translucency against strength in zirconia.
+      - reference: PMID:28977778
+        reference_title: Novel Translucent and Strong Submicron Alumina Ceramics for Dental Restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for polycrystalline alumina ceramics, an average grain size <1 µm coupled with a porosity level <0.7% could yield translucency values ( TIT, TP, CR) similar to those of the commercial high-translucency porcelains
+        explanation: Submicron experimental aluminas reach porcelain translucency.
+  - name: Low-temperature degradation
+    property_type: OTHER
+    description: Zirconia slowly transforms from the tetragonal to the monoclinic phase under stress in a humid environment (low-temperature degradation, or hydrothermal aging). 3Y-TZP is susceptible; zirconias with 4 mol% yttria or more show significant resistance; adding a second phase (ZTA, ATZ) limits the transformation in laboratory aging. Laboratory aging may underestimate degradation in the mouth.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The LTD of zirconia was first described in the early 1980s as a continued transformation from the tetragonal to the monoclinic phase due to a combination of stress and humid environment exposition
+        explanation: Defines low-temperature degradation.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: While framework and monolithic 3Y-TZP have been shown to be susceptible to hydrothermal degradation, zirconias with higher amounts of yttria (≥4Y-PSZ) have demonstrated significant resistance to LTD
+        explanation: Susceptibility depends on yttria content.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In both scenarios, the addition of a disperse secondary phase has been shown to be efficient in limiting the progression of phase transformation under different laboratorial aging protocols
+        explanation: ZTA and ATZ limit the transformation in laboratory aging.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Considering that the aging kinetics of zirconia can occur faster in the oral environment than in in vitro simulations, extrapolations to in vivo settings should be made with caution
+        explanation: Laboratory aging may underestimate degradation in the mouth.
+  - name: Resin bonding
+    property_type: BOND_STRENGTH
+    description: High-strength ceramics, densely sintered alumina and Y-TZP among them, are chemically inert and lack silica, which makes reliable resin bonding difficult. No single surface treatment is supported by the evidence.
+    evidence:
+      - reference: PMID:26268746
+        reference_title: An insight into current concepts and techniques in resin bonding to high strength ceramics.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Reliable bonding between high strength ceramics and resin composite cement is difficult to achieve because of their chemical inertness and lack of silica content.
+        explanation: Why resin bonding to these ceramics is difficult.
+      - reference: PMID:26268746
+        reference_title: An insight into current concepts and techniques in resin bonding to high strength ceramics.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: resin bonding to ceramics with high flexural strength such as glass-infiltrated alumina and zirconia, densely sintered alumina and yttria-partially stabilized tetragonal zirconia polycrystalline ceramic (Y-TZP)
+        explanation: The high-strength ceramics reviewed include the polycrystalline ones, densely sintered alumina and Y-TZP.
+      - reference: PMID:26268746
+        reference_title: An insight into current concepts and techniques in resin bonding to high strength ceramics.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: there is no evidence to support a universal technique of ceramic surface treatment for adhesive cementation
+        explanation: No single surface treatment is established.
+clinical_performance:
+  - name: Five-year survival of tooth-supported single crowns, polycrystalline ceramics
+    measure_type: SURVIVAL_RATE
+    value: 97.3% veneered zirconia; 96.8% monolithic zirconia; 94.5% densely sintered alumina
+    unit: '%'
+    follow_up_years: 5
+    comparator: metal-ceramic crowns, 97.1%
+    description: Zirconia-based single crowns reach five-year survival comparable to metal-ceramic crowns. Densely sintered alumina crowns survived at 94.5%. Monolithic zirconia crowns had fewer ceramic fractures and less chipping than veneered crowns. The same snippet's glass-infiltrated alumina figure belongs to a glass-matrix material, not this class.
+    evidence:
+      - reference: PMID:41489982
+        reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic.'
+        explanation: The densely sintered zirconia and alumina figures are this class's; the others are comparators.
+      - reference: PMID:41489982
+        reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Monolithic lithium-disilicate and monolithic zirconia crowns showed significantly fewer ceramic fractures and chipping compared to veneered alternatives.
+        explanation: Monolithic zirconia avoids veneer fracture.
+      - reference: PMID:41489982
+        reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs.
+        explanation: Size of the evidence base.
+      - reference: PMID:41489982
+        reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Lithium-disilicate and zirconia-based all-ceramic SCs achieve five-year survival rates comparable to metal-ceramic crowns.
+        explanation: The review's own comparison of zirconia crowns with metal-ceramic crowns.
+  - name: Long-term evidence for monolithic zirconia
+    measure_type: OTHER
+    description: Medium- and long-term survival data for monolithic zirconia fixed dental prostheses are lacking, and no commercial polycrystalline material yet combines the strength, esthetics and hydrothermal stability needed for long-span prostheses.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: there is a lack of scientific information regarding survival rates on the medium- and long-term performance of monolithic zirconia FDPs
+        explanation: No medium- or long-term data for monolithic zirconia prostheses.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: there is currently no commercially available material that is strong, esthetic, and hydrothermally stable for the manufacture of long-span prostheses
+        explanation: No material yet suits long-span prostheses.
+adverse_effects:
+  - name: Chipping of veneering porcelain
+    effect_category: MECHANICAL_FAILURE
+    frequency: up to 18% after 10 years
+    description: The main technical complication of porcelain veneered onto 3Y-TZP frameworks. It drove the move to monolithic zirconia.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The primary technical complication reported for porcelain fused to 3Y-TZP framework reconstructions is the chipping of the veneer material (up to 18% after 10 years)
+        explanation: Veneer chipping and its frequency.
+      - reference: DOI:10.3390/ma16247541
+        reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: To eliminate the possibility of chipping, the indication of zirconia in its monolithic form led to significant efforts to improve the esthetic appearance of the material.
+        explanation: Chipping of veneered zirconia led to monolithic zirconia.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: No regulation names polycrystalline ceramics. This is the material-level device type for dental ceramics, and zirconia blanks clear under its product code EIH; the parent record Ceramic (OHD:0000135) lists verified clearances (IPS e.max ZirCAD, K051705; KATANA Zirconia, K131534). Paragraph (b) assigns Class II with no 510(k) exemption. The device type of polycrystalline alumina orthodontic brackets was not checked.
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (b) Classification. Class II.
+        explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+standards:
+  - identifier: ISO 6872
+    title: Dentistry - Ceramic materials
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45644
+  - identifier: ISO 18675
+    title: Dentistry - Machinable ceramic blanks
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45030
 parents:
   - OHD:0000135
+discussions:
+  - discussion_id: ohd-term-densely-sintered-alumina
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for a densely sintered (pure) alumina polycrystalline ceramic (l~alumina finds only the zirconia-toughened alumina and alumina-toughened zirconia composites, searched 2026-12-04). OHD''s definition of this term matches the wording of DOI:10.3390/ma16247541, which OHD cites as the definition source for sibling terms (OHD:0001032, OHD:0001040); that review''s updated classification drops pure alumina because it has been withdrawn from the market. Decide whether a record is wanted for it anyway: clinical survival data exist for densely sintered alumina crowns, experimental submicron aluminas are in development (PMID:28977778), and polycrystalline alumina is used for orthodontic brackets. If so, propose it to OHD as a child of this term.'
+  - discussion_id: gaps-polycrystalline-ceramic
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'Not sourced yet: antagonist enamel wear, the FDA device type and product codes for polycrystalline alumina orthodontic brackets, additive manufacturing of zirconia (named by the review, but not yet in clinical use), and mappings to MeSH or NCIt (neither has a polycrystalline ceramic concept that was checked). Most quotes come from one narrative review (DOI:10.3390/ma16247541); a systematic review of polycrystalline ceramics as a class would strengthen them.'
+notes: 'Reported at the level of the class, per DOMAIN.md. Detail on zirconia grades belongs to Zirconia polycrystalline ceramic (OHD:0001034) and its children, and detail on ZTA and ATZ to Polycrystalline composite ceramic (OHD:0001040). DOI:10.3390/ma16247541 is open access (CC BY 4.0); its quotes are checked against the full text from Europe PMC (PMC10744432) and signed in reference_excerpts/.'
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -19,4 +380,268 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Polycrystalline_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-04T22:15:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to description.
+  - timestamp: '2026-12-04T22:15:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to description.
+  - timestamp: '2026-12-04T22:15:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to description.
+  - timestamp: '2026-12-04T22:15:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to description.
+  - timestamp: '2026-12-04T22:15:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:25172234 to description.
+  - timestamp: '2026-12-04T22:15:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[0].
+  - timestamp: '2026-12-04T22:15:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[1].
+  - timestamp: '2026-12-04T22:15:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[2].
+  - timestamp: '2026-12-04T22:15:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[2].
+  - timestamp: '2026-12-04T22:15:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:28977778 to composition[2].
+  - timestamp: '2026-12-04T22:15:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[3].
+  - timestamp: '2026-12-04T22:15:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_uses[0].
+  - timestamp: '2026-12-04T22:15:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_uses[1].
+  - timestamp: '2026-12-04T22:16:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_uses[1].
+  - timestamp: '2026-12-04T22:16:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:28977778 to clinical_uses[3].
+  - timestamp: '2026-12-04T22:16:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[0].
+  - timestamp: '2026-12-04T22:16:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:12901984 to properties[0].
+  - timestamp: '2026-12-04T22:16:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:12901984 to properties[0].
+  - timestamp: '2026-12-04T22:16:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[1].
+  - timestamp: '2026-12-04T22:16:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:28977778 to properties[1].
+  - timestamp: '2026-12-04T22:16:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[2].
+  - timestamp: '2026-12-04T22:16:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[2].
+  - timestamp: '2026-12-04T22:16:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[2].
+  - timestamp: '2026-12-04T22:16:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to properties[2].
+  - timestamp: '2026-12-04T22:16:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:26268746 to properties[3].
+  - timestamp: '2026-12-04T22:16:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:26268746 to properties[3].
+  - timestamp: '2026-12-04T22:16:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:26268746 to properties[3].
+  - timestamp: '2026-12-04T22:16:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:41489982 to clinical_performance[0].
+  - timestamp: '2026-12-04T22:16:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:41489982 to clinical_performance[0].
+  - timestamp: '2026-12-04T22:16:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:41489982 to clinical_performance[0].
+  - timestamp: '2026-12-04T22:16:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_performance[2].
+  - timestamp: '2026-12-04T22:16:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_performance[2].
+  - timestamp: '2026-12-04T22:16:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to adverse_effects[0].
+  - timestamp: '2026-12-04T22:16:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.6660 to regulatory_status[0].
+  - timestamp: '2026-12-04T22:16:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_uses[2].
+  - timestamp: '2026-12-04T22:16:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to clinical_performance[1].
+  - timestamp: '2026-12-04T22:20:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from PMID:41489982 to clinical_performance[0].
+  - timestamp: '2026-12-04T22:21:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Curated the class from the stub. Rewrote the description; added composition, clinical uses, properties, clinical performance, veneer chipping, FDA 872.6660, standards, synonyms and two open discussions (an OHD term for pure alumina, and knowledge gaps). After self-review, dropped a composition entry for the absent glass phase and a zirconia-only toughness value, and trimmed unquoted claims. Set status to PROPOSED.
+  - timestamp: '2026-12-04T22:26:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[0].
+  - timestamp: '2026-12-04T22:26:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to composition[0].
+  - timestamp: '2026-12-04T22:27:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Addressed review of PR #108. Replaced the zirconia composition quote with two that place zirconia within the class and name its crystal phases; moved the ATZ abutment survival figure to Alumina toughened zirconia ceramic; noted that the bracket use is outside the term's restorative scope.
+  - timestamp: '2026-12-04T22:41:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Second review of PR #108. Split the zirconia fracture toughness measurement (PMID:12901984) into its own property with value, unit, test method and conditions, leaving the class-level strength and toughness claim on its own.
+  - timestamp: '2026-12-04T23:01:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.3390/ma16247541 to adverse_effects[0].
+  - timestamp: '2026-12-04T23:01:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Third review of PR #108. Quoted the review for veneer chipping leading to monolithic zirconia, and softened the low-temperature degradation wording for higher-yttria zirconias to match its quote.
+updated_date: '2026-12-04'
