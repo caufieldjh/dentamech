@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: microfilled_resin_based_composite
+  path: kb/materials/microfilled_resin_based_composite.yaml
+session:
+  id: 2026-12-07T042029Z-claude-code-20c09c
+  timestamp: '2026-12-07T04:20:29Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated microfilled resin-based composite from stub to PROPOSED
+  details: 'Basic curation from 17 PubMed sources: composition (silica microfiller bound to CHEBI:30563,
+    prepolymerized filler, UDMA, Bis-GMA, TEGDMA unbound, silane), eight properties (modulus, grouped
+    mechanical, hardness, water sorption, thermal expansion, shrinkage, wear, polish and gloss), four
+    clinical uses, five clinical performance rows from cervical and Class III trials, four adverse effects,
+    the 872.3690 entry reused from the nanofilled record, ISO 4049, and three discussions. Logged 17 accepted
+    papers and one rejected.'
