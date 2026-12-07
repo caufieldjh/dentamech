@@ -722,6 +722,23 @@ DOI:10.1016/j.dental.2017.12.007	2026-12-07	REJECT	Fracture mechanics method pap
 DOI:10.3390/biomedicines11123116	2026-12-07	REJECT	Integrative overview that pools 3Y, 4Y and 5Y grades with no figures; better sources used.	3y_tzp_zirconia_ceramic	
 DOI:10.1016/j.prosdent.2020.01.005	2026-12-07	REJECT	Y-TZP LTD surface roughness meta-analysis; grade not named and roughness not central to this basic curation.	3y_tzp_zirconia_ceramic	
 DOI:10.1016/j.dental.2007.05.007	2026-12-07	REJECT	Older zirconia state-of-the-art review already on the parent; nothing 3Y-TZP-specific in the abstract.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/s0022-3913(07)60032-8	2026-12-07	ACCEPT	Retrospective series of long-span Co-Cr metal-ceramic FPDs; ceramic fracture rate and bruxism, no material reactions.	cobalt_chromium_metal	
+PMID:22930770	2026-12-07	ACCEPT	Five-year retrospective of Co-Cr single crowns; cumulative survival and complications.	cobalt_chromium_metal	
+DOI:10.11607/ijp.3024	2026-12-07	ACCEPT	Five-year retrospective of ceramic-veneered Co-Cr FDPs; survival, success and complications.	cobalt_chromium_metal	
+DOI:10.1080/23337931.2017.1360776	2026-12-07	ACCEPT	Swedish laboratory survey on which Co-Cr alloys and fabrication techniques are used in fixed prosthodontics.	cobalt_chromium_metal	
+DOI:10.1007/s00784-021-03842-7	2026-12-07	ACCEPT	Retrospective study of soft-milled Co-Cr-ceramic full-arch implant prostheses; survival and porcelain complications.	cobalt_chromium_metal	
+DOI:10.3390/ma15175801	2026-12-07	ACCEPT	Systematic review of Co-Cr toxicity; cytocompatibility and rare allergic reactions.	cobalt_chromium_metal	
+DOI:10.1016/j.prosdent.2026.04.005	2026-12-07	ACCEPT	Meta-analysis of dental metal allergy naming cobalt and chromium; covers all metals, used as partial support.	cobalt_chromium_metal	
+DOI:10.1016/j.prosdent.2025.05.034	2026-12-07	ACCEPT	Systematic review of PEEK against Co-Cr RPD frameworks; gives the Co-Cr framework gap.	cobalt_chromium_metal	
+DOI:10.1111/jopr.13918	2026-12-07	ACCEPT	In vitro bond strength of six CoCr-Mo/W alloys, cast or laser melted, tested to ISO 9693.	cobalt_chromium_metal	
+DOI:10.1016/j.prosdent.2023.05.005	2026-12-07	ACCEPT	In vitro hardness, yield strength and modulus of Co-Cr by four manufacturing routes.	cobalt_chromium_metal	
+DOI:10.3390/bioengineering13040406	2026-12-07	ACCEPT	In vitro corrosion and ion release of Co-Cr by casting, CAD/CAM, SLM and DMLS.	cobalt_chromium_metal	
+DOI:10.1007/s12011-025-04938-x	2026-12-07	ACCEPT	Ion release from Co-Cr in saliva with fibroblast and mouse toxicity; laboratory and animal only.	cobalt_chromium_metal	
+DOI:10.1016/j.prosdent.2024.06.025	2026-12-07	ACCEPT	In vitro flexural behaviour of laser melted against cast Co-Cr for RPD frameworks.	cobalt_chromium_metal	
+DOI:10.1016/j.jdent.2024.105253	2026-12-07	ACCEPT	Health-record survival analysis of metal-based against acrylic RPDs; abstract says metal-based only.	cobalt_chromium_metal	
+DOI:10.1016/j.prosdent.2020.06.006	2026-12-07	REJECT	Review of CAD-CAM RPD frameworks without Co-Cr specific findings in the abstract.	cobalt_chromium_metal	
+PMID:23115766	2026-12-07	DEFER	Review of allergy to PFM alloys; nickel and cobalt reported, but covered better by the Co-Cr review.	cobalt_chromium_metal	
+DOI:10.1016/j.jpor.2019.07.006	2026-12-07	DEFER	Laser-sintered Co-Cr clasps in vitro; useful for a fuller clasp entry later.	cobalt_chromium_metal	
 PMID:6957461	2026-12-07	ACCEPT	ADA Council status report: microfills have lower filler loading, lower modulus, more water sorption and thermal change, but finish smoothly.	microfilled_resin_based_composite	
 DOI:10.1016/0022-3913(82)90357-2	2026-12-07	ACCEPT	Narrative article on chip fractures of microfills, with their indications and contraindications.	microfilled_resin_based_composite	
 DOI:10.14219/jada.archive.1979.0365	2026-12-07	ACCEPT	Property comparison of commercial microfills with a conventional composite: filler, modulus, sorption, indentation, thermal expansion.	microfilled_resin_based_composite	
