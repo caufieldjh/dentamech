@@ -148,7 +148,7 @@ properties:
   property_type: FLEXURAL_STRENGTH
   value: 584 to 1740 (study means)
   unit: MPa
-  test_method: Biaxial flexural tests (ball-on-three-balls, piston-on-three-balls and others); methods differ between the studies
+  test_method: Flexural tests; biaxial (ball-on-three-balls, piston-on-three-balls) where the studies state the geometry, unstated in the nine-laboratory survey; methods differ between the studies
   description: Means from four studies, not comparable with each other. 1740 MPa for unaged 3Y-TZP discs, falling to 1169 MPa with steam ageing of up to 128 h; 1133 ± 109 MPa for Katana HT cut pre-sintered, and 741 ± 81 MPa when cut fully sintered; 744.1 ± 61.2 MPa for 3Y-TZP LA, 1.5 mm thick, after 5 h ageing, the highest of five zirconias, where 5Y-PSZ gave 338.3 ± 34.8 MPa; and 584 (158) MPa for laboratory-made 3 mol% specimens against 373 (104) MPa for 5 mol% ones, in a survey of nine dental laboratories. The ball-on-three-balls test read about 20% higher than the piston-on-three-balls test.
   evidence:
   - reference: PMID:22138551
@@ -358,6 +358,12 @@ properties:
     evidence_source: IN_VITRO
     snippet: Experimental groups were artificially aged in an autoclave at 134 °C, 2 bar pressure for 1 and 5 h; control groups were not subjected to any treatment.
     explanation: Ageing protocol.
+  - reference: PMID:41967995
+    reference_title: 3Y-TZP hydrothermal stability under steam (ISO 6872:2024) vs water immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Zpex-Iw presented significantly increased characteristic strength compared to the other groups.
+    explanation: Water-immersed specimens had higher characteristic strength than every other group, the unaged group included.
 - name: Fracture load of resin-bonded monolithic overlays on molars, by preparation design
   property_type: OTHER
   value: 3483 to 4371 (group means)
@@ -544,7 +550,7 @@ properties:
 clinical_uses:
 - name: Monolithic crowns on molars
   use_context: INDIRECT_RESTORATION
-  description: Polished monolithic 3Y-TZP crowns (Lava Plus) on mandibular first molars, in a split-mouth trial against 5 mol% zirconia crowns. The site term is the broader lower jaw molar.
+  description: Polished monolithic 3Y-TZP crowns (Lava Plus) on mandibular first molars, in a split-mouth trial against 5 mol% zirconia crowns.
   procedure:
     preferred_term: monolithic zirconia crown
     term:
@@ -553,8 +559,8 @@ clinical_uses:
   anatomical_site:
     preferred_term: mandibular first molar
     term:
-      id: UBERON:0003667
-      label: lower jaw molar
+      id: UBERON:0018578
+      label: lower first secondary molar tooth
   evidence:
   - reference: PMID:41219104
     reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
@@ -1019,7 +1025,7 @@ notes: 'Description. OHD''s definition calls 3Y-TZP fully stabilized; the source
 
   Evidence scope. Clinical evidence that says zirconia without naming 3Y-TZP is PARTIAL and carries no values (see discussions).
 
-  Composition. Yttrium oxide and hafnium dioxide have no ChEBI term, so they are unbound.
+  Composition. Yttrium oxide has no ChEBI term, so it is unbound.
 
   Products. Lava Plus, Katana HT, 3Y-TZP LA and Zpex appear in the sources as 3Y-TZP materials, but no 510(k) was looked up for them, so only IPS e.max ZirCAD is listed.
 
@@ -1265,4 +1271,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: Restored IPS e.max ZirCAD's manufacturer to 'Ivoclar Vivadent' as on main, so the generated product dictionary is unchanged and the PR stays within curation paths; the 510(k) evidence still names the applicant, Ivoclar Vivadent, Inc.
+- timestamp: '2026-12-07T04:31:48+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes from #114: the monolithic molar crown site is bound to UBERON:0018578 ''lower first secondary molar tooth'' (mandibular first molars), not the broader lower jaw molar; the notes no longer say hafnium oxide lacks a ChEBI term; the flexural test_method says the survey''s geometry is unstated; low-temperature degradation quotes PMID:41967995''s sentence that water immersion raised strength above every other group.'
 updated_date: '2026-12-07'
