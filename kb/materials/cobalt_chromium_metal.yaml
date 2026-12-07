@@ -1,370 +1,1272 @@
 id: OHD:0001083
 name: Cobalt chromium metal
-description: A predominantly base metal dental restoration material this is primarly composed of cobalt chromium. Cobalt-chromium alloys have long been the benchmark for metal prosthetic frameworks. In one pilot randomized trial, overdenture frameworks with integrated secondary telescopic crowns milled from a cobalt-chromium block, retaining two-implant mandibular overdentures in six patients, gave marginal bone loss, probing depth and plaque index around the implants over 12 months no different from PEEK crowns.
+description: Cobalt-chromium (Co-Cr) dental alloys are based on cobalt and chromium; in one study of six such alloys the third alloying element was molybdenum, tungsten or both, and Swedish dental laboratories reported using more than 30 different Co-Cr alloys in fixed prosthodontics. Co-Cr alloys have been the benchmark for metal frameworks for decades, and they resist high masticatory forces even in thin sections. Besides casting, they are milled, laser melted or presintered milled. They are used for metal-ceramic crowns and fixed dental prostheses, for implant-supported frameworks, and for removable partial denture frameworks. They carry a protective Cr2O3 passive film, which acid destabilizes in vitro. Sensitization, irritation and allergic reactions are rare, and are seen mainly in people allergic to cobalt or chromium.
 description_evidence:
-  - reference: DOI:10.1186/s40729-026-00690-6
-    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-    supports: SUPPORT
-    evidence_source: OTHER
-    snippet: Cobalt-chromium (CoCr) alloys have been the benchmark for metal frameworks for decades
-    explanation: From the introduction.
-  - reference: DOI:10.1186/s40729-026-00690-6
-    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-    supports: SUPPORT
-    evidence_source: HUMAN_CLINICAL
-    snippet: Over 12 months, no statistically significant differences in marginal bone loss, probing depth, or plaque accumulation were observed between CAD/CAM-milled PEEK and CoCr secondary telescopic crowns
-    explanation: The trial's conclusion.
+- reference: PMID:39185809
+  reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: To investigate the effects of the elemental composition and the manufacturing process of cobalt chromium-molybdenum (CoCr-Mo), cobalt chromium-tungsten (CoCr-W), and CoCr-Mo-W alloys on metal-ceramic bond strength.
+  explanation: Co-Cr alloys with molybdenum, tungsten or both.
+- reference: PMID:39185809
+  reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The first group had molybdenum (Mo) as the third alloying element, the second group contained tungsten (W) (without Mo), and the third group included both alloying elements.
+  explanation: Molybdenum, tungsten or both as the third alloying element.
+- reference: PMID:39185809
+  reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Six CoCr-based alloys were included in this study
+  explanation: Six alloys in the study.
+- reference: PMID:29242813
+  reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: More than 30 different Co-Cr alloys were reported as being used in FP.
+  explanation: More than 30 different alloys in fixed prosthodontics.
+- reference: PMID:29242813
+  reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: From March to October 2015, questionnaires were sent to 542 registered dental laboratories in Sweden.
+  explanation: The laboratories surveyed were in Sweden.
+- reference: DOI:10.1186/s40729-026-00690-6
+  reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Cobalt-chromium (CoCr) alloys have been the benchmark for metal frameworks for decades
+  explanation: From the introduction.
+- reference: PMID:37355405
+  reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Cobalt chromium (Co-Cr) alloys possess beneficial mechanical properties because alloys, even in thin sections, can resist high mastication forces and exhibit an acceptable bond to the surface porcelain layer.
+  explanation: Resistance to high masticatory forces in thin sections.
+- reference: PMID:37355405
+  reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Traditional manufacturing techniques of Co-Cr alloys such as casting have been replaced with newer fabrication techniques, such as milling, laser melting, and presintered milling.
+  explanation: Casting, milling, laser melting and presintered milling.
+- reference: PMID:23837165
+  reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The aim of this retrospective study was to evaluate the 5-year clinical outcome for ceramic veneered cobalt-chromium (Co-Cr) fixed dental prostheses (FDPs) fitted in a private clinical setting.
+  explanation: Metal-ceramic fixed dental prostheses.
+- reference: PMID:22930770
+  reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The aim of this retrospective study was to evaluate the clinical performance of cobalt-chromium (Co-Cr) single crowns.
+  explanation: Single crowns.
+- reference: PMID:33616806
+  reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: To retrospectively assess implant and prosthesis survival and success and patient satisfaction in edentulous patients treated with soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses (SCCSIPs) over a mean clinical follow-up period of 4 years.
+  explanation: Implant-supported full-arch frameworks.
+- reference: PMID:40555611
+  reference_title: 'Performance of polyetheretherketone (PEEK) versus cobalt chromium to fabricate removable partial denture frameworks: A systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The performance of cobalt chromium (Co-Cr) removable partial dentures (RPDs) is well established, but a comparison with the polyetheretherketone (PEEK) in terms of fit, retention, clinical performance, patient outcomes, and associated complications is lacking.
+  explanation: Removable partial dentures.
+- reference: PMID:42072200
+  reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Among the analyzed elements, only chromium showed a statistically significant difference between media (p < 0.05), with an approximately 25-fold-higher release in acidic conditions compared with the fluoride medium, confirming the predominant role of proton-induced destabilization of the protective Cr2O3 passive film.
+  explanation: The protective Cr2O3 passive film.
+- reference: PMID:36079183
+  reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Regarding the in vivo studies, it appeared that Co-Cr could rarely cause sensitization, irritation, and allergic reactions.
+  explanation: Rare sensitization, irritation and allergic reactions.
+- reference: PMID:36079183
+  reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Reactions were mainly observed for people allergic to Co or Cr.
+  explanation: Mainly in people allergic to cobalt or chromium.
 record_term:
   id: OHD:0001083
   label: cobalt chromium metal dental resotration material
 category: METAL
-parents:
-  - OHD:0000156
+synonyms:
+- Co-Cr alloy
+- CoCr alloy
+- cobalt-chromium alloy
+- cobalt chromium alloy
+- Co-Cr
+setting_mechanisms:
+- CASTING
+- MILLING
+- ADDITIVE_MANUFACTURING
+composition:
+- name: Cobalt
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: cobalt
+    term:
+      id: CHEBI:27638
+      label: cobalt atom
+  description: One of the two base elements. No source read gives its proportion.
+  evidence:
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To investigate the effects of the elemental composition and the manufacturing process of cobalt chromium-molybdenum (CoCr-Mo), cobalt chromium-tungsten (CoCr-W), and CoCr-Mo-W alloys on metal-ceramic bond strength.
+    explanation: Cobalt chromium alloys.
+- name: Chromium
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: chromium
+    term:
+      id: CHEBI:28073
+      label: chromium atom
+  description: One of the two base elements. In vitro, chromium release rose in acid, which the authors attribute to destabilization of the protective Cr2O3 passive film. No source read gives its proportion.
+  evidence:
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To investigate the effects of the elemental composition and the manufacturing process of cobalt chromium-molybdenum (CoCr-Mo), cobalt chromium-tungsten (CoCr-W), and CoCr-Mo-W alloys on metal-ceramic bond strength.
+    explanation: Cobalt chromium alloys.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Among the analyzed elements, only chromium showed a statistically significant difference between media (p < 0.05), with an approximately 25-fold-higher release in acidic conditions compared with the fluoride medium, confirming the predominant role of proton-induced destabilization of the protective Cr2O3 passive film.
+    explanation: Chromium release and the Cr2O3 passive film.
+- name: Molybdenum
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: molybdenum
+    term:
+      id: CHEBI:28685
+      label: molybdenum atom
+  description: A third alloying element in some Co-Cr alloys (CoCr-Mo, CoCr-Mo-W). Not present in every alloy.
+  evidence:
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The first group had molybdenum (Mo) as the third alloying element, the second group contained tungsten (W) (without Mo), and the third group included both alloying elements.
+    explanation: Molybdenum as the third alloying element in two of three groups.
+- name: Tungsten
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: tungsten
+    term:
+      id: CHEBI:27998
+      label: tungsten atom
+  description: A third alloying element in some Co-Cr alloys (CoCr-W, CoCr-Mo-W). Not present in every alloy.
+  evidence:
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The first group had molybdenum (Mo) as the third alloying element, the second group contained tungsten (W) (without Mo), and the third group included both alloying elements.
+    explanation: Tungsten in two of three groups.
+properties:
+- name: Corrosion resistance and ion release by manufacturing route
+  property_type: CORROSION_RESISTANCE
+  test_method: Rotating electrode electrochemical tests, crevice corrosion, and 168 h extraction with cation analysis
+  conditions: In vitro; cast, CAD/CAM-machined, selective laser melted and direct metal laser sintered Co-Cr in 0.07 N HCl and in a fluoride electrolyte
+  description: All four routes gave very low corrosion current densities (10-8 to 10-9 A/cm2). CAD/CAM-machined specimens performed best, with a passive domain up to about 740 mV/SCE. Chromium release was about 25-fold higher in the acid than in the fluoride medium, which the authors attribute to destabilization of the Cr2O3 passive film. Additively manufactured alloys may be more susceptible to localized corrosion than CAD/CAM material.
+  evidence:
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'A comparative investigation was conducted on Co-Cr specimens fabricated using four technological routes: conventional casting, CAD/CAM machining, Selective Laser Melting (SLM), and Direct Metal Laser Sintering (DMLS).'
+    explanation: Four routes.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Extraction tests were performed for 168 h in two media simulating aggressive oral environments: 0.07 N HCl (acidic medium) and a fluoride-containing electrolyte (0.1% NaF + 0.1% KF).'
+    explanation: Media.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All alloys exhibited very low corrosion current densities (icorr in the 10-8 to 10-9 A·cm-2 range), confirming overall good corrosion resistance.
+    explanation: Corrosion current densities.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Among all manufacturing routes, CAD/CAM specimens demonstrated the highest electrochemical performance, with a wide passivity domain extending up to approximately 740 mV/SCE.
+    explanation: CAD/CAM best.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Among the analyzed elements, only chromium showed a statistically significant difference between media (p < 0.05), with an approximately 25-fold-higher release in acidic conditions compared with the fluoride medium, confirming the predominant role of proton-induced destabilization of the protective Cr2O3 passive film.
+    explanation: Chromium release and the passive film.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Although additive manufacturing technologies (SLM/DMLS) enable highly accurate and customized prosthetic designs, rapid solidification and microstructural heterogeneities may increase susceptibility to localized corrosion compared with more homogeneous CAD/CAM materials.
+    explanation: Localized corrosion with additive manufacturing.
+- name: Hardness, yield strength and elastic modulus by manufacturing route
+  property_type: OTHER
+  test_method: Vickers hardness, tensile yield strength, and elastic modulus by impulse excitation
+  conditions: In vitro; five Co-Cr alloys for fixed prosthodontics, cast, milled, laser melted or presintered milled
+  description: 'Laser-melted and presintered milled Co-Cr had the highest mechanical properties, followed by milled and cast Co-Cr, with smaller grain size in the first two. Heat treatment made no major difference. Recorded as OTHER: the entry groups hardness, yield strength and elastic modulus, which the abstract ranks together without values.'
+  evidence:
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This in vitro study investigates the hardness, yield strength, elastic modulus, and microstructure of the most commonly used Co-Cr alloys for fixed prosthodontics based on manufacturing technique.
+    explanation: Properties measured.
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Five Co-Cr alloys were included (dumbbell and rectangular shaped) based on four manufacturing techniques: cast, milled, laser melted, and presintered milled.'
+    explanation: Alloys and routes.
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mechanical properties depend on the manufacturing technique used; the laser-melted and presintered Co-Cr specimens demonstrated the highest mechanical properties, followed by the milled and cast groups.
+    explanation: Ranking by route.
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Both the laser-melted and the presintered milled Co-Cr specimens showed smaller grain size compared with the cast and milled Co-Cr specimens.
+    explanation: Grain size.
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No major differences were observed for the selected materials regarding the mechanical properties and microstructural appearance after heat treatment.
+    explanation: Heat treatment.
+- name: Flexural behaviour of selective laser melted against cast alloy
+  property_type: OTHER
+  test_method: Three-point bending, 20 mm span
+  conditions: In vitro; 31 x 11 x 1.2 mm specimens, 10 cast and 10 selective laser melted, cast specimens held in the furnace to represent the microstructure of a cast removable partial denture framework
+  description: 'Selective laser melted Co-Cr had higher toughness, yield strength, strain to yield, resilience and strain to failure than cast Co-Cr, and more predictable failure stress. Recorded as OTHER: the entry groups several flexural measures, and the abstract gives no values.'
+  evidence:
+  - reference: PMID:39117493
+    reference_title: Comparison between selective laser melted and cast removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For flexural testing, 31×11×1.2-mm specimens were cast (n=10) and selective laser melted (n=10) and tested with a 20-mm support span in a 3-point configuration.
+    explanation: Specimens and test.
+  - reference: PMID:39117493
+    reference_title: Comparison between selective laser melted and cast removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The SLM mean values for toughness, yield strength, strain to yield, resilience, and strain to failure were statistically higher than the cast mean values (P<.001).
+    explanation: SLM higher.
+  - reference: PMID:39117493
+    reference_title: Comparison between selective laser melted and cast removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The SLM alloy underwent more flexure before permanent deformation, withstood greater stresses, and had greater failure stress predictability than cast alloy.
+    explanation: Conclusion.
+- name: Metal-ceramic bond strength
+  property_type: BOND_STRENGTH
+  test_method: Three-point bending test according to ISO 9693
+  conditions: In vitro; six Co-Cr alloys (CoCr-Mo, CoCr-W, CoCr-Mo-W), cast or selective laser melted, 10 per group
+  description: Bond strength to porcelain did not differ among alloys or between casting and selective laser melting. All fractures were cohesive, and the interface was continuous without pores or debonding.
+  evidence:
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The groups were further divided by the manufacturing process (casting or selective laser melting, SLM).
+    explanation: Casting and SLM.
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The metal-ceramic bond strength was tested by a 3-point bending test according to the ISO 9693 requirements.
+    explanation: Test.
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No statistically significant differences were identified in metal-ceramic bond strength either among materials or between manufacturing processes.
+    explanation: No differences.
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The fracture mode was found to be cohesive for all specimens.
+    explanation: Cohesive fracture.
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A continuous interface with the porcelain was found without pores, debonding areas, or other defects.
+    explanation: Interface.
+- name: Fit of removable partial denture frameworks
+  property_type: OTHER
+  value: 130.9 ± 50.5
+  unit: µm
+  conditions: Systematic review; fit evaluated in four in vitro studies
+  description: 'Mean gap distance of Co-Cr frameworks reported by a systematic review comparing PEEK with Co-Cr; PEEK frameworks had 42.8 ± 29.4 µm, and the review calls the fit comparable. Recorded as OTHER: no PropertyTypeEnum value covers fit.'
+  evidence:
+  - reference: PMID:40555611
+    reference_title: 'Performance of polyetheretherketone (PEEK) versus cobalt chromium to fabricate removable partial denture frameworks: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Four of the 9 in vitro studies evaluated the fit of the RPD framework.
+    explanation: Fit studies.
+  - reference: PMID:40555611
+    reference_title: 'Performance of polyetheretherketone (PEEK) versus cobalt chromium to fabricate removable partial denture frameworks: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: However, current evidence indicates a comparable fit with mean ±standard deviation gap distance of 42.8 ±29.4 µm for PEEK frameworks and 130.9 ±50.5 µm for Co-Cr frameworks.
+    explanation: Gap distances.
+- name: Cytocompatibility
+  property_type: BIOCOMPATIBILITY
+  description: A systematic review of 21 studies (10 in vitro on human samples, 11 in vivo in patients) found good cytocompatibility of Co-Cr in most in vitro studies compared with nickel alloys, while titanium-based materials did better.
+  evidence:
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The objective of this review is to conduct a rigorous analysis of the cytocompatibility of cobalt-chromium (Co-Cr) dental alloys.
+    explanation: The review.
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Out of a total of 836 articles, only 21 studies were selected and analyzed according to PRISMA methodology.
+    explanation: Studies included.
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Among them, 10 in vitro studies using human samples and 11 in vivo studies on human patients were distinguished.
+    explanation: In vitro and in vivo split.
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Most of the in vitro studies confirmed that Co-Cr alloys have a good cytocompatibility compared to Ni alloys.
+    explanation: Good cytocompatibility against Ni alloys.
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Nevertheless, titanium-based materials showed better results.
+    explanation: Titanium better.
 clinical_uses:
-  - name: Milled secondary telescopic crowns and framework of an implant-retained mandibular overdenture
-    use_context: PROSTHODONTIC
-    anatomical_site:
-      preferred_term: mandible (edentulous, two canine-region implants)
-      term:
-        id: UBERON:0001684
-        label: mandible
-    description: The overdenture framework, with its secondary telescopic crowns built in, is CAD/CAM-milled from a cobalt-chromium alloy block and fits over titanium primary crowns on two implants; the framework is then picked up into the patient's existing complete denture. The study's authors suggest CoCr where long-term proven durability and cost are priorities.
-    indications:
-      - Long-term proven durability and cost-effectiveness are priorities, as the authors suggest
-    evidence:
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: 'CoCr Group: The overdenture framework with integrated secondary telescopic crowns was milled from'
-        explanation: The use.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: a cobalt-chromium alloy block (Magnum H60, MESA ITALIA).
-        explanation: The alloy block, and its product.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: the framework was chairside picked up using autopolymerizing acrylic resin (Unifast Trad, GC, Japan), converting the denture into an implant-retained overdenture
-        explanation: How the framework joins the denture.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: All patients received two internal-connection implants (Superline II, Dentium, Korea; 3.6 × 14 mm) in the mandibular canine regions
-        explanation: Two implants in the mandibular canine regions.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: standard titanium conical primary crowns (abutments) with a 2° taper were CAD/CAM milled
-        explanation: The primary crowns the CoCr secondary crowns fit over.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: Twelve completely edentulous patients received two implants each.
-        explanation: Edentulous patients.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: OTHER
-        snippet: CoCr remains preferred when long-term proven durability and cost-effectiveness are priorities
-        explanation: The authors' suggested indication, from the discussion; not tested in the study.
+- name: Metal-ceramic crowns and fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: porcelain fused to predominantly base metal crown
+    term:
+      id: OHD:0000161
+      label: porcelain fused to predominantly base metal crown restoration procedure
+  description: Ceramic-veneered Co-Cr single crowns and fixed dental prostheses, including long-span and cantilever prostheses. In a Swedish laboratory survey (55% of 542 laboratories answered), 74% of responding laboratories used Co-Cr for tooth-supported fixed prostheses, mostly cast. The procedure term is the broad base metal one; OHD has no Co-Cr crown procedure.
+  evidence:
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to evaluate the 5-year clinical outcome for ceramic veneered cobalt-chromium (Co-Cr) fixed dental prostheses (FDPs) fitted in a private clinical setting.
+    explanation: Ceramic-veneered fixed dental prostheses.
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to evaluate the clinical performance of cobalt-chromium (Co-Cr) single crowns.
+    explanation: Single crowns.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to report the survival and complication rates of Co-Cr metal-ceramic FPDs and crowns followed over a 3- to 7-year period.
+    explanation: Metal-ceramic FPDs and crowns.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The FPDs had a mean of 9.7 units (range of 3-14).
+    explanation: Long spans.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of the FPDs, 32 were provided with a cantilever on 1 side (n=24) or both sides (n=8).
+    explanation: Cantilevers.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In total of 542 dental laboratories, 55% answered the questionnaires.
+    explanation: Response rate.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Most dental laboratories use Co-Cr in FP, 134 (74%) in FDP and 89(66%) in FIP.
+    explanation: Use by laboratories.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In tooth-supported prostheses the dominating technique was the cast technique while newer techniques as laser-sintering and milling were more commonly reported for implant-supported constructions.
+    explanation: Casting dominant for tooth-supported prostheses.
+- name: Implant-supported frameworks
+  use_context: PROSTHODONTIC
+  description: Soft-milled Co-Cr-ceramic full-arch screw-retained implant-supported prostheses. In the Swedish survey, 66% of responding laboratories used Co-Cr for implant-supported prostheses, where laser-sintering and milling were more commonly reported than for tooth-supported ones.
+  evidence:
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To retrospectively assess implant and prosthesis survival and success and patient satisfaction in edentulous patients treated with soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses (SCCSIPs) over a mean clinical follow-up period of 4 years.
+    explanation: Soft-milled full-arch implant prostheses.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Most dental laboratories use Co-Cr in FP, 134 (74%) in FDP and 89(66%) in FIP.
+    explanation: Use by laboratories.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In tooth-supported prostheses the dominating technique was the cast technique while newer techniques as laser-sintering and milling were more commonly reported for implant-supported constructions.
+    explanation: Laser-sintering and milling for implant-supported constructions.
+- name: Removable partial denture frameworks
+  use_context: PROSTHODONTIC
+  procedure:
+    preferred_term: removable partial denture procedure
+    term:
+      id: OHD:0000250
+      label: removable partial denture procedure
+  description: Cast Co-Cr is the established framework material; selective laser melted frameworks have been compared with cast ones in vitro.
+  evidence:
+  - reference: PMID:40555611
+    reference_title: 'Performance of polyetheretherketone (PEEK) versus cobalt chromium to fabricate removable partial denture frameworks: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The performance of cobalt chromium (Co-Cr) removable partial dentures (RPDs) is well established, but a comparison with the polyetheretherketone (PEEK) in terms of fit, retention, clinical performance, patient outcomes, and associated complications is lacking.
+    explanation: Co-Cr RPDs well established.
+  - reference: PMID:39117493
+    reference_title: Comparison between selective laser melted and cast removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Cast cobalt chromium (Co-Cr) frameworks for removable partial dentures may have undesirable micromechanical properties leading to clinical failures.
+    explanation: Cast Co-Cr RPD frameworks.
+- name: Milled secondary telescopic crowns and framework of an implant-retained mandibular overdenture
+  use_context: PROSTHODONTIC
+  anatomical_site:
+    preferred_term: mandible (edentulous, two canine-region implants)
+    term:
+      id: UBERON:0001684
+      label: mandible
+  description: The overdenture framework, with its secondary telescopic crowns built in, is CAD/CAM-milled from a cobalt-chromium alloy block and fits over titanium primary crowns on two implants; the framework is then picked up into the patient's existing complete denture. The study's authors suggest CoCr where long-term proven durability and cost are priorities.
+  indications:
+  - Long-term proven durability and cost-effectiveness are priorities, as the authors suggest
+  evidence:
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'CoCr Group: The overdenture framework with integrated secondary telescopic crowns was milled from'
+    explanation: The use.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: a cobalt-chromium alloy block (Magnum H60, MESA ITALIA).
+    explanation: The alloy block, and its product.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: the framework was chairside picked up using autopolymerizing acrylic resin (Unifast Trad, GC, Japan), converting the denture into an implant-retained overdenture
+    explanation: How the framework joins the denture.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All patients received two internal-connection implants (Superline II, Dentium, Korea; 3.6 × 14 mm) in the mandibular canine regions
+    explanation: Two implants in the mandibular canine regions.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: standard titanium conical primary crowns (abutments) with a 2° taper were CAD/CAM milled
+    explanation: The primary crowns the CoCr secondary crowns fit over.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twelve completely edentulous patients received two implants each.
+    explanation: Edentulous patients.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: CoCr remains preferred when long-term proven durability and cost-effectiveness are priorities
+    explanation: The authors' suggested indication, from the discussion; not tested in the study.
 clinical_performance:
-  - name: Marginal bone loss around implants under CoCr secondary telescopic crowns, 12 months
-    measure_type: OTHER
-    value: 0.48 ± 0.15
-    unit: mm
-    follow_up_years: 1.0
-    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures; patient as the unit of analysis
-    comparator: PEEK secondary telescopic crowns, 6 patients (0.45 ± 0.16 mm; p = 0.735)
-    description: Mean of mesial and distal bone loss, measured on standardized periapical radiographs from loading. No difference from PEEK at 6, 9 or 12 months. Within the CoCr group, bone loss increased significantly only from 9 to 12 months. None of the 24 implants in the trial failed. The trial was not powered to detect small differences.
-    evidence:
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: 'overall mean MBL showed no statistically significant difference between groups at ... or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
-        explanation: Overall (mean of mesial and distal) MBL at 12 months, CoCr against PEEK.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: The overall mean MBL showed no statistically significant difference between groups at 6 months
-        explanation: No difference at any time point.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: secondary crowns were fabricated from milled CoCr (n = 6 patients) or PEEK (n = 6 patients)
-        explanation: Group sizes.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: A sample size of six patients per group (12 implants per group) was chosen to provide preliminary data on feasibility, safety, and effect size for future definitive trials.
-        explanation: Pilot sample size, implants per group.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: Statistical analysis used the patient as the unit of analysis.
-        explanation: Unit of analysis.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: Standardized, parallel-technique periapical radiographs were taken at loading and each follow-up
-        explanation: How MBL was measured.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: the PEEK group exhibited significant bone loss during both the 6–9 and 9–12 month intervals, while the CoCr group reached significance only between 9–12 months
-        explanation: Time course in each group.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: none of the twenty-four implants showed any signs or ... symptoms of failure throughout the evaluation period (100% implant success rate).
-        explanation: No implant failed in either group.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: underpowered to detect small, potentially clinically relevant differences
-        explanation: The pilot was not powered for small differences.
-  - name: Peri-implant probing depth under CoCr secondary telescopic crowns, 12 months
-    measure_type: OTHER
-    value: 2.58 ± 0.58
-    unit: mm
-    follow_up_years: 1.0
-    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
-    comparator: PEEK secondary telescopic crowns, 6 patients (2.33 ± 0.41 mm; p = 0.411)
-    description: Probing depth rose from 1.50 ± 0.45 mm at baseline in the CoCr group, with no difference from PEEK at any time point.
-    evidence:
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: 'At baseline, the mean PD was ... and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
-        explanation: PD at 12 months.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: At baseline, the mean PD was 1.50 ± 0.45 mm in the CoCr group and 1.58 ± 0.38 mm in the PEEK group
-        explanation: Baseline PD.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: PD increased over time within groups but remained comparable between groups
-        explanation: No between-group difference.
-  - name: Plaque index around implants under CoCr secondary telescopic crowns, 12 months
-    measure_type: OTHER
-    value: median 1 (range 0 to 2), mean 1.00 ± 0.63
-    unit: modified Silness and Löe index (0 to 3)
-    follow_up_years: 1.0
-    population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
-    comparator: PEEK secondary telescopic crowns, 6 patients (median 1, range 0 to 1; mean 0.83 ± 0.41; p = 0.598)
-    description: Plaque index rose from 0 at baseline in both groups, with no difference between them at any time point.
-    evidence:
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: 'and at 12 months (CoCr median: 1, range 0–2, mean 1.00 ± 0.63; PEEK median: 1, range 0–1, mean 0.83 ± 0.41; p = 0.598).'
-        explanation: PI at 12 months.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: At baseline, the median PI score was 0 (range 0–0) in both groups (p = 1.000).
-        explanation: Baseline PI.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: PI was assessed using the modified Silness & Löe index (0–3).
-        explanation: The index.
-      - reference: DOI:10.1186/s40729-026-00690-6
-        reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
-        supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
-        snippet: PI scores also showed no significant inter-group differences
-        explanation: No between-group difference.
+- name: Metal-ceramic fixed dental prostheses, 5-year survival
+  measure_type: SURVIVAL_RATE
+  value: '92.8'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Retrospective private-practice study, 149 patients with 201 FDPs (1,135 units); 122 patients followed for 5 years
+  description: Cumulative survival; cumulative success was 83.8%. Caries and cement failure were the most frequent complications (each 5% of FDPs). Cohesive ceramic fractures occurred in 7 FDPs (3.5%), and no adhesive ceramic fractures.
+  evidence:
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to evaluate the 5-year clinical outcome for ceramic veneered cobalt-chromium (Co-Cr) fixed dental prostheses (FDPs) fitted in a private clinical setting.
+    explanation: Study.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 149 patients with 201 FDPs, 1,135 units, and 743 abutment teeth were recorded.
+    explanation: Population.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of the 149 patients, 122 (82%) were followed for 5 years.
+    explanation: Follow-up.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The 5-year cumulative rates for success and survival were 83.8% and 92.8%, respectively.
+    explanation: Survival and success.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The most frequent were caries (6.7% of patients, 5% of FDPs, 2.2% of abutments) and cement failure (6.7% of patients, 5% of FDPs, 3.1% of abutments).
+    explanation: Complications.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Cohesive ceramic fractures occurred in only 7 FDPs (3.5% of FDPs, 0.7% of units).
+    explanation: Ceramic fractures.
+  - reference: PMID:23837165
+    reference_title: A 5-year retrospective study of cobalt-chromium-based fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No adhesive ceramic fractures were recorded.
+    explanation: No adhesive fractures.
+- name: Single crowns, 5-year survival
+  measure_type: SURVIVAL_RATE
+  value: '90.3'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Retrospective private-practice study, 90 crowns in 55 patients; 6 patients (8 crowns) dropped out
+  description: Cumulative survival. Fifteen crowns or abutment teeth (17%) had a complication and 8 (9%) failed; 3 crowns (3%) had complications related to the crown material.
+  evidence:
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to evaluate the clinical performance of cobalt-chromium (Co-Cr) single crowns.
+    explanation: Study.
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Ninety restorations were placed in 55 patients, and follow-up examinations were performed annually for 5 years.
+    explanation: Population.
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Six patients (8 crowns) were regarded as dropouts.
+    explanation: Dropouts.
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: During the follow-up period, 15 (17%) crowns/abutment teeth experienced some type of complication; 8 (9%) of these were regarded as failures.
+    explanation: Complications and failures.
+  - reference: PMID:22930770
+    reference_title: A 5-year retrospective study of cobalt-chromium-based single crowns inserted in a private practice.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The cumulative survival rate was estimated at 90.3% over 5 years, though only 3 (3%) crowns had complications that could be related to the crown material.
+    explanation: Survival.
+- name: Ceramic fracture of long-span metal-ceramic FPDs, 3 to 7 years
+  measure_type: COMPLICATION_RATE
+  value: '17.6'
+  unit: '% of FPDs'
+  follow_up_years: 4.25
+  population: Retrospective study, 42 patients with 51 FPDs (mean 9.7 units) and 12 crowns; abutments of questionable prognosis, advanced chronic periodontitis, or positive prognosis
+  description: Nine FPDs had ceramic fractures; 15 of the 21 fractured units were in 3 patients with bruxing habits. Six FPDs (12%) were completely or partially removed and 1 framework fractured. Mean observation 51 months (range 28 to 82), recorded as 4.25 years.
+  evidence:
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this retrospective study was to report the survival and complication rates of Co-Cr metal-ceramic FPDs and crowns followed over a 3- to 7-year period.
+    explanation: Study.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The study included 42 patients with a total of 51 FPDs and 12 single crowns assigned to 1 of 3 groups.
+    explanation: Population.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The 3 groups comprised patients with abutment teeth with a questionable prognosis (n=10), advanced chronic periodontitis (n=19), or abutment teeth with a positive prognosis (n=13).
+    explanation: Prognosis groups.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The FPDs had a mean of 9.7 units (range of 3-14).
+    explanation: Span.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The mean observation time was 51 months (range of 28-82).
+    explanation: Observation time.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Six (12%) FPDs were completely or partially removed during the observation period, 1 framework fractured, and 9 (17.6%) FPDs had ceramic fractures.
+    explanation: Ceramic fractures and removals.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen of the 21 fractured FPD units were related to FPDs that were placed in 3 patients with bruxing habits.
+    explanation: Bruxism.
+- name: Soft-milled Co-Cr-ceramic full-arch implant prostheses, prosthesis survival
+  measure_type: SURVIVAL_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 4.0
+  population: Retrospective study, 21 edentulous patients aged 47 to 80 with 27 prostheses (210 implants, 349 crown units); mean follow-up 4 years
+  description: Cumulative prosthesis survival; implant survival was 98.6%. Porcelain fracture affected 0.6% and chipping 4% of crown units, and 66.7% of prostheses had no technical complication.
+  evidence:
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To retrospectively assess implant and prosthesis survival and success and patient satisfaction in edentulous patients treated with soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses (SCCSIPs) over a mean clinical follow-up period of 4 years.
+    explanation: Study and mean follow-up.
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty-one edentulous patients, aged 47-80 years, underwent restoration with 27 SCCSIPs (210 implants, 349 crown units).
+    explanation: Population.
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The cumulative survival rate was 98.6% and 100% for implants and prostheses, respectively.
+    explanation: Survival.
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Porcelain fracture was the only major technical complication (0.6% of crown units), while the only minor technical complication was porcelain chipping (4% of crown units), which required only polishing.
+    explanation: Porcelain complications.
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Overall, 66.7% of the prostheses were free of technical complications.
+    explanation: Free of technical complications.
+- name: Metal-based removable partial dentures, median survival
+  measure_type: MEDIAN_SURVIVAL_TIME
+  value: '73'
+  unit: months
+  population: Retrospective health-record study, 1893 RPDs in 1246 adult patients, median follow-up 21.8 months
+  comparator: Acrylic RPDs, median survival 45 months
+  description: The abstract says metal-based; the title identifies them as cobalt-chromium RPDs. Metal base was a factor associated with longer survival.
+  evidence:
+  - reference: PMID:39029614
+    reference_title: Longevity of acrylic and cobalt-chromium removable partial dentures-A ten-year retrospective survival analysis of 1246 denture-wearing patients.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: to assess the survival rates of removable partial dentures (RPDs) and identify factors impacting their longevity.
+    explanation: Objective.
+  - reference: PMID:39029614
+    reference_title: Longevity of acrylic and cobalt-chromium removable partial dentures-A ten-year retrospective survival analysis of 1246 denture-wearing patients.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: electronic health records were retrieved of patients aged ≥18 who received RPDs between 2010 - 2021 with a follow-up of ≥ three months.
+    explanation: Population.
+  - reference: PMID:39029614
+    reference_title: Longevity of acrylic and cobalt-chromium removable partial dentures-A ten-year retrospective survival analysis of 1246 denture-wearing patients.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 1893 RPDs from 1246 patients were included, with a median follow-up of 21.8 months (range from 3 to 131.3 months).
+    explanation: Sample and follow-up.
+  - reference: PMID:39029614
+    reference_title: Longevity of acrylic and cobalt-chromium removable partial dentures-A ten-year retrospective survival analysis of 1246 denture-wearing patients.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Metal-based dentures, dual arch restoration, and increased maintenance positively impact the survival of RPDs.
+    explanation: Metal base and longer survival. The abstract says metal-based; only the title names cobalt-chromium.
+  - reference: PMID:39029614
+    reference_title: Longevity of acrylic and cobalt-chromium removable partial dentures-A ten-year retrospective survival analysis of 1246 denture-wearing patients.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Metal-based RPDs had a median survival of 73 months (95%CI: 70 - 82) versus 45 months (95% CI: 37-67) for acrylic ones.'
+    explanation: Median survival. The abstract says metal-based; only the title names cobalt-chromium.
+- name: Marginal bone loss around implants under CoCr secondary telescopic crowns, 12 months
+  measure_type: OTHER
+  value: 0.48 ± 0.15
+  unit: mm
+  follow_up_years: 1.0
+  population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures; patient as the unit of analysis
+  comparator: PEEK secondary telescopic crowns, 6 patients (0.45 ± 0.16 mm; p = 0.735)
+  description: Mean of mesial and distal bone loss, measured on standardized periapical radiographs from loading. No difference from PEEK at 6, 9 or 12 months. Within the CoCr group, bone loss increased significantly only from 9 to 12 months. None of the 24 implants in the trial failed. The trial was not powered to detect small differences.
+  evidence:
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'overall mean MBL showed no statistically significant difference between groups at ... or 12 months (CoCr: 0.48 ± 0.15 mm, PEEK: 0.45 ± 0.16 mm; p = 0.735).'
+    explanation: Overall (mean of mesial and distal) MBL at 12 months, CoCr against PEEK.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The overall mean MBL showed no statistically significant difference between groups at 6 months
+    explanation: No difference at any time point.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: secondary crowns were fabricated from milled CoCr (n = 6 patients) or PEEK (n = 6 patients)
+    explanation: Group sizes.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A sample size of six patients per group (12 implants per group) was chosen to provide preliminary data on feasibility, safety, and effect size for future definitive trials.
+    explanation: Pilot sample size, implants per group.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Statistical analysis used the patient as the unit of analysis.
+    explanation: Unit of analysis.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Standardized, parallel-technique periapical radiographs were taken at loading and each follow-up
+    explanation: How MBL was measured.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: the PEEK group exhibited significant bone loss during both the 6–9 and 9–12 month intervals, while the CoCr group reached significance only between 9–12 months
+    explanation: Time course in each group.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: none of the twenty-four implants showed any signs or ... symptoms of failure throughout the evaluation period (100% implant success rate).
+    explanation: No implant failed in either group.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: underpowered to detect small, potentially clinically relevant differences
+    explanation: The pilot was not powered for small differences.
+- name: Peri-implant probing depth under CoCr secondary telescopic crowns, 12 months
+  measure_type: OTHER
+  value: 2.58 ± 0.58
+  unit: mm
+  follow_up_years: 1.0
+  population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
+  comparator: PEEK secondary telescopic crowns, 6 patients (2.33 ± 0.41 mm; p = 0.411)
+  description: Probing depth rose from 1.50 ± 0.45 mm at baseline in the CoCr group, with no difference from PEEK at any time point.
+  evidence:
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'At baseline, the mean PD was ... and 12 months (CoCr: 2.58 ± 0.58 mm, PEEK: 2.33 ± 0.41 mm; p = 0.411).'
+    explanation: PD at 12 months.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At baseline, the mean PD was 1.50 ± 0.45 mm in the CoCr group and 1.58 ± 0.38 mm in the PEEK group
+    explanation: Baseline PD.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: PD increased over time within groups but remained comparable between groups
+    explanation: No between-group difference.
+- name: Plaque index around implants under CoCr secondary telescopic crowns, 12 months
+  measure_type: OTHER
+  value: median 1 (range 0 to 2), mean 1.00 ± 0.63
+  unit: modified Silness and Löe index (0 to 3)
+  follow_up_years: 1.0
+  population: Pilot randomized trial, 6 completely edentulous patients (12 implants) with two-implant mandibular overdentures
+  comparator: PEEK secondary telescopic crowns, 6 patients (median 1, range 0 to 1; mean 0.83 ± 0.41; p = 0.598)
+  description: Plaque index rose from 0 at baseline in both groups, with no difference between them at any time point.
+  evidence:
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'and at 12 months (CoCr median: 1, range 0–2, mean 1.00 ± 0.63; PEEK median: 1, range 0–1, mean 0.83 ± 0.41; p = 0.598).'
+    explanation: PI at 12 months.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At baseline, the median PI score was 0 (range 0–0) in both groups (p = 1.000).
+    explanation: Baseline PI.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: PI was assessed using the modified Silness & Löe index (0–3).
+    explanation: The index.
+  - reference: DOI:10.1186/s40729-026-00690-6
+    reference_title: A randomized controlled pilot trial comparing peri-implant tissue health beneath CAD/CAM-milled PEEK versus cobalt-chromium telescopic crowns for mandibular overdentures
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: PI scores also showed no significant inter-group differences
+    explanation: No between-group difference.
+adverse_effects:
+- name: Cobalt and chromium hypersensitivity
+  effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+  effect_term:
+    preferred_term: allergic reaction to a cobalt-chromium dental alloy
+    term:
+      id: MONDO:0006525
+      label: allergic contact dermatitis
+  frequency: Rare, per one systematic review; prevalence of dental metal allergy is not estimable from current studies
+  description: A systematic review found that Co-Cr rarely caused sensitization, irritation or allergic reactions in vivo, mainly in people allergic to cobalt or chromium. A review of dental metal allergy names cobalt and chromium among the offending metals but could not estimate prevalence. In one clinical series of Co-Cr FPDs, no patient reported adverse reactions to the material. Bound to the broad allergic contact dermatitis term, as on the Metal record.
+  evidence:
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Regarding the in vivo studies, it appeared that Co-Cr could rarely cause sensitization, irritation, and allergic reactions.
+    explanation: Rare reactions.
+  - reference: PMID:36079183
+    reference_title: 'Toxicological Risks of the Cobalt-Chromium Alloys in Dentistry: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Reactions were mainly observed for people allergic to Co or Cr.
+    explanation: People allergic to Co or Cr.
+  - reference: PMID:42106203
+    reference_title: 'Prevalence of metal allergy in patients treated with intraoral prostheses and restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Specific offending metals were nickel, gold, palladium, cobalt, chromium, elemental mercury, organic mercury, inorganic mercury, dental amalgam, silver, platinum, copper, zinc, tin, and indium.
+    explanation: Cobalt and chromium among offending metals. The review covers all dental metals, not Co-Cr alloys.
+  - reference: PMID:42106203
+    reference_title: 'Prevalence of metal allergy in patients treated with intraoral prostheses and restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A high heterogeneity between studies (I²=97.1%, τ²=0.0575, Q-test P<.001), a wide 95% prediction interval (3% to 91%), and a lack of clinically relevant data made it difficult to estimate the prevalence of DMA.
+    explanation: Prevalence not estimable. Covers all dental metals.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No patients reported adverse reactions to the material.
+    explanation: No adverse reactions reported.
+- name: Cobalt and chromium ion release and cytotoxicity
+  effect_category: TOXICITY
+  description: Projected from laboratory and animal tests, not observed clinically. Co-Cr immersed in artificial saliva for six months released cobalt and chromium ions, peaking at three months. The released ions reduced fibroblast viability and raised inflammatory markers in cell culture, and in mice impaired hepatic and renal function. Chromium release rose about 25-fold in acid in a separate corrosion study.
+  evidence:
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Co-Cr alloy specimens were subjected to a six-month immersion test in artificial saliva, followed by quantification of released ions via Inductively Coupled Plasma Mass Spectrometry.
+    explanation: Immersion test.
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Results revealed a progressive release of Co and Cr ions, peaking at three months.
+    explanation: Ion release.
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Cytotoxicity was assessed in human fibroblast cells, and systemic toxicity was evaluated in male mice (n = 20), divided into control and Co-Cr alloy released ions treated groups.
+    explanation: Fibroblasts and mice.
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The cytotoxicity assay showed reduced fibroblast viability accompanied by a 2-fold upregulation of the pro-apoptotic marker (Bax) and tumor necrosis factor-alpha, along with a 5-fold increase in interleukin-6 expression.
+    explanation: Cytotoxicity.
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Serum biochemical markers revealed impaired hepatic and renal function, accompanied by dyslipidemia.
+    explanation: Systemic effects in mice.
+  - reference: PMID:41501222
+    reference_title: 'Toxicological Assessment of Cobalt-Chromium Dental Alloys: Ion Release, Cytotoxicity, and Possible Systemic Effects.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Overall, Co-Cr alloy released ions elicit cytotoxic, oxidative, and inflammatory responses at both cellular and systemic levels.
+    explanation: Conclusion.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Among the analyzed elements, only chromium showed a statistically significant difference between media (p < 0.05), with an approximately 25-fold-higher release in acidic conditions compared with the fluoride medium, confirming the predominant role of proton-induced destabilization of the protective Cr2O3 passive film.
+    explanation: Chromium release in acid.
+- name: Ceramic veneer fracture
+  effect_category: MECHANICAL_FAILURE
+  description: Ceramic fracture and chipping of the veneering porcelain on Co-Cr frameworks. In long-span FPDs, 9 of 51 FPDs had ceramic fractures, most of the fractured units in patients with bruxing habits; in full-arch implant prostheses, porcelain fracture affected 0.6% and chipping 4% of crown units.
+  evidence:
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The study included 42 patients with a total of 51 FPDs and 12 single crowns assigned to 1 of 3 groups.
+    explanation: 51 FPDs.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Six (12%) FPDs were completely or partially removed during the observation period, 1 framework fractured, and 9 (17.6%) FPDs had ceramic fractures.
+    explanation: Ceramic fractures.
+  - reference: PMID:17631169
+    reference_title: 'A clinical evaluation of cobalt-chromium metal-ceramic fixed partial dentures and crowns: A three- to seven-year retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen of the 21 fractured FPD units were related to FPDs that were placed in 3 patients with bruxing habits.
+    explanation: Bruxism.
+  - reference: PMID:33616806
+    reference_title: 'Survival and success rates of soft-milled cobalt-chromium-ceramic full-arch screw-retained implant-supported prostheses: a 2- to 7-year follow-up retrospective study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Porcelain fracture was the only major technical complication (0.6% of crown units), while the only minor technical complication was porcelain chipping (4% of crown units), which required only polishing.
+    explanation: Fracture and chipping.
+regulatory_status:
+- agency: FDA
+  status: EXEMPT
+  regulation_number: '872.3710'
+  regulation_title: Base metal alloy
+  device_class: CLASS_II
+  product_codes:
+  - EJH
+  pathways:
+  - EXEMPT_510K
+  special_controls:
+  - 'Class II Special Controls Guidance Document: Dental Base Metal Alloys'
+  identification: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+  approved_uses:
+  - name: Fabrication of cast crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  - name: Fabrication of porcelain-fused-to-metal crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3710
+  evidence:
+  - reference: CFR:872.3710
+    reference_title: 21 CFR 872.3710 Base metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: 'Identification paragraph (a): names chromium and cobalt.'
+  - reference: CFR:872.3710
+    reference_title: 21 CFR 872.3710 Base metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Classification. Class II (special controls).
+    explanation: 'Classification paragraph (b): class II with special controls.'
+  - reference: CFR:872.3710
+    reference_title: 21 CFR 872.3710 Base metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
+    explanation: 'Paragraph (b): 510(k)-exempt subject to 872.9.'
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3710
+    reference_title: FDA Product Classification Database, regulation 872.3710
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EJH Base metal alloy 2 872.3710
+    explanation: Product code on 2026-09-04. The verification dates are inherited from Predominantly base metal, not checked again for this record.
+  notes: The regulation's identification names cobalt and chromium among the base metals, and its uses are cast and porcelain-fused-to-metal crown and bridge restorations. It does not name removable partial denture frameworks or implant frameworks; see the discussion regulation-frameworks-cobalt-chromium.
+standards:
+- identifier: ISO 9693
+  organization: ISO
 products:
-  - name: Magnum H60
-    manufacturer: MESA ITALIA
-    description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. No 510(k) record was looked up.
+- name: Magnum H60
+  manufacturer: MESA ITALIA
+  description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. No 510(k) record was looked up.
+discussions:
+- discussion_id: composition-cobalt-chromium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: No source read gives the proportions of cobalt, chromium, molybdenum or tungsten in dental Co-Cr alloys, and more than 30 different Co-Cr alloys are in use in fixed prosthodontics (PMID:29242813). A source stating composition ranges, or the composition of the commonly used alloys, would fill the composition entries.
+  rationale: The alloys vary, so a single composition cannot be recorded without a source.
+  evidence:
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: More than 30 different Co-Cr alloys were reported as being used in FP.
+    explanation: Many alloys in use.
+  - reference: PMID:29242813
+    reference_title: Cobalt-chromium alloys in fixed prosthodontics in Sweden.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The laboratories used Co-Cr alloys of various compositions in the prostheses, 35 for FDP and 30 for FIP.
+    explanation: Various compositions.
+- discussion_id: manufacturing-route-cobalt-chromium
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - properties
+  - setting_mechanisms
+  prompt: Which manufacturing route is best? Laser-melted and presintered milled Co-Cr had higher mechanical properties than milled or cast Co-Cr (PMID:37355405), and selective laser melted Co-Cr was tougher than cast (PMID:39117493). Bond strength to porcelain did not differ between casting and selective laser melting (PMID:39185809). But additively manufactured Co-Cr may be more susceptible to localized corrosion than CAD/CAM-machined material (PMID:42072200). All of these are in vitro.
+  rationale: Laboratory results point in different directions for the newer routes, and no clinical comparison was read.
+  evidence:
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mechanical properties depend on the manufacturing technique used; the laser-melted and presintered Co-Cr specimens demonstrated the highest mechanical properties, followed by the milled and cast groups.
+    explanation: Mechanical ranking.
+  - reference: PMID:39117493
+    reference_title: Comparison between selective laser melted and cast removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The SLM alloy underwent more flexure before permanent deformation, withstood greater stresses, and had greater failure stress predictability than cast alloy.
+    explanation: SLM against cast.
+  - reference: PMID:39185809
+    reference_title: Bond strength and interfacial analysis of six CoCr alloys made by conventional casting and selective laser melting.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No statistically significant differences were identified in metal-ceramic bond strength either among materials or between manufacturing processes.
+    explanation: Bond strength.
+  - reference: PMID:42072200
+    reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Although additive manufacturing technologies (SLM/DMLS) enable highly accurate and customized prosthetic designs, rapid solidification and microstructural heterogeneities may increase susceptibility to localized corrosion compared with more homogeneous CAD/CAM materials.
+    explanation: Localized corrosion.
+- discussion_id: regulation-frameworks-cobalt-chromium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - regulatory_status
+  prompt: 21 CFR 872.3710 covers base metal alloys for cast or porcelain-fused-to-metal crown and bridge restorations. Its identification does not name removable partial denture frameworks or implant-supported frameworks, and no other regulation was checked for Co-Cr used in them. A 510(k) or classification record for a Co-Cr framework alloy would show the route.
+  rationale: Guessing the device type for these uses would be worse than recording none.
+notes: 'Term. The OHD label is quoted exactly, including its misspelling (resotration).
+
+  Composition. Cobalt, chromium, molybdenum and tungsten are bound to CHEBI atom terms; no proportions are recorded (see the composition discussion).
+
+  Fabrication routes. Casting, milling and laser melting (selective laser melting and direct metal laser sintering) are each tied to the source that reports them: PMID:37355405, PMID:42072200, PMID:39185809, PMID:39117493, PMID:29242813 and, for milled overdenture frameworks, the pilot trial DOI:10.1186/s40729-026-00690-6.
+
+  Products. Magnum H60 (MESA ITALIA) is kept from the stub. Wirobond 280, Wirobond C, Cara SLM and Cara Milled are named as commonly used alloys in the Swedish survey (PMID:29242813), but no 510(k) was looked up, so they are not listed as products.
+
+  Standards. ISO 9693 is recorded because PMID:39185809 tested bond strength to it; no year is given because the source gives none. ISO 22674, recorded on the parent, is not repeated: no source read names it for Co-Cr.
+
+  Regulatory. The 872.3710 entry follows Predominantly base metal: class II and 510(k)-exempt subject to 872.9, recorded as EXEMPT. The product code evidence is inherited from that record.'
+parents:
+- OHD:0000156
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Cobalt_Chromium_Metal.
-  - timestamp: '2026-12-01T18:13:54+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
-  - timestamp: '2026-12-01T18:13:55+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
-  - timestamp: '2026-12-01T18:13:56+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:13:58+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:13:59+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:14:01+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:14:02+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:14:03+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:14:05+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
-  - timestamp: '2026-12-01T18:14:06+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:07+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:08+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:09+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:10+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:11+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:13+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:14+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:15+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
-  - timestamp: '2026-12-01T18:14:16+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
-  - timestamp: '2026-12-01T18:14:17+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
-  - timestamp: '2026-12-01T18:14:18+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
-  - timestamp: '2026-12-01T18:14:20+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
-  - timestamp: '2026-12-01T18:14:21+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
-  - timestamp: '2026-12-01T18:14:22+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
-  - timestamp: '2026-12-01T18:14:23+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
-  - timestamp: '2026-12-01T18:14:32+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: From DOI:10.1186/s40729-026-00690-6 (pilot RCT, 12 months), added a clinical use (milled secondary telescopic crowns of an implant-retained mandibular overdenture), three clinical performance entries (marginal bone loss, probing depth, plaque index, against PEEK), the Magnum H60 product, and two sentences to the description. Quotes signed into reference_excerpts.
-updated_date: '2026-12-01'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Cobalt_Chromium_Metal.
+- timestamp: '2026-12-01T18:13:54+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
+- timestamp: '2026-12-01T18:13:55+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to description.
+- timestamp: '2026-12-01T18:13:56+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:13:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:13:59+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:14:01+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:14:02+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:14:03+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:14:05+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_uses[0].
+- timestamp: '2026-12-01T18:14:06+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:07+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:08+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:09+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:10+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:11+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:14+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:15+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[0].
+- timestamp: '2026-12-01T18:14:16+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+- timestamp: '2026-12-01T18:14:17+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+- timestamp: '2026-12-01T18:14:18+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[1].
+- timestamp: '2026-12-01T18:14:20+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+- timestamp: '2026-12-01T18:14:21+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+- timestamp: '2026-12-01T18:14:22+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+- timestamp: '2026-12-01T18:14:23+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00690-6 to clinical_performance[2].
+- timestamp: '2026-12-01T18:14:32+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: From DOI:10.1186/s40729-026-00690-6 (pilot RCT, 12 months), added a clinical use (milled secondary telescopic crowns of an implant-retained mandibular overdenture), three clinical performance entries (marginal bone loss, probing depth, plaque index, against PEEK), the Magnum H60 product, and two sentences to the description. Quotes signed into reference_excerpts.
+- timestamp: '2026-12-07T04:18:40+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: rewrote the description with evidence, added synonyms, fabrication routes, composition (Co, Cr, Mo, W), six properties, three clinical uses beside the stub''s overdenture use, five clinical performance rows beside the stub''s three, three adverse effects, the 872.3710 entry (EXEMPT, with identification and class quotes), ISO 9693, and three discussions (composition gap, manufacturing route, regulation for frameworks). Set to PROPOSED.'
+updated_date: '2026-12-07'
