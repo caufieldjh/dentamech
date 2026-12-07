@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: commercially_pure_titanium
+  path: kb/materials/commercially_pure_titanium.yaml
+session:
+  id: 2026-12-07T032213Z-claude-code-c1e9f5
+  timestamp: '2026-12-07T03:22:13Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Commercially pure titanium from stub to PROPOSED
+  details: 'Read 25 PubMed abstracts, cited 16. Added description with evidence, synonyms, fabrication
+    routes (casting, milling, additive manufacturing), composition (titanium, grades 2 and 4 named), seven
+    properties (corrosion in saliva by pH, biocompatibility, strength against Ti-6Al-4V, castability 108
+    um margin deficiency, cast fit, alpha-case layer, porcelain bond), four clinical uses, two comparison
+    rows (TiZr narrow implants, CoCr dentures), three adverse effects (hypersensitivity, PARTIAL; debris
+    toxicity; clasp retention loss and fracture), the 872.3640 entry inherited from Titanium, and three
+    discussions: a knowledge gap on grade limits and ASTM F67 or ISO 5832-2 (no source read names them),
+    a knowledge gap on the regulation for cp-Ti restorations (872.3710 names nickel, chromium and cobalt,
+    not titanium), and the cp-Ti against alloys controversy.'
