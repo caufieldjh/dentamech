@@ -631,6 +631,31 @@ DOI:10.1016/s0109-5641(03)00002-2	2026-12-04	ACCEPT	Fracture toughness of dental
 DOI:10.11607/ijp.9633	2026-12-04	ACCEPT	Single crown survival meta-analysis by ceramic family; densely sintered zirconia and alumina rows.	polycrystalline_ceramic	
 DOI:10.1016/j.cden.2024.11.001	2026-12-04	REJECT	Overview of dental ceramics whose abstract has no statement specific to polycrystalline ceramics to quote.		
 DOI:10.3390/ma16247541	2026-12-04	ACCEPT	Narrative review; quoted for ATZ abutment use and survival, moved from the polycrystalline ceramic record at review.	alumina_toughened_zirconia_ceramic	
+DOI:10.1016/j.dental.2014.10.002	2026-12-07	ACCEPT	Names cp-Ti grades 2 and 4 against grade 5 and reports lower strength of cp-Ti and a stronger modified grade 4.	commercially_pure_titanium	
+DOI:10.1016/j.msec.2016.01.032	2026-12-07	ACCEPT	Review comparing cp-Ti and Ti6Al4V: dental versus orthopaedic use, corrosion, osseointegration, bacterial colonisation.	commercially_pure_titanium	
+DOI:10.1016/j.msec.2016.10.025	2026-12-07	ACCEPT	Review on replacing cp-Ti implants with alloys; used for the alloy controversy and mechanical comparison.	commercially_pure_titanium	
+DOI:10.1111/cid.12527	2026-12-07	ACCEPT	Systematic review comparing cp-Ti and TiZr narrow implants at one year; recorded as a comparison row.	commercially_pure_titanium	
+DOI:10.1563/aaid-joi-d-11-00054	2026-12-07	ACCEPT	Electrochemical study of cp-Ti in artificial saliva across pH; corrosion resistance row.	commercially_pure_titanium	
+DOI:10.4103/njms.njms_39_24	2026-12-07	ACCEPT	MTT cytotoxicity of grade II cp-Ti against alloys and alloying elements; biocompatibility and grade.	commercially_pure_titanium	
+DOI:10.1016/j.jmbbm.2021.104715	2026-12-07	ACCEPT	States grade 2 is the usual implant grade; used for grade and implant use only, not the grain-refinement result.	commercially_pure_titanium	
+DOI:10.1016/s0022-3913(07)60143-7	2026-12-07	ACCEPT	Castability of cp-Ti crowns against two Ni-Cr alloys, with numbers.	commercially_pure_titanium	
+PMID:17211501	2026-12-07	ACCEPT	Marginal fit of cast cp-Ti and Ti-6Al-4V crowns and bridges.	commercially_pure_titanium	
+DOI:10.1016/j.prosdent.2007.01.005	2026-12-07	ACCEPT	Alpha-case reaction layer thickness of pure titanium castings by investment type.	commercially_pure_titanium	
+DOI:10.2186/jpr.jpr_d_25_00209	2026-12-07	ACCEPT	cp-Ti removable partial denture frameworks made by casting, milling and laser melting; pores and accuracy.	commercially_pure_titanium	
+DOI:10.5005/jp-journals-10024-1031	2026-12-07	ACCEPT	In vitro clasp retention and fracture risk of cp-Ti frameworks against CoCr and NiCrTi.	commercially_pure_titanium	
+PMID:20140045	2026-12-07	ACCEPT	Small clinical comparison of pure titanium and CoCr dentures; abstract gives no rates.	commercially_pure_titanium	
+DOI:10.1002/kjm2.12157	2026-12-07	ACCEPT	Porcelain bond to grade II cp-Ti under different firing atmospheres.	commercially_pure_titanium	
+DOI:10.2186/jpr.jpr_d_25_00255	2026-12-07	ACCEPT	Systematic review of titanium implant hypersensitivity; cited as partial because grade is not separated.	commercially_pure_titanium	
+DOI:10.1007/s00784-021-03785-z	2026-12-07	ACCEPT	Integrative review of cp-Ti debris effects on peri-implant cells; toxicity adverse effect.	commercially_pure_titanium	
+DOI:10.1111/j.1708-8208.2009.00232.x	2026-12-07	REJECT	Milled titanium frameworks without a stated grade, and the survival sentence is ambiguous; better on the parent record.	commercially_pure_titanium	
+DOI:10.4012/dmj.8.175	2026-12-07	REJECT	Redundant with the alpha-case study already cited; adds no clinical information.	commercially_pure_titanium	
+DOI:10.1093/rb/rbx027	2026-12-07	REJECT	About binary titanium alloys, not commercially pure titanium.	commercially_pure_titanium	
+DOI:10.1007/s42242-021-00170-3	2026-12-07	REJECT	Broad biomedical titanium review that does not separate cp-Ti in the abstract.	commercially_pure_titanium	
+DOI:10.1016/j.heliyon.2024.e30108	2026-12-07	REJECT	About additively manufactured titanium implants generally; no cp-Ti specific finding.	commercially_pure_titanium	
+DOI:10.1155/2022/4575416	2026-12-07	REJECT	Galvanic corrosion review whose cp-Ti recommendation is ambiguously worded; not usable as a quote.	commercially_pure_titanium	
+DOI:10.1186/s40729-024-00578-3	2026-12-07	REJECT	Narrative review pooling cp-Ti and alloys; the hypersensitivity systematic review covers the same point.	commercially_pure_titanium	
+DOI:10.3897/folmed.67.e152720	2026-12-07	REJECT	Narrative review abstract with no cp-Ti specific finding beyond what other sources give.	commercially_pure_titanium	
+DOI:10.1186/s40729-025-00639-1	2026-12-07	REJECT	Osseointegration theory review; only a general gold-standard statement for titanium and alloys.	commercially_pure_titanium	
 DOI:10.14219/jada.archive.2003.0054	2026-12-07	ACCEPT	Developers' in vitro report of the nanomeric and nanocluster fillers: strength, three-body wear and polish retention against hybrids and microfills.	nano_filled_resin_based_composite	
 PMID:14753340	2026-12-07	ACCEPT	Profilometry after polishing separating the nanomer and nanocluster versions of Filtek Supreme from other aesthetic materials.	nano_filled_resin_based_composite	
 DOI:10.1016/j.dental.2005.12.003	2026-12-07	ACCEPT	Filler and mechanical comparison of nanofilled with hybrid and microfilled composites; its nanofilled group includes Grandio, so used as partial.	nano_filled_resin_based_composite	

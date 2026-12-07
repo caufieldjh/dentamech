@@ -1,19 +1,688 @@
 id: OHD:0001086
 name: Commercially pure titanium
-description: A titanium dental restoration material that contain pure titanium with minimum impurities.
+description: Commercially pure titanium (cp-Ti), studied in dentistry in grades such as grade 2 and grade 4, is conventionally the titanium of dentistry, while the alloy Ti-6Al-4V predominates in orthopaedics. It is used for endosseous implants, is cast into crowns and fixed partial dentures, and is cast, milled or laser-melted into removable partial denture frameworks. It resists corrosion and is biocompatible, but it has lower mechanical strength than Ti-6Al-4V, and its castability is a concern. Its submicron and nano-scale particles provoke inflammatory responses in cell culture, and hypersensitivity to titanium implants is reported as rare.
+description_evidence:
+- reference: PMID:25458351
+  reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Bars, discs and dental implants made with Ti G2, G4, G5 and G4 Hard were used.
+  explanation: Grades 2 and 4 of cp Ti, alongside Ti-6Al-4V (grade 5), in implant studies.
+- reference: PMID:34365095
+  reference_title: Fatigue properties of UFG Ti grade 2 dental implant vs. conventionally tested smooth specimens.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Mechanical properties of pure Ti grade 2, usually used for dental implant production, were shown to be significantly improved due to intensive grain refinement via Conform SPD.
+  explanation: Grade 2 as the grade usually used for implant production.
+- reference: PMID:26952502
+  reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: 'Although the chemical composition and topography are considered important, the mechanical properties of the material and the loading conditions in the host have, conventionally, influenced material selection for different clinical applications: predominantly Ti6Al4V in orthopaedics while cp-Ti in dentistry.'
+  explanation: cp-Ti conventionally chosen in dentistry, Ti6Al4V in orthopaedics.
+- reference: PMID:41850866
+  reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'This study compared the shape accuracy, surface roughness, microstructure, and internal pores of CP-Ti RPD frameworks prepared using four CAD-CAM fabrication methods: (1) Ti-resin: casting from a three-dimensional (3D)-printed resin pattern; (2) Ti-wax: casting from a milled wax pattern; (3) Ti-milling: direct milling from a CP-Ti disc; and (4) Ti-SLM: selective laser melting.'
+  explanation: Cast, milled and selective laser melted cp-Ti frameworks.
+- reference: PMID:17211501
+  reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+  explanation: Cast cp-Ti crowns and three-unit fixed partial dentures.
+- reference: PMID:26952502
+  reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+  explanation: Corrosion resistance and biocompatibility.
+- reference: PMID:25458351
+  reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
+  explanation: Lower mechanical strength of cp Ti than Ti-6Al-4V.
+- reference: PMID:18061738
+  reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Titanium is the most biocompatible metal available for dental casting; however, there is great concern about its castability since this aspect of a casting metal/alloy has direct influence on the marginal fit of dental crowns.
+  explanation: Concern about castability.
+- reference: PMID:33616805
+  reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Submicron and nano-scale cp Ti particles altered the behavior of cells in culture medium.
+  explanation: Particle effects in cell culture.
+- reference: PMID:41581901
+  reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+  supports: PARTIAL
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Despite the limited evidence, current data indicate that titanium hypersensitivity is rare but clinically relevant.
+  explanation: Hypersensitivity rare. The review covers titanium implants without separating cp-Ti from alloys.
+- reference: PMID:33616805
+  reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: An inflammatory response was triggered by macrophages, fibroblasts, osteoblasts, mesenchymal cells, and odontoblasts as indicated by the detection of several inflammatory mediators such as IL-6, IL-1β, TNF-α, and PGE2.
+  explanation: Inflammatory response to cp-Ti particles in cell culture.
 record_term:
   id: OHD:0001086
   label: commercially pure titanium dental restoration material
 category: METAL
+synonyms:
+- cp titanium
+- cp-Ti
+- cpTi
+- CP-Ti
+- pure titanium
+setting_mechanisms:
+- CASTING
+- MILLING
+- ADDITIVE_MANUFACTURING
+composition:
+- name: Titanium
+  role: OTHER
+  chemical:
+    preferred_term: titanium
+    term:
+      id: CHEBI:33341
+      label: titanium atom
+  description: 'The material is titanium of commercial purity, not an alloy. Grades 2 and 4 are the grades named in the sources read; grade 2 is described as the grade usually used for implant production, and grade 4 as the grade modified into Ti G4 Hard. No source read states the oxygen or iron limits of the grades. Recorded as OTHER: no ComponentRoleEnum value fits the base metal of an unalloyed material.'
+  evidence:
+  - reference: PMID:41585983
+    reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of the in-vitro study was to compare and evaluate the cytotoxicity of commercially pure grade II titanium (CP-Ti) with commercially available titanium alloys and alloying elements (Aluminum, Copper, Zirconium).
+    explanation: Grade II cp-Ti.
+  - reference: PMID:34365095
+    reference_title: Fatigue properties of UFG Ti grade 2 dental implant vs. conventionally tested smooth specimens.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical properties of pure Ti grade 2, usually used for dental implant production, were shown to be significantly improved due to intensive grain refinement via Conform SPD.
+    explanation: Grade 2 usual for implants.
+  - reference: PMID:25458351
+    reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bars, discs and dental implants made with Ti G2, G4, G5 and G4 Hard were used.
+    explanation: Grades 2 and 4.
+properties:
+- name: Corrosion resistance in artificial saliva
+  property_type: CORROSION_RESISTANCE
+  conditions: In vitro; polished cp-Ti discs in artificial saliva at pH 3.0 to 9.0, potentiodynamic and impedance tests
+  description: 'Titanium resists corrosion because it reforms a protective passive film. In artificial saliva, the corrosion behaviour of cp-Ti depended on pH: resistance was poorest at pH 7.5, and pH 6.5, 7.5 and 9.0 left considerable surface corrosion.'
+  evidence:
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Titanium is the most common material chosen for dental implants because it is highly corrosion resistant because it constantly reforms a protective passive film layer.
+    explanation: The passive film. Stated of titanium in general, in a study of cp-Ti.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+    explanation: Corrosion resistance of cp-Ti.
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of this study was to determine if basic corrosion of commercially pure titanium (CpTi) alloy in artificial saliva was affected by pH and to understand the corrosion kinetics/mechanisms of CpTi as a function of pH.
+    explanation: The study.
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results showed that the media's pH significantly influenced the corrosion behavior of CpTi.
+    explanation: pH dependence.
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In addition, the corrosion current density value determined from the potentiodynamic curve exhibited the poorest corrosion resistance for pH 7.5.
+    explanation: Poorest at pH 7.5.
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Scanning electron microscopy images indicated that pH levels of 6.5, 7.5, and 9.0 had considerable surface corrosion.
+    explanation: Surface corrosion.
+- name: Biocompatibility and osseointegration
+  property_type: BIOCOMPATIBILITY
+  description: Grade II cp-Ti was judged biologically safe in an MTT cell viability assay. In a review of cp-Ti against Ti6Al4V as bone-anchored implants, the two showed similar osseointegration and biomechanical anchorage under experimental conditions, and in vitro no difference in harbouring Staphylococcus epidermidis.
+  evidence:
+  - reference: PMID:41585983
+    reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of the in-vitro study was to compare and evaluate the cytotoxicity of commercially pure grade II titanium (CP-Ti) with commercially available titanium alloys and alloying elements (Aluminum, Copper, Zirconium).
+    explanation: The materials compared.
+  - reference: PMID:41585983
+    reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Materials like Aluminum (Al), Zirconium (Zr), and Commercially pure titanium (CP-Ti) are biologically safe and can be used as titanium alloying elements for dental implants.
+    explanation: cp-Ti biologically safe.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: cp-Ti and Ti6Al4V demonstrate similar osseointegration and biomechanical anchorage
+    explanation: Similar osseointegration to Ti6Al4V.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Experiments in vitro fail to disclose differences between cp-Ti and Ti6Al4V to harbour Staphylococcus epidermidis growth.
+    explanation: No difference in bacterial growth.
+- name: Mechanical strength relative to Ti-6Al-4V
+  property_type: OTHER
+  description: 'cp Ti has lower mechanical strength than Ti-6Al-4V, and alloys are favoured in vitro mainly for their mechanical properties. A modified grade 4 (Ti G4 Hard) was stronger than grades 2 and 4 and than Ti-6Al-4V. Recorded as OTHER: the sources compare strength across several tests and give no single value.'
+  evidence:
+  - reference: PMID:25458351
+    reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
+    explanation: Lower mechanical strength.
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Although several in vitro studies have established the superiority of Ti alloys over cpTi, mainly in terms of their mechanical properties, there is no scientific evidence that supports the total replacement of this material in vivo.
+    explanation: Alloys superior in vitro, mainly mechanically.
+  - reference: PMID:25458351
+    reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results of the mechanical tests showed that the mechanical strength of modified Ti G4 is higher than that of Ti G2, G4 and G5.
+    explanation: Modified grade 4 the strongest.
+- name: Castability (crown margin deficiency)
+  property_type: OTHER
+  value: 108 ± 26
+  unit: µm
+  test_method: Lost-wax casting of crown patterns with a 30-degree bevelled margin; margin deficiency measured from sectioned silicone impressions
+  conditions: In vitro; 15 crowns per group, cp-Ti (Tritan)
+  description: 'Deficiency between the cast margin and a perfect margin; lower is better. cp-Ti did not differ from a Ni-Cr alloy (95 ± 35 µm) but was worse than a Ni-Cr-Be alloy (22 ± 5 µm). In removable partial denture frameworks, casting from resin or wax patterns left a median of 319 and 171 internal pores, against none for milling and 0-1 for selective laser melting. Recorded as OTHER: no PropertyTypeEnum value covers castability.'
+  evidence:
+  - reference: PMID:18061738
+    reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The remaining 45 crown patterns were divided into 3 groups (n=15) and cast in commercially pure titanium (Tritan, group Ti), Ni-Cr-Be alloy (Verabond; group VB), and Ni-Cr alloy (Verabond II; group VBII).
+    explanation: Groups.
+  - reference: PMID:18061738
+    reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Castability was expressed in terms of the deficiency (mum) between an actual casting margin and a potentially perfect margin.
+    explanation: Measure.
+  - reference: PMID:18061738
+    reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Tukey test revealed that Ti (108 +/-26 microm) was not significantly different from VBII (95 +/-35 microm), but was significantly different than Groups VB (22 +/-5 microm) and W (19 +/-6 microm), which were similar.
+    explanation: Values.
+  - reference: PMID:18061738
+    reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Within the limitations of this study, the castability of titanium was poor compared to Ni-Cr-Be alloy, but similar to Ni-Cr alloy.
+    explanation: Conclusion.
+  - reference: PMID:41850866
+    reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Internal pores were absent in Ti-milling and minimal in Ti-SLM (0-1), whereas Ti-resin and Ti-wax produced 319 and 171 pores (median), respectively.
+    explanation: Pores by fabrication method.
+  - reference: PMID:41850866
+    reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ti-milling and Ti-SLM outperformed the casting-based methods (Ti-resin and Ti-wax) in terms of accuracy and defect reduction.
+    explanation: Milling and laser melting outperformed casting.
+- name: Marginal fit of cast crowns and fixed partial dentures against Ti-6Al-4V
+  property_type: OTHER
+  conditions: In vitro; 12 single crowns and 12 three-unit fixed partial dentures cast in each metal
+  description: 'Cast Ti-6Al-4V had a significantly smaller marginal gap than cast cp-Ti, but both stayed within the clinically accepted range of under 100 µm. Recorded as OTHER: no PropertyTypeEnum value covers marginal fit.'
+  evidence:
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+    explanation: The study.
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ti-6Al-4V alloy demonstrated a significantly smaller marginal gap than CPTi (P<0.0001).
+    explanation: Smaller gap with Ti-6Al-4V.
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The recorded marginal discrepancies for both metals were within a clinically accepted range (<100 microm).
+    explanation: Both within the accepted range.
+- name: Surface reaction layer (alpha case) of castings
+  property_type: OTHER
+  conditions: In vitro; pure titanium cast into SiO2-, Al2O3- and MgO-based investments
+  description: 'Casting pure titanium leaves a reaction layer whose thickness depends on the investment: about 80 µm with SiO2-based, 50 µm with Al2O3-based and 14 µm with MgO-based investment. The alpha-case layer may alter the mechanical properties of cast titanium. Recorded as OTHER: no PropertyTypeEnum value covers a casting reaction layer.'
+  evidence:
+  - reference: PMID:17394914
+    reference_title: The effects of different types of investments on the alpha-case layer of titanium castings.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Patterns were invested using 3 types of investment materials, respectively, and were cast in pure titanium.
+    explanation: Pure titanium castings.
+  - reference: PMID:17394914
+    reference_title: The effects of different types of investments on the alpha-case layer of titanium castings.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The thickness of the reaction layer for titanium castings using SiO(2)-, Al(2)O(3)-, and MgO-based investments was approximately 80 microm, 50 microm, and 14 microm, respectively.
+    explanation: Thickness by investment.
+  - reference: PMID:17394914
+    reference_title: The effects of different types of investments on the alpha-case layer of titanium castings.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This alpha-case layer may possibly alter the mechanical properties of cast titanium, which may influence the fabrication of removable and fixed prostheses.
+    explanation: Possible effect on mechanical properties.
+- name: Porcelain bond strength
+  property_type: BOND_STRENGTH
+  test_method: Three-point bending test
+  conditions: In vitro; porcelain fired on cold-rolled grade II cp-Ti under vacuum, argon or helium
+  description: Firing under argon gave the highest porcelain bond strength. Helium limited oxygen diffusion into titanium but left voids and defects in the porcelain.
+  evidence:
+  - reference: PMID:31785063
+    reference_title: Effect of different firing atmospheres on debonding strength of dental porcelain fused to commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: An in vitro investigation was performed to evaluate the bonding characteristics of porcelain fused to metal (PFM)/commercially pure titanium (cp Ti, grade II) in three firing atmospheres of under vacuum and using two noble gases argon (Ar) and helium (He).
+    explanation: The study.
+  - reference: PMID:31785063
+    reference_title: Effect of different firing atmospheres on debonding strength of dental porcelain fused to commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ar group presented the highest bond strength of comparing with the groups under vacuum and using He (P < .05).
+    explanation: Argon highest.
+  - reference: PMID:31785063
+    reference_title: Effect of different firing atmospheres on debonding strength of dental porcelain fused to commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Although the firing processes in He could efficiently prevent the diffusion of oxygen into Ti, the porcelain-cp Ti bond strength using Ar protective atmosphere presented the advantage to achieve clinical requirement because porcelain firing under He revealed prominent voids and defects within the body of porcelain.
+    explanation: Helium and argon compared.
+clinical_uses:
+- name: Endosseous dental implants
+  use_context: IMPLANT
+  procedure:
+    preferred_term: dental implant procedure
+    term:
+      id: OHD:0000248
+      label: dental implant procedure
+  anatomical_site:
+    preferred_term: jaw bone
+    term:
+      id: UBERON:0001708
+      label: jaw skeleton
+  description: Grade 2 is described as the grade usually used for implant production. Alloys were developed because of failures of cp-Ti implants, but no in vivo evidence supports replacing cp-Ti altogether.
+  evidence:
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Although the chemical composition and topography are considered important, the mechanical properties of the material and the loading conditions in the host have, conventionally, influenced material selection for different clinical applications: predominantly Ti6Al4V in orthopaedics while cp-Ti in dentistry.'
+    explanation: cp-Ti conventionally chosen in dentistry.
+  - reference: PMID:34365095
+    reference_title: Fatigue properties of UFG Ti grade 2 dental implant vs. conventionally tested smooth specimens.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical properties of pure Ti grade 2, usually used for dental implant production, were shown to be significantly improved due to intensive grain refinement via Conform SPD.
+    explanation: Grade 2 for implants.
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The development of Ti alloys to manufacture dental implants has emerged in recent years due to the increased failure of commercially pure titanium (cpTi) implants.
+    explanation: cp-Ti implants, and why alloys were developed.
+- name: Cast crowns and fixed partial dentures
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: titanium crown
+    term:
+      id: OHD:0000140
+      label: titanium crown restoration procedure
+  evidence:
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+    explanation: Cast cp-Ti crowns and three-unit fixed partial dentures.
+  - reference: PMID:18061738
+    reference_title: The castability of pure titanium compared with Ni-Cr and Ni-Cr-Be alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The remaining 45 crown patterns were divided into 3 groups (n=15) and cast in commercially pure titanium (Tritan, group Ti), Ni-Cr-Be alloy (Verabond; group VB), and Ni-Cr alloy (Verabond II; group VBII).
+    explanation: Crowns cast in cp-Ti.
+- name: Metal-ceramic restorations
+  use_context: INDIRECT_RESTORATION
+  description: Porcelain fused to cp-Ti, studied in vitro.
+  evidence:
+  - reference: PMID:31785063
+    reference_title: Effect of different firing atmospheres on debonding strength of dental porcelain fused to commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: An in vitro investigation was performed to evaluate the bonding characteristics of porcelain fused to metal (PFM)/commercially pure titanium (cp Ti, grade II) in three firing atmospheres of under vacuum and using two noble gases argon (Ar) and helium (He).
+    explanation: Porcelain fused to grade II cp-Ti.
+- name: Removable partial denture frameworks and denture bases
+  use_context: PROSTHODONTIC
+  description: Cast, milled or laser-melted frameworks. In a clinical comparison, pure titanium dentures performed like cobalt-chromium ones.
+  evidence:
+  - reference: PMID:41850866
+    reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Commercially pure titanium (CP-Ti) is ideal for removable partial denture (RPD) frameworks owing to its biocompatibility and corrosion resistance; however, conventional casting can introduce defects and dimensional errors.
+    explanation: cp-Ti for removable partial denture frameworks.
+  - reference: PMID:20140045
+    reference_title: '[Clinical evaluation of denture made of pure titanium].'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Due to the properties and biocompatibility, pure titanium can be used for denture base and frameworks of removable partial denture.
+    explanation: Denture bases and frameworks.
+clinical_performance:
+- name: Narrow-diameter implants, 1 year, against titanium-zirconium
+  measure_type: OTHER
+  follow_up_years: 1.0
+  population: Six clinical studies, cohort studies and randomized trials
+  comparator: Titanium-zirconium narrow-diameter implants; survival difference -0.01 (95% CI -0.05 to 0.03), marginal bone loss difference -0.01 mm
+  description: 'No significant difference in survival or marginal bone loss. Recorded as OTHER: the review gives a difference between groups, not a rate for cp-Ti.'
+  evidence:
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The aim of this review was to systematically assess SR, as well as MBL of TiZr NDIs compared to commercially pure titanium narrow diameter implants (cpTi NDIs).
+    explanation: Comparison.
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Six clinical studies from the 3453 articles initially identified met the inclusion criteria.
+    explanation: Number of studies.
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Cohort studies and randomized trials were included.
+    explanation: Study designs.
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'There was no difference between groups regarding 1-year SR: -0.01 (95% CI, -0.05-0.03) and MLB: -0.01 mm (95% CI: -0.14-0.12).'
+    explanation: Differences.
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: It can be concluded that TiZr NDIs present similar success rates and peri-implant bone resorption to cpTi NDIs.
+    explanation: Conclusion.
+- name: Complete and removable partial dentures, against cobalt-chromium
+  measure_type: OTHER
+  population: 30 patients with pure titanium dentures
+  comparator: 30 patients with cobalt-chromium alloy dentures
+  description: 'No significant difference in clinical effect between cast pure titanium and cast cobalt-chromium. Recorded as OTHER: the abstract gives no rate or follow-up.'
+  evidence:
+  - reference: PMID:20140045
+    reference_title: '[Clinical evaluation of denture made of pure titanium].'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirty patients in the test group for pure titanium denture and the other 30 in control for Co-Cr Alloy denture.
+    explanation: Groups.
+  - reference: PMID:20140045
+    reference_title: '[Clinical evaluation of denture made of pure titanium].'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No significant differences in clinical effect between dental casting pure titanium and casting Co-Cr alloy used for complete denture or removable partial denture.
+    explanation: Result.
+adverse_effects:
+- name: Titanium hypersensitivity
+  effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+  description: A systematic review found one prospective study and eight case reports, with 20 of 33 titanium implants in 21 patients diagnosed as hypersensitivity; 17 needed implant removal and three abutment replacement. It judged titanium hypersensitivity rare but clinically relevant, possibly with wear particles as co-factors. The review does not separate cp-Ti from alloys.
+  evidence:
+  - reference: PMID:41581901
+    reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: These comprised one prospective study and eight case reports involving 21 patients and 33 titanium implants, 20 of which were diagnosed as titanium hypersensitivity cases based on skin testing, immunological assays, histological or immunohistochemical analysis, or clinical symptoms.
+    explanation: Cases. Titanium implants, grade not separated.
+  - reference: PMID:41581901
+    reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In 17 cases, implant removal was required, whereas three were managed by abutment replacement.
+    explanation: Management.
+  - reference: PMID:41581901
+    reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Despite the limited evidence, current data indicate that titanium hypersensitivity is rare but clinically relevant.
+    explanation: Rare but clinically relevant.
+  - reference: PMID:41581901
+    reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Titanium micro-particles often originating from early mechanical wear may act as immunological co-factors in susceptible patients, underscoring the need for standardized and sensitive diagnostic protocols to support early and accurate identification.
+    explanation: Particles as co-factors.
+- name: Inflammatory and cytotoxic effects of wear debris
+  effect_category: TOXICITY
+  description: An integrative review of 14 articles found that submicron and nano-scale cp Ti particles altered cell behaviour in culture and triggered an inflammatory response from several cell types, and that nanoparticles induced mutagenic and carcinogenic effects in cells. cp Ti and TiO2 particles can reach the bloodstream and accumulate in organs. The cell findings are in vitro.
+  evidence:
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: This integrative review aimed to report the toxic effect of submicron and nano-scale commercially pure titanium (cp Ti) debris on cells of peri-implant tissues.
+    explanation: The review.
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Of 258 articles identified, 14 articles were selected for this integrative review.
+    explanation: Articles included.
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Submicron and nano-scale cp Ti particles altered the behavior of cells in culture medium.
+    explanation: Effects on cells.
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The nanoparticles induced mutagenic and carcinogenic effects into the cells.
+    explanation: Mutagenic and carcinogenic effects.
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Cp Ti and TiO2 micro- and nano-scale particles can reach the bloodstream, accumulating in lungs, liver, spleen, and bone marrow.
+    explanation: Systemic spread.
+  - reference: PMID:33616805
+    reference_title: 'Cytotoxic effects of submicron- and nano-scale titanium debris released from dental implants: an integrative review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: An inflammatory response was triggered by macrophages, fibroblasts, osteoblasts, mesenchymal cells, and odontoblasts as indicated by the detection of several inflammatory mediators such as IL-6, IL-1β, TNF-α, and PGE2.
+    explanation: Inflammatory response to cp-Ti particles in cell culture.
+- name: Loss of retention and clasp fracture in removable partial dentures
+  effect_category: MECHANICAL_FAILURE
+  description: In vitro, frameworks with clasps cast in cp-Ti had the lowest mean retention strength (3.46 N, against 5.58 N for cobalt-chromium and 6.36 N for nickel-chromium-titanium) over a simulated five years, and clasps in 0.75 mm undercuts risked fracture after the second year.
+  evidence:
+  - reference: PMID:22186813
+    reference_title: Retention strength of cobalt-chromium vs nickel-chromium titanium vs CP titanium in a cast framework association of removable partial overdenture.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Three groups (n = 20) of each metal were cast and each group was divided into two subgroups (n = 10), corresponding the molar undercut of 0.25 mm and 0.75 mm.
+    explanation: Groups.
+  - reference: PMID:22186813
+    reference_title: Retention strength of cobalt-chromium vs nickel-chromium titanium vs CP titanium in a cast framework association of removable partial overdenture.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The groups cast in cobaltchromium and nickel-chromium-titanium had the highest mean retention strength (5.58 N and 6.36 N respectively) without significant difference between them, but statistically different from the group cast in commercially pure titanium, which had the lowest mean retention strength in all the periods (3.46 N).
+    explanation: Retention strength.
+  - reference: PMID:22186813
+    reference_title: Retention strength of cobalt-chromium vs nickel-chromium titanium vs CP titanium in a cast framework association of removable partial overdenture.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The circumferential clasps cast in commercially pure titanium used in 0.75 mm undercuts have a potential risk of fractures, especially after the 2nd year of use.
+    explanation: Fracture risk.
+  - reference: PMID:22186813
+    reference_title: Retention strength of cobalt-chromium vs nickel-chromium titanium vs CP titanium in a cast framework association of removable partial overdenture.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The aim of this study was to evaluate the retention strength of frameworks match circumferential clasps and extra resilient attachment cast in three different alloys (cobalt-chromium, nickel-chromium titanium and commercially pure titanium), using two undercut (0.25 and 0.75 mm) and considering different period of time (0, 1/2, 1, 2, 3, 4 and 5 years).
+    explanation: The simulated periods, up to five years, and the three metals.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.3640'
+  regulation_title: Endosseous dental implant
+  device_class: CLASS_II
+  product_codes:
+  - DZE
+  - NRQ
+  - OAT
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls:
+  - 'Class II Special Controls Guidance Document: Root-Form Endosseous Dental Implants and Endosseous Dental Implant Abutments'
+  identification: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+  approved_uses:
+  - name: Surgical placement in the bone of the upper or lower jaw to support prosthetic devices
+    use_context: IMPLANT
+    procedure:
+      preferred_term: dental implant procedure
+      term:
+        id: OHD:0000248
+        label: dental implant procedure
+    anatomical_site:
+      preferred_term: jaw bone
+      term:
+        id: UBERON:0001708
+        label: jaw skeleton
+  restrictions:
+  - Prescription device
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3640
+  notes: Inherited from Titanium. The regulation names titanium as an implant material without distinguishing commercially pure titanium from titanium alloy, so it applies to cp-Ti implants. Product codes DZE (root-form), NRQ (blade-form) and OAT (orthodontic). No regulation was confirmed for cp-Ti crowns, fixed partial dentures or removable partial denture frameworks; see the discussion regulation-restorations-commercially-pure-titanium.
+  evidence:
+  - reference: CFR:872.3640
+    reference_title: 21 CFR 872.3640 Endosseous dental implant
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'The root-form endosseous dental implant is characterized by four geometrically distinct types: Basket, screw, solid cylinder, and hollow cylinder.'
+    explanation: The root-form types the entry covers.
+  - reference: CFR:872.3640
+    reference_title: 21 CFR 872.3640 Endosseous dental implant
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: The device is classified as class II if it is a root-form endosseous dental implant.
+    explanation: 'Classification paragraph (b)(1): root-form implants are class II.'
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3640
+    reference_title: FDA Product Classification Database, regulation 872.3640
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: DZE implant, endosseous, root-form 2 872.3640; NRQ blade-form endosseous dental implant 2 872.3640; OAT implant, endosseous, orthodontic 2 872.3640
+    explanation: Product codes on 2026-09-04. The verification dates are inherited from Titanium, not checked again for this record.
+discussions:
+- discussion_id: grades-commercially-pure-titanium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  - standards
+  prompt: No source read states the grades of commercially pure titanium (1 to 4), their oxygen and iron limits, or their strengths, and none names ASTM F67 or ISO 5832-2, so neither the limits nor the standards are recorded. The sources name grades 2 and 4 only (PMID:25458351, PMID:34365095).
+  rationale: The grades differ mainly in interstitial content and strength; a source that states them would fill composition, properties and standards.
+- discussion_id: regulation-restorations-commercially-pure-titanium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - regulatory_status
+  prompt: '21 CFR 872.3640 covers cp-Ti implants. For crowns, fixed partial dentures and denture frameworks no regulation was confirmed: 872.3710 (base metal alloy) identifies a device composed primarily of base metals such as nickel, chromium or cobalt, and does not name titanium, and no FDA classification naming a dental titanium device was found. A 510(k) for a cp-Ti casting or milling blank would show the route.'
+  rationale: Guessing the device type would be worse than recording none.
+- discussion_id: cp-titanium-versus-alloys
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - clinical_uses
+  - properties
+  prompt: One review attributes the development of titanium alloys for implants to increased failure of cp-Ti implants, while finding no in vivo evidence for replacing cp-Ti (PMID:27987677). Another finds cp-Ti and Ti6Al4V similar in osseointegration and notes no clinical comparative studies, calling superiority of either debatable (PMID:26952502).
+  rationale: Whether alloys should replace cp-Ti for implants is unsettled.
+  evidence:
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The development of Ti alloys to manufacture dental implants has emerged in recent years due to the increased failure of commercially pure titanium (cpTi) implants.
+    explanation: Failures of cp-Ti implants as the motive for alloys.
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Although several in vitro studies have established the superiority of Ti alloys over cpTi, mainly in terms of their mechanical properties, there is no scientific evidence that supports the total replacement of this material in vivo.
+    explanation: No in vivo evidence for total replacement.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: No clinical comparative studies exist which could determine if long-term, clinical differences exist between the two types of bulk materials.
+    explanation: No clinical comparative studies.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: It is debatable whether cp-Ti or Ti6Al4V exhibit superiority over the other, and further comparative studies, particularly in a clinical setting, are required.
+    explanation: Superiority debatable.
+notes: 'Composition. Only titanium is bound (CHEBI:33341). The interstitial elements that distinguish the grades are not recorded; see the grades discussion.
+
+  Products. Tritan (cast cp-Ti) appears in a source, but no 510(k) was looked up, so no products are listed.
+
+  Evidence that speaks of titanium implants without separating cp-Ti from alloys is marked PARTIAL. Implant abutments, recorded on the parent, are not repeated here: no source read ties them to cp-Ti.
+
+  Standards. None recorded; no source read names one for cp-Ti.'
 parents:
-  - OHD:0000136
+- OHD:0000136
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Commercially_Pure_Titanium.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Commercially_Pure_Titanium.
+- timestamp: '2026-12-07T03:19:24+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description with evidence, synonyms, fabrication routes, composition, seven properties, four clinical uses, two clinical performance rows, three adverse effects, the 872.3640 entry inherited from Titanium, and three discussions (grades and standards gap, regulation for restorations, cp-Ti against alloys). Set to PROPOSED.'
+- timestamp: '2026-12-07T03:27:46+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes from #111: the inflammation claim now quotes PMID:33616805''s inflammatory-response sentence (description and wear-debris adverse effect); the 872.3640 entry quotes paragraph (b)(1) for class II, and the root-form quote''s explanation no longer claims the class; the clasp-retention entry quotes the AIM sentence giving the simulated periods up to five years.'
+- timestamp: '2026-12-07T03:54:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fix from #111: dropped the unsourced ''the stronger grade'' for grade 4 (only the modified Ti G4 Hard is reported stronger); the description now ties milling and laser melting to removable partial denture frameworks only.'
+updated_date: '2026-12-07'

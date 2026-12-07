@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: commercially_pure_titanium
+  path: kb/materials/commercially_pure_titanium.yaml
+session:
+  id: 2026-12-07T032759Z-claude-code-687428
+  timestamp: '2026-12-07T03:27:59Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/111
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #111 review on Commercially pure titanium.'
+  details: 'The description''s claim that cp-Ti particles provoke inflammatory responses in cell culture
+    now has its quote: PMID:33616805''s inflammatory-response sentence, added to description_evidence
+    and to the wear-debris adverse effect. The 21 CFR 872.3640 entry now quotes paragraph (b)(1) for class
+    II; the inherited root-form quote''s explanation no longer claims the class. The clasp-retention entry
+    quotes PMID:22186813''s AIM sentence for the simulated periods up to five years. 73 quotes machine-checked.
+    No new papers.'
