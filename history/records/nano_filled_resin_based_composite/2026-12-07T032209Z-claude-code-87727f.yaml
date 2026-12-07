@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: nano_filled_resin_based_composite
+  path: kb/materials/nano_filled_resin_based_composite.yaml
+session:
+  id: 2026-12-07T032209Z-claude-code-87727f
+  timestamp: '2026-12-07T03:22:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated Nano filled resin-based composite from stub to PROPOSED.
+  details: Basic curation from 18 PubMed sources (two systematic reviews, Class I/II and cervical lesion
+    trials, in vitro filler, strength and polish studies). Added description evidence, synonyms, LIGHT_CURED,
+    composition (nanomeric particles, nanoclusters, resin matrix, silane), six properties, three clinical
+    uses, ten clinical performance rows, three adverse effects, the 872.3690 entry reused from Flowable/Resin-based
+    composite, ISO 4049, and three discussions (polish benefit controversy, nanofilled-nanohybrid boundary,
+    composition gap). Evidence pooling nanofilled with nanohybrid composites is PARTIAL. Four papers rejected.
