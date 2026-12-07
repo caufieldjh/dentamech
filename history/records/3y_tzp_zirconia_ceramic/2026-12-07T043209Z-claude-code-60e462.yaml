@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-12-07T043209Z-claude-code-60e462
+  timestamp: '2026-12-07T04:32:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/114
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the #114 review on 3Y-TZP zirconia ceramic.'
+  details: The monolithic molar crown site is bound to UBERON:0018578 'lower first secondary molar tooth',
+    the most specific accurate term for the mandibular first molars of PMID:41219104 (checked with term-info
+    and term-parents); the overlay use stays on the broader lower jaw molar. The notes no longer say hafnium
+    oxide lacks a ChEBI term (CHEBI:757474 exists; hafnia is not a composition row). The flexural test_method
+    says the nine-laboratory survey does not state its geometry. Low-temperature degradation quotes PMID:41967995's
+    sentence that water immersion raised strength above every other group, including the unaged one. No
+    new papers.
