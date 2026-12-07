@@ -1,19 +1,867 @@
 id: OHD:0001017
 name: Nano filled resin-based composite
-description: A resin-based composite dental restoration material that contains nanometer-sized filler particles (1 to 100 nm) throughout the resin matrix.
+description: 'A resin-based composite whose filler is nanometre-scale: discrete nanomeric particles and agglomerated nanoclusters in a resin matrix, as in Filtek Supreme and Filtek Z350 XT. In its developers'' laboratory tests it combined polish and polish retention similar to microfills with physical properties and wear resistance equivalent to hybrid composites, and they proposed it for anterior and posterior restorations. Two systematic reviews of randomised trials, which pool nanofilled with nanohybrid composites, found no clinical difference from hybrid or microhybrid composites in posterior teeth. It has also been used to restore non-carious cervical lesions.'
+description_evidence:
+- reference: PMID:14620019
+  reference_title: An application of nanotechnology in advanced dental materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'The authors developed two types of nanofillers: nanomeric particles and nanoclusters.'
+  explanation: The two nanofiller types.
+- reference: PMID:14620019
+  reference_title: An application of nanotechnology in advanced dental materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: They used optimal combinations of these nanofillers in a proprietary resin matrix to prepare the nanocomposite system with a wide range of shades and opacities.
+  explanation: The nanofillers in a resin matrix.
+- reference: PMID:18656255
+  reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: To determine the influence of nano-sized filler particles and agglomerates of nanoparticles ('nanoclusters') in resin-based composite (RBC) materials on the bi-axial flexure strength (BFS) following cyclic pre-loading and storage in a 'dry' or 'wet' environment.
+  explanation: Nanoclusters as agglomerates of nanoparticles.
+- reference: PMID:14753340
+  reference_title: Comparison of surface finish of new aesthetic restorative materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: nanocluster technology (Filtek Supreme
+  explanation: Filtek Supreme as a nanocluster composite.
+- reference: PMID:41724882
+  reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: To evaluate the clinical performance of a regular bulk-fill (Filtek Bulk Fill Posterior) and a regular nanofilled (Filtek Z350 XT) resin composite in restoring non-carious cervical lesions (NCCLs) with different occlusogingival distance (OGD).
+  explanation: Filtek Z350 XT as a nanofilled resin composite.
+- reference: PMID:14620019
+  reference_title: An application of nanotechnology in advanced dental materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: This article reports the authors' development of nanofillers and a resulting nanocomposite.
+  explanation: The study is by the developers of the nanofillers.
+- reference: PMID:14620019
+  reference_title: An application of nanotechnology in advanced dental materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The dental nanocomposite system studied showed high translucency, high polish and polish retention similar to those of microfills while maintaining physical properties and wear resistance equivalent to those of several hybrid composites.
+  explanation: Polish retention like microfills; properties and wear like hybrids.
+- reference: PMID:14620019
+  reference_title: An application of nanotechnology in advanced dental materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The strength and esthetic properties of the resin-based nanocomposite tested should allow the clinician to use it for both anterior and posterior restorations.
+  explanation: Proposed for anterior and posterior restorations.
+- reference: PMID:29570022
+  reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+  supports: PARTIAL
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The present review selected only randomized controlled trials comparing the clinical performance of a nanofilled or nanohybrid composite for direct restorations with that of a microhybrid composite.
+  explanation: 'Randomised trials of nanofilled or nanohybrid against microhybrid composites. PARTIAL: nanofilled and nanohybrid are pooled.'
+- reference: PMID:29570022
+  reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+  supports: PARTIAL
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The clinical performance of nanofilled/nanohybrid composites was found to be comparable to that of traditional composites in the posterior area.
+  explanation: 'Comparable posterior performance. PARTIAL: nanofilled and nanohybrid are pooled.'
+- reference: PMID:32526348
+  reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+  supports: PARTIAL
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Randomized clinical trials that compared nanofilled/nanohybrid and hybrid composite in direct restoration in posterior teeth were included.
+  explanation: 'Randomised trials of nanofilled or nanohybrid against hybrid composite in posterior teeth. PARTIAL: pooled.'
+- reference: PMID:32526348
+  reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+  supports: PARTIAL
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: No evidence of difference was found between nanofilled/nanohybrid and hybrid composite in any of the clinical parameters evaluated.
+  explanation: 'No difference found. PARTIAL: nanofilled and nanohybrid are pooled.'
+- reference: PMID:41724882
+  reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The regular bulk-fill demonstrated similar clinical performance to the regular nanofilled resin composite in NCCLs, regardless of the OGD after 6 years of clinical service.
+  explanation: Use in non-carious cervical lesions.
 record_term:
   id: OHD:0001017
   label: nano filled resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+- nanofilled composite
+- nanofill composite
+- nanofilled resin composite
+- nanofill resin composite
+- nanofilled resin-based composite
+setting_mechanisms:
+- LIGHT_CURED
+composition:
+- name: Nanomeric particles
+  role: FILLER
+  description: Discrete nanometre-scale filler particles, one of the two nanofiller types of the developers' system. Filtek Supreme Translucent was described as a nanomer composite. The particles' chemistry is not stated in the abstracts read.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The authors developed two types of nanofillers: nanomeric particles and nanoclusters.'
+    explanation: Nanomeric particles as one nanofiller type.
+  - reference: PMID:14753340
+    reference_title: Comparison of surface finish of new aesthetic restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: nanomer (Filtek Supreme Translucent
+    explanation: Filtek Supreme Translucent as nanomer technology.
+- name: Nanoclusters
+  role: FILLER
+  description: Agglomerates of nanoparticles. Under compression, single nanoclusters tended to fracture several times, and varied more in load at fracture than conventional fillers. In Filtek Supreme they were credited with a distinct reinforcing mechanism under cyclic pre-loading.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The authors developed two types of nanofillers: nanomeric particles and nanoclusters.'
+    explanation: Nanoclusters as the second nanofiller type.
+  - reference: PMID:18656255
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To determine the influence of nano-sized filler particles and agglomerates of nanoparticles ('nanoclusters') in resin-based composite (RBC) materials on the bi-axial flexure strength (BFS) following cyclic pre-loading and storage in a 'dry' or 'wet' environment.
+    explanation: Nanoclusters as agglomerates of nanoparticles.
+  - reference: PMID:18656254
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: characterizing discrete filler particles and agglomerates using a micromanipulation technique.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The 'nanoclusters' exhibited a greater tendency to multiple fractures compared with conventional fillers and possessed a comparatively higher variability of pseudo-modulus and load prior to and at fracture, which may modify the damage tolerance of the overall RBC system.
+    explanation: Fracture behaviour of single nanoclusters.
+  - reference: PMID:18656255
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The 'nanoclusters' provided a distinct reinforcing mechanism compared with the microhybrid, microfill or nanohybrid RBC systems resulting in significant improvements to the strength and reliability, irrespective of the environmental storage and testing conditions.
+    explanation: Reinforcing mechanism.
+  - reference: PMID:18656255
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The RBCs containing agglomerated nano-sized particles or 'nanoclusters' (Filtek Supreme) demonstrated distinctive and unique patterns of response to pre-loading.
+    explanation: Filtek Supreme as the nanocluster composite.
+- name: Resin matrix
+  role: MATRIX
+  description: Described only as a proprietary resin matrix in the developers' report; its monomers are not stated in the abstracts read.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: They used optimal combinations of these nanofillers in a proprietary resin matrix to prepare the nanocomposite system with a wide range of shades and opacities.
+    explanation: A proprietary resin matrix.
+- name: Silane
+  role: COUPLING_AGENT
+  description: Silane infiltrating the interstices of the nanoclusters was proposed, not shown, to explain their response to pre-loading.
+  evidence:
+  - reference: PMID:18656255
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Silane infiltration within interstices of the nanoclusters may modify the response to pre-loading induced stress, thereby enhancing damage tolerance and providing the potential for improved clinical performance.
+    explanation: 'PARTIAL: offered as a possible explanation, not measured.'
+properties:
+- name: Compressive and diametral tensile strength
+  property_type: COMPRESSIVE_STRENGTH
+  description: Equivalent to or higher than hybrid, microhybrid and microfill composites in the developers' study. In another study a nanofilled composite had better mechanical properties, diametral tensile strength among them, and more inorganic filler than a microhybrid.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The compressive and diametral strengths and the fracture resistance of the nanocomposite were equivalent to or higher than those of the other commercial composites tested.
+    explanation: Strengths against the other composites.
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: They measured the nanocomposite's properties in vitro in comparison with those of several existing composites (hybrids, microhybrids and microfill).
+    explanation: The comparators.
+  - reference: PMID:23649571
+    reference_title: Mechanical properties of nanofilled and microhybrid composites cured by different light polymerization modes.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The nanofilled material showed a higher percentage of inorganic filler and better mechanical properties when compared to the microhybrid composite.
+    explanation: Against a microhybrid.
+  - reference: PMID:23649571
+    reference_title: Mechanical properties of nanofilled and microhybrid composites cured by different light polymerization modes.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The following mechanical properties were measured: Vickers microhardness numbers, diametral tensile strength, flexural strength, and flexural modulus.'
+    explanation: The properties measured.
+- name: Flexural strength
+  property_type: FLEXURAL_STRENGTH
+  description: Flexural strength did not discriminate nanofilled from universal hybrid composites in one study. In Filtek Supreme, bi-axial flexure strength was maintained or increased after cyclic pre-loading at 20 and 50 N, compared with the other materials.
+  evidence:
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The flexural strength does not appear as a discriminating factor in this study.
+    explanation: 'Not a discriminating factor. PARTIAL: the study''s nanofilled group includes Grandio, called nanohybrid elsewhere.'
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Three nanofilled (Supreme, Grandio and Grandio Flow), four universal hybrid (Point-4, Tetric Ceram, Venus, Z 100) and two microfilled (A 110, Durafill VS) composites were used in this study.
+    explanation: The materials compared.
+  - reference: PMID:18656255
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: the impact of dry and wet cyclic pre-loading on bi-axial flexure strength.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: BFS of FSB and FST was maintained or significantly increased compared with the other materials following 20 and 50 N cyclic pre-load (P<0.05).
+    explanation: Filtek Supreme body and translucent shades after pre-loading.
+- name: Elastic modulus
+  property_type: ELASTIC_MODULUS
+  description: Higher than universal hybrid and microfilled composites, except Z100, in one study whose nanofilled group included Grandio and Grandio Flow, described as nanohybrid elsewhere.
+  evidence:
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Nanofilled resin composites show higher elastic moduli than those of universal and microfilled composites, except for the Z-100.
+    explanation: 'Higher elastic moduli. PARTIAL: the nanofilled group includes Grandio.'
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Three nanofilled (Supreme, Grandio and Grandio Flow), four universal hybrid (Point-4, Tetric Ceram, Venus, Z 100) and two microfilled (A 110, Durafill VS) composites were used in this study.
+    explanation: The materials compared.
+  - reference: PMID:18656254
+    reference_title: 'The mechanical properties of nanofilled resin-based composites: characterizing discrete filler particles and agglomerates using a micromanipulation technique.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: RBCs with microhybrid (Filtek Z250), 'nanohybrid' (Grandio) and 'nanofilled' (Filtek Supreme), filler particle morphologies were investigated.
+    explanation: Grandio called nanohybrid, Filtek Supreme nanofilled.
+- name: Wear resistance
+  property_type: WEAR_RESISTANCE
+  description: Three-body wear was better than all other composites tested in the developers' study. Clinically, a systematic review pooling nanofilled and nanohybrid composites found wear resistance similar to traditional composites.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The three-body wear results of the nanocomposite system were statistically better than those of all other composites tested.
+    explanation: In vitro three-body wear.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: As a general trend, nanofilled and nanohybrid composites were found to be capable of clinical performance, marginal quality, and resistance to wear similar to that of traditional composites without showing improved surface characteristics.
+    explanation: 'Similar clinical wear. PARTIAL: nanofilled and nanohybrid are pooled.'
+- name: Polish retention and gloss
+  property_type: OTHER
+  description: 'Polish retention was better than hybrids and microhybrids after extended brushing in the developers'' study, and the nanofilled Filtek Z350 XT had the lowest roughness and highest gloss of four composites after 8000 brushing cycles. In a ten-week study, brushing roughened and dulled Z350 as it did a microfill and a microhybrid, with no difference in final roughness. Recorded as OTHER: no PropertyTypeEnum value covers gloss or surface roughness.'
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The nanocomposite showed better polish retention than the hybrids and microhybrids tested at the extended brushing periods.
+    explanation: Polish retention after brushing.
+  - reference: PMID:37404657
+    reference_title: Surface roughness and gloss alteration of polished resin composites with various filler types after simulated toothbrush abrasion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After 8000 cycles of toothbrush abrasion, FT3 presented the lowest surface roughness and highest gloss values of all materials (P < 0.05).
+    explanation: Lowest roughness, highest gloss after 8000 cycles.
+  - reference: PMID:37404657
+    reference_title: Surface roughness and gloss alteration of polished resin composites with various filler types after simulated toothbrush abrasion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One nanofilled (Filtek Z350 XT ... two nanohybrids (Harmonize ... and one microhybrid (Filtek Z250
+    explanation: The four composites.
+  - reference: PMID:37404657
+    reference_title: Surface roughness and gloss alteration of polished resin composites with various filler types after simulated toothbrush abrasion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Nanofilled resin composite presented the lowest Ra values and highest GU values.
+    explanation: The nanofilled composite lowest in roughness, highest in gloss.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Toothbrushing increased the roughness and diminished the gloss of the three RBCs.
+    explanation: Roughness up, gloss down, for all three.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The roughness significantly increased after ten weeks for the three RBCs (p<0.05), with the final values of roughness presenting no statistical differences among them (p>0.05).
+    explanation: No difference in final roughness.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The aim of this study was to evaluate the influence of simulated toothbrushing over ten weeks on the roughness and optical stability (colour, translucency and gloss) of microfilled - Mf (Durafil VS), microhybrid - Mh (Empress Direct) and nanofilled - Nf (Z 350) resin-based composites (RBC).
+    explanation: The materials compared.
+- name: Surface finish after polishing
+  property_type: OTHER
+  description: 'After finishing and polishing, the nanomer composite (Filtek Supreme Translucent) was smoother than the microfill and the nanocluster composite (Filtek Supreme). Recorded as OTHER: no PropertyTypeEnum value covers surface roughness.'
+  evidence:
+  - reference: PMID:14753340
+    reference_title: Comparison of surface finish of new aesthetic restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Composite materials based on ormocer and nanomer technology were significantly smoother than those based on microfillers and nanoclusters.
+    explanation: Nanomer smoother than nanocluster.
+  - reference: PMID:14753340
+    reference_title: Comparison of surface finish of new aesthetic restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: nanomer (Filtek Supreme Translucent
+    explanation: The nanomer product.
+  - reference: PMID:14753340
+    reference_title: Comparison of surface finish of new aesthetic restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: nanocluster technology (Filtek Supreme
+    explanation: The nanocluster product.
+clinical_uses:
+- name: Anterior and posterior direct restorations
+  use_context: DIRECT_RESTORATION
+  description: Proposed for both on the strength of laboratory results.
+  evidence:
+  - reference: PMID:14620019
+    reference_title: An application of nanotechnology in advanced dental materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The strength and esthetic properties of the resin-based nanocomposite tested should allow the clinician to use it for both anterior and posterior restorations.
+    explanation: The developers' clinical implication.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Nanofilled resin composites show mechanical properties at least as good as those of universal hybrids and could thus be used for the same clinical indications as well as for anterior restorations due to their high aesthetic properties.
+    explanation: 'The same indications as universal hybrids, and anterior restorations. PARTIAL: the nanofilled group includes Grandio.'
+- name: Class I and II restorations in posterior teeth
+  use_context: DIRECT_RESTORATION
+  evidence:
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The objective of this prospective clinical follow-up was to evaluate the 2-year clinical performance of a nanofilled resin composite in class II restorations.
+    explanation: Class II restorations.
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One lesion in each patient was randomly assigned to be restored using either the Tetric EvoCeram Bulk Fill (TB) or Filtek Ultimate (FU) resin composites with their respective adhesives.
+    explanation: Class II restorations with Filtek Ultimate.
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The teeth were restored with a nanofill (Filtek Z350, 3M ESPE), a nanohybrid (Esthet-X, Dentsply); Filtek Z250 (3M ESPE) was used as a control.
+    explanation: Occlusal restorations with Filtek Z350.
+- name: Non-carious cervical lesions
+  use_context: DIRECT_RESTORATION
+  description: A systematic review found the data on cervical restorations insufficient, pooling nanofilled with nanohybrid composites.
+  evidence:
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate the clinical performance of a regular bulk-fill (Filtek Bulk Fill Posterior) and a regular nanofilled (Filtek Z350 XT) resin composite in restoring non-carious cervical lesions (NCCLs) with different occlusogingival distance (OGD).
+    explanation: Filtek Z350 XT in non-carious cervical lesions.
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: adhesive/nanofilled resin composite restorations (RC; OptiBond FL ... Kerr/Filtek Supreme XTE
+    explanation: Filtek Supreme XTE in sclerotic non-carious cervical lesions.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The data concerning anterior and cervical restorations were insufficient.
+    explanation: 'Insufficient data. PARTIAL: pooled with nanohybrid.'
+clinical_performance:
+- name: Direct restorations against microhybrid composites, systematic review
+  measure_type: OTHER
+  population: 21 articles reporting randomised controlled trials
+  comparator: Microhybrid composites
+  description: 'Recorded as OTHER: a pooled qualitative finding, not a rate. Clinical performance, marginal quality and wear were similar to traditional composites, without improved surface characteristics; risk of bias was unclear or high. Nanofilled and nanohybrid composites are pooled.'
+  evidence:
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Twenty-one articles fulfilled the criteria of the present review.
+    explanation: Included articles.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: As a general trend, nanofilled and nanohybrid composites were found to be capable of clinical performance, marginal quality, and resistance to wear similar to that of traditional composites without showing improved surface characteristics.
+    explanation: 'The finding. PARTIAL: pooled with nanohybrid.'
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The risk of bias of included studies was judged unclear or high.
+    explanation: Risk of bias.
+- name: Posterior direct restorations against hybrid composites, systematic review and meta-analysis
+  measure_type: OTHER
+  population: 28 studies
+  comparator: Hybrid composites
+  description: 'Recorded as OTHER: no difference in any outcome at any follow-up (p > 0.08), not a rate. Nanofilled and nanohybrid composites are pooled.'
+  evidence:
+  - reference: PMID:32526348
+    reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 28 studies remained.
+    explanation: Included studies.
+  - reference: PMID:32526348
+    reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: For the primary and secondary outcomes variables no significant differences were detected between nanofilled/nanohybrid restorations and hybrid composite restorations in any of the study follow-ups (p > 0.08).
+    explanation: 'No difference. PARTIAL: pooled with nanohybrid.'
+  - reference: PMID:32526348
+    reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Randomized clinical trials that compared nanofilled/nanohybrid and hybrid composite in direct restoration in posterior teeth were included.
+    explanation: Posterior randomised trials.
+- name: Class II restorations, 2 years
+  measure_type: OTHER
+  value: '2.2'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 92 restorations (46 pairs) evaluated at 2 years; half had a flowable nanofilled intermediary layer
+  description: 'Recorded as OTHER: a failure rate over 2 years, for which PerformanceMeasureEnum has no value. Surface characteristics and colour match did not change significantly.'
+  evidence:
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The nanofilled resin composite showed a good clinical performance with a 2.2% failure rate after 2 years.
+    explanation: Failure rate.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Ninety-two restorations, 46 pairs, were evaluated at 2 years.
+    explanation: Population.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One restoration of each pair (54) was chosen at random to be restored with an intermediary layer with flowable nanofilled resin composite.
+    explanation: Half the restorations had a flowable layer.
+  - reference: PMID:21104100
+    reference_title: 'Clinical performance of a nanofilled resin composite with and without an intermediary layer of flowable composite: a 2-year evaluation.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The nanofilled resin composite showed very good surface characteristics and color match, which did not change significantly during the follow-up period.
+    explanation: Surface and colour.
+- name: Class II restorations against bulk-fill composite, 36 months
+  measure_type: RETENTION_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 3.0
+  population: Split-mouth trial, 50 patients; 81 restorations in 39 patients evaluated at 36 months
+  comparator: Bulk-fill composite (Tetric EvoCeram Bulk Fill), 100%
+  description: Filtek Ultimate. The same trial as the 6-year row below.
+  evidence:
+  - reference: PMID:28581919
+    reference_title: Thirty-Six-Month Clinical Comparison of Bulk Fill and Nanofill Composite Restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The retention rates for the TB and the FU groups were 100%.
+    explanation: Retention.
+  - reference: PMID:28581919
+    reference_title: Thirty-Six-Month Clinical Comparison of Bulk Fill and Nanofill Composite Restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In accordance with a split-mouth design, 50 patients received at least one pair of restorations, restored with a nanofill resin composite (Filtek Ultimate
+    explanation: Design and product.
+  - reference: PMID:28581919
+    reference_title: Thirty-Six-Month Clinical Comparison of Bulk Fill and Nanofill Composite Restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 36 months, 81 restorations were evaluated in 39 patients with a recall rate of 78%.
+    explanation: Evaluated at 36 months.
+- name: Class II restorations against bulk-fill composite, marginal discoloration at 6 years
+  measure_type: COMPLICATION_RATE
+  value: '36.4'
+  unit: '%'
+  follow_up_years: 6.0
+  population: 66 restorations in 33 patients evaluated at 6 years
+  comparator: Bulk-fill composite (Tetric EvoCeram Bulk Fill), 9.1%; p < 0.05
+  description: Marginal discoloration of Filtek Ultimate restorations. One Filtek Ultimate restoration was lost, at 5 years; the other criteria were similar between materials.
+  evidence:
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the end of 6 years, marginal discoloration was observed in three (9.1%) TB and eight (36.4%) FU restorations creating a significant difference between the groups (p < 0.05).
+    explanation: Marginal discoloration.
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Sixty-six restorations in 33 patients were evaluated after 6 years.
+    explanation: Population.
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Only one restoration was lost from FU group at 5 years.
+    explanation: One loss.
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The remaining clinical performance criteria of bulk-fill and nanofill resin composite restorations were similar after 6 years.
+    explanation: Other criteria similar.
+- name: Posterior restorations, marginal discoloration at 5 years
+  measure_type: OTHER
+  value: '87'
+  unit: '%'
+  follow_up_years: 5.0
+  population: 108 cavities in 54 patients across three direct and two indirect composites
+  comparator: Other composites in the trial, 64% to 73%
+  description: 'Recorded as OTHER: the share of Filtek Supreme XT restorations rated Alpha for marginal discoloration. All restorations were retained; the 1.6% annual failure rate for direct restorations pools Filtek Supreme XT with two other direct composites, so it is not given as a value here.'
+  evidence:
+  - reference: PMID:23215545
+    reference_title: A five-year clinical evaluation of direct nanofilled and indirect composite resin restorations in posterior teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After that time, marginal discoloration was scored as Alpha in 64% of AE restorations, 70% of TATL restorations, 73% of E restorations, and 87% of FSXT restorations.
+    explanation: Alpha ratings for marginal discoloration.
+  - reference: PMID:23215545
+    reference_title: A five-year clinical evaluation of direct nanofilled and indirect composite resin restorations in posterior teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 108 cavities in 54 patients were restored with three direct composite resins (Filtek SupremeXT
+    explanation: Population and Filtek Supreme XT.
+  - reference: PMID:23215545
+    reference_title: A five-year clinical evaluation of direct nanofilled and indirect composite resin restorations in posterior teeth.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the five-year evaluation, all restorations were retained, with Alpha ratings at 100%.
+    explanation: Retention.
+  - reference: PMID:23215545
+    reference_title: A five-year clinical evaluation of direct nanofilled and indirect composite resin restorations in posterior teeth.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Under controlled clinical conditions, indirect composite resin inlays and direct composite resin restorations exhibited an annual failure rate of 2.5% and 1.6%, respectively, after five years.
+    explanation: 'PARTIAL: the direct rate pools three direct composites.'
+- name: Class I restorations, 30 months
+  measure_type: OTHER
+  follow_up_years: 2.5
+  population: 41 adolescents
+  comparator: Nanohybrid (Esthet-X) and microhybrid (Filtek Z250)
+  description: 'Recorded as OTHER: the source gives no rate. Filtek Z350 performed acceptably, though its roughness changed significantly over time.'
+  evidence:
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The materials investigated showed acceptable clinical performance after 30 months.
+    explanation: Acceptable performance.
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Forty-one adolescents participated in the study.
+    explanation: Population.
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The teeth were restored with a nanofill (Filtek Z350, 3M ESPE), a nanohybrid (Esthet-X, Dentsply); Filtek Z250 (3M ESPE) was used as a control.
+    explanation: Materials.
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There were significant differences in the roughness of Filtek Z250 (p=0.008) and Filtek Z350 (p<0.001) when the four time periods (baseline, 6 months, 12 months and 30 months) were compared.
+    explanation: Roughness change.
+- name: Non-carious cervical lesions 1.5 mm high, against bulk-fill composite, 6 years
+  measure_type: RETENTION_RATE
+  value: '85.7'
+  unit: '%'
+  follow_up_years: 6.0
+  population: 140 lesions in 77 participants, randomised to four groups of 35 by lesion height and material
+  comparator: Bulk-fill composite (Filtek Bulk Fill Posterior) in 1.5 mm lesions, 91.4%
+  description: Filtek Z350 XT. The bulk-fill composite performed similarly, whatever the lesion height.
+  evidence:
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirteen restorations were lost resulting in retention rates of 85.7% for 1.5 mm-C, 91.4% for 1.5 mm-B, 91.4% for 3 mm-C, and 91.4% for 3 mm-B.
+    explanation: Retention rates.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred and forty NCCLs were categorized by their OGD as 1.5 mm (±10%) or 3 mm (±10%).
+    explanation: Lesions.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Lesions were randomized into four groups (n=35) and restored with Filtek Bulk Fill Posterior (1.5 mm-B and 3 mm-B) or Filtek Z350 XT (1.5 mm-C and 3 mm-C).
+    explanation: Groups; C is Filtek Z350 XT.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A randomized, parallel, double-blind controlled trial was conducted with 77 participants.
+    explanation: Participants.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The regular bulk-fill demonstrated similar clinical performance to the regular nanofilled resin composite in NCCLs, regardless of the OGD after 6 years of clinical service.
+    explanation: Similar performance.
+- name: Non-carious cervical lesions 3 mm high, against bulk-fill composite, 6 years
+  measure_type: RETENTION_RATE
+  value: '91.4'
+  unit: '%'
+  follow_up_years: 6.0
+  population: 140 lesions in 77 participants, randomised to four groups of 35 by lesion height and material
+  comparator: Bulk-fill composite (Filtek Bulk Fill Posterior) in 3 mm lesions, 91.4%
+  description: Filtek Z350 XT. The same trial as the row above.
+  evidence:
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirteen restorations were lost resulting in retention rates of 85.7% for 1.5 mm-C, 91.4% for 1.5 mm-B, 91.4% for 3 mm-C, and 91.4% for 3 mm-B.
+    explanation: Retention rates.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred and forty NCCLs were categorized by their OGD as 1.5 mm (±10%) or 3 mm (±10%).
+    explanation: Lesions.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Lesions were randomized into four groups (n=35) and restored with Filtek Bulk Fill Posterior (1.5 mm-B and 3 mm-B) or Filtek Z350 XT (1.5 mm-C and 3 mm-C).
+    explanation: Groups; C is Filtek Z350 XT.
+- name: Sclerotic non-carious cervical lesions against glass hybrid, 18 months
+  measure_type: OTHER
+  value: '12'
+  unit: '%'
+  follow_up_years: 1.5
+  population: 88 patients aged 50-70 with 175 sclerotic lesions, cluster-randomised
+  comparator: Glass hybrid (EQUIA Forte), 18%; no significant difference in survival
+  description: 'Recorded as OTHER: the share of restorations that failed, for which PerformanceMeasureEnum has no value. Filtek Supreme XTE with OptiBond FL; retention loss was the commonest failure. Placement took longer than glass hybrid.'
+  evidence:
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen restorations (18%) failed in GH, and 11 (12%) in the RC, without a significant difference in survival (p = 0.904/Cox).
+    explanation: Failures.
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eighty-eight patients (50-70 years) with 175 sNCCLs were randomized to receive GH or RC restorations.
+    explanation: Population.
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'This is an 18-month interim analysis of a 36-month cluster-randomized trial (ClinicalTrials.gov Identifier: NCT02631161).'
+    explanation: Cluster-randomised; interim analysis.
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: adhesive/nanofilled resin composite restorations (RC; OptiBond FL ... Kerr/Filtek Supreme XTE
+    explanation: Materials.
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Retention loss was the most common reason for failure in both groups.
+    explanation: 'Failure mode. PARTIAL: stated for both groups together.'
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Treatment time was significantly shorter for GH (mean ± SD: 8.6 ± 4.3 min) than RC (11.7 ± 5.7 min; p < 0.001).'
+    explanation: Treatment time.
+adverse_effects:
+- name: Marginal discoloration
+  effect_category: ESTHETIC
+  description: More frequent with Filtek Ultimate than with a bulk-fill composite in Class II restorations at 3 and 6 years. In cervical lesions, minor marginal staining was common at 6 years, without a difference from bulk-fill.
+  evidence:
+  - reference: PMID:34110494
+    reference_title: Six-year clinical evaluation of bulk-fill and nanofill resin composite restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the end of 6 years, marginal discoloration was observed in three (9.1%) TB and eight (36.4%) FU restorations creating a significant difference between the groups (p < 0.05).
+    explanation: 36.4% at 6 years.
+  - reference: PMID:28581919
+    reference_title: Thirty-Six-Month Clinical Comparison of Bulk Fill and Nanofill Composite Restorations.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Two restorations from the TB and eight restorations from the FU group showed marginal discoloration.
+    explanation: At 36 months.
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-eight restorations showed minor marginal staining and 72 were rated Bravo for surface texture, with no significant differences among groups or compared to the 30-month evaluation (p>0.05).
+    explanation: 'PARTIAL: counted across both materials.'
+- name: Retention loss in cervical lesions
+  effect_category: MECHANICAL_FAILURE
+  description: The commonest reason for failure in sclerotic cervical lesions, for both the nanofilled composite and glass hybrid.
+  evidence:
+  - reference: PMID:34817964
+    reference_title: 'Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Retention loss was the most common reason for failure in both groups.
+    explanation: 'PARTIAL: stated for both groups together.'
+  - reference: PMID:41724882
+    reference_title: 'Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirteen restorations were lost resulting in retention rates of 85.7% for 1.5 mm-C, 91.4% for 1.5 mm-B, 91.4% for 3 mm-C, and 91.4% for 3 mm-B.
+    explanation: Losses over 6 years.
+- name: Surface roughening
+  effect_category: ESTHETIC
+  description: Roughness of Filtek Z350 changed significantly over 30 months in Class I restorations, and surface texture worsened by 30 months in cervical restorations of a nanofilled and a bulk-fill composite.
+  evidence:
+  - reference: PMID:20888884
+    reference_title: 30-Month randomised clinical trial to evaluate the clinical performance of a nanofill and a nanohybrid composite.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: There were significant differences in the roughness of Filtek Z250 (p=0.008) and Filtek Z350 (p<0.001) when the four time periods (baseline, 6 months, 12 months and 30 months) were compared.
+    explanation: Change in roughness.
+  - reference: PMID:36763143
+    reference_title: Effects of lesion size on the 30-month clinical performance of restorations with bulk fill and a regular nanofilled resin composite in noncarious cervical lesions.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: All groups resulted in a significantly worse marginal discoloration and surface texture at 30 months in comparison with the baseline (1 week).
+    explanation: 'Worse surface texture, all groups. PARTIAL: includes the bulk-fill groups.'
+  - reference: PMID:36763143
+    reference_title: Effects of lesion size on the 30-month clinical performance of restorations with bulk fill and a regular nanofilled resin composite in noncarious cervical lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this double-blind, randomized trial was to evaluate the influence of the occlusogingival distance (OGD) in noncarious cervical lesions (NCCLs) on the clinical performance of a regular bulk-fill resin composite and a regular nanofilled resin composite.
+    explanation: The two composites.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  - OFW
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: The device type of the parent, resin-based composite. A nanofilled composite is a tooth-coloured resin composite used to restore anterior and posterior teeth and cervical lesions, so the identification's wording covers it. No 510(k) was looked up to confirm the route for a marketed nanofilled composite.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), quoted in full; the text in identification.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph; no 510(k) exemption is stated.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3690
+    reference_title: FDA Product Classification Database, regulation 872.3690
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
+    explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
+standards:
+- identifier: ISO 4049
+  title: Dentistry - Polymer-based restorative materials
+  organization: ISO
+discussions:
+- discussion_id: nanofilled-polish-benefit
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties
+  - clinical_performance
+  prompt: Is polish retention a real advantage? The developers' study and a toothbrushing study found nanofilled composite kept its polish and gloss better than hybrids and microhybrids (PMID:14620019, PMID:37404657). Yet the nanocluster composite (Filtek Supreme) was rougher after polishing than the nanomer composite (PMID:14753340), ten weeks of brushing roughened and dulled Z350 like a microfill and a microhybrid (PMID:23994711), Z350 roughened over 30 months in the mouth (PMID:20888884), and a systematic review found no improved surface characteristics clinically (PMID:29570022).
+  rationale: The laboratory claim that motivates the material is not clearly borne out in trials, and the reviews pool nanofilled with nanohybrid composites.
+  evidence:
+  - reference: PMID:14753340
+    reference_title: Comparison of surface finish of new aesthetic restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Composite materials based on ormocer and nanomer technology were significantly smoother than those based on microfillers and nanoclusters.
+    explanation: Nanocluster composite rougher than nanomer after polishing.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: As a general trend, nanofilled and nanohybrid composites were found to be capable of clinical performance, marginal quality, and resistance to wear similar to that of traditional composites without showing improved surface characteristics.
+    explanation: 'No improved surface characteristics. PARTIAL: pooled with nanohybrid.'
+- discussion_id: nanofilled-nanohybrid-boundary
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - properties
+  - clinical_performance
+  prompt: Where does nanofilled end and nanohybrid begin? One study grouped Grandio and Grandio Flow with Filtek Supreme as nanofilled (PMID:16423384), while another called Grandio nanohybrid (PMID:18656254), and both systematic reviews pool the two classes (PMID:29570022, PMID:32526348). Evidence from these sources is recorded as PARTIAL. Nanohybrid composites have their own record (nano_hybrid_resin_based_composite).
+  rationale: It decides which studies this record and the nanohybrid record should draw on.
+- discussion_id: nanofilled-composition-gap
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: The abstracts read do not state the chemistry of the nanoparticles and nanoclusters, the filler loading, or the monomers of the resin matrix, which the developers call proprietary (PMID:14620019). No chemical is bound to ChEBI for that reason.
+  rationale: A materials-science review, the full text of the developers' paper, or manufacturers' safety data sheets would supply it.
+notes: 'Setting mechanism. LIGHT_CURED: the products in the sources are light-cured paste composites; one study photopolymerized its materials with halogen and LED units (PMID:16423384). No self- or dual-cured nanofilled composite was in the sources read.
+
+  Composition. No chemical is bound: the abstracts read name nanomeric particles, nanoclusters, a proprietary resin matrix and silane, but no specific compounds (see nanofilled-composition-gap).
+
+  Sources. The paper describing the nanofillers is by their developers (PMID:14620019), and its results are in vitro.
+
+  Scope. Nanohybrid composites have their own record. Evidence pooling nanofilled with nanohybrid composites, or counting nanofilled results with another material, is recorded as PARTIAL.
+
+  Products. Filtek Supreme, Filtek Supreme XT, Filtek Supreme XTE, Filtek Ultimate, Filtek Z350 and Filtek Z350 XT appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Regulatory. The 872.3690 entry is reused from Resin-based composite by way of Flowable resin-based composite; the FDA product classification quote is a substring of the one on Resin-based composite, and url: references are checked by people, not machines.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Nano_Filled_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Nano_Filled_Resin-based_Composite.
+- timestamp: '2026-12-07T03:18:19+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description and evidence, synonyms, setting mechanism, composition (nanomeric particles, nanoclusters, resin matrix, silane), six properties, three clinical uses, ten clinical performance rows, three adverse effects, the 872.3690 entry, ISO 4049 and three discussions. Set to PROPOSED.'
+updated_date: '2026-12-07'
