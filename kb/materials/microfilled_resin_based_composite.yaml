@@ -1,19 +1,1053 @@
 id: OHD:0001015
 name: Microfilled resin-based composite
-description: A resin-based composite dental restoration material which is composed of dimethacrylate resins with 0.04-m colloidal silica fillers and prepolymerized resins, which are sometimes filled with colloidal silica.
+description: 'A resin-based composite filled with very fine silica: colloidal or agglomerated silica particles tens of nanometres across, in some materials bound into prepolymerized filler particles, at a lower filler content than conventional composites. With suprananofilled and nanofilled composites it gives the smoothest and glossiest surfaces among composite classes, but it has a lower modulus, lower hardness and greater water sorption and thermal expansion than conventional composites, and a 1982 report described chip fractures three to four times as often. It has been used for anterior Class III restorations and non-carious cervical lesions, and proposed for veneering stained anterior teeth. In cervical lesion trials its retention did not differ from stiffer hybrid composites, at 24 months and at 13 years.'
+description_evidence:
+- reference: PMID:2982935
+  reference_title: Properties of microfilled composite resins as influenced by filler content.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: One series contained volume fractions ranging from 15.8 to 28.8% silica particles of 20 nm in diameter (Type I filler) and the other series volume fractions of from 24 to 49.4% of an agglomerated silica particle of 40 nm in diameter (Type II filler).
+  explanation: Silica particles of 20 and 40 nm in experimental microfilled series.
+- reference: PMID:11740959
+  reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'The surface treatment of the colloidal silica in each varied: F=functional silane, NF=non-functional silane, U=untreated.'
+  explanation: Colloidal silica as the microfiller.
+- reference: PMID:15747381
+  reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The prepolymerized fillers were composed of hydrophobic colloidal silica and two monomers in varying ratios, trimethylolpropanetrimethacrylate (TMPT), and polyesterdiacrylate (PEDA).
+  explanation: Prepolymerized fillers of colloidal silica and monomers.
+- reference: PMID:1597625
+  reference_title: Evaluating a microfill posterior composite resin. A five-year study.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: This study evaluates a pre-polymerized microfill composite resin.
+  explanation: A prepolymerized microfill composite.
+- reference: PMID:292720
+  reference_title: Properties of microfilled and visible light-cured composite resins.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+  explanation: Lower inorganic filler content, lower modulus, higher water sorption, indentation and thermal expansion than a conventional composite, for three microfills.
+- reference: PMID:292720
+  reference_title: Properties of microfilled and visible light-cured composite resins.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Isocap, Isopast, and Superfil were similar in most properties.
+  explanation: The three microfills that 'they' refers to.
+- reference: PMID:6957461
+  reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+  explanation: Lower filler content and its consequences.
+- reference: PMID:35088935
+  reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Suprananofill/nanofill/microfills typically showed the smoothest and glossiest surfaces compared to nanohybrid, microhybrid and hybrid composites.
+  explanation: Smoothest and glossiest surfaces, shared with suprananofills and nanofills.
+- reference: PMID:6958862
+  reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Probably due to their higher coefficient of thermal expansion, higher water sorption, higher polymerization shrinkage, and lower tensile strengths, cohesive as well as adhesive chip fractures occur three to four times more often with microfilled composite resins than with conventional composite resins.
+  explanation: Chip fractures three to four times as often.
+- reference: PMID:18335727
+  reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: This study evaluated the 24-month clinical performance of a microfilled composite using a one-bottle bonding system and a compomer that uses one-bottle bonding systems, which include a non-rinse conditioner or 36% phosphoric acid gel in Class III cavities.
+  explanation: Class III cavities.
+- reference: PMID:10803113
+  reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: 'An in vivo comparison was made of two different types of restorative resins over a 2-year period: a microfilled resin'
+  explanation: A microfilled resin in Class III restorations, per the title and this sentence.
+- reference: PMID:6958862
+  reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: They may replace conventional composite resins for resurfacing existing restorations and veneering stained or mottled anterior teeth.
+  explanation: Veneering stained or mottled anterior teeth.
+- reference: PMID:11203790
+  reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: No difference between the retention rates for the two groups was found after 24 months, bringing into question the role that a material's stiffness plays in determining retention in a noncarious Class V lesion.
+  explanation: No difference in retention from a stiffer composite at 24 months.
+- reference: PMID:11203790
+  reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The purpose of this double-blind clinical trial was to compare the retention rate in noncarious Class V lesions of two resin-based composite restorative materials with contrasting stiffness.
+  explanation: Cervical lesions; materials of contrasting stiffness.
+- reference: PMID:20931252
+  reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: No statistically significant differences were found between the micro-filled and the hybrid composite for each of the parameters evaluated (McNemar, p > 0.05).
+  explanation: No difference from the hybrid composite at 13 years.
+- reference: PMID:20931252
+  reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: This 13-year randomized clinical trial compared the clinical effectiveness of two three-step etch-and-rinse adhesives in combination with a hybrid, stiffer composite versus a micro-filled, more flexible composite.
+  explanation: Microfilled against hybrid, stiffer composite.
 record_term:
   id: OHD:0001015
   label: microfilled resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+- microfilled composite
+- microfill composite
+- microfilled resin composite
+- microfilled composite resin
+- microfill composite resin
+setting_mechanisms:
+- LIGHT_CURED
+composition:
+- name: Silica microfiller
+  role: FILLER
+  chemical:
+    preferred_term: colloidal silica
+    term:
+      id: CHEBI:30563
+      label: silicon dioxide
+  description: Colloidal silica, as single or agglomerated particles; experimental series used 20, 40 and 50 nm particles, and a literature review gives 0.04-0.07 µm for microfills. Filler volume fractions in experimental microfills ranged from 15.8 to 49.4%, and three commercial microfills had less inorganic filler than a conventional composite. Filler content was the property that most affected performance in one series.
+  evidence:
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The surface treatment of the colloidal silica in each varied: F=functional silane, NF=non-functional silane, U=untreated.'
+    explanation: Colloidal silica.
+  - reference: PMID:2982935
+    reference_title: Properties of microfilled composite resins as influenced by filler content.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One series contained volume fractions ranging from 15.8 to 28.8% silica particles of 20 nm in diameter (Type I filler) and the other series volume fractions of from 24 to 49.4% of an agglomerated silica particle of 40 nm in diameter (Type II filler).
+    explanation: Particle sizes and volume fractions.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A series of microfilled resin composites were formulated by incrementally mixing either agglomerated 20 nm or unagglomerated 50 nm silica microfillers into monomers composed of diphenyloxymethacrylate and TEGDMA.
+    explanation: Agglomerated 20 nm or unagglomerated 50 nm silica.
+  - reference: PMID:35088935
+    reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Microfill (0.04-0.07 μm, 71-88 GU)
+    explanation: Microfill particle size range.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+    explanation: Lower inorganic filler content than Concise.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Isocap, Isopast, and Superfil were similar in most properties.
+    explanation: The three microfills.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Results from these tests indicated that microfiller content clearly was the most influential parameter affecting material property performance.
+    explanation: Filler content the most influential parameter.
+- name: Prepolymerized filler
+  role: FILLER
+  description: Particles of colloidal silica in polymerized resin, added to the paste. In one experimental series the prepolymerized filler's monomers were varied, and the mechanical properties changed with them. A clinical report concerned a prepolymerized microfill.
+  evidence:
+  - reference: PMID:15747381
+    reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The prepolymerized fillers were composed of hydrophobic colloidal silica and two monomers in varying ratios, trimethylolpropanetrimethacrylate (TMPT), and polyesterdiacrylate (PEDA).
+    explanation: Composition of the prepolymerized fillers.
+  - reference: PMID:15747381
+    reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Based upon the results, it was concluded that the mechanical properties of microfilled composites were improved by the modification of prepolymerized filler composition.
+    explanation: Properties depend on the prepolymerized filler.
+  - reference: PMID:1597625
+    reference_title: Evaluating a microfill posterior composite resin. A five-year study.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: This study evaluates a pre-polymerized microfill composite resin.
+    explanation: A prepolymerized microfill.
+- name: UDMA
+  role: MATRIX
+  chemical:
+    preferred_term: urethane dimethacrylate
+    term:
+      id: CHEBI:79946
+      label: Urethane dimethacrylate
+  description: The matrix monomer, alone or with others, of three experimental microfilled series.
+  evidence:
+  - reference: PMID:2982935
+    reference_title: Properties of microfilled composite resins as influenced by filler content.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Two series of composite resins were prepared with a light-cured urethane dimethacrylate matrix to which varying amounts of two types of silanated silica particles were added.
+    explanation: 'Urethane dimethacrylate matrix. PARTIAL: an experimental formulation.'
+  - reference: PMID:15747381
+    reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: A series of experimental composites, consisting of UDMA/TEGDMA comonomer matrix and prepolymerized fillers, was fabricated.
+    explanation: 'UDMA/TEGDMA matrix. PARTIAL: an experimental formulation.'
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Four microfilled composites with different filler contents (A=20, B=25, C=30, and D=35 vol.%) were made with a light-cured resin (Bis-GMA/UDMA/TEGDMA).
+    explanation: 'Bis-GMA/UDMA/TEGDMA resin. PARTIAL: an experimental formulation.'
+- name: Bis-GMA
+  role: MATRIX
+  chemical:
+    preferred_term: bisphenol A glycidyl methacrylate
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  description: In the resin of one experimental microfilled series.
+  evidence:
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Four microfilled composites with different filler contents (A=20, B=25, C=30, and D=35 vol.%) were made with a light-cured resin (Bis-GMA/UDMA/TEGDMA).
+    explanation: 'Bis-GMA/UDMA/TEGDMA resin. PARTIAL: an experimental formulation.'
+- name: TEGDMA
+  role: MATRIX
+  description: 'A comonomer in three experimental microfilled series. Not bound: no ChEBI term was found for it.'
+  evidence:
+  - reference: PMID:15747381
+    reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: A series of experimental composites, consisting of UDMA/TEGDMA comonomer matrix and prepolymerized fillers, was fabricated.
+    explanation: 'UDMA/TEGDMA matrix. PARTIAL: an experimental formulation.'
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Four microfilled composites with different filler contents (A=20, B=25, C=30, and D=35 vol.%) were made with a light-cured resin (Bis-GMA/UDMA/TEGDMA).
+    explanation: 'Bis-GMA/UDMA/TEGDMA resin. PARTIAL: an experimental formulation.'
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: A series of microfilled resin composites were formulated by incrementally mixing either agglomerated 20 nm or unagglomerated 50 nm silica microfillers into monomers composed of diphenyloxymethacrylate and TEGDMA.
+    explanation: 'Diphenyloxymethacrylate and TEGDMA. PARTIAL: an experimental formulation.'
+- name: Silane coupling agent
+  role: COUPLING_AGENT
+  description: Silane on the microfiller did not greatly improve most properties in one series, but kept water sorption more stable over 3 years. In another, functional silane gave less wear than non-functional silane at 30 and 35 vol.% filler, and good filler-matrix adhesion was judged necessary to minimise wear.
+  evidence:
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The microfiller particles were prepared with and without a gamma-methacryloxypropyl-trimethoxy silane coupling agent.
+    explanation: Gamma-methacryloxypropyl-trimethoxy silane.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Surprisingly, the application of silane to microfiller surfaces did not greatly improve composite performance for most of the material properties tested in this study.
+    explanation: Little effect on most properties.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, water sorption behavior over a 3-year period was observed to be more stable for materials possessing silane-treated particles.
+    explanation: More stable water sorption.
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Composites with functional silane treated microfiller (Group F) produced significantly less wear than those with non-functional microfiller (Group NF) at 30 and 35 vol.%, and less than the untreated microfiller (Group U) at 30 vol.%.
+    explanation: Functional silane and wear.
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Wear resistance of microfilled composites is enhanced by higher filler volumes irrespective of surface treatment, but good filler/matrix adhesion is needed to minimize wear.
+    explanation: Filler/matrix adhesion needed.
+properties:
+- name: Elastic modulus
+  property_type: ELASTIC_MODULUS
+  description: Lower than a conventional composite (Concise) in three of four commercial microfills, and lower than nanofilled composites in another study. In experimental series, stiffness rose with filler content. Cervical lesion trials used microfills as the more flexible arm against stiffer composites.
+  evidence:
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+    explanation: Lower modulus than Concise.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Physical and mechanical properties of four commercial micro-filled composite resins, a visible light-cured composite resin, and a conventional composite resin were investigated.
+    explanation: Four commercial microfills.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Isocap, Isopast, and Superfil were similar in most properties.
+    explanation: Three of them alike.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+    explanation: Lower modulus of elasticity.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Nanofilled resin composites show higher elastic moduli than those of universal and microfilled composites, except for the Z-100.
+    explanation: Below the nanofilled composites.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Three nanofilled (Supreme, Grandio and Grandio Flow), four universal hybrid (Point-4, Tetric Ceram, Venus, Z 100) and two microfilled (A 110, Durafill VS) composites were used in this study.
+    explanation: A 110 and Durafill VS.
+  - reference: PMID:2982935
+    reference_title: Properties of microfilled composite resins as influenced by filler content.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Analysis of the data obtained for these two microfilled series indicate that increased filler levels result in trends for increased depth of cure, color stability, hardness, compressive strength, and stiffness, while water sorption and resistance to both toothbrush abrasion and wear by hydroxyapatite were reduced.
+    explanation: Stiffness rises with filler level.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This 13-year randomized clinical trial compared the clinical effectiveness of two three-step etch-and-rinse adhesives in combination with a hybrid, stiffer composite versus a micro-filled, more flexible composite.
+    explanation: A micro-filled, more flexible composite.
+  - reference: PMID:10337295
+    reference_title: 'Retention of microfilled and hybrid resin-based composite in noncarious Class 5 lesions: a double-blind, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Despite the fact that the two materials have widely different elastic modulus values, after 12 months no difference between the retention rates for the two groups was found, and both groups of restorations performed very well.
+    explanation: Widely different elastic moduli of the two trial materials.
+- name: Mechanical properties against hybrid and nanofilled composites
+  property_type: OTHER
+  description: 'Recorded as OTHER: a grouped finding over dynamic and static elastic moduli, flexural strength and Vickers microhardness. Two microfills had by far the lowest mechanical properties of nine composites, though flexural strength did not discriminate between the materials. In an experimental prepolymerized-filler series, flexural strength reached 96.0 MPa at best.'
+  evidence:
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The microfilled composites exhibit by far the lowest mechanical properties.
+    explanation: By far the lowest.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Mechanical properties were measured: dynamic and static elastic moduli, flexural strength and Vickers microhardness.'
+    explanation: The properties measured.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Three nanofilled (Supreme, Grandio and Grandio Flow), four universal hybrid (Point-4, Tetric Ceram, Venus, Z 100) and two microfilled (A 110, Durafill VS) composites were used in this study.
+    explanation: The nine composites.
+  - reference: PMID:16423384
+    reference_title: Characterization of nanofilled compared to universal and microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural strength does not appear as a discriminating factor in this study.
+    explanation: Flexural strength not discriminating.
+  - reference: PMID:15747381
+    reference_title: Effects of filler composition on flexibility of microfilled resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The highest value of flexural strength (96.0 +/- 3.5 MPa) was obtained when the TMPT-PEDA filler was 46:54.
+    explanation: Highest flexural strength of the experimental series.
+- name: Hardness
+  property_type: HARDNESS
+  description: Less resistant to indentation than conventional composites; three commercial microfills showed greater depth of indentation than Concise. Hardness rose with filler content in experimental series.
+  evidence:
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+    explanation: Less resistance to indentation.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+    explanation: Higher depth of indentation.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Isocap, Isopast, and Superfil were similar in most properties.
+    explanation: The three microfills.
+  - reference: PMID:2982935
+    reference_title: Properties of microfilled composite resins as influenced by filler content.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Analysis of the data obtained for these two microfilled series indicate that increased filler levels result in trends for increased depth of cure, color stability, hardness, compressive strength, and stiffness, while water sorption and resistance to both toothbrush abrasion and wear by hydroxyapatite were reduced.
+    explanation: Hardness rises with filler level.
+- name: Water sorption
+  property_type: WATER_SORPTION
+  description: Higher than a conventional composite in three commercial microfills; in experimental series it fell as filler content rose, and was greater with 20 nm than with 50 nm particles.
+  evidence:
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+    explanation: Higher water sorption than Concise.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Isocap, Isopast, and Superfil were similar in most properties.
+    explanation: The three microfills.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A series of microfilled resin composites were formulated by incrementally mixing either agglomerated 20 nm or unagglomerated 50 nm silica microfillers into monomers composed of diphenyloxymethacrylate and TEGDMA.
+    explanation: 20 nm agglomerated and 50 nm unagglomerated particles.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+    explanation: Greater water sorption.
+  - reference: PMID:2982935
+    reference_title: Properties of microfilled composite resins as influenced by filler content.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Analysis of the data obtained for these two microfilled series indicate that increased filler levels result in trends for increased depth of cure, color stability, hardness, compressive strength, and stiffness, while water sorption and resistance to both toothbrush abrasion and wear by hydroxyapatite were reduced.
+    explanation: Water sorption falls with filler level.
+  - reference: PMID:9511094
+    reference_title: Effect of microfiller fraction and silane treatment on resin composite properties.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Composites containing 20 nm particles demonstrated greater water sorption, higher Knoop hardness, and better resistance to toothbrush wear.
+    explanation: Particle size and sorption.
+- name: Thermal expansion
+  property_type: THERMAL_EXPANSION
+  description: A higher linear coefficient of thermal expansion than a conventional composite in three commercial microfills.
+  evidence:
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with Concise, they had lower values of inorganic filler content and modulus of elasticity and higher values of water sorption, depth of indentation, and linear coefficient of thermal expansion.
+    explanation: Higher linear coefficient of thermal expansion.
+  - reference: PMID:292720
+    reference_title: Properties of microfilled and visible light-cured composite resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Isocap, Isopast, and Superfil were similar in most properties.
+    explanation: The three microfills.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+    explanation: Greater thermal dimensional change.
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Probably due to their higher coefficient of thermal expansion, higher water sorption, higher polymerization shrinkage, and lower tensile strengths, cohesive as well as adhesive chip fractures occur three to four times more often with microfilled composite resins than with conventional composite resins.
+    explanation: Higher coefficient of thermal expansion.
+- name: Polymerization shrinkage
+  property_type: POLYMERIZATION_SHRINKAGE
+  description: Stated to be higher than in conventional composites in a 1982 article on chip fractures, which offers it among the probable causes. No measurement was found in the sources read.
+  evidence:
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Probably due to their higher coefficient of thermal expansion, higher water sorption, higher polymerization shrinkage, and lower tensile strengths, cohesive as well as adhesive chip fractures occur three to four times more often with microfilled composite resins than with conventional composite resins.
+    explanation: Higher polymerization shrinkage, stated, not measured here.
+- name: Wear resistance
+  property_type: WEAR_RESISTANCE
+  description: A 1982 status report found greater wear resistance than conventional composites in early clinical trials, while ascribing less abrasion resistance to their lower filler content, and a prepolymerized microfill resisted generalized wear in conservative restorations. In experimental series, wear fell as filler volume rose.
+  evidence:
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Early clinical trials, after two to three years in vivo, indicate a greater wear resistance for these materials than for conventional composites.
+    explanation: Early trials.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A lower in organic filler content or higher polymer/filled ratio results in a lower modulus of elasticity, greater thermal dimensional change, less resistance to indentation and abrasion, and greater water sorption.
+    explanation: Less resistance to abrasion.
+  - reference: PMID:1597625
+    reference_title: Evaluating a microfill posterior composite resin. A five-year study.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Results show this particular resin is resistant to generalized wear in conservative restorations.
+    explanation: Resistant to generalized wear.
+  - reference: PMID:11740959
+    reference_title: Effect of filler fraction and filler surface treatment on wear of microfilled composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Wear resistance of microfilled composites is enhanced by higher filler volumes irrespective of surface treatment, but good filler/matrix adhesion is needed to minimize wear.
+    explanation: Higher filler volume, better wear resistance.
+- name: Polish and gloss
+  property_type: OTHER
+  description: 'Recorded as OTHER: no PropertyTypeEnum value covers gloss or surface roughness. A literature review of 75 in vitro studies found microfills, with suprananofills and nanofills, the smoothest and glossiest composites, at 71-88 gloss units, and credited their good polish retention to small particles. Ten weeks of simulated brushing roughened and dulled a microfill (Durafil VS) as it did a microhybrid and a nanofill, with no difference in final roughness.'
+  evidence:
+  - reference: PMID:35088935
+    reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Suprananofill/nanofill/microfills typically showed the smoothest and glossiest surfaces compared to nanohybrid, microhybrid and hybrid composites.
+    explanation: Smoothest and glossiest.
+  - reference: PMID:35088935
+    reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Microfill (0.04-0.07 μm, 71-88 GU)
+    explanation: Particle size and gloss units.
+  - reference: PMID:35088935
+    reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Suprananofills/nanofills/microfills had good polishability and polish retention due to their smaller particle size.
+    explanation: Polish retention.
+  - reference: PMID:35088935
+    reference_title: 'Development and maintenance of surface gloss of dental composites after polishing and brushing: Review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Seventy-five in-vitro studies were included in this literature review.
+    explanation: 75 in vitro studies.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The ability to finish and to maintain a smooth surface texture is a major advantage, although it has not been proved clinically that microfilled resin restorations result in less plaque adherence nor do they enhance soft tissue response.
+    explanation: Finish and smooth surface as a major advantage.
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The microfilled composite resins enjoy a smooth finish and high luster.
+    explanation: Smooth finish and high luster.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The aim of this study was to evaluate the influence of simulated toothbrushing over ten weeks on the roughness and optical stability (colour, translucency and gloss) of microfilled - Mf (Durafil VS), microhybrid - Mh (Empress Direct) and nanofilled - Nf (Z 350) resin-based composites (RBC).
+    explanation: The materials brushed.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Toothbrushing increased the roughness and diminished the gloss of the three RBCs.
+    explanation: Roughness up, gloss down, for all three.
+  - reference: PMID:23994711
+    reference_title: Longitudinal evaluation of simulated toothbrushing on the roughness and optical stability of microfilled, microhybrid and nanofilled resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The roughness significantly increased after ten weeks for the three RBCs (p<0.05), with the final values of roughness presenting no statistical differences among them (p>0.05).
+    explanation: No difference in final roughness.
+clinical_uses:
+- name: Non-carious cervical (Class V) lesions
+  use_context: DIRECT_RESTORATION
+  description: Indicated for cervical erosion in a 1982 article, and tested against stiffer composites in randomised cervical lesion trials.
+  evidence:
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: They are indicated for treatment of cervical erosion.
+    explanation: Cervical erosion.
+  - reference: PMID:10337295
+    reference_title: 'Retention of microfilled and hybrid resin-based composite in noncarious Class 5 lesions: a double-blind, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This double-blind clinical trial was undertaken to compare the retention rate of restorative materials with contrasting stiffness in noncarious class 5 lesions.
+    explanation: Class 5 lesions.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred and forty-two non-carious cervical lesions were restored with composites with contrasting stiffness.
+    explanation: Non-carious cervical lesions.
+- name: Anterior (Class III) restorations
+  use_context: DIRECT_RESTORATION
+  description: Used for esthetic purposes; a 1982 article contraindicated microfills for Class IV and stress-bearing restorations.
+  evidence:
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study evaluated the 24-month clinical performance of a microfilled composite using a one-bottle bonding system and a compomer that uses one-bottle bonding systems, which include a non-rinse conditioner or 36% phosphoric acid gel in Class III cavities.
+    explanation: Class III cavities.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each patient received three restorations due to primary caries of the anterior teeth, resulting in a total of 96 restorations.
+    explanation: Primary caries of anterior teeth.
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Microfilled composite resins are indicated for esthetic purposes.
+    explanation: Esthetic purposes.
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: They are contraindicated for Class IV and stress-bearing restorations.
+    explanation: Contraindications.
+- name: Resurfacing and veneering anterior teeth
+  use_context: DIRECT_RESTORATION
+  description: Resurfacing existing restorations and veneering stained or mottled anterior teeth, per a 1982 article.
+  evidence:
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: They may replace conventional composite resins for resurfacing existing restorations and veneering stained or mottled anterior teeth.
+    explanation: Resurfacing and veneering.
+- name: Conservative posterior restorations
+  use_context: DIRECT_RESTORATION
+  description: Limited use in Class I restorations where esthetics matters most, per a 1982 article; a prepolymerized microfill resisted generalized wear in conservative restorations.
+  evidence:
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: They are indicated for limited use in Class I restorations where esthetics is of primary importance.
+    explanation: Limited Class I use.
+  - reference: PMID:1597625
+    reference_title: Evaluating a microfill posterior composite resin. A five-year study.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Results show this particular resin is resistant to generalized wear in conservative restorations.
+    explanation: Conservative restorations.
+clinical_performance:
+- name: Non-carious cervical lesions against microhybrid composites, 13 years
+  measure_type: OTHER
+  value: '22'
+  unit: '%'
+  follow_up_years: 13.0
+  population: 142 non-carious cervical lesions in 71 patients, randomised; recall rate 77% at 13 years
+  comparator: Amelogen Hybrid with the same adhesive, 26%; Prodigy with OptiBond FL, 12%
+  description: 'Recorded as OTHER: the share of Amelogen Microfill restorations (with Permaquick adhesive) needing repair or replacement, for which PerformanceMeasureEnum has no value. Failures were retention loss, severe marginal defects or discoloration needing intervention, and caries. No parameter differed between the microfilled and hybrid composites. The same trial as the 7-year row below.'
+  evidence:
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the PMQ group, 22% of the PMQ-M restorations and 26% of the PMQ-H restorations needed repair or replacement.
+    explanation: 22% against 26%.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twelve percent of the OFL-P restorations were clinically unacceptable.
+    explanation: OptiBond FL and Prodigy, 12%.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: (2) Permaquick applied with the more flexible micro-filled Amelogen Microfill (PMQ-M, Ultradent)
+    explanation: Amelogen Microfill with Permaquick.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: (1) the three-step etch-and-rinse adhesive Permaquick applied with the stiff micro-hybrid composite Amelogen Hybrid (PMQ-H, Ultradent)
+    explanation: Comparator Amelogen Hybrid with Permaquick.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: (3) the "gold-standard" three-step etch-and-rinse adhesive Optibond FL applied with the micro-hybrid composite Prodigy (OFL-P, Kerr)
+    explanation: Comparator Prodigy with Optibond FL.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred and forty-two non-carious cervical lesions were restored with composites with contrasting stiffness.
+    explanation: Lesions.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The recall rate at 13 years was 77%.
+    explanation: Recall.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Retention loss, severe marginal defects, and/or discoloration that needed intervention (repair or replacement) and the occurrence of caries were considered as clinical failures.
+    explanation: Failure definition.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant differences were found between the micro-filled and the hybrid composite for each of the parameters evaluated (McNemar, p > 0.05).
+    explanation: No difference between composites.
+- name: Non-carious cervical lesions against microhybrid composites, loss of retention at 7 years
+  measure_type: COMPLICATION_RATE
+  value: '8'
+  unit: '%'
+  follow_up_years: 7.0
+  population: 142 non-carious cervical lesions in 71 patients, randomised; recall rate 80% at 7 years
+  comparator: Amelogen Hybrid with the same adhesive, 13%; Prodigy with OptiBond FL, 5.5%; no significant difference
+  description: Loss of retention of Amelogen Microfill restorations. In all, 22% needed repair or replacement, against 19% for Amelogen Hybrid.
+  evidence:
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the PMQ-group, 22% of the PMQ/A-Mi restorations (8% loss of retention, 5% severe enamel margin defects, 3% severe dentin margin defects, 6% severe marginal discoloration, 3% extreme sensitivity) and 19% of the PMQ/A-Hy restorations (13% loss of retention, 3% severe enamel margin defects, 3% severe marginal discoloration) needed repair or replacement.
+    explanation: 8% loss of retention; 22% overall.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eleven percent of the O-FL/Pro restorations were clinically unacceptable due to loss of retention (5.5%) and severe marginal discoloration (5.5%).
+    explanation: Prodigy with OptiBond FL.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Seventy-one patients randomly received two cervical restorations placed following two out of the three experimental groups: (1) the three-step etch-and-rinse adhesive Permaquick applied with the stiff micro-hybrid composite Amelogen Hybrid (PMQ/A-Hy, Ultradent), (2) Permaquick applied with the more flexible micro-filled composite Amelogen Microfill (PMQ/A-Mi, Ultradent), or (3) the ''golden standard'' three-step etch-and-rinse adhesive Optibond FL applied with the micro-hybrid composite Prodigy (O-FL/Pro, Kerr).'
+    explanation: Groups.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred and forty-two non-carious cervical lesions were restored with composites with contrasting stiffness.
+    explanation: Lesions.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The recall rate at 7 years was 80%.
+    explanation: Recall.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant difference was found for any of the parameters evaluated neither between both adhesives, nor between both composites (McNemar, p>0.05).
+    explanation: No significant difference.
+- name: Non-carious Class V lesions against a hybrid composite, 24 months
+  measure_type: OTHER
+  follow_up_years: 2.0
+  population: 30 pairs of restorations, randomised and double-blind
+  comparator: Hybrid composite (Z100); no difference in retention
+  description: 'Recorded as OTHER: the sources give no rate. Silux Plus. The abstracts state only that retention did not differ at 12 or 24 months; the 12-month and 24-month abstracts report the same design and are taken as one trial.'
+  evidence:
+  - reference: PMID:11203790
+    reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No difference between the retention rates for the two groups was found after 24 months, bringing into question the role that a material's stiffness plays in determining retention in a noncarious Class V lesion.
+    explanation: No difference at 24 months.
+  - reference: PMID:11203790
+    reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirty pairs of restorations were placed, one using Silux Plus and one using Z100.
+    explanation: Pairs and materials.
+  - reference: PMID:11203790
+    reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The purpose of this double-blind clinical trial was to compare the retention rate in noncarious Class V lesions of two resin-based composite restorative materials with contrasting stiffness.
+    explanation: Design.
+  - reference: PMID:11203790
+    reference_title: Two-year clinical comparison of a microfilled and a hybrid resin-based composite in non-carious Class V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The assignment of material was randomized, and the subjects were unaware of the material used.
+    explanation: Randomised.
+  - reference: PMID:10337295
+    reference_title: 'Retention of microfilled and hybrid resin-based composite in noncarious Class 5 lesions: a double-blind, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Despite the fact that the two materials have widely different elastic modulus values, after 12 months no difference between the retention rates for the two groups was found, and both groups of restorations performed very well.
+    explanation: No difference at 12 months.
+  - reference: PMID:10337295
+    reference_title: 'Retention of microfilled and hybrid resin-based composite in noncarious Class 5 lesions: a double-blind, randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each subject received one restoration using Silux Plus and one using Z100.
+    explanation: Materials.
+- name: Class III restorations against compomer, 2 years
+  measure_type: OTHER
+  value: '3.6'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 96 Class III restorations for primary caries of anterior teeth, three per patient
+  comparator: Compomer (Dyract AP) with two adhesive pretreatments, 3.6% each; no significant differences
+  description: 'Recorded as OTHER: a failure rate over 2 years, for which PerformanceMeasureEnum has no value. Filtek A110 with Single Bond; the one failure in each group was for colour match and marginal discoloration.'
+  evidence:
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Therefore, the failure rate was 3.6% (success rate: 96.4%) for each group at the end of two years.'
+    explanation: Failure rate.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each patient received three restorations due to primary caries of the anterior teeth, resulting in a total of 96 restorations.
+    explanation: Population.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: a microfilled resin composite (Filtek A110) with a one-bottle bonding system (Single Bond)
+    explanation: Filtek A110.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: a polyacid-modified resin composite (compomer) (Dyract AP) with a filled one-bottle bonding system (Prime & Bond NT) using 36% phosphoric acid pretreatment
+    explanation: Compomer comparator.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: using a non-rinse conditioner (NRC) and a self-priming pretreatment
+    explanation: Second compomer pretreatment.
+  - reference: PMID:18335727
+    reference_title: 'Comparative clinical evaluation of different treatment approaches using a microfilled resin composite and a compomer in Class III cavities: two-year results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After two years, one restoration from each group had a rating of Charlie (C) for both color match and marginal discoloration and needed to be replaced.
+    explanation: Reason for failure.
+- name: Class III restorations against a hybrid composite, 2 years
+  measure_type: OTHER
+  follow_up_years: 2.0
+  population: 56 restorations in 28 patients
+  comparator: Hybrid composite (a hybrid minifilled composite, per the title)
+  description: 'Recorded as OTHER: the source gives no rate. All restorations were satisfactory for marginal adaptation, anatomic form and surface roughness, with no recurrent caries, but marginal discoloration was significantly more frequent with the microfill.'
+  evidence:
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 2 years, all materials were considered satisfactory for marginal adaptation, anatomic form and surface roughness (no "Charlie", or "Delta" ratings).
+    explanation: Satisfactory ratings.
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No recurrent caries was observed.
+    explanation: No caries.
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinical evaluation showed a significantly higher rate of marginal discoloration for the microfilled composite resin than the other resin.
+    explanation: More marginal discoloration.
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 56 restorations were placed in 28 patients by one experienced dentist and examined by two independent evaluators
+    explanation: Population.
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Hybrid composite resin materials may be expected to perform well as an anterior restorative material.
+    explanation: The comparator class.
+adverse_effects:
+- name: Chip fractures
+  effect_category: MECHANICAL_FAILURE
+  description: Cohesive and adhesive chip fractures were reported three to four times as often as with conventional composites in a 1982 article, which attributed them probably to thermal expansion, water sorption, shrinkage and low tensile strength.
+  evidence:
+  - reference: PMID:6958862
+    reference_title: Conventional and microfilled composite resins. Part II. Chip fractures.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Probably due to their higher coefficient of thermal expansion, higher water sorption, higher polymerization shrinkage, and lower tensile strengths, cohesive as well as adhesive chip fractures occur three to four times more often with microfilled composite resins than with conventional composite resins.
+    explanation: Frequency and probable causes.
+- name: Marginal discoloration
+  effect_category: ESTHETIC
+  description: Significantly more frequent than with a hybrid composite in Class III restorations over 2 years; severe in 6% of microfilled cervical restorations at 7 years.
+  evidence:
+  - reference: PMID:10803113
+    reference_title: 'In vivo comparison of a microfilled and a hybrid minifilled composite resin in Class III restorations: 2-year follow-up.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Clinical evaluation showed a significantly higher rate of marginal discoloration for the microfilled composite resin than the other resin.
+    explanation: Against a hybrid.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the PMQ-group, 22% of the PMQ/A-Mi restorations (8% loss of retention, 5% severe enamel margin defects, 3% severe dentin margin defects, 6% severe marginal discoloration, 3% extreme sensitivity) and 19% of the PMQ/A-Hy restorations (13% loss of retention, 3% severe enamel margin defects, 3% severe marginal discoloration) needed repair or replacement.
+    explanation: 6% severe marginal discoloration.
+- name: Loss of retention in cervical lesions
+  effect_category: MECHANICAL_FAILURE
+  description: 8% of microfilled cervical restorations at 7 years, not significantly different from the stiffer hybrid.
+  evidence:
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the PMQ-group, 22% of the PMQ/A-Mi restorations (8% loss of retention, 5% severe enamel margin defects, 3% severe dentin margin defects, 6% severe marginal discoloration, 3% extreme sensitivity) and 19% of the PMQ/A-Hy restorations (13% loss of retention, 3% severe enamel margin defects, 3% severe marginal discoloration) needed repair or replacement.
+    explanation: 8% loss of retention.
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant difference was found for any of the parameters evaluated neither between both adhesives, nor between both composites (McNemar, p>0.05).
+    explanation: No significant difference.
+- name: Postoperative sensitivity
+  effect_category: PULPAL_RESPONSE
+  description: Extreme sensitivity led to repair or replacement in 3% of microfilled cervical restorations at 7 years.
+  evidence:
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the PMQ-group, 22% of the PMQ/A-Mi restorations (8% loss of retention, 5% severe enamel margin defects, 3% severe dentin margin defects, 6% severe marginal discoloration, 3% extreme sensitivity) and 19% of the PMQ/A-Hy restorations (13% loss of retention, 3% severe enamel margin defects, 3% severe marginal discoloration) needed repair or replacement.
+    explanation: 3% extreme sensitivity.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  - OFW
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: The device type of the parent, resin-based composite. A microfilled composite is a tooth-coloured resin composite used to restore anterior teeth and cervical lesions, so the identification's wording covers it. No 510(k) was looked up to confirm the route for a marketed microfilled composite.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), quoted in full; the text in identification.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph; no 510(k) exemption is stated.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3690
+    reference_title: FDA Product Classification Database, regulation 872.3690
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EBF Tooth shade resin material; OFW Tooth shade resin material
+    explanation: Product codes under the regulation, as recorded on Resin-based composite; a substring of its verified quote.
+standards:
+- identifier: ISO 4049
+  title: Dentistry - Polymer-based restorative materials
+  organization: ISO
+discussions:
+- discussion_id: microfilled-flexibility-cervical
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - properties
+  - clinical_performance
+  prompt: Does a microfill's low modulus help it stay in cervical lesions? Trials chose microfills as the flexible arm against stiffer composites, yet found no difference in retention at 12 and 24 months (PMID:10337295, PMID:11203790) or at 7 and 13 years (PMID:16949661, PMID:20931252), and the 7-year report concluded that stiffness does not affect longevity. In the long trial the adhesive mattered more than the composite.
+  rationale: Low stiffness is the usual reason given for using a microfill in cervical lesions.
+  evidence:
+  - reference: PMID:16949661
+    reference_title: Restoring cervical lesions with flexible composites.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: It was concluded that the composite stiffness does not affect the clinical longevity of cervical composite restorations.
+    explanation: Stiffness does not affect longevity.
+  - reference: PMID:20931252
+    reference_title: A 13-year clinical evaluation of two three-step etch-and-rinse adhesives in non-carious class-V lesions.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Regarding the clinical failure rate, Optibond FL scored significantly better than Permaquick (McNemar; p = 0.015).
+    explanation: The adhesive made the difference.
+- discussion_id: microfilled-wear-and-age-of-evidence
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: Much of the property evidence is from 1979-1985 (PMID:292720, PMID:6957461, PMID:6958862, PMID:2982935), and the 1982 status report found greater clinical wear resistance than conventional composites despite lower abrasion resistance in vitro, while calling for longer studies. Do current microfills still differ from current hybrids in these ways? No recent systematic review separating microfills was found.
+  rationale: The comparator in the old studies, the conventional composite, is no longer the usual alternative.
+  evidence:
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In vivo studies extended for longer periods are necessary to make a knowledgeable judgment on the true clinical value of these composites.
+    explanation: Longer studies called for.
+  - reference: PMID:6957461
+    reference_title: Status report on microfilled composite restorative resin. Council on Dental Materials, Instruments, and Equipment.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: There is no published evidence that the decrease in many of the physical properties leads to early signs of clinical deterioration and failure.
+    explanation: No evidence then that lower properties cause early failure.
+- discussion_id: microfilled-commercial-composition
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: The monomers and filler details in the composition come from experimental microfilled series (PMID:2982935, PMID:9511094, PMID:11740959, PMID:15747381). The abstracts read do not give the composition of commercial microfills such as Durafil VS, Filtek A110, Silux Plus or Amelogen Microfill.
+  rationale: Manufacturers' data or a materials-characterisation study would show whether the experimental formulations are representative.
+notes: 'Setting mechanism. LIGHT_CURED: the experimental series were light-cured, and the sources read did not describe a self-cured microfill, The curing mode of the commercial microfills in a 1979 study is not stated; that study compared them with a separate visible light-cured composite (PMID:292720).
+
+  Composition. Silica is bound to the broad ChEBI term silicon dioxide (CHEBI:30563); colloidal silica has no ChEBI term of its own. TEGDMA is unbound: no ChEBI term was found. The trimethylolpropane trimethacrylate and polyester diacrylate of the experimental prepolymerized fillers (PMID:15747381) are not listed as components.
+
+  Sources. Several property sources are from 1979-1985 and compare microfills with conventional (macrofilled) composites, not current hybrids. Narrative articles (PMID:6957461, PMID:6958862, PMID:35088935) and a short report (PMID:1597625) are recorded with evidence_source OTHER.
+
+  Trials. The 7- and 13-year cervical reports (PMID:16949661, PMID:20931252) are one trial, as are the 12- and 24-month Class V reports (PMID:10337295, PMID:11203790). In the long trial the microfill was placed with a different adhesive from the gold-standard comparator.
+
+  Products. Durafil VS, Filtek A110 (A 110), Silux Plus, Amelogen Microfill, Isocap, Isopast, Superfil and Silar appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Regulatory. The 872.3690 entry is reused from Nano filled resin-based composite, which took it from Resin-based composite; the FDA product classification quote is a substring of the one on Resin-based composite, and url: references are checked by people, not machines.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Microfilled_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Microfilled_Resin-based_Composite.
+- timestamp: '2026-12-07T04:17:56+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: description and evidence, synonyms, setting mechanism, composition (silica microfiller, prepolymerized filler, UDMA, Bis-GMA, TEGDMA, silane), eight properties, four clinical uses, five clinical performance rows, four adverse effects, the 872.3690 entry, ISO 4049 and three discussions. Set to PROPOSED.'
+updated_date: '2026-12-07'
