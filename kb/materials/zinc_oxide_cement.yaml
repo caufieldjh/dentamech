@@ -1,21 +1,715 @@
 id: OHD:0001022
 name: Zinc oxide cement
-description: An acid-base cement dental restoration material containing zinc-oxide as a powder component with some specific liquid component to complete the acid-base reaction.
+description: An acid-base cement whose base is zinc oxide, made either with eugenol (zinc oxide-eugenol, where zinc oxide and eugenol form a chelate) or without it (non-eugenol zinc oxide-based materials such as Cavit). Zinc oxide-eugenol cements are among the most used temporary materials in dentistry, but are mechanically weaker than other temporary fillers. Zinc oxide cements serve as temporary fillings that seal endodontic access cavities between appointments, as temporary cements, as root canal sealers, as the control root canal filling in the reviewed pulpectomy trials in primary teeth, and, as IRM, as a root-end filling.
+description_evidence:
+- reference: PMID:9594745
+  reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Calcium hydroxide preferentially interacted with eugenol inhibiting the ZnO-eugenol chelate formation.
+  explanation: The ZnO-eugenol chelate that the eugenol form sets by.
+- reference: PMID:38942056
+  reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: While GIC-based material (e.g., Fuji IX and Fuji II) exhibited superior sealing of single-rooted teeth, zinc oxide-based material (e.g., Cavit, Coltosol, Caviton) also showed promising attributes.
+  explanation: Non-eugenol zinc oxide-based temporary materials, Cavit among them (the review's title names them non-eugenol).
+- reference: PMID:38658909
+  reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Zinc-oxide eugenol (ZOE) cements are among the most used temporary materials in dentistry.
+  explanation: Among the most used temporary materials.
+- reference: PMID:38658909
+  reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Although ZOE has advantages over other temporary fillers, its mechanical strength is weaker, so researchers are working to improve it.
+  explanation: Weaker than other temporary fillers.
+- reference: PMID:38942056
+  reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: This systematic review evaluates the effectiveness of zinc oxide-based materials and glass-ionomer cement (GIC) as temporary coronal sealers after root canal treatment in extracted human teeth.
+  explanation: Temporary coronal seal after root canal treatment.
+- reference: PMID:28852637
+  reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: In Groups 2, 3, 4, and 5, no significant difference in shear bond strength was observed between provisional restoration with eugenol-containing zinc oxide cement and provisional restoration with eugenol-free zinc oxide cement (P = 0.095).
+  explanation: Eugenol-containing and eugenol-free zinc oxide cements used as temporary cements.
+- reference: PMID:32213767
+  reference_title: Comprehensive review of current endodontic sealers.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: 'This comprehensive review discusses current types of endodontic sealers by their setting reaction type, composition, and properties: zinc oxide-eugenol, salicylate, fatty acid, glass ionomer, silicone, epoxy resin, tricalcium silicate, and methacrylate resin sealers.'
+  explanation: Zinc oxide-eugenol sealers.
+- reference: PMID:38963396
+  reference_title: 'Clinical and radiographic success rate of the root canal filling materials used in primary teeth: A systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: All the included trials had zinc oxide-eugenol (ZOE) cement as a control group.
+  explanation: ZOE as the control filling in pulpectomy trials.
+- reference: PMID:30997657
+  reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Two cements have long been used in endodontics-IRM, which is a reinforced zinc oxide cement and Cavit G, a calcium sulphate based cement.
+  explanation: IRM is a reinforced zinc oxide cement.
+- reference: PMID:16200680
+  reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+  supports: PARTIAL
+  evidence_source: HUMAN_CLINICAL
+  snippet: One hundred single-rooted teeth were surgically treated. After randomization, MTA or IRM was used as a retrosealer.
+  explanation: IRM as a root-end filling. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
 record_term:
   id: OHD:0001022
   label: zinc oxide cement dental restoration material
 category: CEMENT
+synonyms:
+- zinc oxide-based cement
+- zinc oxide-based material
+- zinc oxide-based temporary filling material
 setting_mechanisms:
-  - ACID_BASE_REACTION
+- ACID_BASE_REACTION
+composition:
+- name: Zinc oxide
+  role: POWDER
+  chemical:
+    preferred_term: zinc oxide
+    term:
+      id: CHEBI:36560
+      label: zinc oxide
+  description: The base of every member of the class. In the powder/liquid eugenol form it is the powder; premixed non-eugenol materials such as Cavit come as a single paste, and the sources read do not describe their form further.
+  evidence:
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: While GIC-based material (e.g., Fuji IX and Fuji II) exhibited superior sealing of single-rooted teeth, zinc oxide-based material (e.g., Cavit, Coltosol, Caviton) also showed promising attributes.
+    explanation: Zinc oxide-based temporary materials.
+  - reference: PMID:30997657
+    reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two cements have long been used in endodontics-IRM, which is a reinforced zinc oxide cement and Cavit G, a calcium sulphate based cement.
+    explanation: IRM, a reinforced zinc oxide cement.
+  - reference: PMID:11699178
+    reference_title: Influence of eugenol-containing temporary restorations on bond strength of composite to dentin.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Group 2 and 3 specimens were covered with IRM (eugenol-containing) mixed at powder: liquid (P:L) ratio of 10 g: 1 g and 10 g: 2 g, respectively.'
+    explanation: IRM is mixed from a powder and a liquid. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Their premixed nature ensures consistent application and hygroscopic properties improve cavity sealing.
+    explanation: The premixed nature of the zinc oxide-based materials reviewed.
+- name: Eugenol
+  role: LIQUID
+  chemical:
+    preferred_term: eugenol
+    term:
+      id: CHEBI:4917
+      label: eugenol
+  description: Present only in the zinc oxide-eugenol member, where it chelates with zinc oxide to set; non-eugenol members leave it out. Some eugenol can remain unreacted in the set product, for instance after contact with calcium hydroxide.
+  evidence:
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Calcium hydroxide preferentially interacted with eugenol inhibiting the ZnO-eugenol chelate formation.
+    explanation: The ZnO-eugenol chelate.
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ca(OH)2-eugenol interaction was rapid, and kinetically dependent, leading to residual eugenol in the set product.
+    explanation: Residual eugenol in the set product, after contact with calcium hydroxide.
+  - reference: PMID:28852637
+    reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In Groups 2, 3, 4, and 5, no significant difference in shear bond strength was observed between provisional restoration with eugenol-containing zinc oxide cement and provisional restoration with eugenol-free zinc oxide cement (P = 0.095).
+    explanation: Eugenol-containing and eugenol-free zinc oxide cements.
+properties:
+- name: Compressive strength, zinc oxide-eugenol
+  property_type: COMPRESSIVE_STRENGTH
+  description: Zinc oxide-eugenol is mechanically weaker than other temporary fillers. Adding 10 wt.% E-glass fibres, or 20 wt% zirconia to the powder, raised its compressive strength in two laboratory studies (zirconia by about 45%). No absolute value is given in the abstracts read, and none for the non-eugenol forms.
+  evidence:
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Although ZOE has advantages over other temporary fillers, its mechanical strength is weaker, so researchers are working to improve it.
+    explanation: Weaker than other temporary fillers.
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, ZOE has poor mechanical properties and high cytotoxicity toward human dental pulp stem cells (hDPSCs) due to the release of Zn ions.
+    explanation: Poor mechanical properties.
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results revealed that the modified ZOE showed a significantly higher mean value of compressive strength and surface microhardness while having a significantly lower mean value of solubility compared to unmodified ZOE (P ≤ 0.05).
+    explanation: Higher compressive strength with E-glass fibres.
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To evaluate and compare the compressive strength, surface microhardness, and solubility of the ZOE and those reinforced with 10 wt.% E-glass fibers.
+    explanation: The fibre loading.
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: ZZrOE 20% exhibited increased compressive strength (∼45%), 3-point flexural strength (∼150%) and hardness (∼75%), as well as a similar setting time (∼90%), compared with those of ZOE.
+    explanation: About 45% higher compressive strength with 20% zirconia.
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After the setting time and mechanical properties of ZZrOE incorporating varying amounts of zirconia (0, 5, 10, and 20wt% in powder) were characterized
+    explanation: The zirconia is added to the powder.
+- name: Solubility, zinc oxide-eugenol
+  property_type: SOLUBILITY
+  description: Unmodified zinc oxide-eugenol was significantly more soluble than zinc oxide-eugenol reinforced with 10 wt.% E-glass fibres. No absolute value is given in the abstract.
+  evidence:
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results revealed that the modified ZOE showed a significantly higher mean value of compressive strength and surface microhardness while having a significantly lower mean value of solubility compared to unmodified ZOE (P ≤ 0.05).
+    explanation: Lower solubility of the modified cement.
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To evaluate and compare the compressive strength, surface microhardness, and solubility of the ZOE and those reinforced with 10 wt.% E-glass fibers.
+    explanation: The comparison.
+- name: Setting in contact with calcium hydroxide
+  property_type: SETTING_TIME
+  description: 'Calcium hydroxide reacts with eugenol and inhibits the ZnO-eugenol chelate: zinc oxide-eugenol sealers placed in canals dressed with calcium hydroxide occasionally set faster, and the set cement in contact with it was brittle and granular, with residual eugenol. Applies to the eugenol form.'
+  conditions: Zinc oxide-eugenol cement and two zinc oxide-eugenol sealers in contact with calcium hydroxide
+  evidence:
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: When a ZnOE type sealer was placed in root canals treated previously with calcium hydroxide dressing, an accelerated sealer setting rate occasionally occurred.
+    explanation: The clinical observation of accelerated setting.
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Calcium hydroxide preferentially interacted with eugenol inhibiting the ZnO-eugenol chelate formation.
+    explanation: Inhibition of the chelate.
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The set ZnOE cement and the ZnOE type sealers in contact with calcium hydroxide were brittle in consistency and granular in structure.
+    explanation: Brittle, granular set material.
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ca(OH)2-eugenol interaction was rapid, and kinetically dependent, leading to residual eugenol in the set product.
+    explanation: Residual eugenol.
+- name: Coronal sealing as a temporary filling
+  property_type: OTHER
+  description: 'Recorded as OTHER: no PropertyTypeEnum value covers microleakage. A systematic review of seven in vitro dye studies found the premixed non-eugenol zinc oxide-based materials (Cavit, Coltosol, Caviton) sealed better than some glass ionomers, though glass ionomer sealed single-rooted teeth better; it credits their hygroscopic properties, and warns that dye tests may not reflect bacterial leakage. The powder/liquid eugenol form IRM leaked more than Cavit after thermocycling and loading in molars, and leaked most of four materials in primary molars.'
+  evidence:
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of seven in vitro studies that fulfilled the eligibility criteria were critically analyzed.
+    explanation: Seven in vitro studies.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Zinc oxide-based materials have demonstrated superior coronal sealing effectiveness over certain GIC in controlled settings.
+    explanation: Better than certain glass ionomers.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: While GIC-based material (e.g., Fuji IX and Fuji II) exhibited superior sealing of single-rooted teeth, zinc oxide-based material (e.g., Cavit, Coltosol, Caviton) also showed promising attributes.
+    explanation: Glass ionomer better in single-rooted teeth; the zinc oxide-based products.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Their premixed nature ensures consistent application and hygroscopic properties improve cavity sealing.
+    explanation: Hygroscopic properties.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: However, the focus on dye penetration tests for microleakage in vitro may not fully represent the risk of bacterial infiltration.
+    explanation: Limitation of dye tests.
+  - reference: PMID:9545936
+    reference_title: Microleakage of temporary restorations after thermocycling and mechanical loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Class I cavities were prepared in 44 extracted human molars and filled either with Cavit, Kalsogen, IRM, or TERM.
+    explanation: Population and materials.
+  - reference: PMID:9545936
+    reference_title: Microleakage of temporary restorations after thermocycling and mechanical loading.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Kalsogen and IRM restorations demonstrated significantly increased microleakage and a higher percentage of marginal crevices after thermocycling and loading.
+    explanation: IRM leaked more after thermocycling and loading. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:9545936
+    reference_title: Microleakage of temporary restorations after thermocycling and mechanical loading.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: After setting the reaction and thermocycling procedure, Cavit showed less microleakage in the dye penetration test and fewer marginal crevices in the quantitative marginal analysis.
+    explanation: Cavit leaked less. The source does not say Cavit is zinc oxide-based; PMID:38942056 does, and PMID:30997657 calls Cavit G calcium sulphate based, so the item is PARTIAL.
+  - reference: PMID:30997657
+    reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The highest score for microleakage was shown by IRM followed by Orafil-G and Cavit-G.
+    explanation: IRM leaked most of four materials in primary molars.
+- name: Effect of the temporary cement on later resin bonding
+  property_type: BOND_STRENGTH
+  description: Eugenol-containing and eugenol-free zinc oxide temporary cements did not differ in the shear bond strength of a resin cement placed after them, though both lowered it against no temporary cementation. IRM left on dentin for a week did not lower composite bond strength when mixed at 10 g powder to 1 g liquid (21.14 MPa against 22.58 MPa untreated), but did at 10 g to 2 g (13.02 MPa).
+  conditions: Temporary material left on dentin for 7 to 14 days, then removed before resin bonding
+  evidence:
+  - reference: PMID:28852637
+    reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In Groups 2, 3, 4, and 5, no significant difference in shear bond strength was observed between provisional restoration with eugenol-containing zinc oxide cement and provisional restoration with eugenol-free zinc oxide cement (P = 0.095).
+    explanation: No difference between eugenol-containing and eugenol-free zinc oxide cement.
+  - reference: PMID:28852637
+    reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One-way analysis of variance test revealed that Group 1 specimens produced higher shear bond strength than Groups 2, 3, 4, 5 and the difference was statistically significant (P < 0.001).
+    explanation: Both below no temporary cementation.
+  - reference: PMID:11699178
+    reference_title: Influence of eugenol-containing temporary restorations on bond strength of composite to dentin.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Group 2 and 3 specimens were covered with IRM (eugenol-containing) mixed at powder: liquid (P:L) ratio of 10 g: 1 g and 10 g: 2 g, respectively.'
+    explanation: IRM groups and ratios. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:11699178
+    reference_title: Influence of eugenol-containing temporary restorations on bond strength of composite to dentin.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Ranking of bond strengths was as follows: Group 1 (22.58 MPa) > Group 2 (21.14 MPa) > Group 4 (15.35 MPa) > Group 3 (13.02 MPa).'
+    explanation: Bond strengths. IRM identified as a zinc oxide cement by another source.
+  - reference: PMID:11699178
+    reference_title: Influence of eugenol-containing temporary restorations on bond strength of composite to dentin.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Pre-treatment with polycarboxylate cement or IRM mixed at P:L ratio of 10 g: 1 g did not affect shear bond strength of composite to dentin. IRM mixed at a lower P:L ratio of 10 g: 2 g significantly decreased bond strength.'
+    explanation: Effect of the ratio. IRM identified as a zinc oxide cement by another source.
+- name: Cytotoxicity to dental pulp stem cells, zinc oxide-eugenol
+  property_type: BIOCOMPATIBILITY
+  description: Zinc oxide-eugenol is highly cytotoxic to human dental pulp stem cells in vitro, through the zinc ions it releases; it also releases eugenol. Adding zirconia cut both releases to about 40% and reduced cytotoxicity.
+  evidence:
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, ZOE has poor mechanical properties and high cytotoxicity toward human dental pulp stem cells (hDPSCs) due to the release of Zn ions.
+    explanation: Cytotoxicity due to zinc ion release.
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: significantly fewer released Zn ions and eugenol (∼40% of that from ZOE) were detected in ZZrOE 20%.
+    explanation: Zinc ions and eugenol released, less with zirconia.
+clinical_uses:
+- name: Temporary filling and coronal seal between endodontic appointments
+  use_context: TEMPORARY
+  description: 'Both forms: zinc oxide-eugenol is among the most used temporary materials, and premixed non-eugenol zinc oxide-based materials and IRM seal access cavities between endodontic visits.'
+  evidence:
+  - reference: PMID:38658909
+    reference_title: Evaluation of compressive strength, microhardness and solubility of zinc-oxide eugenol cement reinforced with E-glass fibers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Zinc-oxide eugenol (ZOE) cements are among the most used temporary materials in dentistry.
+    explanation: Among the most used temporary materials.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: This systematic review evaluates the effectiveness of zinc oxide-based materials and glass-ionomer cement (GIC) as temporary coronal sealers after root canal treatment in extracted human teeth.
+    explanation: Temporary coronal sealers after root canal treatment.
+  - reference: PMID:30997657
+    reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two cements have long been used in endodontics-IRM, which is a reinforced zinc oxide cement and Cavit G, a calcium sulphate based cement.
+    explanation: IRM long used in endodontics.
+- name: Temporary cementation of provisional restorations
+  use_context: LUTING
+  description: Both eugenol-containing and eugenol-free zinc oxide cements are used to fix provisional restorations. Implant-supported use of the non-eugenol form is on the Zinc oxide non-eugenol cement record.
+  evidence:
+  - reference: PMID:28852637
+    reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In Groups 2, 3, 4, and 5, no significant difference in shear bond strength was observed between provisional restoration with eugenol-containing zinc oxide cement and provisional restoration with eugenol-free zinc oxide cement (P = 0.095).
+    explanation: Provisional restorations on both forms.
+- name: Root canal sealer
+  use_context: ENDODONTIC
+  description: Zinc oxide-eugenol sealers are one of the main sealer types by setting reaction.
+  evidence:
+  - reference: PMID:32213767
+    reference_title: Comprehensive review of current endodontic sealers.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'This comprehensive review discusses current types of endodontic sealers by their setting reaction type, composition, and properties: zinc oxide-eugenol, salicylate, fatty acid, glass ionomer, silicone, epoxy resin, tricalcium silicate, and methacrylate resin sealers.'
+    explanation: Zinc oxide-eugenol sealers.
+  - reference: PMID:9594745
+    reference_title: 'Interaction of calcium hydroxide with zinc oxide-eugenol type sealers: a potential clinical problem.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: When a ZnOE type sealer was placed in root canals treated previously with calcium hydroxide dressing, an accelerated sealer setting rate occasionally occurred.
+    explanation: ZnOE type sealers in root canals.
+- name: Root canal filling in pulpectomy of primary teeth
+  use_context: ENDODONTIC
+  description: Zinc oxide-eugenol is the control filling in the randomised trials of primary tooth pulpectomy reviewed.
+  evidence:
+  - reference: PMID:38963396
+    reference_title: 'Clinical and radiographic success rate of the root canal filling materials used in primary teeth: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: All the included trials had zinc oxide-eugenol (ZOE) cement as a control group.
+    explanation: ZOE as control in every included trial.
+  - reference: PMID:38963396
+    reference_title: 'Clinical and radiographic success rate of the root canal filling materials used in primary teeth: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Only randomized or quasi-randomized clinical and controlled trials with a minimum follow-up of 12 months were included for analysis.
+    explanation: The trials included.
+- name: Root-end filling
+  use_context: SURGICAL
+  description: IRM, a reinforced zinc oxide cement, is used as a retrograde filling in endodontic surgery.
+  evidence:
+  - reference: PMID:16200680
+    reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred single-rooted teeth were surgically treated. After randomization, MTA or IRM was used as a retrosealer.
+    explanation: IRM as a retrosealer. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:30997657
+    reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two cements have long been used in endodontics-IRM, which is a reinforced zinc oxide cement and Cavit G, a calcium sulphate based cement.
+    explanation: IRM is a reinforced zinc oxide cement.
+clinical_performance:
+- name: IRM root-end filling, complete healing at 1 year
+  measure_type: SUCCESS_RATE
+  value: '50'
+  unit: '%'
+  follow_up_years: 1.0
+  population: 100 single-rooted teeth treated surgically, randomised to MTA or IRM
+  comparator: MTA, 64%; no statistically significant difference
+  description: Complete healing by Rud's classification. IRM is identified as a zinc oxide cement by another source.
+  evidence:
+  - reference: PMID:16200680
+    reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Complete healing was observed in 64% of the MTA-treated teeth vs 50% of the IRM-treated teeth.
+    explanation: Complete healing. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:16200680
+    reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: One hundred single-rooted teeth were surgically treated. After randomization, MTA or IRM was used as a retrosealer.
+    explanation: Population. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:16200680
+    reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Assessment was performed by 2 independent assessors 1 year after surgery.
+    explanation: Follow-up. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+  - reference: PMID:16200680
+    reference_title: A comparative prospective randomized clinical study of MTA and IRM as root-end filling materials in single-rooted teeth in endodontic surgery.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: No statistically significant differences were found between the 2 retrofilling materials.
+    explanation: No significant difference. IRM is identified as a zinc oxide cement by PMID:30997657, not by this source, so the item is PARTIAL.
+- name: Zinc oxide-eugenol pulpectomy filling in primary molars, against Endoflas
+  measure_type: OTHER
+  population: 628 pulpectomies of primary molars in children, nine studies (eight meta-analysed)
+  comparator: Endoflas
+  description: 'Recorded as OTHER: the meta-analysis reports log risk ratios, not a rate. Zinc oxide-eugenol carried a higher risk of clinical and radiographic failure than Endoflas, most clearly at 6 and 9 months.'
+  evidence:
+  - reference: PMID:38883905
+    reference_title: 'Comparison of Endoflas and Zinc Oxide Eugenol as Root Canal Filling Materials for Pulpectomy in Deciduous Teeth: a Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Compared with ZOE, Endoflas was associated with a lower risk of the clinical and radiographic failure of deciduous teeth pulpectomy and a 6%-6.8% higher risk ratio, especially at 6- and 9-month follow-ups.
+    explanation: Higher failure risk than Endoflas.
+  - reference: PMID:38883905
+    reference_title: 'Comparison of Endoflas and Zinc Oxide Eugenol as Root Canal Filling Materials for Pulpectomy in Deciduous Teeth: a Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The studies included 628 pulpectomies of deciduous molar teeth in children.
+    explanation: Population.
+  - reference: PMID:38883905
+    reference_title: 'Comparison of Endoflas and Zinc Oxide Eugenol as Root Canal Filling Materials for Pulpectomy in Deciduous Teeth: a Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Of the 3913 records found in the abovementioned databases, nine were eligible for systematic review and eight were eligible for meta-analysis.
+    explanation: Studies included.
+adverse_effects:
+- name: Hypersensitivity to eugenol
+  effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+  effect_term:
+    preferred_term: contact urticaria
+    term:
+      id: HP:0001025
+      label: Urticaria
+  description: Eugenol-containing forms only. Eugenol in zinc oxide preparations such as periodontal dressings and root canal cements can cause hypersensitivity on contact with gingiva or teeth; a case of immediate allergic contact urticaria during dental treatment is reported. HP's Urticaria is bound as the broader term for contact urticaria. No source read gives a frequency.
+  frequency: Case reports
+  evidence:
+  - reference: PMID:24049087
+    reference_title: An unexpected positive hypersensitive reaction to eugenol.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: It is found that eugenol in various dental preparations-especially in the case of some zinc oxide-contains preparations such as periodontal dressings and root canal cements.
+    explanation: Eugenol in zinc oxide preparations.
+  - reference: PMID:24049087
+    reference_title: An unexpected positive hypersensitive reaction to eugenol.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This can cause hypersensitivity when it comes in contact with gingiva or teeth.
+    explanation: Hypersensitivity on contact.
+  - reference: PMID:24049087
+    reference_title: An unexpected positive hypersensitive reaction to eugenol.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: This article presents a case of immediate allergic contact urticaria to eugenol during dental treatment.
+    explanation: The case. The abstract does not name the material that caused it, so the item is PARTIAL.
+- name: Local soft-tissue irritation from eugenol
+  effect_category: TOXICITY
+  description: Eugenol-containing forms only. Eugenol can irritate and be cytotoxic to oral soft tissues; two cases of an adverse local reaction to eugenol in a temporary restorative material and a temporary cementation material are reported. The abstract does not say these materials were zinc oxide-based.
+  frequency: Two case reports
+  evidence:
+  - reference: PMID:12353045
+    reference_title: Adverse reactions associated with the use of eugenol in dentistry.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: It can produce both local irritative and cytotoxic effects, as well as hypersensitivity reactions.
+    explanation: Local irritative and cytotoxic effects of eugenol.
+  - reference: PMID:12353045
+    reference_title: Adverse reactions associated with the use of eugenol in dentistry.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Here we report on two cases of adverse local reaction to eugenol, contained within a temporary restorative material and a temporary cementation material respectively, which illustrate these problems.
+    explanation: Two cases. The materials are not named as zinc oxide-based.
+- name: Cytotoxicity to pulp cells
+  effect_category: TOXICITY
+  description: In vitro, zinc oxide-eugenol is highly cytotoxic to human dental pulp stem cells through zinc ion release.
+  evidence:
+  - reference: PMID:29037476
+    reference_title: Zirconia-incorporated zinc oxide eugenol has improved mechanical properties and cytocompatibility with human dental pulp stem cells.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, ZOE has poor mechanical properties and high cytotoxicity toward human dental pulp stem cells (hDPSCs) due to the release of Zn ions.
+    explanation: Cytotoxicity through zinc ion release.
+- name: Collapse of a premixed temporary filling under load
+  effect_category: MECHANICAL_FAILURE
+  description: Two of the Cavit fillings in endodontic access cavities collapsed into the cavity after mechanical loading in vitro. Whether Cavit belongs to this class is open (see the cavit-classification discussion).
+  evidence:
+  - reference: PMID:9545936
+    reference_title: Microleakage of temporary restorations after thermocycling and mechanical loading.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: After loading, two Cavit fillings collapsed into the endodontic cavity.
+    explanation: Two Cavit fillings collapsed. The source does not say Cavit is zinc oxide-based.
+  - reference: PMID:9545936
+    reference_title: Microleakage of temporary restorations after thermocycling and mechanical loading.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Class I cavities were prepared in 44 extracted human molars and filled either with Cavit, Kalsogen, IRM, or TERM.
+    explanation: Population and materials.
+regulatory_status:
+- agency: FDA
+  jurisdiction: US
+  status: EXEMPT
+  regulation_number: '872.3275'
+  regulation_title: Zinc oxide-eugenol
+  device_class: CLASS_I
+  product_codes:
+  - EMB
+  pathways:
+  - EXEMPT_510K
+  special_controls: []
+  identification: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: 'Paragraph (a) of the regulation, inherited from Acid-base cement. It applies to the zinc oxide-eugenol member of this class (Zinc oxide eugenol cement). Both paragraphs of 872.3275 are carried here because this class spans both: its eugenol form is the device of paragraph (a), and its non-eugenol forms fall under paragraph (b).'
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Zinc oxide-eugenol—(1) Identification. Zinc oxide-eugenol is a device composed of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (a)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to § 872.9.
+    explanation: Classification paragraph (a)(2), verified 2026-09-05. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMB zinc oxide eugenol Dental cement 872.3275 1
+    explanation: Product code EMB, device class 1, device name "zinc oxide eugenol". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it. The verification dates are inherited from Acid-base cement, not checked again for this record.
+- agency: FDA
+  jurisdiction: US
+  status: CLEARED
+  regulation_number: '872.3275'
+  regulation_title: Dental cement other than zinc oxide-eugenol
+  device_class: CLASS_II
+  product_codes:
+  - EMA
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  special_controls: []
+  identification: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+  approved_uses:
+  - name: Temporary tooth filling
+    use_context: TEMPORARY
+  - name: Base cement to affix a temporary tooth filling
+    use_context: LINER_OR_BASE
+  - name: Affixing dental devices such as crowns or bridges
+    use_context: LUTING
+  - name: Application to a tooth to protect the tooth pulp
+    use_context: LINER_OR_BASE
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+  notes: Paragraph (b) of the regulation, inherited from Acid-base cement. Its device is every dental cement other than zinc oxide-eugenol, so by its wording it covers the non-eugenol zinc oxide cements (Zinc oxide non-eugenol cement). No regulation names a non-eugenol zinc oxide cement on its own, and no 510(k) was looked up. MZW (ulcer covering) and NEA (ear, nose and throat cement), also under 872.3275, are not dental restorative uses, so neither is listed.
+  evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Dental cement other than zinc oxide-eugenol—(1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: Identification paragraph (b)(1), quoted in full; it is the text recorded in identification and the source of all four approved_uses on this row. Verified 2026-10-02. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (2) Classification. Class II.
+    explanation: Classification paragraph (b)(2), verified 2026-09-05. The verification dates are inherited from Acid-base cement, not checked again for this record.
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
+    reference_title: FDA Product Classification Database, regulation 872.3275
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EMA cement, dental Dental cement 872.3275 2
+    explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it. The verification dates are inherited from Acid-base cement, not checked again for this record.
+standards:
+- identifier: ISO 3107
+  title: Dentistry - Zinc oxide/eugenol cements and zinc oxide/non-eugenol cements
+  organization: ISO
+discussions:
+- discussion_id: cavit-classification-zinc-oxide-cement
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  prompt: 'Do premixed, moisture-setting temporary fillings such as Cavit belong under zinc oxide cement? A systematic review calls Cavit, Coltosol and Caviton zinc oxide-based and, in its title, non-eugenol (PMID:38942056); an in vitro study calls Cavit G a calcium sulphate based cement (PMID:30997657). Evidence about Cavit is recorded as PARTIAL. If these materials are zinc oxide-based, the acid-base reaction recorded in setting_mechanisms does not describe how they set: the review credits their hygroscopic properties.'
+  rationale: It decides whether the Cavit literature belongs on this record and on Zinc oxide non-eugenol cement, and whether a second setting mechanism is needed.
+  evidence:
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: While GIC-based material (e.g., Fuji IX and Fuji II) exhibited superior sealing of single-rooted teeth, zinc oxide-based material (e.g., Cavit, Coltosol, Caviton) also showed promising attributes.
+    explanation: Cavit, Coltosol and Caviton as zinc oxide-based.
+  - reference: PMID:30997657
+    reference_title: 'Comparative analysis of microleakage of temporary filling materials used for multivisit endodontic treatment sessions in primary teeth: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two cements have long been used in endodontics-IRM, which is a reinforced zinc oxide cement and Cavit G, a calcium sulphate based cement.
+    explanation: Cavit G as calcium sulphate based.
+  - reference: PMID:38942056
+    reference_title: 'Comparative Analysis of Coronal Sealing Materials in Endodontics: Exploring Non-Eugenol Zinc Oxide-Based versus Glass-Ionomer Cement Systems.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Their premixed nature ensures consistent application and hygroscopic properties improve cavity sealing.
+    explanation: Hygroscopic, premixed.
+- discussion_id: eugenol-resin-bonding-zinc-oxide-cement
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties#Effect of the temporary cement on later resin bonding
+  prompt: The common reason for choosing a non-eugenol over a eugenol zinc oxide cement is that eugenol is held to weaken a later resin bond. One in vitro study found no difference between eugenol-containing and eugenol-free zinc oxide temporary cements (PMID:28852637); another found IRM lowered composite bond strength only at the more liquid mix (PMID:11699178). Both are single laboratory studies.
+  rationale: A clinical or systematic comparison of the two forms on later adhesive cementation would settle it.
+  evidence:
+  - reference: PMID:28852637
+    reference_title: An In vitro Study to Evaluate the Effect of Eugenol-free and Eugenol-containing Temporary Cements on the Bond Strength of Resin Cement and Considering Time as a Factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The findings of this in vitro experiment lend no support to the common opinion that eugenol-containing cements should be avoided as temporary cement.
+    explanation: No support for avoiding eugenol-containing temporary cement.
+  - reference: PMID:11699178
+    reference_title: Influence of eugenol-containing temporary restorations on bond strength of composite to dentin.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Pre-treatment with polycarboxylate cement or IRM mixed at P:L ratio of 10 g: 1 g did not affect shear bond strength of composite to dentin. IRM mixed at a lower P:L ratio of 10 g: 2 g significantly decreased bond strength.'
+    explanation: Effect depends on the powder:liquid ratio. IRM identified as a zinc oxide cement by another source.
+- discussion_id: class-level-values-zinc-oxide-cement
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - properties
+  - clinical_uses
+  prompt: No source read gives absolute values for compressive strength, solubility, radiopacity or setting time of either form, or compares the two forms on them, and none describes zinc oxide cement as a base or liner, although 21 CFR 872.3275 names pulp protection and base cement uses for both. The proportions of the components and the liquid of the non-eugenol forms are not recorded either.
+  rationale: ISO 3107 test results, a materials-science text, or a laboratory study comparing eugenol and non-eugenol products would supply the values.
+notes: 'Scope. Class-level record for OHD:0001022, the parent of Zinc oxide eugenol cement (OHD:0001007) and Zinc oxide non-eugenol cement (OHD:0001010). Most sources read study the eugenol form; rows that apply to one form only say so in their name or description. Detail on implant-crown cementation, retention and cytotoxicity of the non-eugenol form is on its record and is not repeated here.
+
+  IRM. Several sources study IRM without saying what it is. PMID:30997657 calls it a reinforced zinc oxide cement and PMID:30133673 a zinc oxide-eugenol cement; evidence that relies on that identification is PARTIAL. PMID:30133673 is not cited, because its abstract gives no result for IRM.
+
+  Regulatory. Both paragraphs of 21 CFR 872.3275 are carried, because the class spans both: zinc oxide-eugenol is paragraph (a), class I and 510(k)-exempt (EMB), and the non-eugenol forms are dental cement other than zinc oxide-eugenol, paragraph (b), class II (EMA). Both entries are inherited from Acid-base cement.
+
+  Products. IRM, Cavit, Cavit G, Coltosol, Caviton and Kalsogen appear in the sources, but no 510(k) was looked up, so no products are listed.
+
+  Setting mechanism. ACID_BASE_REACTION is kept from the seeded record; the chelate is described under composition. See the cavit-classification discussion for the premixed materials.
+
+  Experimental modifications. E-glass fibre and zirconia reinforced zinc oxide-eugenol (PMID:38658909, PMID:29037476) are reported only as comparisons with the unmodified cement, not as records.'
 parents:
-  - OHD:0001021
+- OHD:0001021
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Zinc_Oxide_Cement.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Zinc_Oxide_Cement.
+- timestamp: '2026-12-07T03:18:27+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub at the class level: description with evidence, synonyms, composition (zinc oxide, eugenol), six properties, five clinical uses, two clinical performance rows, four adverse effects, both 872.3275 entries inherited from Acid-base cement, ISO 3107 and three discussions. Set to PROPOSED.'
+updated_date: '2026-12-07'
