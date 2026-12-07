@@ -701,3 +701,24 @@ DOI:10.1016/j.joen.2018.02.021	2026-12-07	REJECT	Pools IRM with SuperEBA, MTA an
 DOI:10.1590/1678-7757-2017-0562	2026-12-07	REJECT	Uses IRM only as a control and reports no IRM result in the abstract; mentioned in notes only for its IRM identification.	zinc_oxide_cement	
 DOI:10.1111/aej.12715	2026-12-07	REJECT	Sealer comparison whose abstract does not say which sealer is zinc oxide-eugenol or give values per sealer.	zinc_oxide_cement	
 DOI:10.3390/jcm12144762	2026-12-07	REJECT	IRM tested only in combination with a glass ionomer, so no result for zinc oxide cement alone.	zinc_oxide_cement	
+DOI:10.1016/j.dental.2025.01.002	2026-12-07	ACCEPT	3Y-TZP bars: fracture toughness by three methods; source for the 3 mol% yttria content.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.prosdent.2020.12.009	2026-12-07	ACCEPT	Lava Plus 3Y-TZP against cubic translucent zirconias: phase, translucency ranking and edge chipping toughness.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.dental.2024.02.026	2026-12-07	ACCEPT	Narrative review used for cubic content of 4Y/5Y grades, the yttria-translucency route and multilayer disks.	3y_tzp_zirconia_ceramic	
+DOI:10.1186/s12903-024-04745-1	2026-12-07	ACCEPT	Five zirconias incl. 3Y-TZP LA: biaxial strength after autoclave ageing; ageing-time result pooled across grades, so PARTIAL.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.actbio.2011.11.016	2026-12-07	ACCEPT	3Y-TZP vs ATZ and Ce-TZP under long steam ageing: monoclinic increase, transformation zone, strength loss.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.dental.2023.11.008	2026-12-07	ACCEPT	Prospective study of monolithic 3Y-TZP prostheses: intraoral LTD over five years and 4.5% fracture rate.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.prosdent.2025.10.038	2026-12-07	ACCEPT	Split-mouth trial of 3 mol% vs 5 mol% monolithic molar crowns: antagonist enamel wear over one year.	3y_tzp_zirconia_ceramic	
+DOI:10.1111/clr.14407	2026-12-07	ACCEPT	Case series of one-piece 3Y-TZP implants: low five-year survival, peri-implantitis losses.	3y_tzp_zirconia_ceramic	
+DOI:10.3390/ma15113915	2026-12-07	ACCEPT	Katana HT 3Y-TZP flexural strength by cutting stage and test design.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.jfscie.2022.100018	2026-12-07	ACCEPT	Laboratory survey: strength grouped by yttria content, 3 mol% higher than 5 mol%.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.dental.2026.04.003	2026-12-07	ACCEPT	3Y-TZP ageing under steam per ISO 6872:2024 vs water: monoclinic content and strength; names ISO 6872.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.jdent.2026.106974	2026-12-07	ACCEPT	Pooled zirconia restoration survival and complications; grade not named, so PARTIAL with no values.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.jdent.2024.105382	2026-12-07	ACCEPT	Bilayered zirconia vs metal-ceramic FDP meta-analysis; grade not named, PARTIAL.	3y_tzp_zirconia_ceramic	
+DOI:10.1007/s00784-023-05219-4	2026-12-07	ACCEPT	Monolithic vs veneered zirconia FDPs: chipping and failure; grade not named, PARTIAL.	3y_tzp_zirconia_ceramic	
+DOI:10.4103/jips.jips_32_24	2026-12-07	ACCEPT	Umbrella review of enamel wear against zirconia; grade not named, PARTIAL.	3y_tzp_zirconia_ceramic	
+DOI:10.1186/s12903-026-09551-5	2026-12-07	ACCEPT	RCT meta-analysis of veneered zirconia vs metal-ceramic chipping, cited in a controversy discussion; PARTIAL.	3y_tzp_zirconia_ceramic	
+DOI:10.7717/peerj.15669	2026-12-07	REJECT	General zirconia classification overview; abstract gives nothing specific to 3Y-TZP to quote.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.dental.2017.12.007	2026-12-07	REJECT	Fracture mechanics method paper; abstract gives no 3Y-TZP values worth recording.	3y_tzp_zirconia_ceramic	
+DOI:10.3390/biomedicines11123116	2026-12-07	REJECT	Integrative overview that pools 3Y, 4Y and 5Y grades with no figures; better sources used.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.prosdent.2020.01.005	2026-12-07	REJECT	Y-TZP LTD surface roughness meta-analysis; grade not named and roughness not central to this basic curation.	3y_tzp_zirconia_ceramic	
+DOI:10.1016/j.dental.2007.05.007	2026-12-07	REJECT	Older zirconia state-of-the-art review already on the parent; nothing 3Y-TZP-specific in the abstract.	3y_tzp_zirconia_ceramic	

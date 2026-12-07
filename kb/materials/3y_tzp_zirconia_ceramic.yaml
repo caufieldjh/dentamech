@@ -1,468 +1,1262 @@
 id: OHD:0001035
 name: 3Y-TZP zirconia ceramic
-description: 'A zirconia polycrystalline ceramic dental restoration material that contains the first generation of dental zirconia fully stabilized with yttria (Y2O3) which are chiefly composed of the tetragonal phase (tetragonal zirconia polycrystals : TZPs) and are stabilized at room temperature with the addition of 3 mol% of yttrium oxide (3Y-TZP).'
+description: A zirconia polycrystalline ceramic stabilized with 3 mol% yttria (3Y-TZP), almost completely in the tetragonal phase. Its tetragonal phase undergoes transformation toughening. In one comparison of five zirconias, 3Y-TZP had the highest flexural strength, attributed to that toughening, and 5Y-PSZ the lowest; against two predominantly cubic translucent zirconias it had the highest edge chipping toughness, but was less translucent than one of them. Zirconias with more yttria (4Y- and 5Y-PSZ) may contain more than half cubic phase and have lower mechanical properties. Multilayer CAD/CAM disks place 3Y-TZP in the bottom layers and 5Y-PSZ at the top. In hydrothermal ageing (low-temperature degradation) its tetragonal phase transforms to monoclinic, and this has also been seen on the surface of monolithic 3Y-TZP prostheses in the mouth. It is used for monolithic crowns and posterior prostheses, and one-piece implants have been made from it.
+description_evidence:
+- reference: PMID:39884951
+  reference_title: Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic.
+  explanation: 3 mol% yttria.
+- reference: PMID:33581865
+  reference_title: Edge chipping of translucent zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic.
+  explanation: Almost completely tetragonal, against two predominantly cubic translucent zirconias.
+- reference: PMID:33581865
+  reference_title: Edge chipping of translucent zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: More translucent dental zirconias have been developed by incorporating the cubic phase and reducing the tetragonal phase content that undergoes transformation toughening, leading to reduced mechanical properties.
+  explanation: The tetragonal phase undergoes transformation toughening; adding cubic phase reduces mechanical properties.
+- reference: PMID:38521694
+  reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties.
+  explanation: 4Y- and 5Y-PSZ contain cubic phase and have lower mechanical properties.
+- reference: PMID:39164712
+  reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The highest mean flexural strength values were recorded in the case of the 3 Y-TZP-1.5 mm-5 h group (744.1 ± 61.2 MPa), which was attributed to phase-transformation toughening.
+  explanation: Highest flexural strength among the five zirconias tested, attributed to transformation toughening.
+- reference: PMID:39164712
+  reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 300 disc-shaped samples (12 mm diameter, 0.8 and 1.5 mm thicknesses) were made from 5 different zirconia materials 3Y-TZP LA, 4Y-PSZ, 5Y-PSZ, 3 + 5Y-PSZ and 4 + 5Y-PSZ.
+  explanation: The comparison included 4Y-PSZ and 5Y-PSZ.
+- reference: PMID:33581865
+  reference_title: Edge chipping of translucent zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The edge toughness of Katana UTML was 304 N/mm, IPS e.max Press was 354 N/mm, Lava Esthetic was 394 N/mm, and Lava Plus was 717 N/mm, with significance rankings of Katana UTM<IPS e.max Press=Lava Esthetic<Lava Plus.
+  explanation: Highest edge toughness (Lava Plus, the 3Y-TZP).
+- reference: PMID:33581865
+  reference_title: Edge chipping of translucent zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Katana UTML and IPS e.max Press had a statistically similar (P>.05) translucency that was significantly (P<.05) greater than that of Lava Esthetic and Lava Plus.
+  explanation: Lava Plus less translucent than Katana UTML.
+- reference: PMID:38521694
+  reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: The market trend for zirconia is the production of CAD/CAM disks containing more fracture resistant 3Y-TZP at the bottom layers and more translucent 5Y-PSZ at the top.
+  explanation: Multilayer disks.
+- reference: PMID:22138551
+  reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: XRD revealed a significant increase in the monoclinic phase content for 3Y-TZP and ATZ due to ageing, although this increase was less pronounced for ATZ.
+  explanation: Monoclinic phase increases with hydrothermal ageing.
+- reference: PMID:37951752
+  reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The dental prostheses developed a tetragonal-to-monoclinic transformation at the extreme surface of the material after six months in a buccal environment, and this process increased significantly over time.
+  explanation: Transformation on the surface of prostheses in the mouth.
+- reference: PMID:37951752
+  reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: To investigate the 5-year intraoral evolution and kinetics of low-temperature degradation (LTD) of second-generation monolithic prostheses made of 3% molar yttrium-doped tetragonal zirconia polycrystal (3Y-TZP) and the influence of masticatory mechanical stresses and glaze layer on this evolution.
+  explanation: The prostheses were monolithic 3Y-TZP.
+- reference: PMID:41219104
+  reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table.
+  explanation: Monolithic 3 mol% yttria crowns.
+- reference: PMID:39868811
+  reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The purpose of the present prospective case series was to investigate the clinical and radiological outcome of one-piece zirconia implants fabricated from 3Y-TZP with a moderately roughened endosseous surface (Sa = 1.24 μm) to support three-unit fixed dental prostheses (FDP) after five years in function.
+  explanation: One-piece implants made from 3Y-TZP.
 record_term:
   id: OHD:0001035
   label: 3Y-TZP zirconia ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- 3Y-TZP
+- 3 mol% yttria-stabilized tetragonal zirconia polycrystal
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
 composition:
-  - name: Yttrium oxide
-    role: STABILIZER
-    proportion: 4-6% (IPS e.max ZirCAD, manufacturer's figure)
-    chemical:
-      preferred_term: yttria
-    description: Manufacturer's composition for one 3Y-TZP product, as reported in DOI:10.1186/s12903-025-07456-3, which gives 87-95% zirconium dioxide, 4-6% yttrium oxide and 1-5% hafnium dioxide in its text. The text does not say whether these percentages are by mass or mole. The paper's table gives a differing breakdown, not recorded here because the table text is garbled in the copy available.
-    evidence:
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: 'Chemical composition of zirconia blanks as provided by the manufacturer (Zirconium Dioxide (ZrO2): 87% – 95%, Yttrium Oxide (Y2O3): 4% − 6%, Hafnium Dioxide (HfO2): 1% – 5%)'
-        explanation: Manufacturer's composition for IPS e.max ZirCAD, as the paper reports it in its text.
-clinical_uses:
-  - name: Monolithic overlay restorations on molars, CAD/CAM
-    use_context: INDIRECT_RESTORATION
-    description: Resin-bonded monolithic translucent 3Y-TZP overlays on mandibular molars, studied in vitro. OHD has no procedure term for onlays or overlays, so procedure is left unset.
-    anatomical_site:
-      preferred_term: mandibular molar
-      term:
-        id: UBERON:0003667
-        label: lower jaw molar
-    evidence:
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: from monolithic translucent zirconia (3Y-TZP), (IPS e.max ZirCAD, Ivoclar-Vivadent, FL)
-        explanation: The paper names its overlay material as 3Y-TZP, which is the basis for placing this study on this record.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The hypothesis of this in-vitro study was that both cusp design and margin design would affect fracture resistance of molars restored with monolithic translucent zirconia overlay restorations.
-        explanation: 'The use studied: monolithic overlays on molars.'
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Overlay restorations were CAD-CAM fabricated from 3Y-TZP translucent zirconia
-        explanation: CAD/CAM fabrication of the overlays.
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: Almost completely in the tetragonal phase as made. Hydrothermal ageing transforms part of it to the monoclinic phase (see properties).
+  evidence:
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic.
+    explanation: Almost completely tetragonal by X-ray diffraction.
+  - reference: PMID:41967995
+    reference_title: 3Y-TZP hydrothermal stability under steam (ISO 6872:2024) vs water immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: XRD revealed predominantly tetragonal phase in Zpex-I, whereas monoclinic phase was observed in both aged groups.
+    explanation: Predominantly tetragonal before ageing; Zpex-I is the unaged group.
+- name: Yttrium oxide
+  role: STABILIZER
+  proportion: 3 mol%; 4-6% for IPS e.max ZirCAD (manufacturer's figure, unit not stated)
+  chemical:
+    preferred_term: yttria
+  description: 'The stabilizer, at 3 mol%, which names the material. Separately, DOI:10.1186/s12903-025-07456-3 reports the manufacturer''s composition for one 3Y-TZP product, IPS e.max ZirCAD: 87-95% zirconium dioxide, 4-6% yttrium oxide and 1-5% hafnium dioxide in its text. The text does not say whether these percentages are by mass or mole. The paper''s table gives a differing breakdown, not recorded here because the table text is garbled in the copy available. Yttrium oxide has no ChEBI term, so the chemical is unbound.'
+  evidence:
+  - reference: PMID:39884951
+    reference_title: Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic.
+    explanation: 3 mol% yttria.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table.
+    explanation: Lava Plus, 3 mol% yttria.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Chemical composition of zirconia blanks as provided by the manufacturer (Zirconium Dioxide (ZrO2): 87% – 95%, Yttrium Oxide (Y2O3): 4% − 6%, Hafnium Dioxide (HfO2): 1% – 5%)'
+    explanation: Manufacturer's composition for IPS e.max ZirCAD, as the paper reports it in its text.
 properties:
-  - name: Fracture load of resin-bonded monolithic overlays on molars, by preparation design
-    property_type: OTHER
-    value: 3483 to 4371 (group means)
-    unit: N
-    test_method: Compressive load to fracture in a universal testing machine
-    conditions: In vitro; 32 sound mandibular molars (n = 8 per group) restored with CAD/CAM overlays of monolithic translucent 3Y-TZP (IPS e.max ZirCAD) bonded with adhesive resin cement; four preparation designs (anatomic or flat cusp reduction, chamfer finish line or proximal steps); 45 days water storage at 37 °C, then 120,000 cycles of cyclic loading
-    description: Fracture load of the restored tooth, not of the material alone, so property_type is OTHER rather than a strength. Anatomic cusps with a chamfer finish line gave the highest mean (4371 ± 440 N) and flat cusps with proximal steps the lowest (3483 ± 567 N); only that pair differed significantly. The paper reports the FCC group's standard deviation as 698 in the abstract and 567.3 in the results (where FCS also has 567.3), and the ACC mean as 4317 N once in the discussion; the abstract's figures are used above. Failures were mostly catastrophic fractures without pulp involvement; one specimen fractured into the pulp.
-    evidence:
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Group ACC demonstrated the highest fracture resistance (4371 ± 440), followed by ACS group (3995 ± 274) and FCC group (3954 ± 698), FCS group showed the lowest fracture load (3483 ± 567).
-        explanation: Group means and standard deviations, in N, from the abstract.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: No adhesive failure was observed, the main failure was catastrophic fracture among all groups (Type I), (Type II).
-        explanation: Failure modes after loading.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Both cusp design and margin design affected fracture resistance. Anatomical cusp with chamfer finish line showed the highest fracture resistance.
-        explanation: The paper's conclusion on preparation design.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Specimens were stored in water at 37 °C for 45 days then followed by cyclic loading fatigue for 120,000 cycles.
-        explanation: The aging protocol before fracture testing.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Thirty-two sound mandibular molars were divided into four main groups
-        explanation: 32 molars; four groups, so n = 8 each.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Cementation was performed using adhesive resin cement.
-        explanation: Luting.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: There was statistically significant difference between test groups (ACC, FCS
-        explanation: The one significant pairwise difference; the other five pairs were not significant.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: one specimen from test group (ACS) including anatomical cusp reduction and gingival steps exhibited type III failure pattern with pulp involvement.
-        explanation: The single pulp-involving fracture.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: 'Group 1 anatomic cusps with chamfer finish line (ACC), group 2: flat cusp with chamfer finish line (FCC), group 3: anatomic cusp reduction with proximal steps (ACS), group 4: flat cups reduction with proximal steps (FCS).'
-        explanation: The four preparation designs and their abbreviations.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: showed the highest mean value of fracture load (4371 ± 440 N), followed by group ACS (3995 ± 274 N) and group FCC (3954 ± 567.3 N).
-        explanation: The results section's figures; FCC's standard deviation differs from the abstract's 698.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The lowest fracture load was recorded for group FCS
-        explanation: Lowest group, from the results.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Group ACC (anatomical cusp with chamfer finish line) exhibited the highest fracture resistance among all test groups (4317 N).
-        explanation: The discussion gives the ACC mean as 4317 N, not 4371 N.
-      - reference: DOI:10.1186/s12903-025-07456-3
-        reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: specimens were fractured under compressive load in Newton (N) using a universal testing machine.
-        explanation: The test method.
-  - name: Water contact angle, polished and untreated (IPS e.max ZirCAD LT)
-    property_type: OTHER
-    quality_term:
-      preferred_term: wettability (water contact angle)
-      term:
-        id: PATO:0001886
-        label: hydrophilicity
-    value: 82 ± 10 (range 61-95)
-    unit: degree
-    test_method: Sessile drop of 3 µL distilled water, goniometer (KRÜSS DSA100E)
-    conditions: In vitro; 10 mm CAD/CAM-milled cubes, sintered per the manufacturer's instructions, polished with diamond pads to 800 grit and cleaned with alcohol and distilled water (mean Ra 0.60 ± 0.05 µm); untreated control group, n = 15
-    description: The untreated control of a study of cold atmospheric pressure plasma; the plasma-treated values are not recorded here. Lower contact angles mean better wetting. Under the same protocol a polymer-infiltrated ceramic network gave the same mean, lithium disilicate 47° and Ti6Al4V 68°.
-    evidence:
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Table 2 Contact angle values (°) of different materials after CAP treatment. Values are presented as mean ± standard deviation (minimum–maximum)
-        explanation: What the table values are; the 0 s column is the untreated control.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The 5 groups included a control group (no CAP treatment)
-        explanation: The 0 s group is the untreated control.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The specimens of each material were divided into 5 groups (each n = 15) according to the CAP exposure time.
-        explanation: n = 15 per group.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: A goniometer (Drop Shape Analyzer DSA100E, KRÜSS GmbH, Hamburg, Germany) was used to determine the CA of the materials.
-        explanation: The instrument.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: a 3 µL drop of water was applied to the surface
-        explanation: Drop volume.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Distilled water was drawn into a 0.1 ml syringe
-        explanation: Test liquid.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: OTHER
-        snippet: with lower values indicating improved wetting behaviour
-        explanation: How to read a contact angle; background.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Material 0s 5s 10 s 20 s 30 s ... Zirconia N = 15 82° ± 10° (61°–95°)
-        explanation: The zirconia row, 0 s (untreated) column.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: Titanium N = 15 68° ± 4° (64°–75°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°) ... PICN N = 15 82° ± 10° (61°–93°)
-        explanation: The untreated values of the other three materials, for comparison.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: zirconia 3Y-TZP (IPS e.max ZirCAD LT, Ivoclar Vivadent, Ellwangen, Germany)
-        explanation: The zirconia tested is 3Y-TZP, IPS e.max ZirCAD LT.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: using subtractive CAD/CAM milling. The samples were designed as cubes (10 mm x 10 mm x 10 mm).
-        explanation: Specimen fabrication and shape.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The zirconia samples were sintered in the Programat S1 furnace
-        explanation: Sintering after milling.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: All samples were then polished using diamond grinding pads with grit sizes of 50, 100, 200, 400 and 800 grit under water cooling and cleaned with alcohol and distilled water.
-        explanation: Surface preparation.
-      - reference: DOI:10.1186/s40729-026-00685-3
-        reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: followed by zirconia (0.60 ± 0.05 μm)
-        explanation: Roughness of the polished zirconia specimens.
+- name: Flexural strength
+  property_type: FLEXURAL_STRENGTH
+  value: 584 to 1740 (study means)
+  unit: MPa
+  test_method: Biaxial flexural tests (ball-on-three-balls, piston-on-three-balls and others); methods differ between the studies
+  description: Means from four studies, not comparable with each other. 1740 MPa for unaged 3Y-TZP discs, falling to 1169 MPa with steam ageing of up to 128 h; 1133 ± 109 MPa for Katana HT cut pre-sintered, and 741 ± 81 MPa when cut fully sintered; 744.1 ± 61.2 MPa for 3Y-TZP LA, 1.5 mm thick, after 5 h ageing, the highest of five zirconias, where 5Y-PSZ gave 338.3 ± 34.8 MPa; and 584 (158) MPa for laboratory-made 3 mol% specimens against 373 (104) MPa for 5 mol% ones, in a survey of nine dental laboratories. The ball-on-three-balls test read about 20% higher than the piston-on-three-balls test.
+  evidence:
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Changes in flexural strength after ageing were heterogeneous: while 3Y-TZP showed a significant decrease in strength - from 1740 to 1169 MPa - with ATZ there was a considerable increase - from 1093 to 1378 MPa.'
+    explanation: 1740 MPa before ageing, 1169 MPa after.
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural strength was investigated in a biaxial flexural test.
+    explanation: Biaxial test.
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For 3Y-TZP groups different surface roughness did not result in statistically significant differences in flexural strength but cutting the specimens in fully sintered state significantly reduced flexural strength of 1133 ± 109 to 741 ± 81 MPa.
+    explanation: Katana HT, by cutting stage.
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A total of 120 specimens for each material group, 3Y-TZP zirconia (Katana HT, Kuraray) and the 4 different layers of multilayered 5Y-PSZ zirconia (Katana UTML, Kuraray), were produced.
+    explanation: The 3Y-TZP is Katana HT.
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Flexural strength testing with the ball-on-three-balls test resulted in about 20% higher strengths compared to the piston-on-three-balls test.
+    explanation: Test design changes the value.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The highest mean flexural strength values were recorded in the case of the 3 Y-TZP-1.5 mm-5 h group (744.1 ± 61.2 MPa), which was attributed to phase-transformation toughening.
+    explanation: Highest group, 3Y-TZP.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The lowest values were observed in the case of the 5 Y-PSZ-1.5 mm-5 h (338.3 ± 34.8 MPa) group.
+    explanation: Lowest group, 5Y-PSZ.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The impact of aging on flexural strength was investigated with the use of the biaxial flexural strength test.
+    explanation: Biaxial test.
+  - reference: PMID:42238979
+    reference_title: Survey of the mechanical and physical behaviors of yttria-stabilized zirconia from multiple dental laboratories.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, when the strength values were recalculated on the basis of yttria content, the strengths (SD) were 584 (158) MPa for 3 mol% yttria and 373 (104) MPa for 5 mol% yttria.
+    explanation: Strength grouped by yttria content.
+  - reference: PMID:42238979
+    reference_title: Survey of the mechanical and physical behaviors of yttria-stabilized zirconia from multiple dental laboratories.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In a double-blinded manner, 9 laboratories provided 32 specimens from 17 different zirconia blanks, which were tested in the American Dental Association laboratory.
+    explanation: Nine laboratories, 17 blanks.
+  - reference: PMID:42238979
+    reference_title: Survey of the mechanical and physical behaviors of yttria-stabilized zirconia from multiple dental laboratories.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Strength was also highly dependent on processing and finishing at the dental laboratories.
+    explanation: Processing and finishing matter.
+- name: Fracture toughness
+  property_type: FRACTURE_TOUGHNESS
+  value: 4.09 to 4.56 (means by three methods)
+  unit: MPa·m1/2
+  test_method: Vickers indentation at 150 N, then four-point flexure to failure; modified indentation, quantitative fractography and surface crack in flexure
+  conditions: In vitro; 3Y-TZP bars
+  description: 4.56 ± 0.44 by modified indentation, 4.14 ± 0.82 by quantitative fractography and 4.09 ± 0.93 by surface crack in flexure with residual stresses.
+  evidence:
+  - reference: PMID:39884951
+    reference_title: Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mean fracture toughness by MI, QF, and SCF-RS techniques were 4.56 ± 0.44 MPa·m1/2, 4.14 ± 0.82 MPa·m1/2, and 4.09 ± 0.93 MPa·m1/2, respectively.
+    explanation: Means by method.
+  - reference: PMID:39884951
+    reference_title: Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic.
+    explanation: Specimens.
+  - reference: PMID:39884951
+    reference_title: Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Each specimen was prepared with a series of indentations using a Vickers diamond at 150 N followed by loading in 4-point flexure until failure.
+    explanation: Test.
+- name: Edge chipping toughness, against translucent zirconias and lithium disilicate
+  property_type: OTHER
+  value: '717'
+  unit: N/mm
+  test_method: Edge chipping with a diamond indenter in a universal testing machine (n = 20)
+  conditions: In vitro; Lava Plus (3Y-TZP)
+  description: 'Lava Plus had the highest edge toughness, against 394 N/mm for Lava Esthetic, 354 N/mm for IPS e.max Press (lithium disilicate) and 304 N/mm for Katana UTML. Edge toughness fell as cubic content and translucency rose. Recorded as OTHER: no PropertyTypeEnum value covers edge chipping.'
+  evidence:
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The edge toughness of Katana UTML was 304 N/mm, IPS e.max Press was 354 N/mm, Lava Esthetic was 394 N/mm, and Lava Plus was 717 N/mm, with significance rankings of Katana UTM<IPS e.max Press=Lava Esthetic<Lava Plus.
+    explanation: Values and ranking.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two translucent zirconia products, Katana and Lava Esthetic; one 3Y-TZP, Lava Plus; and one lithium disilicate, IPS e.max Press were prepared
+    explanation: Materials.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: tested for phase composition via X-ray diffraction (XRD) (n=3), translucency via a spectrophotometer (n=20), and edge chipping via a universal testing machine with a custom-machined specimen holder and diamond indenter (n=20).
+    explanation: Test and sample sizes.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: as translucency increased with increased cubic content, edge toughness decreased.
+    explanation: Trend with cubic content.
+- name: Translucency, against cubic-containing zirconias
+  property_type: TRANSLUCENCY
+  test_method: Spectrophotometer (n = 20)
+  conditions: In vitro; Lava Plus (3Y-TZP) against Katana UTML, Lava Esthetic and IPS e.max Press
+  description: 'Lava Plus was less translucent than Katana UTML and IPS e.max Press, and translucency rose with cubic content. Raising yttria content is the current way to make zirconia more translucent. No value is recorded: the abstract gives a ranking, not numbers.'
+  evidence:
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Katana UTML and IPS e.max Press had a statistically similar (P>.05) translucency that was significantly (P<.05) greater than that of Lava Esthetic and Lava Plus.
+    explanation: Ranking.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: as translucency increased with increased cubic content, edge toughness decreased.
+    explanation: Trend with cubic content.
+  - reference: PMID:38521694
+    reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The current approach to improving the translucency of zirconia is to decrease the alumina content while increasing the yttria content.
+    explanation: More yttria for more translucency.
+- name: Low-temperature degradation (hydrothermal ageing)
+  property_type: OTHER
+  test_method: Steam autoclave or hydrothermal reactor ageing at 134 °C; X-ray diffraction for phase content
+  description: 'In steam at 134 °C, monoclinic content rose and a transformation zone grew in depth linearly with ageing time, over up to 128 h; flexural strength fell from 1740 to 1169 MPa. Aged 10 h under steam as in ISO 6872:2024, 3Y-TZP reached 24% monoclinic, and 37% when immersed in water, which also lowered translucency but raised characteristic strength. In a third study, 1 or 5 h of autoclave ageing did not change flexural strength across five zirconias, 3Y-TZP among them. Recorded as OTHER: no PropertyTypeEnum value covers phase stability.'
+  evidence:
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: XRD revealed a significant increase in the monoclinic phase content for 3Y-TZP and ATZ due to ageing, although this increase was less pronounced for ATZ.
+    explanation: Monoclinic phase increases.
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For 3Y-TZP and ATZ, a transformation zone was found of which the depth linearly correlated with ageing time, while for 12Ce-TZP no transformation zone could be observed.
+    explanation: Transformation zone depth.
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Standardized disc specimens of each material were hydrothermally aged in steam at 134°C and 3bar for 0, 16, 32, 64 or 128h.
+    explanation: Ageing protocol.
+  - reference: PMID:22138551
+    reference_title: Low-temperature degradation of different zirconia ceramics for dental applications.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Changes in flexural strength after ageing were heterogeneous: while 3Y-TZP showed a significant decrease in strength - from 1740 to 1169 MPa - with ATZ there was a considerable increase - from 1093 to 1378 MPa.'
+    explanation: Strength loss.
+  - reference: PMID:41967995
+    reference_title: 3Y-TZP hydrothermal stability under steam (ISO 6872:2024) vs water immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: '150 disc-shaped specimens of 3Y-TZP were fabricated by uniaxial pressing and allocated into three groups: immediate (Zpex-I), aged at 134 °C and 2.2 bar for 10 h in a hydrothermal reactor either under steam (Zpex-St, as per updated ISO 6872:2024) or immersed in water (Zpex-Iw).'
+    explanation: Ageing protocols, steam as in ISO 6872:2024.
+  - reference: PMID:41967995
+    reference_title: 3Y-TZP hydrothermal stability under steam (ISO 6872:2024) vs water immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Zpex-Iw group exhibited higher monoclinic content (37%) compared with Zpex-St (24%).
+    explanation: Monoclinic content by protocol.
+  - reference: PMID:41967995
+    reference_title: 3Y-TZP hydrothermal stability under steam (ISO 6872:2024) vs water immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: When immersed in water, hydrothermal aging produced greater t→m transformation than steam, leading to a deeper degraded layer, reduced translucency, and higher characteristic strength.
+    explanation: 'Water immersion: deeper degraded layer, lower translucency, higher characteristic strength.'
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Statistically significant differences in flexural strength were observed among the materials and the material thicknesses (p < 0.05), while there were no significant differences among the aging times (p > 0.05).
+    explanation: No effect of ageing time; the result is across all five zirconias, not 3Y-TZP alone.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Experimental groups were artificially aged in an autoclave at 134 °C, 2 bar pressure for 1 and 5 h; control groups were not subjected to any treatment.
+    explanation: Ageing protocol.
+- name: Fracture load of resin-bonded monolithic overlays on molars, by preparation design
+  property_type: OTHER
+  value: 3483 to 4371 (group means)
+  unit: N
+  test_method: Compressive load to fracture in a universal testing machine
+  conditions: In vitro; 32 sound mandibular molars (n = 8 per group) restored with CAD/CAM overlays of monolithic translucent 3Y-TZP (IPS e.max ZirCAD) bonded with adhesive resin cement; four preparation designs (anatomic or flat cusp reduction, chamfer finish line or proximal steps); 45 days water storage at 37 °C, then 120,000 cycles of cyclic loading
+  description: Fracture load of the restored tooth, not of the material alone, so property_type is OTHER rather than a strength. Anatomic cusps with a chamfer finish line gave the highest mean (4371 ± 440 N) and flat cusps with proximal steps the lowest (3483 ± 567 N); only that pair differed significantly. The paper reports the FCC group's standard deviation as 698 in the abstract and 567.3 in the results (where FCS also has 567.3), and the ACC mean as 4317 N once in the discussion; the abstract's figures are used above. Failures were mostly catastrophic fractures without pulp involvement; one specimen fractured into the pulp.
+  evidence:
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Group ACC demonstrated the highest fracture resistance (4371 ± 440), followed by ACS group (3995 ± 274) and FCC group (3954 ± 698), FCS group showed the lowest fracture load (3483 ± 567).
+    explanation: Group means and standard deviations, in N, from the abstract.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No adhesive failure was observed, the main failure was catastrophic fracture among all groups (Type I), (Type II).
+    explanation: Failure modes after loading.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Both cusp design and margin design affected fracture resistance. Anatomical cusp with chamfer finish line showed the highest fracture resistance.
+    explanation: The paper's conclusion on preparation design.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Specimens were stored in water at 37 °C for 45 days then followed by cyclic loading fatigue for 120,000 cycles.
+    explanation: The aging protocol before fracture testing.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thirty-two sound mandibular molars were divided into four main groups
+    explanation: 32 molars; four groups, so n = 8 each.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Cementation was performed using adhesive resin cement.
+    explanation: Luting.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: There was statistically significant difference between test groups (ACC, FCS
+    explanation: The one significant pairwise difference; the other five pairs were not significant.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: one specimen from test group (ACS) including anatomical cusp reduction and gingival steps exhibited type III failure pattern with pulp involvement.
+    explanation: The single pulp-involving fracture.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Group 1 anatomic cusps with chamfer finish line (ACC), group 2: flat cusp with chamfer finish line (FCC), group 3: anatomic cusp reduction with proximal steps (ACS), group 4: flat cups reduction with proximal steps (FCS).'
+    explanation: The four preparation designs and their abbreviations.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: showed the highest mean value of fracture load (4371 ± 440 N), followed by group ACS (3995 ± 274 N) and group FCC (3954 ± 567.3 N).
+    explanation: The results section's figures; FCC's standard deviation differs from the abstract's 698.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The lowest fracture load was recorded for group FCS
+    explanation: Lowest group, from the results.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Group ACC (anatomical cusp with chamfer finish line) exhibited the highest fracture resistance among all test groups (4317 N).
+    explanation: The discussion gives the ACC mean as 4317 N, not 4371 N.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: specimens were fractured under compressive load in Newton (N) using a universal testing machine.
+    explanation: The test method.
+- name: Water contact angle, polished and untreated (IPS e.max ZirCAD LT)
+  property_type: OTHER
+  quality_term:
+    preferred_term: wettability (water contact angle)
+    term:
+      id: PATO:0001886
+      label: hydrophilicity
+  value: 82 ± 10 (range 61-95)
+  unit: degree
+  test_method: Sessile drop of 3 µL distilled water, goniometer (KRÜSS DSA100E)
+  conditions: In vitro; 10 mm CAD/CAM-milled cubes, sintered per the manufacturer's instructions, polished with diamond pads to 800 grit and cleaned with alcohol and distilled water (mean Ra 0.60 ± 0.05 µm); untreated control group, n = 15
+  description: The untreated control of a study of cold atmospheric pressure plasma; the plasma-treated values are not recorded here. Lower contact angles mean better wetting. Under the same protocol a polymer-infiltrated ceramic network gave the same mean, lithium disilicate 47° and Ti6Al4V 68°.
+  evidence:
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Table 2 Contact angle values (°) of different materials after CAP treatment. Values are presented as mean ± standard deviation (minimum–maximum)
+    explanation: What the table values are; the 0 s column is the untreated control.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The 5 groups included a control group (no CAP treatment)
+    explanation: The 0 s group is the untreated control.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The specimens of each material were divided into 5 groups (each n = 15) according to the CAP exposure time.
+    explanation: n = 15 per group.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A goniometer (Drop Shape Analyzer DSA100E, KRÜSS GmbH, Hamburg, Germany) was used to determine the CA of the materials.
+    explanation: The instrument.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: a 3 µL drop of water was applied to the surface
+    explanation: Drop volume.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Distilled water was drawn into a 0.1 ml syringe
+    explanation: Test liquid.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: with lower values indicating improved wetting behaviour
+    explanation: How to read a contact angle; background.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Material 0s 5s 10 s 20 s 30 s ... Zirconia N = 15 82° ± 10° (61°–95°)
+    explanation: The zirconia row, 0 s (untreated) column.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Titanium N = 15 68° ± 4° (64°–75°) ... Lithium disilicate N = 15 47° ± 7° (35°–58°) ... PICN N = 15 82° ± 10° (61°–93°)
+    explanation: The untreated values of the other three materials, for comparison.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: zirconia 3Y-TZP (IPS e.max ZirCAD LT, Ivoclar Vivadent, Ellwangen, Germany)
+    explanation: The zirconia tested is 3Y-TZP, IPS e.max ZirCAD LT.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: using subtractive CAD/CAM milling. The samples were designed as cubes (10 mm x 10 mm x 10 mm).
+    explanation: Specimen fabrication and shape.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The zirconia samples were sintered in the Programat S1 furnace
+    explanation: Sintering after milling.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All samples were then polished using diamond grinding pads with grit sizes of 50, 100, 200, 400 and 800 grit under water cooling and cleaned with alcohol and distilled water.
+    explanation: Surface preparation.
+  - reference: DOI:10.1186/s40729-026-00685-3
+    reference_title: 'Effect of cold atmospheric pressure plasma on wettability of implant prosthetic materials: an in-vitro study'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: followed by zirconia (0.60 ± 0.05 μm)
+    explanation: Roughness of the polished zirconia specimens.
+clinical_uses:
+- name: Monolithic crowns on molars
+  use_context: INDIRECT_RESTORATION
+  description: Polished monolithic 3Y-TZP crowns (Lava Plus) on mandibular first molars, in a split-mouth trial against 5 mol% zirconia crowns. The site term is the broader lower jaw molar.
+  procedure:
+    preferred_term: monolithic zirconia crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  anatomical_site:
+    preferred_term: mandibular first molar
+    term:
+      id: UBERON:0003667
+      label: lower jaw molar
+  evidence:
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table.
+    explanation: Monolithic 3 mol% yttria crowns.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited.
+    explanation: On mandibular first molars.
+- name: Monolithic posterior prostheses
+  use_context: INDIRECT_RESTORATION
+  description: Monolithic 3Y-TZP prostheses on posterior teeth, followed for five years. The abstract does not say which prosthesis types, so no procedure is bound.
+  evidence:
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To investigate the 5-year intraoral evolution and kinetics of low-temperature degradation (LTD) of second-generation monolithic prostheses made of 3% molar yttrium-doped tetragonal zirconia polycrystal (3Y-TZP) and the influence of masticatory mechanical stresses and glaze layer on this evolution.
+    explanation: Monolithic 3Y-TZP prostheses.
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 101 posterior tooth elements were included in this prospective clinical study
+    explanation: Posterior.
+- name: Bottom layers of multilayer CAD/CAM disks
+  use_context: INDIRECT_RESTORATION
+  description: Multilayer disks combine 3Y-TZP, for fracture resistance, at the bottom with 5Y-PSZ, for translucency, at the top.
+  evidence:
+  - reference: PMID:38521694
+    reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The market trend for zirconia is the production of CAD/CAM disks containing more fracture resistant 3Y-TZP at the bottom layers and more translucent 5Y-PSZ at the top.
+    explanation: Market trend in disks.
+- name: Fixed dental prostheses, veneered or monolithic
+  use_context: INDIRECT_RESTORATION
+  description: Porcelain-veneered (bilayered) and monolithic zirconia fixed dental prostheses, from systematic reviews that do not name the yttria grade.
+  procedure:
+    preferred_term: fixed dental prosthesis
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  evidence:
+  - reference: PMID:37626273
+    reference_title: 'Clinical outcomes of tooth-supported monolithic zirconia vs. porcelain-veneered zirconia fixed dental prosthesis, with an additional focus on the cement type: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Seventy-four publications reported 6370 restorations (4264 PVZ; 2106 MZ; 8200 abutment teeth; 3549 patients), followed up until 152 months.
+    explanation: Monolithic and porcelain-veneered zirconia FDPs. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In the pooled analysis, 180 bilaminar zirconia (ZC) FDPs and 206 MC FDPs were included.
+    explanation: Bilaminar zirconia FDPs. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+- name: One-piece implants supporting three-unit fixed prostheses
+  use_context: IMPLANT
+  description: A one-piece 3Y-TZP implant with a roughened surface, in a five-year case series. The implant is not commercially available, and its survival was low (see clinical performance).
+  evidence:
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The purpose of the present prospective case series was to investigate the clinical and radiological outcome of one-piece zirconia implants fabricated from 3Y-TZP with a moderately roughened endosseous surface (Sa = 1.24 μm) to support three-unit fixed dental prostheses (FDP) after five years in function.
+    explanation: 3Y-TZP implants.
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The implant is not commercially available.
+    explanation: Not commercially available.
+- name: Monolithic overlay restorations on molars, CAD/CAM
+  use_context: INDIRECT_RESTORATION
+  description: Resin-bonded monolithic translucent 3Y-TZP overlays on mandibular molars, studied in vitro. OHD has no procedure term for onlays or overlays, so procedure is left unset.
+  anatomical_site:
+    preferred_term: mandibular molar
+    term:
+      id: UBERON:0003667
+      label: lower jaw molar
+  evidence:
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: from monolithic translucent zirconia (3Y-TZP), (IPS e.max ZirCAD, Ivoclar-Vivadent, FL)
+    explanation: The paper names its overlay material as 3Y-TZP, which is the basis for placing this study on this record.
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The hypothesis of this in-vitro study was that both cusp design and margin design would affect fracture resistance of molars restored with monolithic translucent zirconia overlay restorations.
+    explanation: 'The use studied: monolithic overlays on molars.'
+  - reference: DOI:10.1186/s12903-025-07456-3
+    reference_title: Fracture resistance of translucent zirconia overlay restoration with different preparation designs
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Overlay restorations were CAD-CAM fabricated from 3Y-TZP translucent zirconia
+    explanation: CAD/CAM fabrication of the overlays.
+clinical_performance:
+- name: Monolithic 3Y-TZP posterior prostheses, fracture at 5 years
+  measure_type: COMPLICATION_RATE
+  value: '4.5'
+  unit: '%'
+  follow_up_years: 5.0
+  population: 101 posterior tooth elements, prospective clinical study
+  description: Prosthesis fracture rate.
+  evidence:
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The prosthesis fracture rate was 4.5% after 5 years.
+    explanation: Fracture rate.
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 101 posterior tooth elements were included in this prospective clinical study
+    explanation: Population.
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To investigate the 5-year intraoral evolution and kinetics of low-temperature degradation (LTD) of second-generation monolithic prostheses made of 3% molar yttrium-doped tetragonal zirconia polycrystal (3Y-TZP) and the influence of masticatory mechanical stresses and glaze layer on this evolution.
+    explanation: Five-year study of monolithic 3Y-TZP prostheses.
+- name: One-piece 3Y-TZP implants supporting three-unit FDPs, 5 years
+  measure_type: SURVIVAL_RATE
+  value: '66.67'
+  unit: '%'
+  follow_up_years: 5.0
+  population: 54 implants in 27 patients, prospective case series
+  description: Cumulative implant survival; 18 implants lost, attributed to peri-implantitis. Mean marginal bone loss of the remaining implants was 1.89 mm. The implant is not commercially available.
+  evidence:
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eighteen implants were lost up to the 5-year follow-up, resulting in a cumulative survival rate of 66.67%.
+    explanation: Survival.
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty-seven patients received a total of 54 implants in a one-stage surgery with immediate provisionalization.
+    explanation: Population.
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Implant failure was attributed to peri-implantitis, leading to the necessity of implant removal.
+    explanation: Cause of failure.
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The mean marginal bone loss of the remaining implants amounted to 1.89 mm.
+    explanation: Bone loss.
+- name: Zirconia single crowns and FDPs on natural teeth, pooled survival
+  measure_type: OTHER
+  population: 66 clinical studies published 2008-2025, at least 1-year follow-up
+  description: 'Recorded as OTHER: the review pools zirconia restorations without naming the yttria grade, so no value is set. Pooled survival ranged from 92.9% to 98.7% up to 10 years for single crowns and was 77.6% over 10 to 13 years for fixed dental prostheses; GRADE certainty was very low.'
+  evidence:
+  - reference: PMID:42575241
+    reference_title: 'Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Pooled survival rates ranged from 92.9% to 98.7% up to 10 years for single crowns (SCs), 77.6% over 10 to 13 years for fixed dental prostheses (FPDs)
+    explanation: Pooled survival. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:42575241
+    reference_title: 'Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Sixty-six studies published between 2008 and 2025 were included.
+    explanation: Studies.
+  - reference: PMID:42575241
+    reference_title: 'Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Clinical studies with at least 1-year follow-up evaluating zirconia dental restorations in natural teeth were included.
+    explanation: Inclusion.
+  - reference: PMID:42575241
+    reference_title: 'Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The included studies were assessed as having low to moderate risk of bias using RoB 2, NOS, and JBI tools, but GRADE assessment yielded evidence of very low certainty.
+    explanation: Certainty.
+- name: Bilayered zirconia FDPs against metal-ceramic FDPs, failure
+  measure_type: OTHER
+  population: 180 bilaminar zirconia and 206 metal-ceramic FDPs in 7 RCTs
+  comparator: Metal-ceramic FDPs; RR of failure 3.64 (p = 0.009)
+  description: 'Recorded as OTHER: the source gives a risk ratio, not a rate, and does not name the yttria grade.'
+  evidence:
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: ZC FDPs were significantly associated with more failures (RR=3.64, p = 0.009) and more Ceramic Chipping (RR=2.92, p < 0.0001) when compared to MC FDPs.
+    explanation: Risk ratios. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: In the pooled analysis, 180 bilaminar zirconia (ZC) FDPs and 206 MC FDPs were included.
+    explanation: Population.
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Thirty-one articles were identified, of which 22 were included for systematic review and 7 RCTs were included for meta-analysis.
+    explanation: Seven RCTs in the meta-analysis.
+- name: Porcelain-veneered against monolithic zirconia FDPs, failure and chipping
+  measure_type: OTHER
+  population: 6370 tooth-supported FDPs (4264 porcelain-veneered, 2106 monolithic) in 74 publications, up to 152 months
+  comparator: Monolithic zirconia FDPs
+  description: 'Recorded as OTHER: the abstract gives comparisons, not rates, and does not name the yttria grade. Veneered FDPs failed and chipped more; the 5-year difference in chipping was significant, that in catastrophic fracture was not.'
+  evidence:
+  - reference: PMID:37626273
+    reference_title: 'Clinical outcomes of tooth-supported monolithic zirconia vs. porcelain-veneered zirconia fixed dental prosthesis, with an additional focus on the cement type: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Tooth-supported PVZ prostheses present higher failure and complication rates than MZ prosthesis. The difference in complications is striking when it comes to chipping.
+    explanation: Comparison. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:37626273
+    reference_title: 'Clinical outcomes of tooth-supported monolithic zirconia vs. porcelain-veneered zirconia fixed dental prosthesis, with an additional focus on the cement type: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The 5-year difference in the occurrence of minor or major chipping between MZ and PVZ prostheses was statistically significant, but nor for catastrophic fracture.
+    explanation: Five-year difference.
+  - reference: PMID:37626273
+    reference_title: 'Clinical outcomes of tooth-supported monolithic zirconia vs. porcelain-veneered zirconia fixed dental prosthesis, with an additional focus on the cement type: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Seventy-four publications reported 6370 restorations (4264 PVZ; 2106 MZ; 8200 abutment teeth; 3549 patients), followed up until 152 months.
+    explanation: Population.
+adverse_effects:
+- name: Chipping
+  effect_category: MECHANICAL_FAILURE
+  description: Chipping, with debonding, is the most common mechanical complication of zirconia restorations. It is more frequent on porcelain-veneered than on monolithic FDPs, and in one meta-analysis more frequent on bilaminar zirconia than on metal-ceramic FDPs (RR 2.92). The reviews do not name the yttria grade.
+  evidence:
+  - reference: PMID:42575241
+    reference_title: 'Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The predominant biological complications were secondary caries and pulpitis or apical periodontitis, while chipping and debonding were the most common mechanical complications.
+    explanation: Most common mechanical complication. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:37626273
+    reference_title: 'Clinical outcomes of tooth-supported monolithic zirconia vs. porcelain-veneered zirconia fixed dental prosthesis, with an additional focus on the cement type: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Tooth-supported PVZ prostheses present higher failure and complication rates than MZ prosthesis. The difference in complications is striking when it comes to chipping.
+    explanation: Veneered against monolithic. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: ZC FDPs were significantly associated with more failures (RR=3.64, p = 0.009) and more Ceramic Chipping (RR=2.92, p < 0.0001) when compared to MC FDPs.
+    explanation: Against metal-ceramic. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+- name: Fracture of monolithic prostheses
+  effect_category: MECHANICAL_FAILURE
+  frequency: 4.5% at 5 years
+  evidence:
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The prosthesis fracture rate was 4.5% after 5 years.
+    explanation: Fracture rate of monolithic 3Y-TZP prostheses.
+- name: Intraoral low-temperature degradation and grain pull-out
+  effect_category: OTHER
+  description: 'On monolithic 3Y-TZP prostheses, tetragonal-to-monoclinic transformation began at the surface within six months in the mouth and increased over five years; tribological stress pulled grains out of monoclinic clusters, which raises a question of nanoparticle release that the authors leave open. Recorded as OTHER: no AdverseEffectCategoryEnum value covers phase degradation.'
+  evidence:
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The dental prostheses developed a tetragonal-to-monoclinic transformation at the extreme surface of the material after six months in a buccal environment, and this process increased significantly over time.
+    explanation: Transformation in the mouth.
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Tribological stresses generate grain pull-out from these clusters, which may raise questions regarding the release of 3Y-TZP nanoparticles into the body.
+    explanation: Grain pull-out.
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: However, the effects of aging on the failure rate recorded and of zirconia nanoparticles released into the body require further investigation.
+    explanation: Open questions.
+- name: Wear of opposing enamel
+  effect_category: ANTAGONIST_WEAR
+  description: Over one year, enamel opposing polished monolithic 3 mol% zirconia crowns on molars wore more than enamel opposing enamel, and as much as enamel opposing 5 mol% crowns. An umbrella review found zirconia caused less antagonist wear than feldspathic ceramics, and polished less than glazed.
+  evidence:
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Wear of NE-OZ-M and NE-TZ-M was statistically higher than wear of NE-M (P<.001, CI=-12.17 to 21.94 and P<.001, CI=-12.52 to 22.09 respectively).
+    explanation: More wear than enamel against enamel, molar region.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The mean wear of OZ crowns was statistically similar to that of the TZ crowns (P=.64), and the mean wear of NE-TZ-M was statistically similar to the mean wear of NE-OZ-M (P=.582, CI=-1.2 to 0.74).
+    explanation: Similar to 5 mol% crowns.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: OZ and TZ crowns were associated with more wear of the opposing enamel as compared with wear of natural enamel opposing natural enamel.
+    explanation: Conclusion.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Restored and opposing arch impressions were made immediately after cementation (baseline) and 1 year after cementation.
+    explanation: One-year follow-up.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited.
+    explanation: 11 participants.
+  - reference: PMID:38946503
+    reference_title: An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics full-coverage crowns and natural enamel - An umbrella review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: As compared to feldspathic groups, zirconia had substantially less antagonist wear, while surface polishing exhibited less enamel wear than glazing.
+    explanation: Zirconia against feldspathic; polished against glazed. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+- name: Implant loss to peri-implantitis
+  effect_category: PERIODONTAL_RESPONSE
+  frequency: 18 of 54 implants at 5 years
+  description: In one design of one-piece 3Y-TZP implant, not commercially available.
+  evidence:
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Implant failure was attributed to peri-implantitis, leading to the necessity of implant removal.
+    explanation: Cause.
+  - reference: PMID:39868811
+    reference_title: Five-Year Results of One-Piece Zirconia Oral Implants Supporting Three-Unit Fixed Dental Prostheses.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eighteen implants were lost up to the 5-year follow-up, resulting in a cumulative survival rate of 66.67%.
+    explanation: Count.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: 'The material-level device type for dental ceramics, per docs/regulatory.md and as on Polycrystalline ceramic. No regulation names zirconia; the identification''s wording predates CAD/CAM blanks. Paragraph (b) assigns class II with no 510(k) exemption. IPS e.max ZirCAD was cleared under EIH (see products). The parent record suggests 872.3690 (tooth shade resin material, EBF), which is the device type for resins; issue #35 records that this is wrong for zirconia, so it is not used here. The device type of 3Y-TZP implants and abutments was not checked.'
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph, quoted in full; read 2026-12-07 from the cached eCFR text (issue 2026-11-12).
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: 'Device name for EIH: class 2, regulation 872.6660, submission type 1 (510(k)), medical specialty Dental. Read 2026-12-07 through openFDA, which serves the same database as the classification.cfm form; that form answered with a rate-limit page the same day. A search by regulation number returns EIH only.'
 products:
-  - name: IPS e.max ZirCAD
-    manufacturer: Ivoclar Vivadent
-    description: 3Y-TZP zirconia CAD/CAM blank, milled and then sintered. The translucent overlays above are from DOI:10.1186/s12903-025-07456-3, and the untreated water contact angle of its LT grade from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
+- name: IPS e.max ZirCAD
+  manufacturer: Ivoclar Vivadent, Inc.
+  description: 3Y-TZP zirconia CAD/CAM blank, milled and then sintered. The translucent overlays above are from DOI:10.1186/s12903-025-07456-3, and the untreated water contact angle of its LT grade from DOI:10.1186/s40729-026-00685-3. K051705 cleared IPS e.max CAD and IPS e.max ZirCAD together in 2005; whether later ZirCAD grades rely on it was not checked.
+  submissions:
+  - agency: FDA
+    submission_number: K051705
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2005-10-14'
+    product_code: EIH
+    regulation_number: '872.6660'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051705
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K051705
+      reference_title: FDA 510(k) database via openFDA, K051705
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: IPS E.MAX CAD/IPS E.MAX ZIRCAD
+      explanation: Device name of K051705; applicant Ivoclar Vivadent, Inc., decision date 2005-10-14, substantially equivalent, product code EIH, regulation 872.6660. Read 2026-12-07.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+discussions:
+- discussion_id: grade-unnamed-clinical-evidence-3y-tzp
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  - adverse_effects
+  prompt: The systematic reviews read (PMID:42575241, PMID:39369882, PMID:37626273, PMID:38946503) report zirconia restorations without naming the yttria grade, so their results are recorded as PARTIAL and without values. Only two clinical sources read name 3Y-TZP (PMID:37951752, PMID:39868811), and one trial names 3 mol% crowns (PMID:41219104). A review that separates 3Y-TZP from 4Y- and 5Y-PSZ outcomes would let survival rates be recorded here.
+  rationale: Most long-term zirconia data is reported by restoration type, not by grade.
+- discussion_id: veneered-zirconia-chipping-3y-tzp
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - adverse_effects
+  prompt: 'Two meta-analyses disagree on chipping of veneered zirconia against metal-ceramic: PMID:39369882 (7 RCTs in its meta-analysis) found more chipping with bilaminar zirconia FDPs, RR 2.92, and PMID:42983805 (14 RCTs) found less, RR 0.59, with low-certainty evidence. Neither names the yttria grade, and the second covers restorations, not only FDPs.'
+  rationale: It decides what the veneer chipping entry should say.
+  evidence:
+  - reference: PMID:39369882
+    reference_title: 'Clinical performance of zirconia-based tooth-supported fixed dental prostheses: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: ZC FDPs were significantly associated with more failures (RR=3.64, p = 0.009) and more Ceramic Chipping (RR=2.92, p < 0.0001) when compared to MC FDPs.
+    explanation: More chipping than metal-ceramic. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:42983805
+    reference_title: 'Survival and biological and technical complications of veneered zirconia-ceramic versus metal-ceramic restorations: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Veneered zirconia-ceramic restorations were also associated with a lower risk of chipping (RR = 0.59; 95% CI: 0.48-0.72; I² = 58.2%).'
+    explanation: Less chipping than metal-ceramic. The review says zirconia without naming the yttria grade, so it may pool 3Y-TZP with other zirconias.
+  - reference: PMID:42983805
+    reference_title: 'Survival and biological and technical complications of veneered zirconia-ceramic versus metal-ceramic restorations: a systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Fourteen randomized clinical trials met the inclusion criteria and were included in the systematic review.
+    explanation: Fourteen RCTs.
+- discussion_id: intraoral-ageing-3y-tzp
+  kind: OPEN_QUESTION
+  status: OPEN
+  attaches_to:
+  - adverse_effects
+  - properties
+  prompt: 'Low-temperature degradation is measurable on monolithic 3Y-TZP prostheses in the mouth (PMID:37951752), but whether it affects their failure rate, and whether released zirconia particles matter, are left open by its authors. Laboratory ageing gives mixed effects on strength: a loss after long steam ageing (PMID:22138551), no change after short autoclave ageing (PMID:39164712), and a gain after water immersion (PMID:41967995).'
+  rationale: The clinical meaning of the laboratory ageing results is not settled.
+  evidence:
+  - reference: PMID:37951752
+    reference_title: 'Intraoral low-temperature degradation of monolithic zirconia dental prostheses: 5-year results of a prospective clinical study with ex vivo monitoring.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: However, the effects of aging on the failure rate recorded and of zirconia nanoparticles released into the body require further investigation.
+    explanation: The authors' open questions.
+notes: 'Description. OHD''s definition calls 3Y-TZP fully stabilized; the sources read describe it as almost completely tetragonal, and the record follows them.
+
+  Evidence scope. Clinical evidence that says zirconia without naming 3Y-TZP is PARTIAL and carries no values (see discussions).
+
+  Composition. Yttrium oxide and hafnium dioxide have no ChEBI term, so they are unbound.
+
+  Products. Lava Plus, Katana HT, 3Y-TZP LA and Zpex appear in the sources as 3Y-TZP materials, but no 510(k) was looked up for them, so only IPS e.max ZirCAD is listed.
+
+  Standards. ISO 6872 is named by PMID:41967995, whose steam ageing follows ISO 6872:2024; the row carries no edition, as on the parent records.
+
+  Regulatory. Replaces the parent''s 872.3690 suggestion for this material, following issue #35. The EIH code was read through openFDA on 2026-12-07; docs/regulatory.md lists the same code for 872.6660.'
 parents:
-  - OHD:0001034
+- OHD:0001034
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:24+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry 3Y-TZP_Zirconia_Ceramic.
-  - timestamp: '2026-11-30T20:34:50+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:35:08+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to composition[0].
-  - timestamp: '2026-11-30T20:35:09+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
-  - timestamp: '2026-11-30T20:35:10+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
-  - timestamp: '2026-11-30T20:35:12+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:35:13+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:35:37+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:41:23+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: 'Added yttria composition for IPS e.max ZirCAD, a monolithic overlay clinical use on molars and the fracture load of resin-bonded overlays by preparation design, from DOI:10.1186/s12903-025-07456-3 (in vitro), quoted from its full text through signed excerpts. The paper''s own 3Y-TZP statement is the basis for this record; its inconsistent figures are in the property description.'
-  - timestamp: '2026-11-30T20:50:35+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:50:36+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:50:37+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:50:38+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:50:39+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
-  - timestamp: '2026-11-30T20:51:18+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T20:52:20+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: 'Self-review: quoted the preparation groups, 32 molars, the resin cement, CAD/CAM fabrication, the one significant pair and the pulp-involving failure; clarified the composition units.'
-  - timestamp: '2026-11-30T22:02:48+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T22:02:50+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T22:02:51+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T22:02:52+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
-  - timestamp: '2026-11-30T22:03:24+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: 'Review of #91: quoted the results figures (FCC 567.3) and the discussion''s 4317 N; removed the unquoted table breakdown; quoted the test machine; site narrowed to UBERON:0003667 lower jaw molar.'
-  - timestamp: '2026-11-30T22:18:36+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: 'Second review of #91: quoted the storage sentence in full, 37 °C included, replacing the elided quote; conditions now say sound molars, as the paper does, not extracted.'
-  - timestamp: '2026-12-01T18:16:11+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:12+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:13+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:14+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:16+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:17+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:18+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:19+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:20+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:21+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:22+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:23+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:24+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:16:26+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
-  - timestamp: '2026-12-01T18:17:22+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: EDIT
-    description: 'Added the untreated water contact angle of IPS e.max ZirCAD LT (82 degrees) from the in vitro DOI:10.1186/s40729-026-00685-3, plasma-treated values not recorded, and an IPS e.max ZirCAD product entry. Quoted from full text through signed excerpts.'
-updated_date: '2026-12-01'
+- timestamp: '2026-11-07T19:51:24+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry 3Y-TZP_Zirconia_Ceramic.
+- timestamp: '2026-11-30T20:34:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:35:08+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to composition[0].
+- timestamp: '2026-11-30T20:35:09+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+- timestamp: '2026-11-30T20:35:10+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+- timestamp: '2026-11-30T20:35:12+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:35:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:35:37+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:41:23+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added yttria composition for IPS e.max ZirCAD, a monolithic overlay clinical use on molars and the fracture load of resin-bonded overlays by preparation design, from DOI:10.1186/s12903-025-07456-3 (in vitro), quoted from its full text through signed excerpts. The paper's own 3Y-TZP statement is the basis for this record; its inconsistent figures are in the property description.
+- timestamp: '2026-11-30T20:50:35+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:50:36+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:50:37+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:50:38+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:50:39+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to clinical_uses[0].
+- timestamp: '2026-11-30T20:51:18+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T20:52:20+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Self-review: quoted the preparation groups, 32 molars, the resin cement, CAD/CAM fabrication, the one significant pair and the pulp-involving failure; clarified the composition units.'
+- timestamp: '2026-11-30T22:02:48+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T22:02:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T22:02:51+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T22:02:52+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s12903-025-07456-3 to properties[0].
+- timestamp: '2026-11-30T22:03:24+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review of #91: quoted the results figures (FCC 567.3) and the discussion''s 4317 N; removed the unquoted table breakdown; quoted the test machine; site narrowed to UBERON:0003667 lower jaw molar.'
+- timestamp: '2026-11-30T22:18:36+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of #91: quoted the storage sentence in full, 37 °C included, replacing the elided quote; conditions now say sound molars, as the paper does, not extracted.'
+- timestamp: '2026-12-01T18:16:11+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:12+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:14+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:16+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:17+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:18+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:19+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:20+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:21+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:22+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:23+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:24+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:16:26+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added evidence from DOI:10.1186/s40729-026-00685-3 to properties[1].
+- timestamp: '2026-12-01T18:17:22+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Added the untreated water contact angle of IPS e.max ZirCAD LT (82 degrees) from the in vitro DOI:10.1186/s40729-026-00685-3, plasma-treated values not recorded, and an IPS e.max ZirCAD product entry. Quoted from full text through signed excerpts.
+- timestamp: '2026-12-07T04:19:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from PubMed sources: new description with evidence, synonyms, zirconium dioxide and 3 mol% yttria, five new properties (flexural strength, fracture toughness, edge chipping, translucency, low-temperature degradation), five new clinical uses, five clinical performance rows, five adverse effects, the 872.6660 (EIH) entry replacing the parent''s 872.3690 suggestion per issue #35, the K051705 clearance of IPS e.max ZirCAD, ISO 6872 and three discussions. Set to PROPOSED.'
+updated_date: '2026-12-07'

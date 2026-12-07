@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-12-07T042251Z-claude-code-421149
+  timestamp: '2026-12-07T04:22:51Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated 3Y-TZP zirconia ceramic from DRAFT to PROPOSED
+  details: 'Added a sourced description, synonyms, zirconium dioxide and 3 mol% yttria composition, flexural
+    strength, fracture toughness, edge chipping, translucency and low-temperature degradation properties,
+    five clinical uses (monolithic crowns, posterior prostheses, multilayer disks, FDPs, one-piece implants),
+    five clinical performance rows, five adverse effects (chipping, fracture, intraoral LTD, antagonist
+    wear, implant loss), the 21 CFR 872.6660 / EIH entry replacing the parent''s 872.3690 suggestion per
+    issue #35 with EIH read through openFDA, the K051705 clearance of IPS e.max ZirCAD, ISO 6872 and three
+    discussions. Sixteen PubMed papers cited; clinical reviews that do not name the yttria grade are PARTIAL
+    with no values. Kept the earlier full-text evidence from two signed-excerpt papers.'
