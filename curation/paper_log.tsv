@@ -631,3 +631,26 @@ DOI:10.1016/s0109-5641(03)00002-2	2026-12-04	ACCEPT	Fracture toughness of dental
 DOI:10.11607/ijp.9633	2026-12-04	ACCEPT	Single crown survival meta-analysis by ceramic family; densely sintered zirconia and alumina rows.	polycrystalline_ceramic	
 DOI:10.1016/j.cden.2024.11.001	2026-12-04	REJECT	Overview of dental ceramics whose abstract has no statement specific to polycrystalline ceramics to quote.		
 DOI:10.3390/ma16247541	2026-12-04	ACCEPT	Narrative review; quoted for ATZ abutment use and survival, moved from the polycrystalline ceramic record at review.	alumina_toughened_zirconia_ceramic	
+DOI:10.1016/s0099-2399(97)80206-3	2026-12-07	ACCEPT	Describes the zinc oxide-eugenol chelate and how calcium hydroxide disrupts setting; used for composition and a setting property.	zinc_oxide_cement	
+DOI:10.1186/s12903-024-04261-2	2026-12-07	ACCEPT	States the eugenol form is a widely used temporary material with weaker strength; reinforced vs unmodified comparison gives strength and solubility direction.	zinc_oxide_cement	
+DOI:10.1016/j.dental.2017.09.021	2026-12-07	ACCEPT	Unmodified ZOE baseline: weak mechanics and pulp-cell cytotoxicity from zinc ion release.	zinc_oxide_cement	
+DOI:10.1055/s-0044-1782695	2026-12-07	ACCEPT	Systematic review of premixed non-eugenol zinc oxide-based temporary fillings versus glass ionomer coronal seal.	zinc_oxide_cement	
+DOI:10.1007/s40368-019-00436-6	2026-12-07	ACCEPT	Identifies IRM as a reinforced zinc oxide cement and reports its leakage in primary molars; also calls Cavit G calcium sulphate based.	zinc_oxide_cement	
+DOI:10.1016/s0099-2399(97)80414-1	2026-12-07	ACCEPT	Marginal seal of IRM and Cavit after thermocycling and loading; Cavit collapse under load.	zinc_oxide_cement	
+DOI:10.4103/jispcd.jispcd_138_17	2026-12-07	ACCEPT	Direct comparison of eugenol-containing and eugenol-free zinc oxide temporary cements on later resin bond strength.	zinc_oxide_cement	
+PMID:11699178	2026-12-07	ACCEPT	IRM effect on composite bond strength depends on powder:liquid ratio; IRM identity taken from another source.	zinc_oxide_cement	
+DOI:10.1016/j.tripleo.2005.03.027	2026-12-07	ACCEPT	Randomised trial of IRM vs MTA as root-end filling with one-year healing rates.	zinc_oxide_cement	
+DOI:10.4012/dmj.2019-288	2026-12-07	ACCEPT	Review naming zinc oxide-eugenol among the sealer types by setting reaction.	zinc_oxide_cement	
+DOI:10.17219/dmp/152235	2026-12-07	ACCEPT	Systematic review where every pulpectomy trial in primary teeth used ZOE as control.	zinc_oxide_cement	
+DOI:10.1016/j.sdentj.2024.03.007	2026-12-07	ACCEPT	Meta-analysis of ZOE vs Endoflas pulpectomy outcomes in primary molars.	zinc_oxide_cement	
+DOI:10.1038/sj.bdj.4801539	2026-12-07	ACCEPT	Case reports of local reactions to eugenol in temporary materials; materials not named as zinc oxide-based, so used as partial support.	zinc_oxide_cement	
+DOI:10.1136/bcr-2013-009464	2026-12-07	ACCEPT	Links eugenol hypersensitivity to zinc oxide preparations and reports a contact urticaria case.	zinc_oxide_cement	
+PMID:1344280	2026-12-07	REJECT	No abstract available in the cache; nothing to quote.	zinc_oxide_cement	
+PMID:18811097	2026-12-07	REJECT	Ferric sulfate pulpotomy liner comparison; abstract conclusion concerns calcium hydroxide, nothing quotable about zinc oxide cement.	zinc_oxide_cement	
+DOI:10.1016/j.joen.2008.12.001	2026-12-07	REJECT	Animal study of IRM root-end healing; the human randomised trial covers this use better.	zinc_oxide_cement	
+DOI:10.4012/dmj.2014-100	2026-12-07	REJECT	Temporary cements on implant abutments, but the abstract does not identify any as zinc oxide-based.	zinc_oxide_cement	
+DOI:10.7860/jcdr/2015/15640.6589	2026-12-07	REJECT	Allergy review whose abstract does not mention eugenol or zinc oxide cements.	zinc_oxide_cement	
+DOI:10.1016/j.joen.2018.02.021	2026-12-07	REJECT	Pools IRM with SuperEBA, MTA and silicate cements; no IRM-specific outcome.	zinc_oxide_cement	
+DOI:10.1590/1678-7757-2017-0562	2026-12-07	REJECT	Uses IRM only as a control and reports no IRM result in the abstract; mentioned in notes only for its IRM identification.	zinc_oxide_cement	
+DOI:10.1111/aej.12715	2026-12-07	REJECT	Sealer comparison whose abstract does not say which sealer is zinc oxide-eugenol or give values per sealer.	zinc_oxide_cement	
+DOI:10.3390/jcm12144762	2026-12-07	REJECT	IRM tested only in combination with a glass ionomer, so no result for zinc oxide cement alone.	zinc_oxide_cement	
