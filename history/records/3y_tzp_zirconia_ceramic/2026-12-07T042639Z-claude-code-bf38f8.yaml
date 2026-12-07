@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: 3y_tzp_zirconia_ceramic
+  path: kb/materials/3y_tzp_zirconia_ceramic.yaml
+session:
+  id: 2026-12-07T042639Z-claude-code-bf38f8
+  timestamp: '2026-12-07T04:26:39Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/114
+events:
+- type: EDIT
+  outcome: changed
+  summary: Kept the 3Y-TZP PR within curation paths.
+  details: 'CI''s scope check failed because the curation changed kb/product_dictionary.tsv, which is
+    not a curation path: the dictionary was regenerated after IPS e.max ZirCAD''s manufacturer was changed
+    to ''Ivoclar Vivadent, Inc.''. The manufacturer is restored to ''Ivoclar Vivadent'' as on main, so
+    the generated dictionary is unchanged (just products --check passes). The K051705 submission and its
+    openFDA evidence, which names the applicant Ivoclar Vivadent, Inc., are kept.'
