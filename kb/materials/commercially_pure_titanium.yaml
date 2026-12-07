@@ -1,6 +1,6 @@
 id: OHD:0001086
 name: Commercially pure titanium
-description: Commercially pure titanium (cp-Ti), studied in dentistry in grades such as grade 2 and grade 4, is conventionally the titanium of dentistry, while the alloy Ti-6Al-4V predominates in orthopaedics. It is used for endosseous implants and is cast, milled or laser-melted into crowns, fixed partial dentures and removable partial denture frameworks. It resists corrosion and is biocompatible, but it has lower mechanical strength than Ti-6Al-4V, and its castability is a concern. Its submicron and nano-scale particles provoke inflammatory responses in cell culture, and hypersensitivity to titanium implants is reported as rare.
+description: Commercially pure titanium (cp-Ti), studied in dentistry in grades such as grade 2 and grade 4, is conventionally the titanium of dentistry, while the alloy Ti-6Al-4V predominates in orthopaedics. It is used for endosseous implants, is cast into crowns and fixed partial dentures, and is cast, milled or laser-melted into removable partial denture frameworks. It resists corrosion and is biocompatible, but it has lower mechanical strength than Ti-6Al-4V, and its castability is a concern. Its submicron and nano-scale particles provoke inflammatory responses in cell culture, and hypersensitivity to titanium implants is reported as rare.
 description_evidence:
 - reference: PMID:25458351
   reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
@@ -90,7 +90,7 @@ composition:
     term:
       id: CHEBI:33341
       label: titanium atom
-  description: 'The material is titanium of commercial purity, not an alloy. Grades 2 and 4 are the grades named in the sources read; grade 2 is described as the grade usually used for implant production, and grade 4 as the stronger grade modified into Ti G4 Hard. No source read states the oxygen or iron limits of the grades. Recorded as OTHER: no ComponentRoleEnum value fits the base metal of an unalloyed material.'
+  description: 'The material is titanium of commercial purity, not an alloy. Grades 2 and 4 are the grades named in the sources read; grade 2 is described as the grade usually used for implant production, and grade 4 as the grade modified into Ti G4 Hard. No source read states the oxygen or iron limits of the grades. Recorded as OTHER: no ComponentRoleEnum value fits the base metal of an unalloyed material.'
   evidence:
   - reference: PMID:41585983
     reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
@@ -679,4 +679,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fixes from #111: the inflammation claim now quotes PMID:33616805''s inflammatory-response sentence (description and wear-debris adverse effect); the 872.3640 entry quotes paragraph (b)(1) for class II, and the root-form quote''s explanation no longer claims the class; the clasp-retention entry quotes the AIM sentence giving the simulated periods up to five years.'
+- timestamp: '2026-12-07T03:54:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fix from #111: dropped the unsourced ''the stronger grade'' for grade 4 (only the modified Ti G4 Hard is reported stronger); the description now ties milling and laser melting to removable partial denture frameworks only.'
 updated_date: '2026-12-07'

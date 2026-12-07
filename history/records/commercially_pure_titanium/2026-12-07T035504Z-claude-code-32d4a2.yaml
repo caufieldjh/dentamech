@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: commercially_pure_titanium
+  path: kb/materials/commercially_pure_titanium.yaml
+session:
+  id: 2026-12-07T035504Z-claude-code-32d4a2
+  timestamp: '2026-12-07T03:55:04Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/111
+events:
+- type: EDIT
+  outcome: changed
+  summary: Fixed an unsourced grade claim on Commercially pure titanium.
+  details: 'The composition description no longer calls grade 4 ''the stronger grade'': PMID:25458351
+    reports only that the modified Ti G4 Hard is stronger, and no source read compares grades 2 and 4.
+    The description now says crowns and fixed partial dentures are cast, and only removable partial denture
+    frameworks are cast, milled or laser-melted, as the sources show. No new papers.'
