@@ -67,7 +67,7 @@ adverse_effects:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: Several elements such as nickel and cobalt have relatively high potential to cause allergy, but the true risk of using alloys containing these elements remains undefined.
         explanation: Names nickel and cobalt as the sensitizers.
   - name: Beryllium and cadmium content in some alloys
@@ -77,7 +77,7 @@ adverse_effects:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: Several elements in casting alloys are known mutagens, and a few such as beryllium and cadmium are known carcinogens in different chemical forms.
         explanation: Identifies beryllium and cadmium.
 regulatory_status:
@@ -133,4 +133,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 1 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text.'
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-09T19:17:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Relabelled PMID:10668036 (Wataha 2000) evidence_source from SYSTEMATIC_REVIEW to OTHER: it is a narrative tutorial review, and Metal already labels it OTHER. Raised in review of PR #115.'
+updated_date: '2026-12-09'

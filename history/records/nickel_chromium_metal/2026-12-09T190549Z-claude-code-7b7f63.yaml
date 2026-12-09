@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: nickel_chromium_metal
+  path: kb/materials/nickel_chromium_metal.yaml
+session:
+  id: 2026-12-09T190549Z-claude-code-7b7f63
+  timestamp: '2026-12-09T19:05:49Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated nickel chromium metal from stub to PROPOSED
+  details: 'Basic curation from 8 PubMed sources and 21 CFR 872.3710: description with evidence, composition
+    (Ni, Cr, and Be in some alloys; no proportions), three clinical uses (porcelain-fused-to-metal, cast
+    crowns from the regulation only, cast posts), four in vitro properties (corrosion by saliva pH, porcelain
+    bond, castability, fibroblast cytotoxicity), two adverse effects (nickel hypersensitivity, beryllium),
+    the 872.3710 entry following Predominantly base metal, and a composition knowledge-gap discussion.
+    No clinical study of Ni-Cr restorations was read.'

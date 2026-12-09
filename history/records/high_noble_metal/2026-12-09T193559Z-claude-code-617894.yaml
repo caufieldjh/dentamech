@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: high_noble_metal
+  path: kb/materials/high_noble_metal.yaml
+session:
+  id: 2026-12-09T193559Z-claude-code-617894
+  timestamp: '2026-12-09T19:35:59Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Second review round on PR #115 for high noble metal'
+  details: Split the metal-ceramic strength property from PMID:18922256 into shear (82.00 MPa) and flexural
+    (91.01 MPa) entries and quoted the thermal-cycling result; quoted the retentive-force medians from
+    PMID:34931775; added PMID:34241707, a retrospective series of 1325 high noble partial-coverage crowns
+    over a mean 18.8 years, as clinical evidence for the crown use (OHD:0000157) and as survival (94.9%)
+    and success (93.9%) rows. Considered and rejected PMID:40517063 and PMID:11203799.

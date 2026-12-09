@@ -1,19 +1,325 @@
 id: OHD:0001051
 name: Feldspathic glass matrix ceramic
-description: A glass matrix ceramic dental restoration material that primarily contains a ternary material system composed of kaolin (hydrated aluminosilicate), silica, and naturally occurring feldspar (a mixture of potassium and sodium aluminosilicates).
+description: Feldspathic porcelain is a silica-based dental ceramic. The FDA device type for porcelain powder describes a mixture of kaolin, felspar, quartz or other substances, heated to a high temperature in an oven to give a hard prosthesis with a glass-like finish. Feldspathic porcelain is used for laminate veneers, for single crowns, and as veneering porcelain fired onto metal frameworks. In a meta-analysis, feldspathic laminate veneers had a pooled survival rate of 96.13% at 10.4 years, with a pooled technical complication rate of 41.48% against 6.1% for lithium disilicate veneers; the abstract reports no test of that difference, and found no difference in survival between materials.
+description_evidence:
+- reference: PMID:38220160
+  reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Based on this narrative review of the literature, the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs.
+  explanation: Silica-based ceramic; laminate veneers. Narrative review.
+- reference: CFR:872.6660
+  reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+  supports: SUPPORT
+  evidence_source: REGULATORY_DOCUMENT
+  snippet: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+  explanation: Describes dental porcelain powder generally, not feldspathic ceramic alone.
+- reference: CFR:872.6660
+  reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+  supports: SUPPORT
+  evidence_source: REGULATORY_DOCUMENT
+  snippet: The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  explanation: Firing.
+- reference: PMID:41489982
+  reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Survival rates of feldspathic/silica-based ceramic (P<0.0001), glass-infiltrated alumina (P=0.019), densely sintered alumina (P=0.002), and veneered leucite/lithium-disilicate reinforced glass-ceramic (P=0.021) were significantly lower than monolithic lithium-disilicate SCs.
+  explanation: Single crowns of feldspathic/silica-based ceramic.
+- reference: PMID:35677808
+  reference_title: An In Vitro Study on the Shear Bond Strength of Feldspathic Porcelain to Nickel Chromium Alloy and Cobalt Chromium Alloy after Various Surface Treatments.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: To evaluate and compare the shear bond strength of feldspathic porcelain to four distinctively surface-treated Ni-Cr and Co-Cr alloys and to assess the impact of oxidation-heat treatment on porcelain to base metal alloy bond strength.
+  explanation: Feldspathic porcelain fired onto base metal alloys.
+- reference: PMID:39523553
+  reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years.
+  explanation: Veneer survival.
+- reference: PMID:39523553
+  reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: 'Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years.'
+  explanation: Technical complications, feldspathic against lithium disilicate.
 record_term:
   id: OHD:0001051
   label: feldspathic glass matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- feldspathic porcelain
+- feldspathic ceramic
+setting_mechanisms:
+- SINTERING
+composition:
+- name: Feldspar
+  role: OTHER
+  chemical:
+    preferred_term: feldspar
+    term:
+      id: CHEBI:48733
+      label: feldspar
+  description: Named in the porcelain powder regulation, which covers dental porcelain generally. No source read gives proportions for feldspathic ceramic.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+    explanation: Felspar (the regulation's spelling).
+- name: Kaolin
+  role: OTHER
+  chemical:
+    preferred_term: kaolin
+    term:
+      id: CHEBI:140503
+      label: kaolin
+  description: Named in the porcelain powder regulation. No source read gives its proportion or role in feldspathic ceramic.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+    explanation: Kaolin.
+- name: Quartz
+  role: OTHER
+  chemical:
+    preferred_term: quartz
+    term:
+      id: CHEBI:30563
+      label: silicon dioxide
+  description: Named in the porcelain powder regulation. Bound to silicon dioxide, the broader term; quartz is one crystalline form of it.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+    explanation: Quartz.
+clinical_uses:
+- name: Laminate veneers
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: feldspathic porcelain laminate veneer
+    term:
+      id: OHD:0000046
+      label: porcelain laminate veneer restoration procedure
+  description: The OHD procedure covers porcelain laminate veneers of any porcelain; it is the most specific term available.
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Feldspathic, LRGC and LDS laminate-veneers showed high survival-rates at long-term observation.
+    explanation: Feldspathic laminate veneers.
+  - reference: PMID:38220160
+    reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Based on this narrative review of the literature, the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs.
+    explanation: Recommended for laminate veneers; narrative review.
+- name: Single crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: feldspathic ceramic crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  description: The meta-analysis groups feldspathic with other silica-based ceramics. The OHD procedure covers ceramic crowns generally.
+  evidence:
+  - reference: PMID:41489982
+    reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Survival rates of feldspathic/silica-based ceramic (P<0.0001), glass-infiltrated alumina (P=0.019), densely sintered alumina (P=0.002), and veneered leucite/lithium-disilicate reinforced glass-ceramic (P=0.021) were significantly lower than monolithic lithium-disilicate SCs.
+    explanation: Feldspathic/silica-based single crowns.
+- name: Veneering porcelain on metal frameworks
+  use_context: INDIRECT_RESTORATION
+  description: Fired onto cast base metal alloys in metal-ceramic restorations.
+  evidence:
+  - reference: PMID:35677808
+    reference_title: An In Vitro Study on the Shear Bond Strength of Feldspathic Porcelain to Nickel Chromium Alloy and Cobalt Chromium Alloy after Various Surface Treatments.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Each of the specimen was coated with opaque and body porcelain and fired to a total thickness of 2 mm porcelain.
+    explanation: Porcelain fired onto Ni-Cr and Co-Cr.
+properties:
+- name: Wear of veneering porcelain against zirconia, with ion exchange
+  property_type: WEAR_RESISTANCE
+  test_method: Pin-on-disk tribometer, 10 N, 70×10^4 cycles in artificial saliva, against zirconia
+  conditions: In vitro; one feldspathic veneering porcelain (IPS classic), untreated or after Na+ to K+ ion exchange in molten KNO3 at 380 °C or 440 °C
+  description: Wear was time-dependent, with running-in and steady stages. Ion exchange at either temperature raised mechanical properties and lowered both wear rates; 380 °C helped most.
+  evidence:
+  - reference: PMID:31600535
+    reference_title: Improving the wear performance of feldspathic veneering porcelain by ion-exchange strengthening.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The feldspathic veneering porcelain exhibited strong time-dependent wear behaviour, with typical running-in and steady wear stages.
+    explanation: Wear behavior.
+  - reference: PMID:31600535
+    reference_title: Improving the wear performance of feldspathic veneering porcelain by ion-exchange strengthening.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ion-exchange treatments at 380 °C and 440 °C both enhanced the mechanical properties, decreased the wear rates of running-in wear and steady wear.
+    explanation: Ion exchange effect.
+- name: Shear bond strength to base metal alloys
+  property_type: BOND_STRENGTH
+  test_method: Shear bond test at 0.5 mm/min
+  conditions: In vitro; feldspathic porcelain on cast Ni-Cr and Co-Cr after air abrasion with 50, 110 or 250 µm alumina, with or without oxidation
+  description: Air-abrasion particle size and oxidation of the alloy affected bond strength.
+  evidence:
+  - reference: PMID:35677808
+    reference_title: An In Vitro Study on the Shear Bond Strength of Feldspathic Porcelain to Nickel Chromium Alloy and Cobalt Chromium Alloy after Various Surface Treatments.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The study showed that the size of the air abrasion particles used for sandblasting significantly influenced the porcelain to metal surface bond strength, with p value <0.001.
+    explanation: Particle size.
+clinical_performance:
+- name: Laminate veneers, pooled survival
+  measure_type: SURVIVAL_RATE
+  value: '96.13'
+  unit: '%'
+  follow_up_years: 10.4
+  population: Systematic review and meta-analysis of 29 clinical studies of anterior and premolar ceramic laminate veneers, follow-up of at least 1 year
+  comparator: Leucite-reinforced glass-ceramic (93.70%) and lithium disilicate (96.81%); no difference between materials
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years.
+    explanation: Survival.
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Twenty-nine studies were included.
+    explanation: Population.
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: No difference was found between materials.
+    explanation: Comparator.
+- name: Laminate veneers, technical complication rate
+  measure_type: COMPLICATION_RATE
+  value: '41.48'
+  unit: '%'
+  follow_up_years: 10.4
+  population: Same meta-analysis of 29 clinical studies of ceramic laminate veneers
+  comparator: Leucite-reinforced glass-ceramic (29.87%) and lithium disilicate (6.1%)
+  description: Esthetic and biological complication rates for feldspathic veneers were 19.64% and 6.51%.
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years.'
+    explanation: Complication rates.
+- name: Single crowns of feldspathic/silica-based ceramic, 5-year survival
+  measure_type: SURVIVAL_RATE
+  value: '90.4'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Systematic review and meta-analysis of 64 clinical studies of tooth-supported single crowns (3,509 metal-ceramic, 8,051 all-ceramic)
+  comparator: Monolithic lithium disilicate (98.5%), significantly higher
+  description: The review groups feldspathic with other silica-based ceramics; the value is not for feldspathic ceramic alone. Its performance differed between anterior and posterior regions.
+  evidence:
+  - reference: PMID:41489982
+    reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic.'
+    explanation: Survival.
+  - reference: PMID:41489982
+    reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs.
+    explanation: Population.
+  - reference: PMID:41489982
+    reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Except for feldspathic/silica-based ceramic and metal-ceramic crowns, material/design types performed similarly in anterior and posterior regions.
+    explanation: Region dependence.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: The material-level device type for dental ceramics, per docs/regulatory.md. Its identification names kaolin, felspar and quartz, but describes porcelain powder generally. Paragraph (b) assigns class II with no 510(k) exemption. No product was looked up. The product code evidence is inherited from 3Y-TZP zirconia ceramic, not checked again for this record.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph, quoted in full.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH, class 2, regulation 872.6660; read 2026-12-07 for 3Y-TZP zirconia ceramic and inherited here.
+discussions:
+- discussion_id: composition-feldspathic
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - description
+  prompt: The composition entries come from 21 CFR 872.6660, which describes dental porcelain powder generally. OHD's definition names a ternary system of kaolin, silica and feldspar, but no source read this session gives the proportions, the glass and crystalline phases, or the firing temperatures of feldspathic ceramic. A materials review would fill these.
+  rationale: The regulation names the constituents but is not specific to feldspathic ceramic.
+notes: 'Terms. OHD:0000046 (porcelain laminate veneer) and OHD:0000155 (ceramic crown) are broader than feldspathic ceramic; they are the most specific procedures OHD has. Quartz is bound to silicon dioxide, the broader term.
+
+  Clinical performance. The crown survival value is for a lumped feldspathic/silica-based category (PMID:41489982). PMID:38220160 is a narrative review and is marked OTHER.
+
+  Veneering porcelain. No procedure is bound. OHD''s porcelain-fused-to-metal crown procedures are each specific to one metal class (high noble, noble, predominantly base metal), feldspathic veneering porcelain is used on all of them, and the cited study tested flat specimens on Ni-Cr and Co-Cr, not crowns.
+
+  Setting. Recorded as SINTERING, from the regulation''s firing in an oven.
+
+  Regulatory. The 872.6660 entry follows 3Y-TZP zirconia ceramic and Polycrystalline ceramic, without their zirconia notes or products.'
 parents:
-  - OHD:0001032
+- OHD:0001032
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Feldspathic_Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Feldspathic_Glass_Matrix_Ceramic.
+- timestamp: '2026-12-09T19:02:08+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: rewrote the description with evidence, added synonyms, sintering, composition from the porcelain powder regulation (feldspar, kaolin, quartz), three clinical uses, two properties, three clinical performance rows (veneer survival and complications, crown survival), the 872.6660 entry, and a composition knowledge-gap discussion. Set to PROPOSED.'
+- timestamp: '2026-12-09T19:17:00+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes on PR #115: the description gives the two technical complication rates instead of calling one higher; notes say why no porcelain-fused-to-metal procedure is bound for veneering porcelain.'
+updated_date: '2026-12-09'

@@ -61,13 +61,13 @@ adverse_effects:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: The single most relevant property of a casting alloy to its biologic safety is its corrosion.
         explanation: Frames corrosion as the driver of biologic risk.
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: This goal can be achieved by using high-noble or noble alloys with single-phase microstructures.
         explanation: Noble alloys are the low-release choice.
 regulatory_status:
@@ -125,4 +125,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 1 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text.'
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-09T19:17:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Relabelled PMID:10668036 (Wataha 2000) evidence_source from SYSTEMATIC_REVIEW to OTHER: it is a narrative tutorial review, and Metal already labels it OTHER. Raised in review of PR #115.'
+updated_date: '2026-12-09'
