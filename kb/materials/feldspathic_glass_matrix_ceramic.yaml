@@ -1,6 +1,6 @@
 id: OHD:0001051
 name: Feldspathic glass matrix ceramic
-description: Feldspathic porcelain is a silica-based dental ceramic. The FDA device type for porcelain powder describes a mixture of kaolin, felspar, quartz or other substances, heated to a high temperature in an oven to give a hard prosthesis with a glass-like finish. Feldspathic porcelain is used for laminate veneers, for single crowns, and as veneering porcelain fired onto metal frameworks. In a meta-analysis, feldspathic laminate veneers had a pooled survival rate of 96.13% at 10.4 years, and their technical complication rate was higher than that of lithium disilicate veneers.
+description: Feldspathic porcelain is a silica-based dental ceramic. The FDA device type for porcelain powder describes a mixture of kaolin, felspar, quartz or other substances, heated to a high temperature in an oven to give a hard prosthesis with a glass-like finish. Feldspathic porcelain is used for laminate veneers, for single crowns, and as veneering porcelain fired onto metal frameworks. In a meta-analysis, feldspathic laminate veneers had a pooled survival rate of 96.13% at 10.4 years, with a pooled technical complication rate of 41.48% against 6.1% for lithium disilicate veneers; the abstract reports no test of that difference, and found no difference in survival between materials.
 description_evidence:
 - reference: PMID:38220160
   reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
@@ -294,6 +294,8 @@ notes: 'Terms. OHD:0000046 (porcelain laminate veneer) and OHD:0000155 (ceramic 
 
   Clinical performance. The crown survival value is for a lumped feldspathic/silica-based category (PMID:41489982). PMID:38220160 is a narrative review and is marked OTHER.
 
+  Veneering porcelain. No procedure is bound. OHD''s porcelain-fused-to-metal crown procedures are each specific to one metal class (high noble, noble, predominantly base metal), feldspathic veneering porcelain is used on all of them, and the cited study tested flat specimens on Ni-Cr and Co-Cr, not crowns.
+
   Setting. Recorded as SINTERING, from the regulation''s firing in an oven.
 
   Regulatory. The 872.6660 entry follows 3Y-TZP zirconia ceramic and Polycrystalline ceramic, without their zirconia notes or products.'
@@ -314,4 +316,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: rewrote the description with evidence, added synonyms, sintering, composition from the porcelain powder regulation (feldspar, kaolin, quartz), three clinical uses, two properties, three clinical performance rows (veneer survival and complications, crown survival), the 872.6660 entry, and a composition knowledge-gap discussion. Set to PROPOSED.'
+- timestamp: '2026-12-09T19:17:00+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes on PR #115: the description gives the two technical complication rates instead of calling one higher; notes say why no porcelain-fused-to-metal procedure is bound for veneering porcelain.'
 updated_date: '2026-12-09'

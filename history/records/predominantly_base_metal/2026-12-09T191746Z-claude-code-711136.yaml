@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: predominantly_base_metal
+  path: kb/materials/predominantly_base_metal.yaml
+session:
+  id: 2026-12-09T191746Z-claude-code-711136
+  timestamp: '2026-12-09T19:17:46Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Relabelled PMID:10668036 evidence as OTHER
+  details: 'Wataha 2000 (PMID:10668036) is a narrative tutorial review; its evidence_source changed from
+    SYSTEMATIC_REVIEW to OTHER in two items, matching Metal. Raised in review of PR #115, which cites
+    the same paper in High noble metal and Nickel chromium metal.'

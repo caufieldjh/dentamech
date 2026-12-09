@@ -11,7 +11,7 @@ description_evidence:
 - reference: PMID:10668036
   reference_title: 'Biocompatibility of dental casting alloys: a review.'
   supports: SUPPORT
-  evidence_source: SYSTEMATIC_REVIEW
+  evidence_source: OTHER
   snippet: This goal can be achieved by using high-noble or noble alloys with single-phase microstructures.
   explanation: The goal is the lowest release of elements.
 - reference: PMID:18589072
@@ -232,18 +232,18 @@ properties:
 adverse_effects:
 - name: Element release through corrosion
   effect_category: TOXICITY
-  description: Biologic risks of casting alloys follow from elements released by corrosion; high-noble and noble single-phase alloys are the review's low-release choice, with exceptions.
+  description: A general statement about casting alloys, not an effect shown for high noble alloys. Biologic risks of casting alloys follow from elements released by corrosion; high-noble and noble single-phase alloys are the review's low-release choice, with exceptions. Kept here because the review names high-noble alloys directly.
   evidence:
   - reference: PMID:10668036
     reference_title: 'Biocompatibility of dental casting alloys: a review.'
     supports: SUPPORT
-    evidence_source: SYSTEMATIC_REVIEW
+    evidence_source: OTHER
     snippet: The single most relevant property of a casting alloy to its biologic safety is its corrosion.
     explanation: Corrosion drives biologic risk.
   - reference: PMID:10668036
     reference_title: 'Biocompatibility of dental casting alloys: a review.'
     supports: SUPPORT
-    evidence_source: SYSTEMATIC_REVIEW
+    evidence_source: OTHER
     snippet: However, there are exceptions to this generality, and selection of an alloy should be made on a case-by-case basis using corrosion and biologic data from dental manufacturers.
     explanation: The caveat to the high-noble recommendation.
 regulatory_status:
@@ -315,7 +315,7 @@ notes: 'Composition. Values are for one alloy (Ney-Oro-B2) and are recorded in d
 
   Standards. ISO 22674, recorded on the parent, is not repeated: no source read names it for high noble alloys.
 
-  Evidence sources. PMID:10668036 is marked SYSTEMATIC_REVIEW, following Noble metal and Predominantly base metal, though it describes itself as a tutorial.'
+  Evidence sources. PMID:10668036 is a narrative (tutorial) review and is marked OTHER, as on Metal, Noble metal and Predominantly base metal.'
 parents:
 - OHD:0000146
 creation_date: '2026-09-04'
@@ -333,4 +333,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub: rewrote the description with evidence (OHD''s 40%/60% definition left out for want of a source), added synonyms, casting and milling, composition from one alloy (Au, Pd, Ag, Cu, Zn) and Pt from an experimental alloy, three clinical uses, four properties, one adverse effect, the 872.3060 entry, and two knowledge-gap discussions. Set to PROPOSED.'
+- timestamp: '2026-12-09T19:17:00+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review fixes on PR #115: PMID:10668036 relabelled OTHER (narrative review); the corrosion adverse effect now says it is a general casting-alloy statement.'
 updated_date: '2026-12-09'
