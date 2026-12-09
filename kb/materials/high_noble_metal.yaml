@@ -148,6 +148,12 @@ clinical_uses:
     evidence_source: REGULATORY_DOCUMENT
     snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
     explanation: The device type covering noble and high noble alloys; it does not name high noble alloys separately.
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: To evaluate long-term survival and success rates of conventionally cemented partial-coverage crowns (PCCs) manufactured from high noble metal alloys (hn).
+    explanation: All-metal high noble crowns in a clinical series. They are partial-coverage crowns; OHD places its 3/4 high noble crown procedure (OHD:0000150) under OHD:0000157, so the broader term is bound.
 - name: Porcelain-fused-to-metal crowns
   use_context: INDIRECT_RESTORATION
   procedure:
@@ -185,13 +191,13 @@ properties:
     evidence_source: IN_VITRO
     snippet: High noble alloy in all casting protocols evaluated retained passivity under electrochemical conditions similar to the oral environment.
     explanation: Conclusion.
-- name: Metal-ceramic flexural and shear strength
+- name: Metal-ceramic shear bond strength
   property_type: BOND_STRENGTH
   value: '82.00'
   unit: MPa
-  test_method: Shear test of veneering porcelain fired on alloy cylinders; four-point flexure of porcelain-joined bars
-  conditions: In vitro; one high noble alloy (Olympia) with IPS d.SIGN veneering porcelain, against zirconia (Lava) with its veneering porcelain
-  description: The values are for the metal-ceramic pair, not the alloy alone. Shear strength was 82.00 (22.49) MPa, higher than the zirconia pair; flexural strength after thermal cycling was 91.01 (22.33) MPa. Thermal cycling had no significant effect.
+  test_method: Shear test of veneering porcelain, 3 mm thick, fired on one side of alloy cylinders
+  conditions: In vitro; one high noble alloy (Olympia) with IPS d.SIGN veneering porcelain, against zirconia (Lava) with its veneering porcelain; with and without thermal cycling
+  description: The value is for the metal-ceramic pair, not the alloy alone. Shear strength was 82.00 (22.49) MPa, significantly higher than the zirconia pair. Thermal cycling had no significant effect.
   evidence:
   - reference: PMID:18922256
     reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
@@ -203,8 +209,34 @@ properties:
     reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
     supports: SUPPORT
     evidence_source: IN_VITRO
+    snippet: Thermal cycling did not have a significant effect on flexure or shear strength.
+    explanation: No thermal cycling effect.
+- name: Metal-ceramic flexural strength after thermal cycling
+  property_type: FLEXURAL_STRENGTH
+  value: '91.01'
+  unit: MPa
+  test_method: Four-point flexure of two alloy bars joined by 2 mm of fired veneering porcelain, after 5000 thermal cycles between 5 °C and 55 °C
+  conditions: In vitro; same high noble alloy (Olympia) and IPS d.SIGN porcelain, against zirconia (Lava) with its veneering porcelain
+  description: The value is for the metal-ceramic pair, not the alloy alone. After thermal cycling, flexural strength was 91.01 (22.33) MPa, significantly higher than the thermal-cycled zirconia pair. Thermal cycling had no significant effect.
+  evidence:
+  - reference: PMID:18922256
+    reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
     snippet: In flexure, the Tukey HSD post hoc test revealed a significant difference (P=.005) between metal ceramic thermal cycled and ZrO(2) thermal cycled groups, with a higher value of 91.01 (22.33) MPa for the metal ceramic group.
     explanation: Flexural strength after thermal cycling.
+  - reference: PMID:18922256
+    reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thermal cycling was performed at 5 degrees C and 55 degrees C for 5000 cycles with a 20-second dwell time.
+    explanation: Thermal cycling protocol.
+  - reference: PMID:18922256
+    reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thermal cycling did not have a significant effect on flexure or shear strength.
+    explanation: No thermal cycling effect.
 - name: Retentive force of telescopic secondary crowns
   property_type: OTHER
   test_method: Repeated separation cycles, retentive force measured at baseline and after 5,000 and 10,000 cycles
@@ -217,6 +249,12 @@ properties:
     evidence_source: IN_VITRO
     snippet: However, groups A, B, and C showed constantly lower RF values compared with group D.
     explanation: Group D is cast; A to C are milled.
+  - reference: PMID:34931775
+    reference_title: 'CAD/CAM-milled versus conventionally cast secondary crowns fabricated from high noble metal alloy: an in vitro study of retentive force.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Group D showed the highest median RFs with respective interquartile ranges (IQRs) - baseline: 7.0(2.5) N; 5,000 cycles: 5.5(2.0) N; 10,000 cycles: 5.4(1.5) N'
+    explanation: Medians for the cast group, including 5.4 N after 10,000 cycles.
 - name: Ion release and fibroblast viability of an Au-Pt-Ge alloy
   property_type: BIOCOMPATIBILITY
   test_method: Static immersion for ion release; viability of human gingival fibroblasts
@@ -229,6 +267,59 @@ properties:
     evidence_source: IN_VITRO
     snippet: The ion release was negligible, well below any harmful quantities, while the cell viability examination showed significantly higher viability ratings on polished alloy samples as compared to as-cast samples.
     explanation: One alloy.
+clinical_performance:
+- name: Partial-coverage crowns, survival
+  measure_type: SURVIVAL_RATE
+  value: '94.9'
+  unit: '%'
+  follow_up_years: 18.8
+  population: Retrospective private-practice case series, 1325 conventionally cemented high noble partial-coverage crowns on 1325 teeth in 266 patients, placed 1983 to 2009
+  description: Mean observation 18.8 ± 5.7 years. Of 81 crowns with complications, 14 still counted as surviving.
+  evidence:
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Due to various reasons, 81 hnPCCs showed complications, documenting a success rate of 93.9% after a mean observation period of 18.8 ± 5.7 years.
+    explanation: Complications and follow-up.
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Of these, additional 14 restorations were counted as survival, resulting in a survival rate of 94.9%.
+    explanation: Survival.
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Between 09/1983 and 09/2009, 1325 hnPCCs were conventionally cemented on 1325 teeth in 266 patients (mean age: 44.5 ± 10.7 years).'
+    explanation: Population.
+- name: Partial-coverage crowns, success
+  measure_type: SUCCESS_RATE
+  value: '93.9'
+  unit: '%'
+  follow_up_years: 18.8
+  population: Same case series, 1325 high noble partial-coverage crowns in 266 patients
+  description: Periodontal issues were the most frequent complication (29 of 81, 35.8%). Success was significantly higher for patients aged 37 to 51 years.
+  evidence:
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Due to various reasons, 81 hnPCCs showed complications, documenting a success rate of 93.9% after a mean observation period of 18.8 ± 5.7 years.
+    explanation: Success.
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Most frequent complications were periodontal issues (n = 29, 35.8%).
+    explanation: Complications.
+  - reference: PMID:34241707
+    reference_title: 'Restoration of 1325 teeth with partial-coverage crowns manufactured from high noble metal alloys: a retrospective case series 18.8 years after prosthetic delivery.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Significantly higher success rates were documented for hnPCCs of patients aged between 37 and 51 years (p = .012).
+    explanation: Age.
 adverse_effects:
 - name: Element release through corrosion
   effect_category: TOXICITY
@@ -339,4 +430,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fixes on PR #115: PMID:10668036 relabelled OTHER (narrative review); the corrosion adverse effect now says it is a general casting-alloy statement.'
+- timestamp: '2026-12-09T19:35:00+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review round on PR #115: split the metal-ceramic strength into shear and flexural properties with the thermal-cycling quote; quoted the retentive-force medians; added PMID:34241707 (1325 high noble partial-coverage crowns, 18.8 years) as clinical evidence for the crown use and as two clinical performance rows.'
 updated_date: '2026-12-09'
