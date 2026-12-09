@@ -156,11 +156,9 @@ clinical_uses:
 properties:
 - name: Corrosion rate by saliva pH
   property_type: CORROSION_RESISTANCE
-  value: 71.95, 17.26, 8.92, 6.93
-  unit: mils per year
   test_method: Weight loss and potentiodynamic polarization
   conditions: In vitro; one Ni-Cr alloy in artificial saliva at pH 2.5, 5, 7 and 9
-  description: Corrosion rate fell as pH rose; only pH 2.5 differed significantly by weight loss. The authors attribute lower rates in less acidic saliva to a more stable passive film on nickel.
+  description: By weight loss, the corrosion rate was 71.95, 17.26, 8.92 and 6.93 mils per year at pH 2.5, 5, 7 and 9. It fell as pH rose; only pH 2.5 differed significantly by weight loss. The authors attribute lower rates in less acidic saliva to a more stable passive film on nickel.
   evidence:
   - reference: PMID:31608332
     reference_title: Corrosion Behavior of a Nickel-Base Dental Casting Alloy in Artificial Saliva Studied by Weight Loss and Polarization Techniques.
@@ -323,7 +321,9 @@ notes: 'Clinical uses. OHD has procedure terms for predominantly base metal crow
 
   Adverse effects. PMID:2690962 and PMID:12017794 are narrative reviews and are marked OTHER.
 
-  Regulatory. The 872.3710 entry follows Predominantly base metal, as Cobalt chromium metal does.'
+  Regulatory. The 872.3710 entry follows Predominantly base metal, as Cobalt chromium metal does.
+
+  Evidence sources. PMID:10668036 is marked SYSTEMATIC_REVIEW, following Predominantly base metal, though it describes itself as a tutorial.'
 parents:
 - OHD:0000156
 creation_date: '2026-09-04'

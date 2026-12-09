@@ -1,11 +1,11 @@
 id: OHD:0000147
 name: High noble metal
-description: High noble dental alloys are used largely for their ability to resist corrosion, and a review of casting alloy biocompatibility recommends high-noble or noble alloys with single-phase microstructures to minimize biologic risk. One gold-based high noble casting alloy (Ney-Oro-B2) contained 72.7% to 75.7% gold with palladium, silver, copper and zinc. High noble alloys are used for porcelain-fused-to-metal restorations and for cast or CAD/CAM-milled crowns, including the secondary crowns of telescopic restorations.
+description: High noble dental alloys are used largely for their claimed (in one study's word, alleged) ability to resist corrosion, and a review of casting alloy biocompatibility recommends high-noble or noble alloys with single-phase microstructures to minimize biologic risk. One gold-based high noble casting alloy (Ney-Oro-B2) contained 72.7% to 75.7% gold with palladium, silver, copper and zinc. High noble alloys are used for porcelain-fused-to-metal restorations and for cast or CAD/CAM-milled crowns, including the secondary crowns of telescopic restorations.
 description_evidence:
 - reference: PMID:18589072
   reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
   supports: SUPPORT
-  evidence_source: IN_VITRO
+  evidence_source: OTHER
   snippet: The rationale for using high noble alloys is based largely upon their alleged ability to resist corrosion.
   explanation: Corrosion resistance as the rationale for use; the authors call it alleged, and their own result supports it for one alloy.
 - reference: PMID:10668036
@@ -278,6 +278,12 @@ regulatory_status:
     reference_title: 21 CFR 872.3060 Noble metal alloy
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
+    snippet: Classification. Class II (special controls).
+    explanation: 'Classification paragraph (b): class II with special controls; read 2026-12-09 from the cached eCFR text.'
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
     snippet: The devices are exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
     explanation: 'Paragraph (b): 510(k)-exempt subject to 872.9.'
   - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3060
@@ -292,7 +298,7 @@ discussions:
   status: OPEN
   attaches_to:
   - description
-  prompt: OHD defines a high noble alloy as one with 40% by weight or more of gold and 60% by weight or more of noble metal elements. No source read this session states that threshold, so it is left out of the description. A source for the classification (such as the ADA alloy classification) would restore it.
+  prompt: OHD defines a high noble alloy as one with 40% by weight or more of gold and 60% by weight or more of noble metal elements. No source read this session states that threshold, so it is left out of the description. A source that states the classification would restore it.
   rationale: The stub's description was OHD's definition, with no quote behind it.
 - discussion_id: composition-high-noble-metal
   kind: KNOWLEDGE_GAP
@@ -301,17 +307,15 @@ discussions:
   - composition
   prompt: The composition entries come from one gold-based alloy (Ney-Oro-B2) and one experimental Au-Pt-Ge alloy. No source read gives class composition ranges, or covers gold-platinum or gold-palladium metal-ceramic alloys.
   rationale: Single alloys stand in for the class until a broader source is read.
-standards:
-- identifier: ISO 22674
-  title: Dentistry - Metallic materials for fixed and removable restorations and appliances
-  organization: ISO
 notes: 'Composition. Values are for one alloy (Ney-Oro-B2) and are recorded in descriptions, not as class values. Germanium from the Au-Pt-Ge alloy (PMID:39597315) is not recorded as a component.
 
   Clinical uses. OHD''s inlay and onlay procedures for high noble metal (OHD:0000192, OHD:0000159) were not added: no source read describes them for this material.
 
   Regulatory. The 872.3060 entry follows the parent, Noble metal.
 
-  Standards. ISO 22674 is carried from the parent, where docs/regulatory.md lists it as FDA-recognized for 872.3060; no source read this session names it for high noble alloys.'
+  Standards. ISO 22674, recorded on the parent, is not repeated: no source read names it for high noble alloys.
+
+  Evidence sources. PMID:10668036 is marked SYSTEMATIC_REVIEW, following Noble metal and Predominantly base metal, though it describes itself as a tutorial.'
 parents:
 - OHD:0000146
 creation_date: '2026-09-04'
@@ -328,5 +332,5 @@ curation_history:
   llm_assisted: true
   model: claude-opus-5-5
   action: EDIT
-  description: 'Curated from the stub: rewrote the description with evidence (OHD''s 40%/60% definition left out for want of a source), added synonyms, casting and milling, composition from one alloy (Au, Pd, Ag, Cu, Zn) and Pt from an experimental alloy, three clinical uses, four properties, one adverse effect, the 872.3060 entry, ISO 22674, and two knowledge-gap discussions. Set to PROPOSED.'
+  description: 'Curated from the stub: rewrote the description with evidence (OHD''s 40%/60% definition left out for want of a source), added synonyms, casting and milling, composition from one alloy (Au, Pd, Ag, Cu, Zn) and Pt from an experimental alloy, three clinical uses, four properties, one adverse effect, the 872.3060 entry, and two knowledge-gap discussions. Set to PROPOSED.'
 updated_date: '2026-12-09'

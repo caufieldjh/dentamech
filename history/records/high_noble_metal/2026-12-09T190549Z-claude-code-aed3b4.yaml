@@ -15,8 +15,8 @@ events:
 - type: EDIT
   outcome: changed
   summary: Curated high noble metal from stub to PROPOSED
-  details: 'Basic curation from 6 PubMed sources and 21 CFR 872.3060: description with evidence (OHD''s
+  details: 'Basic curation from 5 PubMed sources and 21 CFR 872.3060: description with evidence (OHD''s
     40%/60% gold and noble-metal threshold left out, no source read states it), composition from one alloy
     (Ney-Oro-B2: Au, Pd, Ag, Cu, Zn) plus Pt from an experimental Au-Pt-Ge alloy, three clinical uses
     (cast crowns, porcelain-fused-to-metal crowns, telescopic secondary crowns), four properties, one
-    adverse effect, the 872.3060 entry following Noble metal, ISO 22674, and two knowledge-gap discussions.'
+    adverse effect, the 872.3060 entry following Noble metal, and two knowledge-gap discussions.'

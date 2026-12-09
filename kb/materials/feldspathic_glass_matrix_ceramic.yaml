@@ -55,7 +55,7 @@ setting_mechanisms:
 - SINTERING
 composition:
 - name: Feldspar
-  role: MATRIX
+  role: OTHER
   chemical:
     preferred_term: feldspar
     term:
@@ -261,7 +261,7 @@ regulatory_status:
   - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.6660
-  notes: The material-level device type for dental ceramics, per docs/regulatory.md. Its identification names kaolin and felspar, the traditional constituents of feldspathic porcelain. Paragraph (b) assigns class II with no 510(k) exemption. No product was looked up. The product code evidence is inherited from 3Y-TZP zirconia ceramic, not checked again for this record.
+  notes: The material-level device type for dental ceramics, per docs/regulatory.md. Its identification names kaolin, felspar and quartz, but describes porcelain powder generally. Paragraph (b) assigns class II with no 510(k) exemption. No product was looked up. The product code evidence is inherited from 3Y-TZP zirconia ceramic, not checked again for this record.
   evidence:
   - reference: CFR:872.6660
     reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -288,7 +288,7 @@ discussions:
   attaches_to:
   - composition
   - description
-  prompt: The composition entries come from 21 CFR 872.6660, which describes dental porcelain powder generally. OHD's definition names a ternary system of kaolin, silica and feldspar, but no source read this session gives the proportions, the glass and crystalline phases (such as leucite), or the firing temperatures of feldspathic ceramic. A materials review would fill these.
+  prompt: The composition entries come from 21 CFR 872.6660, which describes dental porcelain powder generally. OHD's definition names a ternary system of kaolin, silica and feldspar, but no source read this session gives the proportions, the glass and crystalline phases, or the firing temperatures of feldspathic ceramic. A materials review would fill these.
   rationale: The regulation names the constituents but is not specific to feldspathic ceramic.
 notes: 'Terms. OHD:0000046 (porcelain laminate veneer) and OHD:0000155 (ceramic crown) are broader than feldspathic ceramic; they are the most specific procedures OHD has. Quartz is bound to silicon dioxide, the broader term.
 
