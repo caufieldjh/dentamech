@@ -1,19 +1,332 @@
 id: OHD:0000147
 name: High noble metal
-description: A noble metal dental restoration material that is composed of a metallic alloy that contains 40% by weight or more of gold and 60% by weight or more noble metal elements.
+description: High noble dental alloys are used largely for their ability to resist corrosion, and a review of casting alloy biocompatibility recommends high-noble or noble alloys with single-phase microstructures to minimize biologic risk. One gold-based high noble casting alloy (Ney-Oro-B2) contained 72.7% to 75.7% gold with palladium, silver, copper and zinc. High noble alloys are used for porcelain-fused-to-metal restorations and for cast or CAD/CAM-milled crowns, including the secondary crowns of telescopic restorations.
+description_evidence:
+- reference: PMID:18589072
+  reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The rationale for using high noble alloys is based largely upon their alleged ability to resist corrosion.
+  explanation: Corrosion resistance as the rationale for use; the authors call it alleged, and their own result supports it for one alloy.
+- reference: PMID:10668036
+  reference_title: 'Biocompatibility of dental casting alloys: a review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: This goal can be achieved by using high-noble or noble alloys with single-phase microstructures.
+  explanation: The goal is the lowest release of elements.
+- reference: PMID:18589072
+  reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+  explanation: Composition of one alloy, Ney-Oro-B2, across three casting protocols.
+- reference: PMID:39597315
+  reference_title: The Thermomechanical, Functional and Biocompatibility Properties of a Au-Pt-Ge Alloy for PFM Dental Restorations.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: A high-noble Au-Pt-Ge porcelain-fused-to-metal (PFM) dental alloy without the known adverse metallic elements and with the addition of germanium (Ge) was produced as a more cost-effective alternative to other precious alloying metals
+  explanation: High noble alloy for porcelain-fused-to-metal restorations.
+- reference: PMID:34931775
+  reference_title: 'CAD/CAM-milled versus conventionally cast secondary crowns fabricated from high noble metal alloy: an in vitro study of retentive force.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Both CAD/CAM-milled and conventionally cast SCs from a high noble metal alloy can provide sufficient RF after 10,000 cycles of artificial aging.
+  explanation: Cast and milled secondary crowns.
 record_term:
   id: OHD:0000147
   label: high noble metal dental restoration material
 category: METAL
+synonyms:
+- high noble alloy
+- high-noble alloy
+setting_mechanisms:
+- CASTING
+- MILLING
+composition:
+- name: Gold
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: gold
+    term:
+      id: CHEBI:29287
+      label: gold atom
+  description: The main element of the one gold-based alloy whose composition was read (Ney-Oro-B2, 72.7% to 75.7% by weight). Not a class range.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+    explanation: One alloy, three casting protocols.
+- name: Palladium
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: palladium
+    term:
+      id: CHEBI:33363
+      label: palladium atom
+  description: 4.5% to 7.0% by weight in Ney-Oro-B2. Not a class range.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+    explanation: One alloy.
+- name: Silver
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: silver
+    term:
+      id: CHEBI:30512
+      label: silver atom
+  description: 10.7% to 11.1% by weight in Ney-Oro-B2. Not a class range.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+    explanation: One alloy.
+- name: Copper
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: copper
+    term:
+      id: CHEBI:28694
+      label: copper atom
+  description: 7.8% to 8.4% by weight in Ney-Oro-B2. Not a class range.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+    explanation: One alloy.
+- name: Zinc
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: zinc
+    term:
+      id: CHEBI:27363
+      label: zinc atom
+  description: 1.0% to 1.4% by weight in Ney-Oro-B2. Not a class range.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The mean weight percentage values were 72.7% to 75.7% Au, 4.5 to 7.0% Pd, 10.7% to 11.1% Ag, 7.8% to 8.4% Cu, and 1.0% to 1.4% Zn.
+    explanation: One alloy.
+- name: Platinum
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: platinum
+    term:
+      id: CHEBI:33364
+      label: platinum atom
+  description: Present in one experimental Au-Pt-Ge high noble alloy for porcelain-fused-to-metal restorations. That alloy's germanium is specific to it and is not recorded as a class component.
+  evidence:
+  - reference: PMID:39597315
+    reference_title: The Thermomechanical, Functional and Biocompatibility Properties of a Au-Pt-Ge Alloy for PFM Dental Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A high-noble Au-Pt-Ge porcelain-fused-to-metal (PFM) dental alloy without the known adverse metallic elements and with the addition of germanium (Ge) was produced as a more cost-effective alternative to other precious alloying metals
+    explanation: Au-Pt-Ge alloy.
+clinical_uses:
+- name: Cast crown and bridge restorations
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: high noble metal crown
+    term:
+      id: OHD:0000157
+      label: high noble metal crown restoration procedure
+  evidence:
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: The device type covering noble and high noble alloys; it does not name high noble alloys separately.
+- name: Porcelain-fused-to-metal crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: porcelain fused to high noble metal crown
+    term:
+      id: OHD:0000158
+      label: porcelain fused to high noble metal crown restoration procedure
+  evidence:
+  - reference: PMID:39597315
+    reference_title: The Thermomechanical, Functional and Biocompatibility Properties of a Au-Pt-Ge Alloy for PFM Dental Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A high-noble Au-Pt-Ge porcelain-fused-to-metal (PFM) dental alloy without the known adverse metallic elements and with the addition of germanium (Ge) was produced as a more cost-effective alternative to other precious alloying metals
+    explanation: High noble alloy for PFM.
+- name: Secondary crowns of telescopic restorations
+  use_context: PROSTHODONTIC
+  description: Primary and secondary crowns milled or cast from a high noble alloy, tested in vitro for retentive force.
+  evidence:
+  - reference: PMID:34931775
+    reference_title: 'CAD/CAM-milled versus conventionally cast secondary crowns fabricated from high noble metal alloy: an in vitro study of retentive force.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Both CAD/CAM-milled and conventionally cast SCs from a high noble metal alloy can provide sufficient RF after 10,000 cycles of artificial aging.
+    explanation: Secondary crowns, cast and milled.
+properties:
+- name: Corrosion behavior, as-received and recast
+  property_type: CORROSION_RESISTANCE
+  test_method: Potentiodynamic cyclic polarization
+  conditions: In vitro; one high noble alloy (Ney-Oro-B2) cast from new metal, a 50/50 mix and recast metal, in 0.09% NaCl and Fusayama artificial saliva at 37 °C
+  description: Corrosion current density did not differ among casting protocols, and the alloy retained passivity in all of them.
+  evidence:
+  - reference: PMID:18589072
+    reference_title: Corrosion behavior of as-received and previously cast high noble alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: High noble alloy in all casting protocols evaluated retained passivity under electrochemical conditions similar to the oral environment.
+    explanation: Conclusion.
+- name: Metal-ceramic flexural and shear strength
+  property_type: BOND_STRENGTH
+  value: '82.00'
+  unit: MPa
+  test_method: Shear test of veneering porcelain fired on alloy cylinders; four-point flexure of porcelain-joined bars
+  conditions: In vitro; one high noble alloy (Olympia) with IPS d.SIGN veneering porcelain, against zirconia (Lava) with its veneering porcelain
+  description: The values are for the metal-ceramic pair, not the alloy alone. Shear strength was 82.00 (22.49) MPa, higher than the zirconia pair; flexural strength after thermal cycling was 91.01 (22.33) MPa. Thermal cycling had no significant effect.
+  evidence:
+  - reference: PMID:18922256
+    reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In shear, the Tukey HSD post hoc test revealed a significant difference between metal ceramic and ZrO(2) groups, with a higher value of 82.00 (22.49) MPa for the metal ceramic group.
+    explanation: Shear strength.
+  - reference: PMID:18922256
+    reference_title: Flexural and shear strengths of ZrO2 and a high-noble alloy bonded to their corresponding porcelains.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In flexure, the Tukey HSD post hoc test revealed a significant difference (P=.005) between metal ceramic thermal cycled and ZrO(2) thermal cycled groups, with a higher value of 91.01 (22.33) MPa for the metal ceramic group.
+    explanation: Flexural strength after thermal cycling.
+- name: Retentive force of telescopic secondary crowns
+  property_type: OTHER
+  test_method: Repeated separation cycles, retentive force measured at baseline and after 5,000 and 10,000 cycles
+  conditions: In vitro; 40 milled primary crowns with secondary crowns made by three CAD/CAM scan routes or by casting
+  description: Cast secondary crowns had the highest retentive force (median 5.4 N after 10,000 cycles); milled ones were lower but judged sufficient.
+  evidence:
+  - reference: PMID:34931775
+    reference_title: 'CAD/CAM-milled versus conventionally cast secondary crowns fabricated from high noble metal alloy: an in vitro study of retentive force.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, groups A, B, and C showed constantly lower RF values compared with group D.
+    explanation: Group D is cast; A to C are milled.
+- name: Ion release and fibroblast viability of an Au-Pt-Ge alloy
+  property_type: BIOCOMPATIBILITY
+  test_method: Static immersion for ion release; viability of human gingival fibroblasts
+  conditions: In vitro; one experimental Au-Pt-Ge alloy
+  description: Ion release was negligible; viability was higher on polished than on as-cast samples.
+  evidence:
+  - reference: PMID:39597315
+    reference_title: The Thermomechanical, Functional and Biocompatibility Properties of a Au-Pt-Ge Alloy for PFM Dental Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The ion release was negligible, well below any harmful quantities, while the cell viability examination showed significantly higher viability ratings on polished alloy samples as compared to as-cast samples.
+    explanation: One alloy.
+adverse_effects:
+- name: Element release through corrosion
+  effect_category: TOXICITY
+  description: Biologic risks of casting alloys follow from elements released by corrosion; high-noble and noble single-phase alloys are the review's low-release choice, with exceptions.
+  evidence:
+  - reference: PMID:10668036
+    reference_title: 'Biocompatibility of dental casting alloys: a review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The single most relevant property of a casting alloy to its biologic safety is its corrosion.
+    explanation: Corrosion drives biologic risk.
+  - reference: PMID:10668036
+    reference_title: 'Biocompatibility of dental casting alloys: a review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: However, there are exceptions to this generality, and selection of an alloy should be made on a case-by-case basis using corrosion and biologic data from dental manufacturers.
+    explanation: The caveat to the high-noble recommendation.
+regulatory_status:
+- agency: FDA
+  status: EXEMPT
+  regulation_number: '872.3060'
+  regulation_title: Noble metal alloy
+  device_class: CLASS_II
+  product_codes:
+  - EJS
+  - EJT
+  pathways:
+  - EXEMPT_510K
+  special_controls:
+  - 'Class II Special Controls Guidance Document: Dental Noble Metal Alloys'
+  identification: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+  approved_uses:
+  - name: Fabrication of cast crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  - name: Fabrication of porcelain-fused-to-metal crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3060
+  notes: The regulation does not distinguish high noble from noble alloys, so this entry repeats the parent's. Which of EJS and EJT a given high noble alloy is listed under was not checked. The product code evidence is inherited from Noble metal, not checked again for this record.
+  evidence:
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: Identification paragraph (a).
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: The devices are exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
+    explanation: 'Paragraph (b): 510(k)-exempt subject to 872.9.'
+  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3060
+    reference_title: FDA Product Classification Database, regulation 872.3060
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: EJS Alloy, other noble metal 2 872.3060; EJT Alloy, gold-based noble metal 2 872.3060
+    explanation: Product codes on 2026-09-04, inherited from Noble metal.
+discussions:
+- discussion_id: definition-high-noble-metal
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - description
+  prompt: OHD defines a high noble alloy as one with 40% by weight or more of gold and 60% by weight or more of noble metal elements. No source read this session states that threshold, so it is left out of the description. A source for the classification (such as the ADA alloy classification) would restore it.
+  rationale: The stub's description was OHD's definition, with no quote behind it.
+- discussion_id: composition-high-noble-metal
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: The composition entries come from one gold-based alloy (Ney-Oro-B2) and one experimental Au-Pt-Ge alloy. No source read gives class composition ranges, or covers gold-platinum or gold-palladium metal-ceramic alloys.
+  rationale: Single alloys stand in for the class until a broader source is read.
+standards:
+- identifier: ISO 22674
+  title: Dentistry - Metallic materials for fixed and removable restorations and appliances
+  organization: ISO
+notes: 'Composition. Values are for one alloy (Ney-Oro-B2) and are recorded in descriptions, not as class values. Germanium from the Au-Pt-Ge alloy (PMID:39597315) is not recorded as a component.
+
+  Clinical uses. OHD''s inlay and onlay procedures for high noble metal (OHD:0000192, OHD:0000159) were not added: no source read describes them for this material.
+
+  Regulatory. The 872.3060 entry follows the parent, Noble metal.
+
+  Standards. ISO 22674 is carried from the parent, where docs/regulatory.md lists it as FDA-recognized for 872.3060; no source read this session names it for high noble alloys.'
 parents:
-  - OHD:0000146
+- OHD:0000146
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry High_Noble_Metal.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry High_Noble_Metal.
+- timestamp: '2026-12-09T19:02:08+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub: rewrote the description with evidence (OHD''s 40%/60% definition left out for want of a source), added synonyms, casting and milling, composition from one alloy (Au, Pd, Ag, Cu, Zn) and Pt from an experimental alloy, three clinical uses, four properties, one adverse effect, the 872.3060 entry, ISO 22674, and two knowledge-gap discussions. Set to PROPOSED.'
+updated_date: '2026-12-09'

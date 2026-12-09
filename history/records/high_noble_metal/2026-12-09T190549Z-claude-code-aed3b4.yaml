@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: high_noble_metal
+  path: kb/materials/high_noble_metal.yaml
+session:
+  id: 2026-12-09T190549Z-claude-code-aed3b4
+  timestamp: '2026-12-09T19:05:49Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated high noble metal from stub to PROPOSED
+  details: 'Basic curation from 6 PubMed sources and 21 CFR 872.3060: description with evidence (OHD''s
+    40%/60% gold and noble-metal threshold left out, no source read states it), composition from one alloy
+    (Ney-Oro-B2: Au, Pd, Ag, Cu, Zn) plus Pt from an experimental Au-Pt-Ge alloy, three clinical uses
+    (cast crowns, porcelain-fused-to-metal crowns, telescopic secondary crowns), four properties, one
+    adverse effect, the 872.3060 entry following Noble metal, ISO 22674, and two knowledge-gap discussions.'
