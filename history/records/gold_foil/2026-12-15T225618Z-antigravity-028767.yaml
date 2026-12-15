@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: gold_foil
+  path: kb/materials/gold_foil.yaml
+session:
+  id: 2026-12-15T225618Z-antigravity-028767
+  timestamp: '2026-12-15T22:56:18Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - clinical_performance
+  summary: 'PR #118 third-review notes: narrowed composition description to foil form and changed replacement-reasons
+    measure_type to OTHER'
+  details: Narrowed composition[0].description from 'foil or gold-foil-wrapped powdered form' to 'foil
+    form' to match the gold-foil scope, and changed clinical_performance[1] (replacement reasons without
+    an overall failure-rate denominator) from COMPLICATION_RATE to OTHER with rationale.

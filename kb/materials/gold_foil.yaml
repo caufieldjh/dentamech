@@ -48,7 +48,7 @@ composition:
     term:
       id: CHEBI:29287
       label: gold atom
-  description: Pure elemental gold in foil or gold-foil-wrapped powdered form compacted into a coherent metallic mass by cold working. Bound to CHEBI:29287 (gold atom) consistently with metal.yaml, noble_metal.yaml, and high_noble_metal.yaml. Exact fineness/purity percentage is not stated in read abstracts.
+  description: Pure elemental gold in foil form compacted into a coherent metallic mass by cold working. Bound to CHEBI:29287 (gold atom) consistently with metal.yaml, noble_metal.yaml, and high_noble_metal.yaml. Exact fineness/purity percentage is not stated in read abstracts.
   evidence:
   - reference: PMID:267102
     reference_title: Recrystallization of compacted gold foil specimens.
@@ -193,10 +193,10 @@ clinical_performance:
     snippet: The longevity of failed gold restorations was recorded for 111 restorations. The mean age for failed cast and compacted gold restorations was about 18.5 years (range 5-41 years).
     explanation: Mean age at failure pooled across cast and compacted gold restorations (not gold foil alone, so PARTIAL).
 - name: Reasons for replacement of compacted gold restorations
-  measure_type: COMPLICATION_RATE
+  measure_type: OTHER
   value: 29% inclusion into larger restorations; 21% secondary caries
   population: Replaced compacted gold restorations in a multi-practice survey (denominator for replacement reasons not stated in the abstract; 265 compacted gold restorations were surveyed for placement reasons)
-  description: In a multi-practice survey of gold restorations, inclusion into larger restorations (29%) and secondary caries (21%) were the main reasons for replacement of compacted gold restorations (the abstract reports n = 265 for placement reasons but does not state the replacement-sample denominator). Marked PARTIAL because compacted gold encompasses foil and other direct-gold forms.
+  description: In a multi-practice survey of gold restorations, inclusion into larger restorations (29%) and secondary caries (21%) were the main reasons for replacement of compacted gold restorations (the abstract reports n = 265 for placement reasons but does not state the replacement-sample denominator). Recorded as OTHER rather than COMPLICATION_RATE because these percentages are a breakdown of replacement reasons with no overall failure-rate denominator. Marked PARTIAL because compacted gold encompasses foil and other direct-gold forms.
   evidence:
   - reference: PMID:8415167
     reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
@@ -341,4 +341,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 second-review fixes: confirmed K022206 directly from FDA''s official 510(k) clearance letter PDF (cdrh_docs/pdf2/K022206.pdf) and openFDA device listing, stated plainly in regulatory notes that 872.3060(a) does not describe direct-filling pure gold foil, added K022206 indications_for_use and PDF evidence, and removed unquoted "technique-sensitive" phrasing from clinical_uses[0].'
+- timestamp: '2026-12-15T23:00:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 third-review notes: narrowed composition[0].description to "Pure elemental gold in foil form" matching the gold-foil scope, and changed clinical_performance[1].measure_type from COMPLICATION_RATE to OTHER with rationale.'
 updated_date: '2026-12-15'
