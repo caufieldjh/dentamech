@@ -1,19 +1,406 @@
 id: OHD:0001055
 name: Fluorapatite based synthetic glass matrix ceramic
-description: A synthetic glass matrix ceramic in which the glass phases may be combined with apatite crystals, in addition to leucite, for thermal expansion compatibility with metals and for improved strength.
+description: Fluorapatite-based synthetic glass-matrix ceramic is an aesthetic veneering and restorative glass-ceramic containing dispersed fluorapatite crystals (alone, as in nano-fluorapatite IPS e.max Ceram and pressable IPS e.max ZirPress, or combined with leucite, as in fluorapatite-leucite IPS d.SIGN) within a synthetic glass matrix, processed by firing/glazing or over-pressing onto zirconia and other substructures. In vitro, fluorapatite glass-ceramic shows lower flexural strength, fracture toughness, elastic modulus, and crystallinity than lithium disilicate, leucite, and feldspathic glass-ceramics—and can develop surface microfracture and higher steatite antagonist wear during prolonged sliding—though IPS e.max Ceram showed higher flexural strength and greater acid-immersion microhardness stability than fluorapatite-leucite IPS d.SIGN, and glazing reduces gastric-acid roughening and substance loss. Clinically, IPS e.max Ceram hand-veneered zirconia molar crowns achieved 100% 3-year survival with occlusal volumetric wear (-0.75 mm^3) comparable to monolithic lithium disilicate (-0.68 mm^3), whereas over-pressed zirconia/fluorapatite implant-supported three-unit FDPs achieved 100% 5-year survival but only 38.5% USPHS success due to significant occlusal roughness and veneer chipping.
+description_evidence:
+- reference: PMID:40004327
+  reference_title: 'Fluorapatite Glass-Ceramics in Dentistry: Synthesis, Properties, Forming Technology, Applications, Challenges, and Future Perspectives.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Fluorapatite glass-ceramics (FGC) have been widely used in dental ceramics due to their excellent aesthetic properties and biocompatibility. ... application of FGC in dental veneers, coatings, composites, and other restorations.
+  explanation: Overview of aesthetic dental applications of fluorapatite glass-ceramics (narrative review, so OTHER).
+- reference: PMID:32823001
+  reference_title: Improved reliability of wear performance for a fluorapatite veneering porcelain by ion-exchange strengthening and toughening.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Bar and disk specimens were prepared by IPS e.max Ceram as the nano fluorapatite veneering porcelain. ... characteristic fluorapatite crystals in the microstructure.
+  explanation: Nano-fluorapatite crystal phase in IPS e.max Ceram veneering porcelain.
+- reference: PMID:32957223
+  reference_title: Quantitative and qualitative analyses of ceramic chipping.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: YZ veneered by a pressable fluorapatite glass-ceramic (IPS e.max® Zir-CAD + IPS e.max® Zir-Press)
+  explanation: Pressable fluorapatite glass-ceramic (IPS e.max Zir-Press) veneered onto zirconia.
+- reference: PMID:21552708
+  reference_title: Flexural strength of fluorapatite-leucite and fluorapatite porcelains exposed to erosive agents in cyclic immersion.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: fluorapatite-leucite porcelain (IPS d.SIGN) and fluorapatite porcelain (IPS e.max Ceram) ... The flexural strengths of all groups of fluorapatite porcelains were significantly higher (p<0.05) than those of the fluorapatite-leucite porcelains.
+  explanation: Fluorapatite-leucite (IPS d.SIGN) vs fluorapatite (IPS e.max Ceram) formulations and higher flexural strength of IPS e.max Ceram.
+- reference: PMID:19776513
+  reference_title: 'Vicker''s microhardness and energy dispersive x-ray analysis of fluorapatite-leucite and fluorapatite ceramics cyclically immersed in acidic agents.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: For IPS d.SIGN, there was statistically significant difference in microhardness values between before and after immersion in the green mango, cola soft drink and 4% acetic acid for 16 h (P < 0.05). However, for IPS e.max Ceram, there was no significant difference between before and after immersion in any of the groups (P > 0.05).
+  explanation: Acid-immersion microhardness stability of IPS e.max Ceram vs IPS d.SIGN.
+- reference: PMID:28595102
+  reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: (A) lithium disilicate glass-ceramic (LD), (B) leucite reinforced glass-ceramic (LEU), (C) feldspathic glass-ceramic (FEL), and (D) fluorapatite glass-ceramic (FLU). ... LD showed the highest fracture toughness, flexural strength, elastic modulus and crystallinity, followed by LEU and FEL, and FLU showed the lowest. ... For steatite antagonists, LD produced the least wear loss of antagonist, followed by LEU and FEL, and FLU had the most wear loss. ... Moreover, fracture occurred on the wear surface of FLU.
+  explanation: Relative mechanical properties, antagonist wear, and wear-surface fracture of fluorapatite glass-ceramic vs LD, LEU, and FEL.
+- reference: PMID:41873059
+  reference_title: 'Influence of simulated gastric acid on surface roughness and substance loss of different dental veneering porcelains and different surface finishing protocols: An in vitro study.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'Discs (10 mm × 2 mm) were prepared, fired, and subdivided according to surface finishing: polishing or glazing (n = 20). ... Simulated gastric acid increases surface roughness and induces minor substance loss in veneering porcelains. Glazing provides more protection compared to polishing, maintaining smoother surfaces, and reducing degradation.'
+  explanation: Firing/glazing processing and protective effect of glazing against simulated gastric acid degradation.
+- reference: PMID:33065218
+  reference_title: 'The occlusal wear of ceramic fixed dental prostheses: 3-Year results in a randomized controlled clinical trial with split-mouth design.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: IPS e.max CAD crowns showed a volume loss of -0.68 mm³ after three years, while IPS e.max Ceram hand-veneered zirconia crowns showed a volumetric wear of -0.75 mm³ at the same point of time. However, no significant differences were found between both materials regarding the 3 evaluated wear parameters. The survival rate for both materials was 100 % and the clinical performance outcome was good to excellent.
+  explanation: 3-year clinical survival (100%) and volumetric occlusal wear of IPS e.max Ceram hand-veneered zirconia molar crowns.
+- reference: PMID:28940708
+  reference_title: 'Clinical and patient-reported outcomes of zirconia-based implant fixed dental prostheses: Results of a prospective case series 5 years after implant placement.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: 'The FDPs consisted of a CAD/CAM-fabricated zirconia framework over-pressed with a fluor-apatite veneering ceramic ... FDP survival was 100%. Significant incidence of veneer chipping (p = .0096) and occlusal roughness (p = .0019) was observed. Charlie rated extent of both phenomena resulted in a KM success estimate of 38.5% (95% CI: 14.1%-62.8%; seven FDPs with obvious roughness, three of them with extended veneer chipping).'
+  explanation: 5-year implant-supported zirconia/fluorapatite FDP survival (100%), success (38.5%), occlusal roughness, and veneer chipping.
 record_term:
   id: OHD:0001055
   label: fluorapatite based synthetic glass matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- fluorapatite glass-ceramic
+- fluorapatite veneering porcelain
+- fluorapatite-leucite glass-ceramic
+setting_mechanisms:
+- SINTERING
+- HEAT_PRESSING
+composition:
+- name: Fluorapatite
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: fluorapatite
+    term:
+      id: CHEBI:52257
+      label: fluorapatite
+  description: Characteristic crystalline fluorapatite phase dispersed in the synthetic glass matrix (nano-fluorapatite crystals in IPS e.max Ceram). Exact crystalline volume or weight fraction is not stated in read abstracts.
+  evidence:
+  - reference: PMID:32823001
+    reference_title: Improved reliability of wear performance for a fluorapatite veneering porcelain by ion-exchange strengthening and toughening.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar and disk specimens were prepared by IPS e.max Ceram as the nano fluorapatite veneering porcelain. ... characteristic fluorapatite crystals in the microstructure.
+    explanation: Fluorapatite crystalline phase in IPS e.max Ceram.
+- name: Synthetic glass matrix
+  role: MATRIX
+  description: Synthetic silicate-aluminate glass matrix surrounding the fluorapatite (and, in IPS d.SIGN, leucite) crystals; EDX analysis of IPS e.max Ceram and IPS d.SIGN identified Na, K, Zr, Al, and Si (which decreased in surface percentage after acidic immersion). Exact oxide weight percentages are not stated in read abstracts, so no ChEBI term is bound here.
+  evidence:
+  - reference: PMID:19776513
+    reference_title: 'Vicker''s microhardness and energy dispersive x-ray analysis of fluorapatite-leucite and fluorapatite ceramics cyclically immersed in acidic agents.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One hundred and five discs of fluorapatite-leucite (IPS d.SIGN) and fluorapatite ceramics (IPS e.max Ceram) ... EDX results of both ceramics found that the elemental percentage of Na, K, Zr, Al and Si decreased after being immersed in acidic agents.
+    explanation: Elemental constituents (Na, K, Zr, Al, Si) detected by EDX in IPS d.SIGN and IPS e.max Ceram.
+- name: Leucite (in fluorapatite-leucite formulations)
+  role: CRYSTALLINE_PHASE
+  description: Secondary leucite crystalline phase combined with fluorapatite in fluorapatite-leucite veneering ceramics such as IPS d.SIGN. ChEBI lacks a leucite term, so no ChEBI term is bound here.
+  evidence:
+  - reference: PMID:21552708
+    reference_title: Flexural strength of fluorapatite-leucite and fluorapatite porcelains exposed to erosive agents in cyclic immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One hundred and twenty bar-shaped specimens were made from each of fluorapatite-leucite porcelain (IPS d.SIGN) and fluorapatite porcelain (IPS e.max Ceram)
+    explanation: Combined fluorapatite-leucite crystalline composition in IPS d.SIGN.
+clinical_uses:
+- name: Hand-layered veneering ceramic on zirconia molar crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: fluorapatite-veneered ceramic crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  anatomical_site:
+    preferred_term: molar tooth
+    term:
+      id: UBERON:0003655
+      label: molar tooth
+  description: Hand-veneered fluorapatite glass-ceramic (IPS e.max Ceram) fired over zirconia copings for full-coverage molar crowns, evaluated over 3 years in a split-mouth randomized clinical trial. OHD:0000155 covers ceramic crowns generally.
+  evidence:
+  - reference: PMID:33065218
+    reference_title: 'The occlusal wear of ceramic fixed dental prostheses: 3-Year results in a randomized controlled clinical trial with split-mouth design.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total number of 15 patients in the need of full-coverage ceramic fixed dental prosthesis on molars were treated with two crowns each (n = 30), randomly assigned on the contralateral sides made of monolithic IPS e.max CAD (n = 15) and IPS e.max Ceram hand-veneered zirconia (n = 15).
+    explanation: Clinical trial of IPS e.max Ceram hand-veneered zirconia molar crowns.
+- name: Over-pressed veneering ceramic on zirconia implant-supported fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: fluorapatite-veneered ceramic fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Pressable fluorapatite veneering ceramic over-pressed onto CAD/CAM zirconia frameworks for three-unit implant-supported fixed dental prostheses (evaluated over 5 years in PMID:28940708; IPS e.max Zir-Press evaluated in vitro in PMID:32957223). OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:28940708
+    reference_title: 'Clinical and patient-reported outcomes of zirconia-based implant fixed dental prostheses: Results of a prospective case series 5 years after implant placement.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Thirteen patients were treated with two terminally placed one-piece zirconia implants for a three-unit FDP each. The FDPs consisted of a CAD/CAM-fabricated zirconia framework over-pressed with a fluor-apatite veneering ceramic and were adhesively cemented.
+    explanation: Five-year clinical use of over-pressed fluorapatite veneering ceramic on implant-supported zirconia FDPs.
+  - reference: PMID:32957223
+    reference_title: Quantitative and qualitative analyses of ceramic chipping.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: YZ veneered by a pressable fluorapatite glass-ceramic (IPS e.max® Zir-CAD + IPS e.max® Zir-Press)
+    explanation: Commercial pressable fluorapatite veneering ceramic (IPS e.max Zir-Press) on zirconia.
+- name: Aesthetic veneers and dental ceramic coatings
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: fluorapatite ceramic laminate veneer
+    term:
+      id: OHD:0000046
+      label: porcelain laminate veneer restoration procedure
+  description: Aesthetic veneers and surface coatings utilizing fluorapatite glass-ceramics for their optical appearance and biocompatibility (narrative review). OHD:0000046 covers porcelain laminate veneers generally.
+  evidence:
+  - reference: PMID:40004327
+    reference_title: 'Fluorapatite Glass-Ceramics in Dentistry: Synthesis, Properties, Forming Technology, Applications, Challenges, and Future Perspectives.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Fluorapatite glass-ceramics (FGC) have been widely used in dental ceramics due to their excellent aesthetic properties and biocompatibility. ... application of FGC in dental veneers, coatings, composites, and other restorations.
+    explanation: Veneer and coating applications of fluorapatite glass-ceramics (narrative review, so OTHER).
+properties:
+- name: Relative flexural strength, fracture toughness, elastic modulus, and acid-erosion stability
+  property_type: FLEXURAL_STRENGTH
+  value: lower than lithium disilicate, leucite, and feldspathic glass-ceramics; IPS e.max Ceram higher than IPS d.SIGN
+  test_method: Three-point bending (n = 10/material in PMID:28595102; n = 15/group across 8 storage conditions in PMID:21552708); four-point bending of veneered zirconia (n = 30/group at 1.0 mm/min in PMID:36792368)
+  conditions: In vitro; fluorapatite (FLU) vs lithium disilicate (LD), leucite (LEU), and feldspathic (FEL) glass-ceramics; IPS e.max Ceram vs IPS d.SIGN after cyclic acidic immersion (7 cycles totaling 245 min, or 16 h 4% acetic acid at 80 °C); IPS e.max Ceram conventionally layered on IPS e.max Zir CAD
+  description: Among four monolithic/veneering glass-ceramics, fluorapatite glass-ceramic had the lowest three-point flexural strength, fracture toughness, elastic modulus, and crystallinity (PMID:28595102). Between fluorapatite products, IPS e.max Ceram had significantly higher flexural strength than fluorapatite-leucite IPS d.SIGN across all groups (p < 0.05), and cyclic erosive immersion did not significantly reduce flexural strength of either ceramic (p > 0.05, PMID:21552708). When conventionally layered onto IPS e.max Zir CAD, IPS e.max Ceram yielded the highest bilayer four-point flexural strength among five zirconia-veneer groups (PMID:36792368). Absolute MPa values are not reported in these abstracts.
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar (N = 40, n = 10) and disk (N = 32, n = 8) specimens were prepared from (A) lithium disilicate glass-ceramic (LD), (B) leucite reinforced glass-ceramic (LEU), (C) feldspathic glass-ceramic (FEL), and (D) fluorapatite glass-ceramic (FLU). The bar specimens were tested for three-point flexural strength, hardness, fracture toughness and elastic modulus. ... LD showed the highest fracture toughness, flexural strength, elastic modulus and crystallinity, followed by LEU and FEL, and FLU showed the lowest.
+    explanation: Mechanical ranking of fluorapatite glass-ceramic vs lithium disilicate, leucite, and feldspathic glass-ceramics.
+  - reference: PMID:21552708
+    reference_title: Flexural strength of fluorapatite-leucite and fluorapatite porcelains exposed to erosive agents in cyclic immersion.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One hundred and twenty bar-shaped specimens were made from each of fluorapatite-leucite porcelain (IPS d.SIGN) and fluorapatite porcelain (IPS e.max Ceram) and divided into 8 groups of 15 specimens each. ... Seven cycles were completed, totalizing 245 min. A 7th group was continuously immersed in 4% acetic acid at 80ºC for 16 h. ... Three-point bending tests were performed in a universal testing machine. ... The flexural strengths of all groups of each porcelain after exposure to erosive agents in cyclic immersion did not differ significantly (p>0.05). ... The flexural strengths of all groups of fluorapatite porcelains were significantly higher (p<0.05) than those of the fluorapatite-leucite porcelains.
+    explanation: Higher flexural strength of IPS e.max Ceram vs IPS d.SIGN and insensitivity to cyclic acidic immersion.
+  - reference: PMID:36792368
+    reference_title: Four-point flexural strength and microtensile bond strength of digitally and conventionally veneered zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: IPS e.max Zir CAD (ZC) ... IPS e.max Ceram (EC) and Vita VM9 (VM9) were used for veneering. ... A total of one hundred and fifty specimens in five groups (n = 30) were prepared for FS and tested in universal machine at 1.0 mm/min. ... ZC veneered with EC had the highest mean FS and the lowest was obtained in groups veneered through resin cement.
+    explanation: Highest bilayer four-point flexural strength for IPS e.max Zir CAD conventionally veneered with IPS e.max Ceram.
+- name: Vickers microhardness and chemical stability in acidic media
+  property_type: HARDNESS
+  value: higher than lithium disilicate; IPS e.max Ceram stable under cyclic acid immersion while IPS d.SIGN decreased
+  test_method: Vickers microhardness before and after cyclic acidic immersion (7 cycles × 30 min at 37 °C or 16 h 4% acetic acid at 80 °C, n = 15/group, PMID:19776513); bar hardness comparison (n = 10/material, PMID:28595102)
+  conditions: In vitro; IPS e.max Ceram and IPS d.SIGN in citrate buffer, pineapple juice, green mango juice, cola, and 4% acetic acid (PMID:19776513); FLU vs LD, LEU, and FEL (PMID:28595102)
+  description: Fluorapatite glass-ceramic exhibited higher hardness than lithium disilicate (PMID:28595102). Under cyclic acidic immersion, IPS e.max Ceram showed no significant microhardness change in any group (P > 0.05), whereas fluorapatite-leucite IPS d.SIGN showed significant microhardness changes after green mango juice, cola, and 16 h 4% acetic acid (P < 0.05, PMID:19776513). Numerical Vickers values are not stated in the abstracts.
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: However, the hardness of LD was lower than all the other three types of ceramics.
+    explanation: Higher hardness of fluorapatite glass-ceramic relative to lithium disilicate (LD).
+  - reference: PMID:19776513
+    reference_title: 'Vicker''s microhardness and energy dispersive x-ray analysis of fluorapatite-leucite and fluorapatite ceramics cyclically immersed in acidic agents.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One hundred and five discs of fluorapatite-leucite (IPS d.SIGN) and fluorapatite ceramics (IPS e.max Ceram) were randomly divided into 7 groups of 15 each. Five groups were alternately immersed in acidic agents (citrate buffer solution, pineapple juice, green mango juice, cola soft drink and 4% acetic acid) for 30 min and deionized water for 5 min in 7 cycles at 37 degrees C. Two groups were continuously immersed in 4% acetic acid at 80 degrees C for 16 h and deionized water at 37 degrees C for 245 min. ... For IPS d.SIGN, there was statistically significant difference in microhardness values between before and after immersion in the green mango, cola soft drink and 4% acetic acid for 16 h (P < 0.05). However, for IPS e.max Ceram, there was no significant difference between before and after immersion in any of the groups (P > 0.05).
+    explanation: Microhardness stability of IPS e.max Ceram vs significant acid-induced change in IPS d.SIGN.
+- name: Progressive sliding wear, wear-surface fracture, and ion-exchange toughening
+  property_type: WEAR_RESISTANCE
+  test_method: Pin-on-disk tribometer at 10 N against steatite antagonists up to 1,000,000 cycles (n = 8, PMID:28595102) and against zirconia antagonists for 70 × 10^4 cycles in artificial saliva with 3D profilometry (PMID:32823001)
+  conditions: In vitro; fluorapatite glass-ceramic vs LD, LEU, and FEL (PMID:28595102); IPS e.max Ceram before and after KNO3 ion-exchange at 350 °C and 380 °C (PMID:32823001)
+  description: Against steatite antagonists up to 1,000,000 cycles, fluorapatite glass-ceramic lost less material itself than lithium disilicate or leucite glass-ceramic, but caused the highest steatite antagonist wear loss and developed fracture on its wear surface (PMID:28595102). Against zirconia antagonists, unmodified IPS e.max Ceram exhibited strong time-dependent wear with high running-in variability linked to inhomogeneous fluorapatite crystal distribution, both of which were significantly reduced by KNO3 ion-exchange (especially 350 °C for 128 h, PMID:32823001).
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The disk specimens paired with steatite antagonists were tested in a pin-on-disk tribometer with 10N up to 1000,000 wear cycles. ... For steatite antagonists, LD produced the least wear loss of antagonist, followed by LEU and FEL, and FLU had the most wear loss. For glass-ceramic materials, LD exhibited similar wear loss as LEU, but more than FLU and FEL did. Moreover, fracture occurred on the wear surface of FLU.
+    explanation: Self-wear, highest steatite antagonist wear, and wear-surface fracture of fluorapatite glass-ceramic.
+  - reference: PMID:32823001
+    reference_title: Improved reliability of wear performance for a fluorapatite veneering porcelain by ion-exchange strengthening and toughening.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar and disk specimens were prepared by IPS e.max Ceram as the nano fluorapatite veneering porcelain. Ion-exchange was performed in a melted KNO3 bath at two temperatures for different time-periods. ... tested for wear performance paired with zirconia antagonist using a pin-on-disk tribometer with 10 N for 70✕104 wear cycles in artificial saliva. ... wear rate of the original porcelain exhibited a very large standard deviation in the running-in wear stage, which was correlated with highly inhomogeneous distribution of the characteristic fluorapatite crystals in the microstructure. After ion-exchange at 350 °C and 380 °C, especially after the processing at 350 °C for 128 h, the wear rates of both running-in and steady wear stages could be significantly decreased.
+    explanation: Running-in wear variability of IPS e.max Ceram and reduction by KNO3 ion-exchange at 350 °C for 128 h.
+- name: Surface roughness and substance loss in simulated gastric acid
+  property_type: SOLUBILITY
+  test_method: Mechanical profilometry (Ra) and digital balance weight loss after 24 h immersion in simulated gastric acid or artificial saliva at 37 °C (10 × 2 mm discs, n = 10/subgroup)
+  conditions: In vitro; glazed vs polished IPS e.max Ceram (n = 40) compared with feldspathic porcelain VITA VM13 (n = 40)
+  description: Simulated gastric acid increased surface roughness and caused minor substance loss in both IPS e.max Ceram and VITA VM13 with no significant difference between the two ceramics (p > 0.05); glazing maintained smoother surfaces (p < 0.05) and reduced substance loss (p < 0.001) compared with polishing.
+  evidence:
+  - reference: PMID:41873059
+    reference_title: 'Influence of simulated gastric acid on surface roughness and substance loss of different dental veneering porcelains and different surface finishing protocols: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Eighty ceramic discs were fabricated from feldspathic porcelain (VITA VM13; VITA Zahnfabrik) and fluorapatite glass-ceramic (IPS Emax Ceram; Ivoclar Vivadent) (n = 40 each). Discs (10 mm × 2 mm) were prepared, fired, and subdivided according to surface finishing: polishing or glazing (n = 20). Each subgroup was immersed in simulated gastric acid or artificial saliva (control) for 24 h at 37°C (n = 10). Surface roughness (Ra) was measured before and after immersion using a mechanical profilometer ... Substance loss was determined by weighing specimens before and after immersion using a digital balance.'
+    explanation: Specimen design, finishing groups, simulated gastric acid immersion protocol, and measurement methods (mechanical profilometer, digital balance).
+  - reference: PMID:41873059
+    reference_title: 'Influence of simulated gastric acid on surface roughness and substance loss of different dental veneering porcelains and different surface finishing protocols: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Both exposure medium and finishing protocol significantly affected surface roughness, with glazed specimens showing smoother surfaces than polished ones (p < 0.05). Finishing protocol also significantly affected substance loss after immersion in simulated gastric acid (p < 0.001). No significant difference was found between the two ceramic materials in terms of roughness or weight loss (p > 0.05).
+    explanation: Simulated gastric acid roughness and substance loss results for glazed vs polished IPS e.max Ceram and VITA VM13.
+- name: Edge chip resistance of zirconia over-pressed with fluorapatite glass-ceramic
+  property_type: OTHER
+  test_method: Edge indentation (n = 25) at edge distances 0.3, 0.4, 0.5, 0.6, and 0.7 mm in a universal testing machine
+  conditions: In vitro; IPS e.max Zir-CAD veneered with pressable IPS e.max Zir-Press, bonded to NEMA G10 dentin analogue vs non-bonded
+  description: Across five ceramic systems including zirconia veneered with pressable fluorapatite glass-ceramic (IPS e.max Zir-Press), force-versus-distance showed a positive linear trend, greater edge distance reduced chipping risk, and bonding to a dentin analogue did not change edge chip resistance (ReA at d = 0.5 mm) or fracture pattern. Numerical ReA values are not stated in the abstract. Recorded as OTHER because PropertyTypeEnum has no edge-chipping value.
+  evidence:
+  - reference: PMID:32957223
+    reference_title: Quantitative and qualitative analyses of ceramic chipping.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: ZF- YZ veneered by a pressable fluorapatite glass-ceramic (IPS e.max® Zir-CAD + IPS e.max® Zir-Press) ... Half of the sample size was bonded (B) to a dentine analogue substrate (NEMA G10) and the remaining samples were kept non-bonded (NB). Structures were indented (n = 25) at different edge distances (d = 0.3, 0.4, 0.5, 0.6, 0.7 mm) using a universal testing machine to produce chips. ... There was no significant difference in ReA values at d = 0.5 mm (SE0.5) between NB and B for same ceramic system. ... The greater the distance from structure edge, the lesser the chance of chipping occurred.
+    explanation: Edge chipping test protocol and insensitivity of ReA to substrate bonding for IPS e.max Zir-Press on zirconia.
+clinical_performance:
+- name: Hand-veneered zirconia molar crowns, 3-year survival and occlusal wear (IPS e.max Ceram)
+  measure_type: SURVIVAL_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 3.0
+  population: Split-mouth randomized controlled clinical trial of 15 patients receiving 30 molar crowns (15 IPS e.max Ceram hand-veneered zirconia, 15 monolithic IPS e.max CAD)
+  comparator: Monolithic IPS e.max CAD lithium disilicate (100% survival; -0.68 mm^3 volumetric wear vs -0.75 mm^3 for IPS e.max Ceram hand-veneered zirconia, no significant difference)
+  description: Three-year survival was 100% with good-to-excellent clinical performance for both groups; volumetric occlusal wear was -0.75 mm^3 for IPS e.max Ceram hand-veneered zirconia versus -0.68 mm^3 for monolithic IPS e.max CAD, with no significant differences across the three evaluated wear parameters.
+  evidence:
+  - reference: PMID:33065218
+    reference_title: 'The occlusal wear of ceramic fixed dental prostheses: 3-Year results in a randomized controlled clinical trial with split-mouth design.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total number of 15 patients in the need of full-coverage ceramic fixed dental prosthesis on molars were treated with two crowns each (n = 30), randomly assigned on the contralateral sides made of monolithic IPS e.max CAD (n = 15) and IPS e.max Ceram hand-veneered zirconia (n = 15). ... IPS e.max CAD crowns showed a volume loss of -0.68 mm³ after three years, while IPS e.max Ceram hand-veneered zirconia crowns showed a volumetric wear of -0.75 mm³ at the same point of time. However, no significant differences were found between both materials regarding the 3 evaluated wear parameters. The survival rate for both materials was 100 % and the clinical performance outcome was good to excellent.
+    explanation: Three-year survival (100%), CDA clinical outcome, and occlusal volumetric wear of IPS e.max Ceram hand-veneered zirconia molar crowns.
+- name: Implant-supported zirconia/fluorapatite three-unit FDPs, 5-year survival and success
+  measure_type: SURVIVAL_RATE
+  value: 100 (survival); 38.5 (USPHS Kaplan-Meier success)
+  unit: '%'
+  follow_up_years: 4.5
+  population: Prospective case series of 13 patients each receiving one three-unit FDP (CAD/CAM zirconia framework over-pressed with fluorapatite veneering ceramic) on two one-piece zirconia implants; recalled at 53.6 ± 3.1 months after final prosthesis insertion (61.8 ± 1.1 months after implant placement)
+  description: All 13 FDPs survived (100%) and patient satisfaction remained high, but significant occlusal roughness (p = .0019; 7 FDPs) and extended veneer chipping (p = .0096; 3 of the 7 FDPs) reduced Kaplan-Meier USPHS success to 38.5% (95% CI 14.1%-62.8%).
+  evidence:
+  - reference: PMID:28940708
+    reference_title: 'Clinical and patient-reported outcomes of zirconia-based implant fixed dental prostheses: Results of a prospective case series 5 years after implant placement.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Thirteen patients were treated with two terminally placed one-piece zirconia implants for a three-unit FDP each. The FDPs consisted of a CAD/CAM-fabricated zirconia framework over-pressed with a fluor-apatite veneering ceramic and were adhesively cemented. ... All patients were available 61.8 ± 1.1 months after implant installation (53.6 ± 3.1 months after final prosthesis insertion). FDP survival was 100%. Significant incidence of veneer chipping (p = .0096) and occlusal roughness (p = .0019) was observed. Charlie rated extent of both phenomena resulted in a KM success estimate of 38.5% (95% CI: 14.1%-62.8%; seven FDPs with obvious roughness, three of them with extended veneer chipping).'
+    explanation: 5-year survival (100%), USPHS success (38.5%), and chipping/roughness rates of zirconia/fluorapatite implant-supported FDPs.
+adverse_effects:
+- name: Veneer chipping, occlusal roughness, and wear-surface fracture
+  effect_category: MECHANICAL_FAILURE
+  frequency: 7 of 13 FDPs developed obvious occlusal roughness and 3 of 13 developed extended veneer chipping over 53.6 months (PMID:28940708)
+  description: Over-pressed fluorapatite veneering ceramic on implant-supported zirconia FDPs experienced significant veneer chipping (p = .0096) and occlusal roughness (p = .0019) over 53.6 months (PMID:28940708), and fluorapatite glass-ceramic developed fracture on its wear surface during 1,000,000-cycle in vitro sliding wear (PMID:28595102).
+  evidence:
+  - reference: PMID:28940708
+    reference_title: 'Clinical and patient-reported outcomes of zirconia-based implant fixed dental prostheses: Results of a prospective case series 5 years after implant placement.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Significant incidence of veneer chipping (p = .0096) and occlusal roughness (p = .0019) was observed. Charlie rated extent of both phenomena resulted in a KM success estimate of 38.5% (95% CI: 14.1%-62.8%; seven FDPs with obvious roughness, three of them with extended veneer chipping).'
+    explanation: Clinical veneer chipping and occlusal roughness in zirconia/fluorapatite implant FDPs.
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Moreover, fracture occurred on the wear surface of FLU. ... fluorapatite veneering porcelains appeared fracture surface.
+    explanation: In vitro wear-surface fracture of fluorapatite veneering ceramic.
+- name: Antagonist wear during sliding
+  effect_category: ANTAGONIST_WEAR
+  description: In a 1,000,000-cycle in vitro pin-on-disk wear test against steatite antagonists, fluorapatite glass-ceramic produced more antagonist wear loss than lithium disilicate, leucite, and feldspathic glass-ceramics.
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For steatite antagonists, LD produced the least wear loss of antagonist, followed by LEU and FEL, and FLU had the most wear loss.
+    explanation: Highest steatite antagonist wear loss among four tested glass-ceramics in vitro.
+- name: Acid-induced surface roughening, ion leaching, and microhardness reduction
+  effect_category: ESTHETIC
+  description: Exposure to simulated gastric acid increased surface roughness and caused minor substance loss in IPS e.max Ceram (mitigated by glazing vs polishing, PMID:41873059), and cyclic acidic immersion reduced surface Na, K, Zr, Al, and Si percentages in both IPS e.max Ceram and IPS d.SIGN while significantly lowering Vickers microhardness in fluorapatite-leucite IPS d.SIGN (P < 0.05, PMID:19776513).
+  evidence:
+  - reference: PMID:41873059
+    reference_title: 'Influence of simulated gastric acid on surface roughness and substance loss of different dental veneering porcelains and different surface finishing protocols: An in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Simulated gastric acid increases surface roughness and induces minor substance loss in veneering porcelains. Glazing provides more protection compared to polishing, maintaining smoother surfaces, and reducing degradation.
+    explanation: Gastric acid roughening and minor substance loss in veneering porcelains including IPS e.max Ceram.
+  - reference: PMID:19776513
+    reference_title: 'Vicker''s microhardness and energy dispersive x-ray analysis of fluorapatite-leucite and fluorapatite ceramics cyclically immersed in acidic agents.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For IPS d.SIGN, there was statistically significant difference in microhardness values between before and after immersion in the green mango, cola soft drink and 4% acetic acid for 16 h (P < 0.05). ... EDX results of both ceramics found that the elemental percentage of Na, K, Zr, Al and Si decreased after being immersed in acidic agents.
+    explanation: Acid-induced elemental depletion in both ceramics and microhardness reduction in IPS d.SIGN.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental veneering porcelains and glass-ceramics (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (only product code under 872.6660, class 2, 510(k)). No exact 510(k) for IPS e.max Ceram, IPS e.max ZirPress, or IPS d.SIGN porcelain was returned by openFDA (openFDA lists unrelated D-SIGN metal alloys under EJS/EJH, which are excluded here).
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: IPS e.max Ceram
+  manufacturer: Ivoclar Vivadent
+  description: Nano-fluorapatite veneering glass-ceramic evaluated in vitro for flexural strength, acid-immersion microhardness, gastric-acid degradation, ion-exchange wear, and bilayer zirconia strength (PMID:19776513, PMID:21552708, PMID:32823001, PMID:36792368, PMID:41873059) and clinically on hand-veneered zirconia molar crowns over 3 years (PMID:33065218). Manufacturer stated in PMID:41873059; no exact 510(k) for IPS e.max Ceram returned by openFDA on 2026-12-15.
+- name: IPS e.max ZirPress
+  synonyms:
+  - IPS e.max Zir-Press
+  description: Pressable fluorapatite glass-ceramic veneered onto zirconia substructures and evaluated for edge chip resistance in PMID:32957223. Manufacturer not stated in the abstract; no exact openFDA 510(k) returned on 2026-12-15.
+- name: IPS d.SIGN
+  description: Fluorapatite-leucite veneering porcelain evaluated for flexural strength and Vickers microhardness after cyclic acidic immersion in PMID:19776513 and PMID:21552708. Manufacturer not stated in the cited abstracts; openFDA lists D-SIGN I-VI metal alloys (EJS/EJH), not the porcelain.
+discussions:
+- discussion_id: fluorapatite-numerical-properties-and-cte
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  prompt: No source read this session states absolute numerical flexural strength (MPa), fracture toughness (MPa·m^0.5), Vickers hardness (GPa), coefficient of thermal expansion (10^-6/K; OHD's stub mentions thermal expansion compatibility with metals), or exact fluorapatite/leucite crystal weight fractions in its abstract. Full-text materials characterization studies or manufacturer scientific documentation would fill these values.
+  rationale: Absolute mechanical, thermal-expansion, and phase-fraction numbers cannot be recorded without a quotable source.
+notes: 'Stub thermal-expansion claim. OHD''s stub notes thermal expansion compatibility with metals, which no read abstract quotes directly; that claim is omitted from the description and tracked in the open KNOWLEDGE_GAP discussion.
+
+  Terms. CHEBI:52257 (fluorapatite) is bound for the defining crystalline phase; the synthetic glass matrix (exact oxide wt% not stated) and optional leucite co-phase (ChEBI lacks a leucite term) are left unbound. OHD:0000155 (ceramic crown), OHD:0000313 (fixed partial denture), and OHD:0000046 (porcelain laminate veneer) are broader than fluorapatite veneering ceramics; OHD has no fluorapatite-specific procedure terms. UBERON:0003655 (molar tooth) matches the molar crowns in PMID:33065218.
+
+  Evidence sources. PMID:40004327 is a narrative review and is marked OTHER.'
 parents:
-  - OHD:0001052
+- OHD:0001052
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Fluorapatite_Based_Synthetic_Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Fluorapatite_Based_Synthetic_Glass_Matrix_Ceramic.
+- timestamp: '2026-12-15T22:30:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (moving OHD''s unsourced thermal-expansion claim to a KNOWLEDGE_GAP discussion), added synonyms, SINTERING and HEAT_PRESSING setting mechanisms, composition (fluorapatite CHEBI:52257, unbound glass matrix and leucite co-phase), three clinical uses, five properties, two clinical performance rows (3-year molar crowns and 5-year implant FDPs), three adverse effects, 21 CFR 872.6660 regulatory status (EIH), three commercial products (IPS e.max Ceram, IPS e.max ZirPress, IPS d.SIGN), and a numerical-properties/CTE knowledge-gap discussion.'
+updated_date: '2026-12-15'

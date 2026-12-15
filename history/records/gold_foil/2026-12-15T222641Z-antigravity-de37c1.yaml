@@ -1,0 +1,36 @@
+history_version: 1
+target:
+  kind: record
+  slug: gold_foil
+  path: kb/materials/gold_foil.yaml
+session:
+  id: 2026-12-15T222641Z-antigravity-de37c1
+  timestamp: '2026-12-15T22:26:41Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - discussions
+  - notes
+  summary: Curated gold foil stub (OHD:0000034) to PROPOSED
+  details: Rewrote description with verbatim evidence from 7 PubMed sources, added synonyms, composition
+    (CHEBI:29287 gold), direct clinical uses (OHD:0000039), four properties (recrystallization stability,
+    Class V marginal leakage, relative shear strength, human histological pulpal biocompatibility), two
+    clinical performance rows (cross-sectional in-situ ages and replacement reasons), two adverse effects,
+    21 CFR 872.3060 regulatory status (EJT, EXEMPT_510K), four products including FDA-cleared Jensen Gold
+    Foil (K022206), and a mechanical-properties/purity KNOWLEDGE_GAP discussion. Deferred PMID:288093
+    (no abstract) and rejected PMID:16617798 and PMID:9254957.

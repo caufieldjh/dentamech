@@ -1,0 +1,37 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_toughened_alumina_ceramic
+  path: kb/materials/zirconia_toughened_alumina_ceramic.yaml
+session:
+  id: 2026-12-15T222642Z-antigravity-8d8842
+  timestamp: '2026-12-15T22:26:42Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - standards
+  - discussions
+  - notes
+  summary: Curated zirconia toughened alumina ceramic stub (OHD:0001041) to PROPOSED
+  details: Rewrote description with verbatim evidence from 9 PubMed sources, added synonyms, composition
+    (CHEBI:30187 aluminium oxide, CHEBI:747200 zirconium dioxide, and unbound infiltrating glass phase),
+    three FDP clinical uses (OHD:0000313), six properties (ISO 6872 flexural strength, fracture toughness,
+    Vickers hardness, hydrothermal aging stability, translucency/masking, diamond grinding damage), four
+    clinical performance rows (5-10 yr tooth-supported, implant-supported, and RBFDP), two adverse effects,
+    21 CFR 872.6660 regulatory status (EIH), VITA In-Ceram Zirconia product, ISO 6872, and a dense-vs-glass-infiltrated
+    KNOWLEDGE_GAP discussion.

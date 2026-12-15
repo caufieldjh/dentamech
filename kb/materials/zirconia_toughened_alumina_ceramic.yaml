@@ -1,22 +1,433 @@
 id: OHD:0001041
 name: Zirconia toughened alumina ceramic
-description: A polycrystalline composite ceramic dental restoration material that combines zirconium to increase the material's mechanical and esthetic properties.
+description: Zirconia toughened alumina (ZTA) ceramic is an alumina-matrix composite dental ceramic reinforced with dispersed tetragonal zirconia (typically 70-80% Al2O3 and 20-30% ZrO2 in experimental dense CAD/CAM blocks, as well as the commercial glass-infiltrated zirconia-reinforced alumina system In-Ceram Zirconia). ZTA frameworks offer high opacity/masking ability (In-Ceram Zirconia was the most opaque among 15 CEREC CAD/CAM ceramics) and resistance to hydrothermal autoclave aging (20 h at 134 °C and 2.2 bar left crystalline phase, optical, and mechanical properties unchanged in experimental dense ZTA blocks, which achieved 464 MPa characteristic biaxial strength, 17.61 GPa hardness, and 5.63 MPa·m^0.5 fracture toughness). Clinically, CAD/CAM-milled glass-infiltrated In-Ceram Zirconia frameworks are used for posterior tooth-supported fixed dental prostheses (93.6% 10-year Kaplan-Meier survival across 65 three-unit FDPs; 85% survival over 74.6 months across 20 three- and four-unit FDPs), implant-supported FDPs (zero framework fractures at 10 years across 12 FDPs, with veneering porcelain fractures in two patients), and resin-bonded FDPs, though coarse 75 µm diamond grinding induces deep subsurface chipping (56.8 ± 15.1 µm; estimated 34% strength loss).
+description_evidence:
+- reference: PMID:38598918
+  reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+  supports: PARTIAL
+  evidence_source: IN_VITRO
+  snippet: The ZTA composite comprised of 80% Al2O3 and 20% ZrO2 was synthesized ... XRD evaluation depicted characteristic peaks of alpha alumina and tetragonal zirconia and autoclave aging had no effect on the crystalline spectra of the composite. Optical and mechanical evaluations demonstrated a high masking ability for the composite and a characteristic strength of 464 MPa and Weibull modulus of 17, with no significant alterations after aging. The milled composite exhibited a hardness of 17.61 GPa and fracture toughness of 5.63 MPa m1/2, which remained unaltered after aging.
+  explanation: Experimental 80/20 dense CAD/CAM ZTA composition, aging stability, flexural strength, hardness, and fracture toughness (marked PARTIAL because experimental).
+- reference: PMID:32561117
+  reference_title: 'Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization.'
+  supports: PARTIAL
+  evidence_source: IN_VITRO
+  snippet: To synthesize a zirconia toughened alumina (ZTA) composite with 70% alumina reinforced by 30% zirconia for dental applications ... All analyses were conducted before and after artificial aging (20 h, 134 °C, 2.2 bar). ... Aging affected the optical and mechanical properties of both zirconias, while remained stable for ZTA composite and alumina.
+  explanation: Experimental 70/30 dense ZTA composition and resistance to 20 h hydrothermal aging (marked PARTIAL because experimental).
+- reference: PMID:24974858
+  reference_title: Translucency of ceramic materials for CEREC CAD/CAM system.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'Fifteen ceramic materials for CEREC CAD/CAM system were evaluated ... VITA In-Ceram Spinell/Alumina/Zirconia ... CR increased in the following order: IPS e.max HT (most translucent-least opaque), ... and In-Ceram Zirconia (least translucent-most opaque).'
+  explanation: Highest opacity / lowest translucency of In-Ceram Zirconia among 15 CEREC CAD/CAM ceramics.
+- reference: PMID:25765867
+  reference_title: Ten-year clinical outcome of three-unit posterior FDPs made from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia).
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Fifty-eight patients received 65 FDPs. ... The In-Ceram Zirconia ceramic frameworks were designed and milled using the Cerec CAD/CAM system. ... Using the Kaplan-Meier method the 10-year cumulative survival rate was 93.6%.
+  explanation: 10-year survival (93.6%) of 65 three-unit posterior glass-infiltrated In-Ceram Zirconia FDPs.
+- reference: PMID:23101043
+  reference_title: Five-year clinical evaluation of all-ceramic posterior FDPs made of In-Ceram Zirconia.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: evaluate the clinical outcomes of three and four-unit posterior fixed dental prostheses (FDPs) made of In-Ceram Zirconia. Twenty FDPs were inserted in 15 patients. Over a mean observation period of 74.6 months, the survival rate was 85%.
+  explanation: 85% survival over 74.6 months for 20 three- and four-unit posterior In-Ceram Zirconia FDPs.
+- reference: PMID:26757325
+  reference_title: 'Ten-Year Follow-Up of Implant-Supported All-Ceramic Fixed Dental Prostheses: A Randomized, Prospective Clinical Trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: 'compare two different all-ceramic systems, Denzir (DZ) and In-Ceram Zirconia (InZ). ... A total of 18 patients received 25 partial FDPs; 13 DZ, and 12 InZ. RESULTS: Of these patients, 17 attended the 10-year follow-up. None of the restorations had fractured. Fractures of the veneering porcelain were observed in nine patients; two from the InZ group and seven from the DZ group.'
+  explanation: 10-year implant-supported In-Ceram Zirconia FDP framework survival and veneer fracture counts.
+- reference: PMID:26727693
+  reference_title: Grinding damage assessment on four high-strength ceramics.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Alumina-zirconia glass-infiltrated ceramic was mainly affected by 75 μm grinding damage with a chip average size of 56.8±15.1 μm, representing an estimated loss in strength of 34%.
+  explanation: Subsurface chip damage and estimated 34% strength loss after 75 µm diamond grinding.
 record_term:
   id: OHD:0001041
   label: zirconia toughened alumina ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- ZTA
+- ZTA ceramic
+- zirconia-reinforced alumina ceramic
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
+composition:
+- name: Aluminium oxide
+  role: CRYSTALLINE_PHASE
+  proportion: 70-80% (experimental dense ZTA blocks; basis not stated)
+  chemical:
+    preferred_term: alumina
+    term:
+      id: CHEBI:30187
+      label: aluminium oxide
+  description: Primary alpha-alumina crystalline matrix phase (70-80% in experimental dense ZTA blocks; basis wt% vs vol% not stated in abstracts). Bound to CHEBI:30187 (aluminium oxide) consistently with alumina_toughened_zirconia_ceramic.yaml.
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The ZTA composite comprised of 80% Al2O3 and 20% ZrO2 was synthesized ... XRD evaluation depicted characteristic peaks of alpha alumina and tetragonal zirconia
+    explanation: 80% alpha-alumina matrix in experimental CAD/CAM ZTA (marked PARTIAL because experimental).
+  - reference: PMID:32561117
+    reference_title: 'Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: To synthesize a zirconia toughened alumina (ZTA) composite with 70% alumina reinforced by 30% zirconia for dental applications
+    explanation: 70% alumina matrix in experimental dental ZTA composite (marked PARTIAL because experimental).
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  proportion: 20-30% (experimental dense ZTA blocks; basis not stated)
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: Dispersed tetragonal zirconia toughening phase (20-30% in experimental dense ZTA blocks). Bound to CHEBI:747200 (zirconium dioxide).
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The ZTA composite comprised of 80% Al2O3 and 20% ZrO2 was synthesized ... XRD evaluation depicted characteristic peaks of alpha alumina and tetragonal zirconia
+    explanation: 20% tetragonal zirconia phase in experimental CAD/CAM ZTA (marked PARTIAL because experimental).
+  - reference: PMID:32561117
+    reference_title: 'Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: To synthesize a zirconia toughened alumina (ZTA) composite with 70% alumina reinforced by 30% zirconia for dental applications
+    explanation: 30% zirconia reinforcement in experimental dental ZTA (marked PARTIAL because experimental).
+- name: Infiltrating glass phase (in glass-infiltrated In-Ceram Zirconia)
+  role: MATRIX
+  description: Secondary infiltrating glass phase present specifically in commercial glass-infiltrated zirconia-reinforced alumina (In-Ceram Zirconia), not in dense sintered polycrystalline ZTA. No source read this session states the chemical composition or fraction of the infiltrating glass, so no ChEBI term is bound here.
+  evidence:
+  - reference: PMID:25765867
+    reference_title: Ten-year clinical outcome of three-unit posterior FDPs made from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia).
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: posterior three-unit fixed dental prostheses (FDPs) fabricated from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia). ... After milling and glass infiltration, the frameworks were veneered with a feldspathic ceramic.
+    explanation: Glass infiltration step in commercial In-Ceram Zirconia frameworks.
+clinical_uses:
+- name: Posterior tooth-supported fixed dental prostheses (three- and four-unit)
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: ZTA fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: CAD/CAM-milled glass-infiltrated In-Ceram Zirconia frameworks veneered with feldspathic ceramic for three- and four-unit posterior FDPs replacing premolars and molars (minimum recommended proximal connector cross-sections 12 mm^2 for premolars and 16 mm^2 for molars in PMID:25765867). OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:25765867
+    reference_title: Ten-year clinical outcome of three-unit posterior FDPs made from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia).
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-eight patients received 65 FDPs. Twelve FDPs replaced the second premolar (8 in the maxilla, 4 in the mandible), and 53 replaced the first molar (19 in the maxilla, 34 in the mandible). The In-Ceram Zirconia ceramic frameworks were designed and milled using the Cerec CAD/CAM system. The minimum dimension of the proximal connectors of the frameworks was 12 mm(2) and 16 mm(2) for premolars and molars, respectively. After milling and glass infiltration, the frameworks were veneered with a feldspathic ceramic.
+    explanation: Posterior three-unit In-Ceram Zirconia FDP indications, CAD/CAM milling, connector dimensions, and feldspathic veneering.
+  - reference: PMID:23101043
+    reference_title: Five-year clinical evaluation of all-ceramic posterior FDPs made of In-Ceram Zirconia.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The aim of this prospective study was to evaluate the clinical outcomes of three and four-unit posterior fixed dental prostheses (FDPs) made of In-Ceram Zirconia. Twenty FDPs were inserted in 15 patients.
+    explanation: Three- and four-unit posterior In-Ceram Zirconia FDPs.
+- name: Implant-supported all-ceramic fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: implant-supported ZTA fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Veneered In-Ceram Zirconia partial fixed dental prostheses supported on dental implants, evaluated over 10 years in a randomized clinical trial. OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:26757325
+    reference_title: 'Ten-Year Follow-Up of Implant-Supported All-Ceramic Fixed Dental Prostheses: A Randomized, Prospective Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: evaluate the long-term clinical performance of and patient satisfaction with implant-supported all-ceramic fixed dental prostheses (FDPs) and to compare two different all-ceramic systems, Denzir (DZ) and In-Ceram Zirconia (InZ). ... A total of 18 patients received 25 partial FDPs; 13 DZ, and 12 InZ.
+    explanation: Implant-supported partial FDPs using In-Ceram Zirconia frameworks.
+- name: Full-ceramic resin-bonded fixed dental prostheses (RBFDPs)
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: ZTA resin-bonded fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Conservative all-ceramic resin-bonded fixed dental prostheses using In-Ceram Zirconia frameworks adhesively bonded with resin cements. OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:38706266
+    reference_title: 'Full-ceramic resin-bonded fixed dental prostheses: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of 14 studies were reviewed based on the eligibility criteria. ... Adhesive resin cements were the most frequently used type of cement. The survival rate of In-Ceram ceramics (85.3%-94.8%) was lower than that of In-Ceram zirconia and IPS e.max ZirCAD.
+    explanation: Clinical use of In-Ceram Zirconia in full-ceramic RBFDPs.
+properties:
+- name: Flexural strength (experimental 80/20 CAD/CAM ZTA and glass-infiltrated In-Ceram blocks)
+  property_type: FLEXURAL_STRENGTH
+  value: 464 (characteristic biaxial, experimental 80/20 ZTA); 376.9-405.5 (three-point range across glass-infiltrated In-Ceram blocks)
+  unit: MPa
+  test_method: Biaxial flexural strength per ISO 6872:2015 on milled, sintered (1600 °C) disks (n = 70, PMID:38598918); three-point bending per ISO 6872:2008 (PMID:24902400)
+  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C, 2.2 bar (PMID:38598918); commercial glass-infiltrated CAD/CAM blocks (In-Ceram Spinell, In-Ceram Alumina, In-Ceram Zirconia, PMID:24902400)
+  description: Experimental pre-sintered 80% Al2O3/20% ZrO2 CAD/CAM ZTA sintered at 1600 °C achieved a Weibull characteristic biaxial strength of 464 MPa (Weibull modulus 17), unaltered after 20 h autoclave aging (marked PARTIAL because experimental). In ISO 6872:2008 three-point bending of three commercial glass-infiltrated In-Ceram blocks (including In-Ceram Zirconia), mean strengths spanned 376.9-405.5 MPa (Weibull modulus 7.5-11.5, characteristic strength 393.7-427.0 MPa) with no significant difference among the three (P = 0.254; marked PARTIAL because In-Ceram Zirconia's standalone value is not separated in the abstract).
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: disk-shaped specimens projected to comply with ISO 6872:2015. Seventy specimens were produced through machining of the blocks, samples were sintered at 1600 °C and two-sided polished. Half of the samples were subjected to accelerated autoclave hydrothermal aging (20h at 134 °C and 2.2 bar). ... a characteristic strength of 464 MPa and Weibull modulus of 17, with no significant alterations after aging.
+    explanation: ISO 6872:2015 biaxial flexural strength and Weibull modulus of experimental 80/20 CAD/CAM ZTA (marked PARTIAL because experimental).
+  - reference: PMID:24902400
+    reference_title: 'Flexural resistance of Cerec CAD/CAM system ceramic blocks. Part 2: Outsourcing materials.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Following the recent ISO Standard (ISO 6872:2008), 11 types of ceramic blocks were tested: ... In-Ceram SPINELL, In-Ceram Alumina and In-Ceram Zirconia (glass-infiltrated materials) ... tested in a three-point bending test apparatus. ... No statistically significant difference was found (P = 0.254) in glass infiltrated materials (sigma = 376.9 +/- 405.5 MPa, m = 7.5 +/- 11.5, sigma0 = 393.7 +/- 427.0 MPa).'
+    explanation: ISO 6872:2008 three-point bending range pooled across the three In-Ceram glass-infiltrated blocks including In-Ceram Zirconia (so PARTIAL).
+- name: Fracture toughness (experimental 80/20 CAD/CAM ZTA)
+  property_type: FRACTURE_TOUGHNESS
+  value: '5.63'
+  unit: MPa·m^0.5
+  test_method: Indentation fracture toughness on milled, sintered (1600 °C), two-sided polished disks
+  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C, 2.2 bar
+  description: Milled experimental 80/20 ZTA exhibited a fracture toughness of 5.63 MPa·m^0.5, which remained unaltered after 20 h hydrothermal autoclave aging (marked PARTIAL because experimental).
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: samples were sintered at 1600 °C and two-sided polished. Half of the samples were subjected to accelerated autoclave hydrothermal aging (20h at 134 °C and 2.2 bar). ... The milled composite exhibited a hardness of 17.61 GPa and fracture toughness of 5.63 MPa m1/2, which remained unaltered after aging.
+    explanation: Fracture toughness of experimental 80/20 CAD/CAM ZTA before and after aging (marked PARTIAL because experimental).
+- name: Vickers hardness (experimental 80/20 CAD/CAM ZTA)
+  property_type: HARDNESS
+  value: '17.61'
+  unit: GPa
+  test_method: Vickers indentation on milled, sintered (1600 °C), polished disks
+  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C, 2.2 bar
+  description: Milled experimental 80/20 ZTA exhibited a Vickers hardness of 17.61 GPa, unaltered after 20 h hydrothermal autoclave aging (marked PARTIAL because experimental).
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Optical and mechanical properties were assessed by reflectance tests and by biaxial flexural strength test, Vickers indentation and fracture toughness, respectively. ... The milled composite exhibited a hardness of 17.61 GPa and fracture toughness of 5.63 MPa m1/2, which remained unaltered after aging.
+    explanation: Vickers hardness of experimental 80/20 CAD/CAM ZTA (marked PARTIAL because experimental).
+- name: Hydrothermal aging resistance (monoclinic phase stability)
+  property_type: OTHER
+  test_method: Accelerated autoclave hydrothermal aging (20 h at 134 °C and 2.2 bar) followed by XRD, reflectance, and biaxial flexural testing
+  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 (PMID:38598918) and 70% Al2O3/30% ZrO2 ZTA composites (n = 70/material, PMID:32561117) compared with 3Y-TZP (3YSB-E, Zpex) and alumina
+  description: Unlike pure 3Y-TZP zirconias (which developed increased monoclinic XRD peaks and altered optical/mechanical properties after 20 h autoclave aging at 134 °C, 2.2 bar), both experimental 80/20 and 70/30 ZTA composites preserved their alpha-alumina/tetragonal-zirconia crystalline spectra, optical properties, and mechanical properties. Recorded as OTHER because PropertyTypeEnum has no phase-stability value (marked PARTIAL because both sources tested experimental dense ZTA).
+  evidence:
+  - reference: PMID:38598918
+    reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Half of the samples were subjected to accelerated autoclave hydrothermal aging (20h at 134 °C and 2.2 bar). ... XRD evaluation depicted characteristic peaks of alpha alumina and tetragonal zirconia and autoclave aging had no effect on the crystalline spectra of the composite. ... ZTA composite properties were unaffected by hydrothermal autoclave aging
+    explanation: Absence of autoclave-induced phase transformation or property loss in experimental 80/20 ZTA.
+  - reference: PMID:32561117
+    reference_title: 'Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 'Disc-shaped specimens were divided in four groups (n = 70/material): (1) 3YSB-E (first generation 3Y-TZP), (2) Zpex (second generation 3Y-TZP), (3) alumina, and (4) ZTA-Zpex 70/30. ... All analyses were conducted before and after artificial aging (20 h, 134 °C, 2.2 bar). ... While XRD patterns revealed the preservation of crystalline content in the ZTA composite, an increase in the monoclinic peak was observed for pure zirconias after aging. ... Aging affected the optical and mechanical properties of both zirconias, while remained stable for ZTA composite and alumina.'
+    explanation: Preservation of crystalline, optical, and mechanical properties in experimental 70/30 ZTA vs 3Y-TZP after 20 h autoclave aging.
+- name: Translucency and masking ability (contrast ratio)
+  property_type: TRANSLUCENCY
+  value: least translucent (most opaque) among 15 CEREC CAD/CAM blocks (In-Ceram Zirconia)
+  test_method: Spectrophotometer with integrating sphere (contrast ratio at 0.5 and 1.0 mm thickness, n = 10/material, PMID:24974858); reflectance contrast ratio and translucency parameter (PMID:32561117)
+  conditions: In vitro; VITA In-Ceram Zirconia vs 14 other CEREC CAD/CAM ceramics (PMID:24974858); experimental 70/30 ZTA vs alumina and 3Y-TZP (PMID:32561117)
+  description: Across 15 CEREC CAD/CAM ceramics (overall contrast ratio 0.35-1.00 at 0.5 mm and 0.48-1.00 at 1.0 mm), In-Ceram Zirconia ranked least translucent / most opaque. Consistently, experimental 70/30 ZTA showed significantly higher contrast ratio and lower translucency parameter (higher masking ability) than alumina and 3Y-TZP.
+  evidence:
+  - reference: PMID:24974858
+    reference_title: Translucency of ceramic materials for CEREC CAD/CAM system.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Fifteen ceramic materials for CEREC CAD/CAM system were evaluated ... VITA In-Ceram Spinell/Alumina/Zirconia ... Specimens (0.5-mm and 1.0-mm thick; n = 10 each material) were cut from commercial blocks ... Contrast ratio (CR = YB /YW ) was measured using a spectrophotometer with an integrating sphere. ... CR varied from 0.35 to 1.00 and from 0.48 to 1.00 for 0.5 mm and 1.0 mm thicknesses, respectively. CR increased in the following order: IPS e.max HT (most translucent-least opaque), ... and In-Ceram Zirconia (least translucent-most opaque).'
+    explanation: Spectrophotometer ranking showing In-Ceram Zirconia as the most opaque among 15 CEREC CAD/CAM blocks.
+  - reference: PMID:32561117
+    reference_title: 'Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization.'
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Reflectance tests were performed to determine the contrast-ratio (CR) and translucency-parameter (TP). ... Significantly higher CR and lower TP values were observed for the ZTA composite, followed by alumina, 3YSB-E, and Zpex.
+    explanation: Higher contrast ratio / lower translucency parameter in experimental 70/30 ZTA vs alumina and 3Y-TZP (so PARTIAL).
+- name: Diamond grinding subsurface chip damage
+  property_type: OTHER
+  value: 56.8 ± 15.1 (mean chip depth after 75 µm diamond grinding; estimated 34% strength loss)
+  unit: µm
+  test_method: Bonded-interface SEM measurement of chip depths after grinding with 75, 54, and 18 µm diamond disks; fracture-mechanics strength-loss estimate
+  conditions: In vitro; glass-infiltrated alumina-zirconia (In-Ceram Zirconia) compared with 3Y-TZP (Lava), dense alumina (In-Ceram AL), and glass-infiltrated alumina (In-Ceram Alumina)
+  description: Post-sintering grinding of In-Ceram Zirconia with 75 µm diamond disks produced average chip depths of 56.8 ± 15.1 µm (estimated 34% loss in strength), whereas 18 µm diamond grinding caused no critical chipping across all four ceramics. Recorded as OTHER because PropertyTypeEnum has no grinding-damage value.
+  evidence:
+  - reference: PMID:26727693
+    reference_title: Grinding damage assessment on four high-strength ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The materials tested were: 3Y-TZP (Lava), dense Al2O3 (In-Ceram AL), alumina glass-infiltrated (In-Ceram ALUMINA) and alumina-zirconia glass-infiltrated (In-Ceram ZIRCONIA). ... degrading the top polished surface with diamond disks of either 75 μm, 54 μm or 18 μm. The induced chip damage was evaluated on the bonded interface using SEM for chip depth measurements. ... Alumina-zirconia glass-infiltrated ceramic was mainly affected by 75 μm grinding damage with a chip average size of 56.8±15.1 μm, representing an estimated loss in strength of 34%. All four ceramics were not exposed to critical chipping at 18 μm diamond grinding.'
+    explanation: Bonded-interface SEM chip depth and estimated strength loss for In-Ceram Zirconia after 75 µm vs 18 µm diamond grinding.
+clinical_performance:
+- name: Posterior three-unit tooth-supported FDPs, 10-year survival (In-Ceram Zirconia)
+  measure_type: SURVIVAL_RATE
+  value: 93.6 (Kaplan-Meier); 84.6 (worst-case)
+  unit: '%'
+  follow_up_years: 10.0
+  population: Prospective study of 58 patients receiving 65 CAD/CAM-milled, feldspathic-veneered In-Ceram Zirconia three-unit posterior FDPs (12 replacing second premolars, 53 replacing first molars), cemented with glass-ionomer cement; mean observation 9.7 years (6 dropouts)
+  description: Kaplan-Meier 10-year cumulative survival was 93.6% (84.6% in worst-case analysis counting the 6 dropped-out FDPs as failed), comparable to conventional FDPs, though more technical and biological complications were reported.
+  evidence:
+  - reference: PMID:25765867
+    reference_title: Ten-year clinical outcome of three-unit posterior FDPs made from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia).
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-eight patients received 65 FDPs. Twelve FDPs replaced the second premolar (8 in the maxilla, 4 in the mandible), and 53 replaced the first molar (19 in the maxilla, 34 in the mandible). ... All FDPs were cemented with glass-ionomer cement. ... The mean observation time was 9.7 years. Six patients with 6 FDPs were regarded as dropouts. Using the Kaplan-Meier method the 10-year cumulative survival rate was 93.6%. In a worst-case scenario, in which the 6 missing FDPs are considered as failed, the 10-year survival rate would be 84.6%.
+    explanation: 10-year Kaplan-Meier and worst-case survival of 65 three-unit posterior In-Ceram Zirconia FDPs.
+- name: Posterior three- and four-unit tooth-supported FDPs, 5-year / 74.6-month survival (In-Ceram Zirconia)
+  measure_type: SURVIVAL_RATE
+  value: '85'
+  unit: '%'
+  follow_up_years: 6.2
+  population: Prospective study of 15 patients receiving 20 three- and four-unit posterior In-Ceram Zirconia FDPs (mean observation 74.6 months)
+  description: Survival rate was 85% over a mean of 74.6 months; 65% of clinical cases did not permit manufacturer-recommended connector dimensions without surgical procedures such as crown lengthening.
+  evidence:
+  - reference: PMID:23101043
+    reference_title: Five-year clinical evaluation of all-ceramic posterior FDPs made of In-Ceram Zirconia.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty FDPs were inserted in 15 patients. Over a mean observation period of 74.6 months, the survival rate was 85%. Sixty-five percent of cases did not allow for connector dimensions that met the manufacturer's recommendations without the use of surgical procedures (eg, crown lengthening).
+    explanation: Survival rate over 74.6 months and connector-dimension constraint in posterior In-Ceram Zirconia FDPs.
+- name: Implant-supported all-ceramic FDPs, 10-year survival (In-Ceram Zirconia)
+  measure_type: SURVIVAL_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 10.0
+  population: Randomized clinical trial of 18 patients receiving 25 implant-supported partial FDPs (12 In-Ceram Zirconia, 13 Denzir zirconia; 17 patients recalled at 10 years)
+  comparator: Denzir zirconia (13 FDPs; 7 patients with veneering porcelain fractures vs 2 patients in In-Ceram Zirconia)
+  description: None of the restorations fractured and all FDPs remained in use at 10 years with full patient satisfaction; veneering porcelain fractures occurred in 2 patients in the In-Ceram Zirconia group versus 7 patients in the Denzir zirconia group.
+  evidence:
+  - reference: PMID:26757325
+    reference_title: 'Ten-Year Follow-Up of Implant-Supported All-Ceramic Fixed Dental Prostheses: A Randomized, Prospective Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'compare two different all-ceramic systems, Denzir (DZ) and In-Ceram Zirconia (InZ). ... A total of 18 patients received 25 partial FDPs; 13 DZ, and 12 InZ. RESULTS: Of these patients, 17 attended the 10-year follow-up. None of the restorations had fractured. Fractures of the veneering porcelain were observed in nine patients; two from the InZ group and seven from the DZ group. All FDPs were in use, and all patients were fully satisfied with the treatment.'
+    explanation: 10-year survival, zero framework fractures, and veneer chipping counts for implant-supported In-Ceram Zirconia FDPs.
+- name: Resin-bonded fixed dental prostheses, 3- to 10-year survival (systematic review)
+  measure_type: SURVIVAL_RATE
+  value: higher than In-Ceram alumina/spinell (85.3-94.8%); 76-100% across all-ceramic RBFDPs
+  unit: '%'
+  population: Systematic review of 14 clinical studies on full-ceramic RBFDPs (3 to 10 years follow-up)
+  comparator: In-Ceram ceramics (85.3%-94.8%) and IPS e.max ZirCAD
+  description: Across 14 studies (3-10 years follow-up, overall survival 76-100%), In-Ceram Zirconia and IPS e.max ZirCAD outperformed In-Ceram ceramics (85.3%-94.8%), with debonding followed by framework fracture as leading causes of failure. Marked PARTIAL because a standalone survival percentage for In-Ceram Zirconia is not separated in the abstract.
+  evidence:
+  - reference: PMID:38706266
+    reference_title: 'Full-ceramic resin-bonded fixed dental prostheses: A systematic review.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of 14 studies were reviewed based on the eligibility criteria. ... The survival rate of In-Ceram ceramics (85.3%-94.8%) was lower than that of In-Ceram zirconia and IPS e.max ZirCAD. Debonding, followed by framework fracture, was the leading cause of failure. Following 3-10 years follow-up, the survival percentage of all-ceramic RBFDPs ranged from 76% to 100%.
+    explanation: Relative survival ranking and failure modes for In-Ceram Zirconia RBFDPs (standalone rate not reported, so PARTIAL).
+adverse_effects:
+- name: Veneering porcelain fracture, debonding, and technical/biological complications
+  effect_category: MECHANICAL_FAILURE
+  frequency: Veneering porcelain fractures in 2 of 12 implant-supported In-Ceram Zirconia FDPs at 10 years (PMID:26757325)
+  description: Veneered In-Ceram Zirconia FDPs experience veneering porcelain fracture (2 patients in a 10-year implant FDP trial) and higher rates of technical and biological complications than conventional FDPs (PMID:25765867); in all-ceramic RBFDPs, debonding followed by framework fracture were the leading failure modes (PMID:38706266).
+  evidence:
+  - reference: PMID:26757325
+    reference_title: 'Ten-Year Follow-Up of Implant-Supported All-Ceramic Fixed Dental Prostheses: A Randomized, Prospective Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fractures of the veneering porcelain were observed in nine patients; two from the InZ group and seven from the DZ group.
+    explanation: Veneering porcelain fracture in 2 In-Ceram Zirconia (InZ) patients over 10 years.
+  - reference: PMID:25765867
+    reference_title: Ten-year clinical outcome of three-unit posterior FDPs made from a glass-infiltrated zirconia reinforced alumina ceramic (In-Ceram Zirconia).
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Three-unit posterior FDPs made from In-Ceram Zirconia presented a 10-year survival rate similar to that reported for conventional FDPs. However more technical and biological complications were reported.
+    explanation: Elevated technical and biological complications in 10-year posterior FDPs.
+  - reference: PMID:38706266
+    reference_title: 'Full-ceramic resin-bonded fixed dental prostheses: A systematic review.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Debonding, followed by framework fracture, was the leading cause of failure.
+    explanation: Leading RBFDP failure modes pooled across full-ceramic systems including In-Ceram Zirconia (so PARTIAL).
+- name: Subsurface chipping and strength loss from coarse diamond grinding
+  effect_category: MECHANICAL_FAILURE
+  description: Grinding glass-infiltrated In-Ceram Zirconia post-sintering with 75 µm diamond disks produced 56.8 ± 15.1 µm average chip depths (estimated 34% strength loss), requiring sequential finishing with finer diamonds (such as 18 µm) prior to veneering.
+  evidence:
+  - reference: PMID:26727693
+    reference_title: Grinding damage assessment on four high-strength ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Alumina-zirconia glass-infiltrated ceramic was mainly affected by 75 μm grinding damage with a chip average size of 56.8±15.1 μm, representing an estimated loss in strength of 34%. All four ceramics were not exposed to critical chipping at 18 μm diamond grinding. ... Removal of such damage from a reshaped framework is mandatory by using sequentially finer diamonds prior to the application of veneering ceramics
+    explanation: Grinding damage from 75 µm diamond disks and mitigation with finer grits.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramic frameworks and blanks (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (only product code under 872.6660, class 2, 510(k)). No In-Ceram Zirconia-specific 510(k) was returned by openFDA (openFDA lists VITA IN-CERAM K913644 and IN-CERAM SPINELL K951183, which are not attached here).
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: VITA In-Ceram Zirconia
+  synonyms:
+  - In-Ceram Zirconia
+  description: Commercial glass-infiltrated zirconia-reinforced alumina CAD/CAM framework ceramic evaluated for translucency (PMID:24974858), grinding chip damage (PMID:26727693), flexural strength (PMID:24902400), and 5- to 10-year FDP clinical outcomes (PMID:23101043, PMID:25765867, PMID:26757325, PMID:38706266). No In-Ceram Zirconia-specific 510(k) was returned by openFDA on 2026-12-15.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+discussions:
+- discussion_id: zta-dense-vs-glass-infiltrated-evidence-gap
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  - clinical_performance
+  prompt: Clinical outcomes read this session come from glass-infiltrated zirconia-reinforced alumina (In-Ceram Zirconia), whereas dense polycrystalline ZTA mechanical and hydrothermal-aging values (464 MPa, 17.61 GPa, 5.63 MPa·m^0.5) come from experimental 80/20 and 70/30 CAD/CAM block studies (PMID:38598918, PMID:32561117). No read abstract states the infiltrating glass composition or exact Al2O3/ZrO2/glass proportions of In-Ceram Zirconia, nor clinical survival data for dense sintered polycrystalline ZTA restorations.
+  rationale: Commercial dense-sintered ZTA clinical data and exact In-Ceram Zirconia phase fractions cannot be recorded without quotable primary sources.
+notes: 'Scope & microstructure. OHD places zirconia toughened alumina ceramic (OHD:0001041) under polycrystalline composite ceramic (OHD:0001040). Both experimental dense sintered ZTA blocks (80/20 and 70/30 Al2O3/ZrO2, marked PARTIAL) and commercial glass-infiltrated zirconia-reinforced alumina (In-Ceram Zirconia) are distinguished explicitly in composition, properties, and clinical_performance.
+
+  Terms. CHEBI:30187 (aluminium oxide) and CHEBI:747200 (zirconium dioxide) match alumina_toughened_zirconia_ceramic.yaml. OHD:0000313 (fixed partial denture restoration procedure) is broader than tooth-supported, implant-supported, or resin-bonded ZTA FDPs; OHD has no ZTA-specific procedure terms.
+
+  Standards. ISO 6872 is included because PMID:38598918 (ISO 6872:2015) and PMID:24902400 (ISO 6872:2008) explicitly test ZTA / In-Ceram Zirconia under ISO 6872.'
 parents:
-  - OHD:0001040
+- OHD:0001040
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Zirconia_Toughened_Alumina_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Zirconia_Toughened_Alumina_Ceramic.
+- timestamp: '2026-12-15T22:25:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, composition (aluminium oxide CHEBI:30187, zirconium dioxide CHEBI:747200, and unbound infiltrating glass phase), three FDP clinical uses, six properties (flexural strength, fracture toughness, Vickers hardness, hydrothermal aging stability, translucency/masking, diamond grinding damage), four clinical performance rows (5-10 yr tooth-supported, implant-supported, and RBFDP), two adverse effects, 21 CFR 872.6660 regulatory status (EIH), VITA In-Ceram Zirconia product, ISO 6872, and a dense-vs-glass-infiltrated knowledge-gap discussion.'
+updated_date: '2026-12-15'
