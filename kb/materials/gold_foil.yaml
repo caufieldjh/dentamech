@@ -293,7 +293,7 @@ products:
       reference_title: FDA 510(k) Summary and Clearance Letter, K022206 (Jensen Gold Foil)
       supports: SUPPORT
       evidence_source: REGULATORY_DOCUMENT
-      snippet: 'Trade/Device Name: Jensen Gold Foil; Regulation Number: 21 CFR 872.3060; Regulatory Class: II; Product Code: EJT ... Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.'
+      snippet: 'Trade/Device Name: Jensen Gold Foil ... Regulation Number: 21 CFR 872.3060 ... Product Code: EJT ... Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.'
       explanation: Official FDA August 29, 2002 clearance letter and Indications for Use statement confirming direct-filling pure gold foil under 21 CFR 872.3060 / EJT (verified 2026-12-15).
 discussions:
 - discussion_id: gold-foil-mechanical-values-and-purity
@@ -347,4 +347,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 third-review notes: narrowed composition[0].description to "Pure elemental gold in foil form" matching the gold-foil scope, and changed clinical_performance[1].measure_type from COMPLICATION_RATE to OTHER with rationale.'
+- timestamp: '2026-12-15T23:05:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 fourth-review note: replaced synthetic semicolons between separate clearance-letter lines in K022206 PDF evidence snippet with ellipses.'
 updated_date: '2026-12-15'
