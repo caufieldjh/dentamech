@@ -390,6 +390,11 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: Alloy, Other Noble Metal
     explanation: Device name for EJS (class 2, 510(k)-exempt, regulation 872.3060), verified via openFDA on 2026-12-15.
+products:
+- name: Albacast
+  description: Silver-palladium dental casting alloy evaluated clinically over 3 years (PMID:2251921) and 5 years (PMID:2033540). Manufacturer is not stated in the abstracts; noble metal alloys under 21 CFR 872.3060 are 510(k)-exempt.
+- name: Ney 76
+  description: Silver-palladium dental casting alloy evaluated clinically over 5 years in PMID:2033540. Manufacturer is not stated in the abstract; noble metal alloys under 21 CFR 872.3060 are 510(k)-exempt.
 discussions:
 - discussion_id: composition-threshold-silver-palladium
   kind: KNOWLEDGE_GAP
@@ -436,4 +441,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Review fixes on PR #116: separated the crown/bridge tarnish finding (PMID:2251921) from the in vivo denture-carrier annealing finding (PMID:3165589) in the description, and removed MONDO:0006525 from Palladium sensitization so patch-test sensitization is not presented as diagnosed allergic contact dermatitis from dental alloys.'
+- timestamp: '2026-12-15T20:22:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Third-round updates on PR #116: curated commercial products evaluated in the cited clinical studies (Albacast, Ney 76) for the product dictionary, and switched PMID:6581303 in the paper log from REJECT to DEFER (blocked by missing PubMed abstract).'
 updated_date: '2026-12-15'

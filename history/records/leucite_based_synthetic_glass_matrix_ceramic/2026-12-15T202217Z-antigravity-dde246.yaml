@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: leucite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/leucite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T202217Z-antigravity-dde246
+  timestamp: '2026-12-15T20:22:17Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address third-round PR #116 review note and add leucite products'
+  details: Scoped the lithium disilicate flexural-strength comparison in description to the CAD/CAM block
+    (matching PMID:33940666), and added products (IPS Empress with K913372, IPS Empress CAD).

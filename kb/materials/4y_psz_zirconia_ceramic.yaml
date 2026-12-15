@@ -62,6 +62,7 @@ synonyms:
 setting_mechanisms:
 - SINTERING
 - MILLING
+- ADDITIVE_MANUFACTURING
 composition:
 - name: Zirconium dioxide
   role: CRYSTALLINE_PHASE
@@ -70,7 +71,7 @@ composition:
     term:
       id: CHEBI:747200
       label: zirconium dioxide
-  description: Partially stabilized in a mixture of cubic and tetragonal phases. One commercial 4Y-PSZ (Katana STML) contained approximately 65 wt% cubic phase by XRD with a 2.81 ± 0.17 μm average grain size, and a review notes 4Y-PSZ may contain more than 50% cubic phase.
+  description: Partially stabilized zirconia containing cubic and tetragonal phases. One commercial 4Y-PSZ (Katana STML) contained approximately 65 wt% cubic phase by XRD with a 2.81 ± 0.17 μm average grain size, a review notes 4Y-PSZ may contain more than 50% cubic phase, and another XRD study of milled and 3D-printed 4Y-TZP reported dominant tetragonal phase with cubic phase peaks.
   evidence:
   - reference: PMID:30853208
     reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
@@ -84,6 +85,12 @@ composition:
     evidence_source: OTHER
     snippet: The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties.
     explanation: Cubic phase content of 4Y-PSZ as described in a narrative review.
+  - reference: PMID:38212154
+    reference_title: Comparative analysis of flexural strength of 3D printed and milled 4Y-TZP and 3Y-TZP zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: X-ray diffraction (XRD) analysis revealed that the tetragonal phase was the dominant phase in all groups, with the identification of some cubic phase peaks.
+    explanation: XRD confirmation of both tetragonal and cubic phases in milled (Katana STML) and 3D-printed (3DMAT) 4Y-TZP.
 - name: Yttrium oxide
   role: STABILIZER
   proportion: 4 mol%
@@ -189,6 +196,26 @@ properties:
     evidence_source: IN_VITRO
     snippet: ZD and HT+ showed significantly lower translucency for high-speed sintering protocols (P≤.001), but the biaxial flexural strength remained the same after the high-speed sintering protocol at 1590 °C.
     explanation: Biaxial flexural strength of Zolid HT+ (4Y-TZP) remained unchanged after high-speed sintering at 1590 °C.
+- name: Biaxial flexural strength, 3D-printed vs milled 4Y-TZP
+  property_type: FLEXURAL_STRENGTH
+  value: '>800 (3D-printed 4Y-TZP)'
+  unit: MPa
+  test_method: Piston-on-three-ball biaxial flexural strength (Ø15 × 1.5 mm disks, n = 15 per group)
+  conditions: In vitro; milled 4Y-TZP (Katana STML, Kuraray Noritake) vs 3D-printed 4Y-TZP (3DMAT, Genoss)
+  description: 3D-printed 4Y-TZP had significantly higher biaxial flexural strength than milled 4Y-TZP (P < .001) and exceeded 800 MPa. Exact group means are not given in the abstract.
+  evidence:
+  - reference: PMID:38212154
+    reference_title: Comparative analysis of flexural strength of 3D printed and milled 4Y-TZP and 3Y-TZP zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'A total of 80 disk specimens (Ø15×1.5 mm) were fabricated and divided into 4 groups (n=20) using the fabrication method and yttria content: milled 3Y-TZP (Katana HT; Kuraray Noritake), 3D printed 3Y-TZP (TZ-3Y-E; Tosoh), milled 4Y-TZP (Katana STML; Kuraray Noritake), and 3D printed 4Y-TZP (3DMAT; Genoss).'
+    explanation: Fabrication routes (milled and 3D-printed) and commercial 4Y-TZP materials tested.
+  - reference: PMID:38212154
+    reference_title: Comparative analysis of flexural strength of 3D printed and milled 4Y-TZP and 3Y-TZP zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Three dimensionally printed 4Y-TZP showed significantly higher flexural strength than milled 4Y-TZP and exhibited a clinically acceptable flexural strength exceeding 800 MPa.
+    explanation: Higher flexural strength of 3D-printed vs milled 4Y-TZP, exceeding 800 MPa.
 - name: Translucency and sintering-temperature sensitivity
   property_type: TRANSLUCENCY
   test_method: Optical translucency measurement on polished specimens (1.0 to 3.0 mm thicknesses) and multi-layered Katana specimens
@@ -366,7 +393,7 @@ regulatory_status:
   - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.6660
-  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). No brand-level 510(k) was curated here.
+  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). A representative brand-level clearance (Ceramill Zolid HT+ white, K171876) is recorded under products.
   evidence:
   - reference: CFR:872.6660
     reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -386,6 +413,34 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: Powder, Porcelain
     explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: Ceramill Zolid HT+ white
+  synonyms:
+  - Zolid HT+
+  manufacturer: Amann Girrbach AG
+  description: 4 mol% yttria-stabilized zirconia CAD/CAM blank evaluated under conventional and high-speed sintering in PMID:30982619.
+  submissions:
+  - agency: FDA
+    submission_number: K171876
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2017-09-20'
+    product_code: EIH
+    regulation_number: '872.6660'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K171876
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K171876
+      reference_title: FDA 510(k) database via openFDA, K171876
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: Ceramill Zolid HT+ white
+      explanation: Device name of K171876; applicant Amann Girrbach AG, decision date 2017-09-20, Substantially Equivalent, product code EIH, regulation 872.6660. Verified via openFDA on 2026-12-15.
+- name: Katana STML
+  manufacturer: Kuraray Noritake
+  description: Multi-layered 4Y-PSZ zirconia blank tested for cubic phase content, translucency and aging in PMID:30853208 and as milled 4Y-TZP in PMID:38212154. No grade-specific 510(k) was verified here.
+- name: 3DMAT
+  manufacturer: Genoss
+  description: 3D-printed 4Y-TZP zirconia evaluated for biaxial flexural strength and phase composition in PMID:38212154. No 510(k) record was looked up.
 standards:
 - identifier: ISO 6872
   title: Dentistry - Ceramic materials
@@ -417,7 +472,7 @@ notes: 'Nomenclature. Several cited studies (PMID:30982619, PMID:35840737, PMID:
 
   Terms. OHD:0000313 (fixed partial denture restoration procedure) and OHD:0000155 (ceramic crown restoration procedure) are broader than 4Y-PSZ; OHD has no zirconia-grade-specific procedures. Yttrium oxide is unbound because ChEBI has no yttrium oxide term (searched `yttrium` via `ols:chebi`).
 
-  Setting. SINTERING and MILLING are kept from the stub; milling is the standard CAD/CAM route for zirconia blanks (PMID:38521694) and sintering is tested directly in PMID:30982619, PMID:35840737 and PMID:41366762.
+  Setting. SINTERING and MILLING are kept from the stub and ADDITIVE_MANUFACTURING is added; PMID:38212154 directly quotes both milled 4Y-TZP (Katana STML) and 3D-printed 4Y-TZP (3DMAT), and sintering is tested directly in PMID:30982619, PMID:35840737 and PMID:41366762.
 
   Standards. ISO 6872 is included because PMID:40738693 explicitly grounds its 4Y-PSZ three-unit FDP indication in ISO 6872.
 
@@ -447,4 +502,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Review fix on PR #116: changed Single crowns procedure preferred_term from "monolithic 4Y-PSZ ceramic crown" to "multi-layer 4Y-PSZ ceramic crown" to match PMID:35840737 wording.'
+- timestamp: '2026-12-15T20:22:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Third-round review fixes and products on PR #116: added PMID:38212154 to quote both milled and 3D-printed 4Y-TZP (supporting MILLING and ADDITIVE_MANUFACTURING) and XRD tetragonal/cubic phases on Zirconium dioxide, and curated products (Ceramill Zolid HT+ white with K171876, Katana STML, 3DMAT).'
 updated_date: '2026-12-15'

@@ -1,6 +1,6 @@
 id: OHD:0001053
 name: Leucite based synthetic glass matrix ceramic
-description: Leucite-reinforced glass-ceramic is a silica-based dental ceramic containing tetragonal leucite (and small amounts of cubic leucite) crystals dispersed within a glassy matrix. Restorations are fabricated by heat-pressing prefired ingots or from prefabricated CAD/CAM ceramic blocks. Across read in vitro studies, biaxial flexural strength of commercial pressable and CAD/CAM formulations ranged from 89.34 MPa (untreated CAD/CAM block) to 163.95 MPa (unetched pressable core ceramic), lower than lithium disilicate ceramics. Clinically, it is used for laminate veneers, inlays, onlays, and single crowns; a meta-analysis reported a pooled laminate-veneer survival rate of 93.70% at 10.4 years (with 29.87% technical complications), and prospective trials of bonded inlays and onlays reported cumulative failure rates of 16% at 12 years and 12% at 14 years, with bulk fracture as the main failure mode.
+description: Leucite-reinforced glass-ceramic is a silica-based dental ceramic containing tetragonal leucite (and small amounts of cubic leucite) crystals dispersed within a glassy matrix. Restorations are fabricated by heat-pressing prefired ingots or from prefabricated CAD/CAM ceramic blocks. Across read in vitro studies, biaxial flexural strength of commercial formulations ranged from 89.34 MPa (untreated CAD/CAM block, lower than CAD/CAM lithium disilicate across tested surface treatments) to 163.95 MPa (unetched pressable core ceramic). Clinically, it is used for laminate veneers, inlays, onlays, and single crowns; a meta-analysis reported a pooled laminate-veneer survival rate of 93.70% at 10.4 years (with 29.87% technical complications), and prospective trials of bonded inlays and onlays reported cumulative failure rates of 16% at 12 years and 12% at 14 years, with bulk fracture as the main failure mode.
 description_evidence:
 - reference: PMID:38220160
   reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
@@ -437,7 +437,7 @@ regulatory_status:
   - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.6660
-  notes: Material-level device type for dental ceramics (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). No brand-level 510(k) was curated here.
+  notes: Material-level device type for dental ceramics (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). A representative brand-level clearance (IPS Empress, K913372) is recorded under products.
   evidence:
   - reference: CFR:872.6660
     reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -457,6 +457,28 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: Powder, Porcelain
     explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: IPS Empress
+  manufacturer: Ivoclar North America, Inc.
+  description: Heat-pressed leucite-reinforced glass-ceramic ingot system evaluated in PMID:8648409, PMID:10079624, PMID:19058686, PMID:35760206, PMID:40805325, and PMID:12626277.
+  submissions:
+  - agency: FDA
+    submission_number: K913372
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '1991-10-25'
+    product_code: EIH
+    regulation_number: '872.6660'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K913372
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K913372
+      reference_title: FDA 510(k) database via openFDA, K913372
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: IPS EMPRESS
+      explanation: Device name of K913372; applicant Ivoclar North America, Inc., decision date 1991-10-25, Substantially Equivalent, product code EIH, regulation 872.6660. Verified via openFDA on 2026-12-15.
+- name: IPS Empress CAD
+  description: CAD/CAM leucite-reinforced glass-ceramic milling block tested for biaxial flexural strength (PMID:33940666) and SEVNB fracture toughness (PMID:30849010). No separate 510(k) entry under this device name was returned by openFDA.
 discussions:
 - discussion_id: chebi-term-leucite
   kind: CURATION_TODO
@@ -505,4 +527,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Review fix on PR #116: added the PMID:25489158 sentence identifying Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramics to both the pressable flexural strength and fracture toughness properties.'
+- timestamp: '2026-12-15T20:22:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Third-round review fix and products on PR #116: scoped the lithium disilicate flexural-strength comparison in description to the CAD/CAM block (matching PMID:33940666), and curated products (IPS Empress with K913372, IPS Empress CAD).'
 updated_date: '2026-12-15'
