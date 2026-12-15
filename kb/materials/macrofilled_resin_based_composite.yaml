@@ -1,13 +1,13 @@
 id: OHD:0001014
 name: Macrofilled resin-based composite
-description: Macrofilled resin-based composite is a direct tooth-colored restorative resin composed of an organic resin matrix (such as Bis-GMA) reinforced with macrosize inorganic filler particles, including chemically activated formulations. Relative to microfilled composites, macrofiller-containing composites exhibit roughly three times higher bending elastic modulus, roughly twice the transverse strength (close to dental amalgam), and significantly fewer Class IV bulk fractures in anterior restorations; in a 10-year anterior trial, chemically activated macrofilled composites also outperformed microfilled restorations with similar bulk and marginal discoloration. However, in posterior Class I and Class II restorations, macrofilled composites suffer significantly greater loss of anatomical form and shorter longevity than hybrid and microfilled composites, and showed the highest in vitro two-body wear among 14 direct restorative materials tested.
+description: Macrofilled resin-based composite is a direct tooth-colored restorative resin composed of an organic resin matrix reinforced with macrosize inorganic filler particles, including chemically activated formulations. Relative to microfilled composites, macrofiller-containing composites exhibit roughly three times higher bending elastic modulus, roughly twice the transverse strength (close to dental amalgam), and significantly fewer Class IV bulk fractures in anterior restorations; in a 10-year anterior trial, chemically activated macrofilled composites also outperformed microfilled restorations with similar bulk and marginal discoloration. However, in posterior Class I and Class II restorations, macrofilled composites suffer significantly greater loss of anatomical form and shorter longevity than hybrid and microfilled composites, and showed the highest in vitro two-body wear among 14 direct restorative materials tested.
 description_evidence:
-- reference: CFR:872.3690
-  reference_title: 21 CFR 872.3690 Tooth shade resin material
+- reference: PMID:6958229
+  reference_title: In vitro wear tests on macro-filled composite restorative materials.
   supports: SUPPORT
-  evidence_source: REGULATORY_DOCUMENT
-  snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
-  explanation: Regulatory identification of tooth shade resin restorative materials and Bis-GMA matrix.
+  evidence_source: OTHER
+  snippet: Minimum requirements to clinically relevant in vitro tests on macro-filled composites are suggested. ... the abrasion resistance of the resin matrix proper may be properties worthwhile exploring in future laboratory studies.
+  explanation: Organic resin matrix of macro-filled composite restorative materials (narrative literature review, so OTHER).
 - reference: PMID:3463750
   reference_title: Modulus of elasticity in bending of composites and amalgams.
   supports: SUPPORT
@@ -48,21 +48,10 @@ synonyms:
 setting_mechanisms:
 - SELF_CURED
 composition:
-- name: Resin matrix (such as Bis-GMA)
+- name: Organic resin matrix
   role: MATRIX
-  chemical:
-    preferred_term: bisphenol A glycidyl methacrylate (Bis-GMA)
-    term:
-      id: CHEBI:34580
-      label: Bisphenol A glycidylmethacrylate
-  description: Organic polymer resin matrix; CHEBI:34580 is bound from the general FDA tooth shade resin regulation (21 CFR 872.3690) because no read macrofilled-specific abstract states exact monomer formulations or percentages.
+  description: Polymeric organic resin matrix of macro-filled composite restorative materials. No macrofilled-specific source read this session states the exact monomer chemistry (such as Bis-GMA or diluent methacrylates) or weight fraction in its abstract, so no ChEBI term is bound here.
   evidence:
-  - reference: CFR:872.3690
-    reference_title: 21 CFR 872.3690 Tooth shade resin material
-    supports: SUPPORT
-    evidence_source: REGULATORY_DOCUMENT
-    snippet: composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA)
-    explanation: FDA identification naming Bis-GMA as an archetypal matrix monomer for tooth shade resin materials.
   - reference: PMID:6958229
     reference_title: In vitro wear tests on macro-filled composite restorative materials.
     supports: SUPPORT
@@ -197,21 +186,6 @@ properties:
     evidence_source: IN_VITRO
     snippet: Various amounts of microfiller, condensed microfiller, prepolymer plus microfiller, or macrofiller were added to an unfilled light-curable resin. The marginal adaptation of these experimental resin/filler mixtures was studied by measuring the wall-to-wall polymerization contraction (wtw-contraction) in dentin cavities in vitro. The investigation showed that increasing amounts of microfiller did not affect the wtw-contraction. However, mixtures made by the three other fillers showed a decreasing wtw-contraction with increasing filler concentration.
     explanation: Experimental light-curable macrofiller mixtures (so PARTIAL) showed decreasing wall-to-wall contraction with higher filler concentration.
-- name: Surface roughness and resin-matrix abrasion in laboratory wear testing
-  property_type: OTHER
-  quality_term:
-    preferred_term: surface roughness
-    term:
-      id: PATO:0000700
-      label: rough
-  description: A 1982 critical literature review concluded that existing in vitro wear tests on macro-filled composites failed to meet minimum criteria for clinical relevance and identified maximum surface roughness and abrasion resistance of the resin matrix proper as key properties for food-chewing abrasion testing. Recorded as OTHER because PropertyTypeEnum has no surface roughness value.
-  evidence:
-  - reference: PMID:6958229
-    reference_title: In vitro wear tests on macro-filled composite restorative materials.
-    supports: SUPPORT
-    evidence_source: OTHER
-    snippet: Minimum requirements to clinically relevant in vitro tests on macro-filled composites are suggested. Based on literature studies, it is demonstrated that none of the current known tests fulfil these requirements, a fact that probably explains their failing usefulness. ... With special emphasis on the abrasion by chewing of food, the maximum surface roughness of the composite as obtained by a specified method as well as the abrasion resistance of the resin matrix proper may be properties worthwhile exploring in future laboratory studies.
-    explanation: Narrative literature review (so OTHER) identifying maximum surface roughness and resin matrix abrasion resistance as key laboratory wear properties for macro-filled composites.
 clinical_performance:
 - name: Posterior Class I and II restorations, loss of anatomical form and longevity
   measure_type: SURVIVAL_RATE
@@ -364,13 +338,13 @@ discussions:
   attaches_to:
   - composition
   - properties
-  prompt: No source read this session states the specific inorganic filler chemistry (e.g., quartz or radiopaque glass), micrometer particle-size range, commercial filler weight fraction, or absolute numerical bending modulus (GPa) and flexural strength (MPa) of macrofilled resin-based composites in its abstract. Full-text historical characterization studies or textbook-cited primary papers would fill these details.
-  rationale: Specific filler minerals, particle-size bounds, and absolute mechanical values cannot be recorded without a quotable source.
+  prompt: No source read this session states the specific matrix monomer chemistry (e.g., Bis-GMA or diluent methacrylates), inorganic filler chemistry (e.g., quartz or radiopaque glass), micrometer particle-size range, commercial filler weight fraction, or absolute numerical bending modulus (GPa), flexural strength (MPa), and measured surface roughness of macrofilled resin-based composites in its abstract. Notably, PMID:6958229 (1982 review) highlighted maximum surface roughness and resin-matrix abrasion resistance as needed laboratory wear parameters without reporting measurements. Full-text historical characterization studies would fill these details.
+  rationale: Specific monomer/filler chemistry, particle-size bounds, and absolute mechanical or roughness values cannot be recorded without a quotable source.
 notes: 'Setting mechanisms. Only SELF_CURED is listed because PMID:8183974 explicitly describes chemically activated macrofilled composite resins; PMID:2962270 tested experimental light-curable resin with macrofiller rather than a commercial light-cured macrofilled product, and PMID:21316610 does not state the curing mode of Quixfil in its abstract.
 
-  Terminology. Papers that refer only to "conventional composite resins" (e.g., Concise in PMID:292720 and PMID:6958862) without calling them macrofilled were not cited here to avoid equating terminology without an explicit source quote.
+  Terminology. Papers that refer only to "conventional composite resins" (e.g., Concise in PMID:292720 and PMID:6958862) without calling them macrofilled were not cited here to avoid equating terminology without an explicit source quote (logged REJECT for this record in curation/paper_log.tsv).
 
-  Terms. CHEBI:34580 (Bisphenol A glycidylmethacrylate) is bound from 21 CFR 872.3690 as the archetypal tooth-shade resin matrix monomer; OHD:0000042 (resin filling restoration procedure) is bound as the direct restorative procedure.'
+  Terms. Both composition rows (organic resin matrix and macrosize inorganic filler) are left unbound because no read macrofilled-specific abstract identifies the specific monomers or filler minerals. OHD:0000042 (resin filling restoration procedure) is bound as the direct restorative procedure.'
 parents:
 - OHD:0000036
 creation_date: '2026-09-04'
@@ -388,4 +362,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, self-cured setting mechanism, composition (Bis-GMA matrix and macrosize inorganic filler), anterior and posterior direct clinical uses, five properties, four clinical performance rows, two adverse effects, 21 CFR 872.3690 regulatory status (EBF), two commercial products (Adaptic Radiopaque, Quixfil), and a composition/properties knowledge-gap discussion.'
+- timestamp: '2026-12-15T21:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review fixes: unbound organic resin matrix (removed CHEBI:34580 and generic 21 CFR Bis-GMA citation from description/composition because no read macrofilled-specific source names Bis-GMA), removed methodological review property entry (PMID:6958229 / PATO:0000700) and moved that gap into the KNOWLEDGE_GAP discussion, and noted REJECT paper-log entries for PMID:292720 and PMID:6958862.'
 updated_date: '2026-12-15'
