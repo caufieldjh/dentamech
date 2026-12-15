@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_nano_ceramic
+  path: kb/materials/resin_nano_ceramic.yaml
+session:
+  id: 2026-12-15T215935Z-antigravity-a6cdd4
+  timestamp: '2026-12-15T21:59:35Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/117
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - composition
+  - properties
+  - notes
+  summary: Unbound CHEBI:25218 methacrylate anion from matrix and quoted ISO 6872:2008 conclusion
+  details: 'Addressed PR #117 third-review warning and note: removed inaccurate CHEBI:25218 (methacrylate
+    anion, monocarboxylic acid anion) binding from composition[0] (Methacrylate polymer matrix), quoted
+    PMID:28552287 ISO 6872:2008 single-restoration acceptability conclusion under properties[0], and clarified
+    in notes that ISO 6872 is a ceramics standard applied to resin-matrix blocks.'

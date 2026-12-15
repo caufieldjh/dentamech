@@ -81,12 +81,7 @@ setting_mechanisms:
 composition:
 - name: Methacrylate polymer matrix
   role: MATRIX
-  chemical:
-    preferred_term: methacrylate resin matrix
-    term:
-      id: CHEBI:25218
-      label: methacrylate
-  description: Cross-linked methacrylate polymer matrix; HPLC elution testing in 75%/25% ethanol/water detected methacrylate monomers including UDMA from Lava Ultimate and BisEMA from Cerasmart. Bound to CHEBI:25218 (methacrylate), the broader class term, because exact monomer formulations and weight percentages are not stated in read abstracts.
+  description: Cross-linked methacrylate polymer matrix; HPLC elution testing in 75%/25% ethanol/water detected methacrylate monomers including UDMA from Lava Ultimate and BisEMA from Cerasmart. Left unbound because CHEBI:25218 ('methacrylate') is the methacrylate anion (monocarboxylic acid anion), not a polymer resin, and exact monomer/polymer formulations are not stated in read abstracts.
   evidence:
   - reference: PMID:37109832
     reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
@@ -197,8 +192,8 @@ properties:
     reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
     supports: SUPPORT
     evidence_source: IN_VITRO
-    snippet: Mechanical properties were evaluated according to ISO norm DIS 6872:2013. Bar-shaped specimens (18×3×3 mm) were prepared and submitted to a 3-point bend test using a universal testing machine at a cross-head speed of 0.5 mm/min. ... The mean flexural strength of the tested blocks ranged from 148.7 ±9.5 MPa (Vita Enamic) to 216.5 ±28.3 MPa (Cerasmart).
-    explanation: ISO DIS 6872:2013 three-point flexural strength of Cerasmart.
+    snippet: Mechanical properties were evaluated according to ISO norm DIS 6872:2013. Bar-shaped specimens (18×3×3 mm) were prepared and submitted to a 3-point bend test using a universal testing machine at a cross-head speed of 0.5 mm/min. ... The mean flexural strength of the tested blocks ranged from 148.7 ±9.5 MPa (Vita Enamic) to 216.5 ±28.3 MPa (Cerasmart). ... The mechanical properties of the CAD-CAM block materials tested were within the acceptable range for fabrication of single restorations according to the ISO standard for ceramics (ISO 6872:2008).
+    explanation: ISO DIS 6872:2013 three-point flexural strength of Cerasmart and ISO 6872:2008 single-restoration acceptability conclusion.
 - name: Fracture toughness and thermocycling degradation
   property_type: FRACTURE_TOUGHNESS
   value: 1.2 ± 0.17 (Cerasmart, ISO DIS 6872:2013)
@@ -519,9 +514,9 @@ discussions:
   rationale: Specific filler oxides and weight percentages cannot be recorded without a quotable source.
 notes: 'Classification vs regulation. OHD places resin nano ceramic (OHD:0001048) under resin matrix ceramic (OHD:0001047) in the ceramic branch, so category remains CERAMIC; however, FDA clears commercial RNC blocks (Lava Ultimate, CERASMART) under 21 CFR 872.3690 (Tooth shade resin material, EBF).
 
-  Terms. CHEBI:25218 (methacrylate) is bound as the broader matrix class term because exact monomer ratios are not quoted in read abstracts. OHD:0000096 (resin inlay), OHD:0000169 (resin onlay), and OHD:0000154 (resin crown) are bound as the closest OHD procedures; OHD has no resin-nanoceramic-specific or endocrown-specific procedure terms.
+  Terms. The methacrylate polymer matrix is left unbound because CHEBI:25218 (methacrylate) is the methacrylate anion (monocarboxylic acid anion) rather than a resin polymer, and exact monomer ratios are not quoted in read abstracts. OHD:0000096 (resin inlay), OHD:0000169 (resin onlay), and OHD:0000154 (resin crown) are bound as the closest OHD procedures; OHD has no resin-nanoceramic-specific or endocrown-specific procedure terms.
 
-  Standards. ISO 6872 is included because PMID:28552287 explicitly tests Lava Ultimate and Cerasmart under ISO DIS 6872:2013 and concludes they meet ISO 6872:2008 for single restorations.'
+  Standards. ISO 6872 is a ceramics standard, included here because PMID:28552287 evaluates Lava Ultimate and Cerasmart under ISO DIS 6872:2013 and concludes their mechanical properties meet ISO 6872:2008 for single restorations (quoted under properties[0]).'
 parents:
 - OHD:0001047
 creation_date: '2026-09-04'
@@ -551,4 +546,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 second-review note: aligned the OFW exclusion note in regulatory_status[0] with docs/regulatory.md after confirming OFW as a convenience-kit tray on FDA cfPCD classification.cfm.'
+- timestamp: '2026-12-15T22:02:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 third-review fixes: removed inaccurate CHEBI:25218 (methacrylate anion) binding from composition[0] (Methacrylate polymer matrix), quoted PMID:28552287 ISO 6872:2008 single-restoration conclusion under properties[0], and noted that ISO 6872 is a ceramics standard applied to resin-matrix blocks.'
 updated_date: '2026-12-15'
