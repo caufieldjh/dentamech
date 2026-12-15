@@ -429,7 +429,7 @@ regulatory_status:
   - name: Restoration of carious lesions or structural defects in teeth
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.3690
-  notes: Although OHD places resin nano ceramic under the ceramic branch (OHD:0001047), FDA clears commercial RNC CAD/CAM blocks (Lava Ultimate K110131/K122569 and CERASMART K133824) under 21 CFR 872.3690 (Tooth shade resin material) with product code EBF (Material, Tooth Shade, Resin). OFW (the second code under 872.3690 in openFDA, verified 2026-12-15) is Restorative Instrument And Component Tray and is excluded here.
+  notes: Although OHD places resin nano ceramic under the ceramic branch (OHD:0001047), FDA clears commercial RNC CAD/CAM blocks (Lava Ultimate K110131/K122569 and CERASMART K133824) under 21 CFR 872.3690 (Tooth shade resin material) with product code EBF (Material, Tooth Shade, Resin). OFW (the second code under 872.3690, verified against both FDA cfPCD classification.cfm and openFDA on 2026-12-15; see docs/regulatory.md) is Restorative Instrument And Component Tray, a convenience kit under enforcement discretion (May 20, 1997 guidance, no 510(k) required), and is excluded here.
   evidence:
   - reference: CFR:872.3690
     reference_title: 21 CFR 872.3690 Tooth shade resin material
@@ -545,4 +545,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 review note: quoted the self-adhesive and universal adhesive/resin cement protocols from PMID:35388956 directly under clinical_uses[0] and aligned description wording.'
+- timestamp: '2026-12-15T21:55:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 second-review note: aligned the OFW exclusion note in regulatory_status[0] with docs/regulatory.md after confirming OFW as a convenience-kit tray on FDA cfPCD classification.cfm.'
 updated_date: '2026-12-15'
