@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_palladium_alloy_metal
+  path: kb/materials/silver_palladium_alloy_metal.yaml
+session:
+  id: 2026-12-15T195632Z-antigravity-52e2d3
+  timestamp: '2026-12-15T19:56:32Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address PR #116 review notes on silver-palladium alloy metal'
+  details: Separated the clinical crown/bridge tarnish finding (PMID:2251921) from the in vivo denture-carrier
+    annealing finding (PMID:3165589) in the description, removed MONDO:0006525 from Palladium sensitization
+    so patch-test sensitization is not over-bound as diagnosed allergic contact dermatitis from dental
+    alloys, and grounded the DOI:10.3390/ma12244199 paper-log rejection in its experimental low-noble
+    formulation rather than OHD's unsourced 25 wt% threshold.

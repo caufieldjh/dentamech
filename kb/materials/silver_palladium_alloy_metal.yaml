@@ -1,6 +1,6 @@
 id: OHD:0001085
 name: Silver-palladium alloy metal
-description: Silver-palladium (Ag-Pd) dental alloys are cast noble metal alloys used as alternatives to high-noble casting alloys for crowns, bridges, and porcelain-fused-to-metal restorations; commercial Ag-Pd-Cu-Au formulations include copper, gold, and zinc. In vitro, Ag-Pd alloys show acceptable corrosion resistance attributed to passivity and lower gingival-fibroblast cytotoxicity than nickel-chromium alloys, though unlike commercially pure titanium they still exhibit cytotoxicity, and repeated recasting causes severe corrosion degradation after the fifth cast. Clinically, one cast silver-palladium alloy (Albacast) performed similarly to a reference gold alloy over 5 years (while another, Ney 76, responded slightly worse), and cast crowns and bridges showed intermittent tarnish that annealing reduced in vivo. Palladium sensitization rates of 2.8% (European study) and 8.3% (unselected Austrian eczema patients) have been reported alongside increasing dental use, though clear clinical relevance remained unestablished.
+description: Silver-palladium (Ag-Pd) dental alloys are cast noble metal alloys used as alternatives to high-noble casting alloys for crowns, bridges, and porcelain-fused-to-metal restorations; commercial Ag-Pd-Cu-Au formulations include copper, gold, and zinc. In vitro, Ag-Pd alloys show acceptable corrosion resistance attributed to passivity and lower gingival-fibroblast cytotoxicity than nickel-chromium alloys, though unlike commercially pure titanium they still exhibit cytotoxicity, and repeated recasting causes severe corrosion degradation after the fifth cast. Clinically, one cast silver-palladium alloy (Albacast) performed similarly to a reference gold alloy over 5 years (while another, Ney 76, responded slightly worse); cast crowns and bridges showed intermittent tarnish, and annealing reduced tarnish of silver-palladium specimens in vivo. Palladium sensitization rates of 2.8% (European study) and 8.3% (unselected Austrian eczema patients) have been reported alongside increasing dental use, though clear clinical relevance remained unestablished.
 description_evidence:
 - reference: PMID:2251921
   reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
@@ -330,13 +330,8 @@ adverse_effects:
     explanation: Subcutaneous tissue reaction in guinea pigs (animal in vivo study, marked OTHER).
 - name: Palladium sensitization
   effect_category: ALLERGIC_OR_HYPERSENSITIVITY
-  effect_term:
-    preferred_term: palladium allergy / allergic contact dermatitis
-    term:
-      id: MONDO:0006525
-      label: allergic contact dermatitis
   frequency: 2.8% sensitization in a European study; 8.3% in unselected Austrian eczema patients (clinical relevance to dental alloys unestablished)
-  description: Increasing dental use of palladium-silver alloys has been paralleled by reports of palladium allergy, though the authors note a lack of clear clinical relevance; in guinea pigs sensitized to PdCl2 prior to subcutaneous implantation, tissue reactions to Ag-Pd-Cu-Au were not enhanced apart from increased mast cells. MONDO:0006525 (allergic contact dermatitis) covers cutaneous sensitization rather than oral mucosal presentations.
+  description: Increasing dental use of palladium-silver alloys has been paralleled by reports of palladium allergy, though the authors note a lack of clear clinical relevance and do not establish exposure from dental alloys; in guinea pigs sensitized to PdCl2 prior to subcutaneous implantation, tissue reactions to Ag-Pd-Cu-Au were not enhanced apart from increased mast cells. No disease or phenotype term is bound because the source reports patch-test sensitization rates rather than diagnosed allergic contact dermatitis from dental alloys.
   evidence:
   - reference: PMID:8462294
     reference_title: Palladium in dental alloys--the dermatologists' responsibility to warn?
@@ -411,7 +406,7 @@ discussions:
   - adverse_effects
   prompt: Silver-containing noble metal-ceramic alloys are classically associated with green discoloration ("greening") of veneering porcelain during firing, but PMID:6581303 has no PubMed abstract available to quote. A primary source with a quotable abstract or a local signed excerpt is needed to document this esthetic complication.
   rationale: Unverified claims cannot be added without a quotable source.
-notes: 'Terms. OHD has no silver-palladium-specific dental procedures, so the parent noble metal crown (OHD:0000142), porcelain fused to noble metal crown (OHD:0000160), and general fixed partial denture (OHD:0000313) procedures are bound. MONDO:0006525 (allergic contact dermatitis) covers cutaneous palladium sensitization, not oral mucosal reactions.
+notes: 'Terms. OHD has no silver-palladium-specific dental procedures, so the parent noble metal crown (OHD:0000142), porcelain fused to noble metal crown (OHD:0000160), and general fixed partial denture (OHD:0000313) procedures are bound. No effect_term (such as MONDO:0006525, allergic contact dermatitis) is bound on Palladium sensitization because PMID:8462294 reports patch-test sensitization rates with unestablished clinical relevance rather than diagnosed contact dermatitis from dental alloys.
 
   Evidence sources. PMID:31147298 and PMID:8462294 are narrative reviews/commentaries and are marked OTHER. PMID:4066727 is a guinea-pig subcutaneous implantation study (animal in vivo, neither HUMAN_CLINICAL nor IN_VITRO) and is marked OTHER. PMID:2251921 was previously logged REJECT when curating High noble metal because its focus is low-gold and silver-palladium alternatives; it is newly accepted here because it directly evaluates silver-palladium (Albacast) crowns and bridges.
 
@@ -435,4 +430,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (leaving out OHD''s unsourced 25 wt% palladium threshold), added synonyms, casting, composition (Ag, Pd, Cu, Au, Zn), three clinical uses (cast crowns, bridges/FDPs, PFM restorations), four property entries (microstructural tarnish/corrosion, recasting degradation, HGF cytotoxicity, alumina air-abrasion resin bonding), two clinical performance rows (3-year and 5-year studies), three adverse effects, 21 CFR 872.3060 regulatory status (EJS verified 2026-12-15), and two knowledge-gap discussions.'
+- timestamp: '2026-12-15T19:57:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Review fixes on PR #116: separated the crown/bridge tarnish finding (PMID:2251921) from the in vivo denture-carrier annealing finding (PMID:3165589) in the description, and removed MONDO:0006525 from Palladium sensitization so patch-test sensitization is not presented as diagnosed allergic contact dermatitis from dental alloys.'
 updated_date: '2026-12-15'
