@@ -1,19 +1,438 @@
 id: OHD:0001085
 name: Silver-palladium alloy metal
-description: A noble metal dental restoration material that is composed of predominantly silver in composition and at least 25% by weight of palladium to provide nobility of the alloy.
+description: Silver-palladium (Ag-Pd) dental alloys are cast noble metal alloys used as alternatives to high-noble casting alloys for crowns, bridges, and porcelain-fused-to-metal restorations; commercial Ag-Pd-Cu-Au formulations include copper, gold, and zinc. In vitro, Ag-Pd alloys show acceptable corrosion resistance attributed to passivity and lower gingival-fibroblast cytotoxicity than nickel-chromium alloys, though unlike commercially pure titanium they still exhibit cytotoxicity, and repeated recasting causes severe corrosion degradation after the fifth cast. Clinically, one cast silver-palladium alloy (Albacast) performed similarly to a reference gold alloy over 5 years (while another, Ney 76, responded slightly worse), and cast crowns and bridges showed intermittent tarnish that annealing reduced in vivo. Palladium sensitization rates of 2.8% (European study) and 8.3% (unselected Austrian eczema patients) have been reported alongside increasing dental use, though clear clinical relevance remained unestablished.
+description_evidence:
+- reference: PMID:2251921
+  reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: For the purpose of evaluating the quality of dental casting alloys, 22 patients were recalled for clinical examination 3 years after insertion of crowns and bridges made from the low-gold alloy Midas and the silver-palladium alloy Albacast. ... From the results of the present study it can be concluded that the crowns made from the alloy Midas in the annealed condition and the alloy Albacast are well suited for clinical use. Some tarnish appeared, but this may occur intermittently.
+  explanation: Cast silver-palladium crowns and bridges as alternatives to high-noble casting alloys, with intermittent tarnish at 3 years.
+- reference: PMID:2033540
+  reference_title: 'Clinical behavior of silver-palladium alloy castings: a five-year comparative clinical study.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A 5-year clinical comparison between silver palladium alloys (Albacast and Ney 76) and gold alloy (Firmilay) was conducted. ... The results indicated that gold alloys responded slightly better than Ney 76 alloy, but similar to Albacast alloy with adequate correlation between the four criteria evaluated.
+  explanation: Five-year clinical comparison showing Albacast performed similarly to a reference gold alloy.
+- reference: PMID:3165589
+  reference_title: In vivo tarnish of alternative alloys.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: By means of four different tarnish indices the present study showed that the annealing of the low-gold alloys and the two silver-palladium alloys resulted in a reduction of tarnish, but this was not the case with the high-gold alloy.
+  explanation: Annealing reduces in vivo tarnish of silver-palladium alloys.
+- reference: PMID:15019449
+  reference_title: The effect of recasting on corrosion of a silver-palladium alloy.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'The bulk concentrations of Au, Ag and Pd remained constant, but the copper and zinc contents slightly decreased and the content of impurities increased. ... Recasting of an Ag-Pd-Cu-Au alloy initially had little effect on the corrosion susceptibility in artificial saliva, but a severe degradation of properties was observed after the fifth cast.'
+  explanation: Commercial Ag-Pd-Cu-Au composition including zinc, and severe corrosion degradation after the fifth cast.
+- reference: PMID:36561578
+  reference_title: Cytotoxicity of Commercially Pure Titanium (cpTi), Silver-Palladium (Ag-Pd), and Nickel-Chromium (Ni-Cr) Alloys Commonly Used in the Fabrication of Dental Prosthetic Restorations.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: In the case of morphological examination of HGF and MTT assessment, only cpTi alloy specimens didn't display any cytotoxic effect. Ni-Cr was the most cytotoxic alloy of the three. ... Ag-Pd alloys showed acceptable resistance to corrosion that is due to the passivity effect.
+  explanation: Acceptable corrosion resistance via passivity and intermediate HGF cytotoxicity between cpTi and Ni-Cr.
+- reference: PMID:8462294
+  reference_title: Palladium in dental alloys--the dermatologists' responsibility to warn?
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Thus, palladium-silver alloys comprise a substantial part of the noble metal ceramic alloy sales in Western countries. The increased use of this metal seems, however, to be paralleled by a rise in the number of reports of palladium allergy. Recently a European study reported a sensitization rate of 2.8%. In Austria, where palladium has started to displace amalgam in dental fillings because of concerns about mercury toxicity, and gold due to price factors, we have found a sensitization rate of 8.3% in unselected eczema patients. Despite the current lack of clear clinical relevance of this finding, these numbers should motivate us to question this substance as "the alloy of the future".
+  explanation: Use as noble metal-ceramic alloys and palladium sensitization rates with unestablished clinical relevance; narrative commentary.
 record_term:
   id: OHD:0001085
   label: silver-palladium alloy metal dental restoration material
 category: METAL
+synonyms:
+- silver-palladium alloy
+- Ag-Pd alloy
+- Ag-Pd-Cu-Au alloy
+- palladium-silver alloy
+setting_mechanisms:
+- CASTING
+composition:
+- name: Silver
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: silver
+    term:
+      id: CHEBI:30512
+      label: silver atom
+  description: Forms the silver-rich matrix phase (alpha 2) in commercial Ag-Pd-Cu-Au dental casting alloys. No source read gives class weight-percentage ranges.
+  evidence:
+  - reference: PMID:6582096
+    reference_title: The structure of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'After being annealed at 400 degrees C, 500 degrees C, and 600 degrees C for seven wk, the alloy consisted of three phases: a Cu- and Pd-rich fee phase (alpha 1) with alpha = 0.372nm, a Ag-rich matrix (alpha 2) with alpha = 0.399nm, and an ordered CsCl-type bcc PdCu phase with alpha = 0.296nm.'
+    explanation: Silver-rich matrix phase in a commercial Ag-Pd-Cu-Au casting alloy.
+- name: Palladium
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: palladium
+    term:
+      id: CHEBI:33363
+      label: palladium atom
+  description: Noble alloying element forming tarnish- and corrosion-resistant Cu- and Pd-rich phases in Ag-Pd-Cu-Au casting alloys. No source read gives class weight-percentage ranges.
+  evidence:
+  - reference: PMID:6588085
+    reference_title: Tarnish and corrosion of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The matrix of the commercial alloy was decomposed, according to the heat treatments, into varying proportions of a tarnish- and corrosion-resistant Cu- and Pd-rich component (A) and a nonresistant Ag-rich component (B).
+    explanation: Palladium in the tarnish- and corrosion-resistant phase.
+- name: Copper
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: copper
+    term:
+      id: CHEBI:28694
+      label: copper atom
+  description: Present in commercial Ag-Pd-Cu-Au casting alloys, partitioning into Cu- and Pd-rich phases (alpha 1 and ordered bcc PdCu) and oxidizing at the surface during alumina air-abrasion.
+  evidence:
+  - reference: PMID:6582096
+    reference_title: The structure of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'After being annealed at 400 degrees C, 500 degrees C, and 600 degrees C for seven wk, the alloy consisted of three phases: a Cu- and Pd-rich fee phase (alpha 1) with alpha = 0.372nm, a Ag-rich matrix (alpha 2) with alpha = 0.399nm, and an ordered CsCl-type bcc PdCu phase with alpha = 0.296nm.'
+    explanation: Copper in the commercial Ag-Pd-Cu-Au alloy microstructure.
+  - reference: PMID:30971652
+    reference_title: Chemical alteration of Ag-Pd-Cu-Au alloy surface by alumina air-abrasion and its effect on bonding to resin cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The chemical alterations had two effects: (1) abraded alumina particles remained on the alloy surface and (2) copper ions were oxidized in the alloy surface.'
+    explanation: Surface copper oxidation on alumina air-abrasion.
+- name: Gold
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: gold
+    term:
+      id: CHEBI:29287
+      label: gold atom
+  description: Present in Ag-Pd-Cu-Au and Ag-Pd-Au casting alloys, distributed evenly through the alloy structure without segregation after casting and heat treatments.
+  evidence:
+  - reference: PMID:6582096
+    reference_title: The structure of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No segregation of Au was detected after casting, and the element was evenly distributed throughout the alloy structure after all heat treatments.
+    explanation: Uniform gold distribution in an Ag-Pd-Cu-Au casting alloy.
+- name: Zinc
+  role: ALLOYING_ELEMENT
+  chemical:
+    preferred_term: zinc
+    term:
+      id: CHEBI:27363
+      label: zinc atom
+  description: Minor alloying element reported in a commercial Ag-Pd-Cu-Au alloy; its concentration decreased slightly during repeated recasting.
+  evidence:
+  - reference: PMID:15019449
+    reference_title: The effect of recasting on corrosion of a silver-palladium alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The bulk concentrations of Au, Ag and Pd remained constant, but the copper and zinc contents slightly decreased and the content of impurities increased.
+    explanation: Presence of zinc in a commercial Ag-Pd-Cu-Au casting alloy.
+clinical_uses:
+- name: Cast crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: silver-palladium alloy cast crown
+    term:
+      id: OHD:0000142
+      label: noble metal crown restoration procedure
+  description: Cast crowns fabricated from silver-palladium alloys (e.g., Albacast and Ney 76) as alternatives to type 3 high-noble gold alloys. OHD has no silver-palladium-specific crown procedure; the noble metal crown procedure (OHD:0000142) is bound.
+  evidence:
+  - reference: PMID:2251921
+    reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the purpose of evaluating the quality of dental casting alloys, 22 patients were recalled for clinical examination 3 years after insertion of crowns and bridges made from the low-gold alloy Midas and the silver-palladium alloy Albacast.
+    explanation: Clinical series of cast silver-palladium crowns.
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: Regulatory identification naming palladium and silver for cast crown and bridge restorations.
+- name: Cast bridges and fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: cast silver-palladium fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Cast fixed dental prostheses and bridges made from silver-palladium and Ag-Pd-Au alloys. OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:2251921
+    reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the purpose of evaluating the quality of dental casting alloys, 22 patients were recalled for clinical examination 3 years after insertion of crowns and bridges made from the low-gold alloy Midas and the silver-palladium alloy Albacast.
+    explanation: Cast silver-palladium bridges in a 3-year clinical study.
+  - reference: PMID:31147298
+    reference_title: Application of titanium and titanium alloys to fixed dental prostheses.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: In this review, the application of titanium and its alloys as the substitute materials for Ag-Pd-Au alloy in the casting of fixed dental prostheses was examined.
+    explanation: Cast Ag-Pd-Au fixed dental prostheses; narrative review.
+- name: Porcelain-fused-to-metal crown and bridge restorations
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: porcelain fused to silver-palladium alloy crown
+    term:
+      id: OHD:0000160
+      label: porcelain fused to noble metal crown restoration procedure
+  description: Noble metal-ceramic frameworks; OHD:0000160 covers porcelain fused to noble metal crowns generally.
+  evidence:
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: Regulatory identification for porcelain-fused-to-metal crown and bridge restorations.
+  - reference: PMID:8462294
+    reference_title: Palladium in dental alloys--the dermatologists' responsibility to warn?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Thus, palladium-silver alloys comprise a substantial part of the noble metal ceramic alloy sales in Western countries.
+    explanation: Commercial use of palladium-silver alloys as noble metal-ceramic alloys; narrative commentary.
+properties:
+- name: Corrosion and tarnish behavior by microstructure and heat treatment
+  property_type: CORROSION_RESISTANCE
+  test_method: Exposure to 2% Na2S solution and dynamic polarization in de-aerated artificial saliva with SEM and light microscopy (PMID:6588085); 16-week in vivo denture-carrier tarnish indices (PMID:3165589)
+  conditions: In vitro (commercial Ag-Pd-Cu-Au casting alloy after varied heat treatments) and in vivo (two silver-palladium alloys in 10 mandibular complete dentures over 4, 8, and 16 weeks)
+  description: Heat treatment decomposed a commercial Ag-Pd-Cu-Au alloy into a tarnish- and corrosion-resistant Cu- and Pd-rich phase (A) and a nonresistant Ag-rich phase (B); galvanic coupling with A accelerated tarnish of B, and age-hardening enlarged the tarnish-prone phase B. In vivo, annealing reduced tarnishing of two silver-palladium alloys, yielding the least tarnish alongside as-cast high-gold alloy.
+  evidence:
+  - reference: PMID:6588085
+    reference_title: Tarnish and corrosion of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The matrix of the commercial alloy was decomposed, according to the heat treatments, into varying proportions of a tarnish- and corrosion-resistant Cu- and Pd-rich component (A) and a nonresistant Ag-rich component (B). The presence of A considerably increased the tarnish rate of B, due to galvanic coupling. Age-hardening of the alloy increased the proportion of the tarnish- and corrosion-prone component B.
+    explanation: Microstructural galvanic mechanism of tarnish and effect of age-hardening.
+  - reference: PMID:3165589
+    reference_title: In vivo tarnish of alternative alloys.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: By means of four different tarnish indices the present study showed that the annealing of the low-gold alloys and the two silver-palladium alloys resulted in a reduction of tarnish, but this was not the case with the high-gold alloy. Least tarnishing was seen in annealed specimens from the silver-palladium alloys and the as-cast specimens of the high-gold alloy.
+    explanation: Annealing reduces in vivo tarnish of silver-palladium alloys.
+- name: Corrosion and hardness degradation under repeated recasting
+  property_type: CORROSION_RESISTANCE
+  test_method: Electrochemical polarization and corrosion current density in artificial saliva, hardness testing, and microstructural/elemental analysis
+  conditions: In vitro; commercial Ag-Pd-Cu-Au alloy cast initially and recast four times (five casts total)
+  description: Initial recasting had little effect on polarization curves or corrosion susceptibility, but corrosion current density increased dramatically after the fifth cast alongside grain growth, subgrain formation, increased hardness, decreased surface gold, slight loss of copper and zinc, and higher impurity content.
+  evidence:
+  - reference: PMID:15019449
+    reference_title: The effect of recasting on corrosion of a silver-palladium alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Recasting had little effect on the shape of the polarization curves, but the corrosion current density dramatically increased after the fifth cast. Hardness increased with recasting and the microstructure showed grain growth.
+    explanation: Dramatic corrosion increase and hardening after the fifth cast.
+  - reference: PMID:15019449
+    reference_title: The effect of recasting on corrosion of a silver-palladium alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Recasting of an Ag-Pd-Cu-Au alloy initially had little effect on the corrosion susceptibility in artificial saliva, but a severe degradation of properties was observed after the fifth cast. The results indicate that a dental alloy of this type can be safely recast only a small number of times.
+    explanation: Practical recasting limit.
+- name: Cytotoxicity to human gingival fibroblasts
+  property_type: BIOCOMPATIBILITY
+  test_method: Human gingival fibroblast (HGF) morphology and 24-hour MTT cell viability assay on alloy extracts
+  conditions: In vitro; 10 discs (4 × 3 mm) each of cpTi, Ag-Pd and Ni-Cr incubated in artificial saliva or DMEM
+  description: Ag-Pd showed acceptable corrosion resistance due to passivity and was less cytotoxic than Ni-Cr, but unlike cpTi it exhibited cytotoxic effects on human gingival fibroblasts. Incubation in artificial saliva increased cytotoxicity relative to DMEM across all three alloys.
+  evidence:
+  - reference: PMID:36561578
+    reference_title: Cytotoxicity of Commercially Pure Titanium (cpTi), Silver-Palladium (Ag-Pd), and Nickel-Chromium (Ni-Cr) Alloys Commonly Used in the Fabrication of Dental Prosthetic Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In the case of morphological examination of HGF and MTT assessment, only cpTi alloy specimens didn't display any cytotoxic effect. Ni-Cr was the most cytotoxic alloy of the three. Also, MTT activities of all three alloys were decreased when they were incubated in artificial saliva.
+    explanation: Comparative HGF cytotoxicity in DMEM and artificial saliva.
+  - reference: PMID:36561578
+    reference_title: Cytotoxicity of Commercially Pure Titanium (cpTi), Silver-Palladium (Ag-Pd), and Nickel-Chromium (Ni-Cr) Alloys Commonly Used in the Fabrication of Dental Prosthetic Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: cpTi exhibited the highest corrosion resistance in comparison to Ag-Pd and Ni-Cr alloys. Ag-Pd alloys showed acceptable resistance to corrosion that is due to the passivity effect.
+    explanation: Passivity-mediated corrosion resistance.
+- name: Shear bond to resin cement after alumina air-abrasion
+  property_type: BOND_STRENGTH
+  test_method: Shear bond strength test to MMA/TBB resin cement with primers, plus surface morphology and chemical-state analysis
+  conditions: In vitro; Ag-Pd-Cu-Au alloy with and without alumina air-abrasion
+  description: Alumina air-abrasion roughened the Ag-Pd-Cu-Au surface, embedded alumina particles, and oxidized surface copper ions, enabling a 10-MDP primer to bond to the abraded surface whereas it did not work on the non-abraded alloy. No numerical bond strength values are given in the abstract.
+  evidence:
+  - reference: PMID:30971652
+    reference_title: Chemical alteration of Ag-Pd-Cu-Au alloy surface by alumina air-abrasion and its effect on bonding to resin cement.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: As the result, the shear bond strength test indicated that 10-methacryloyloxydecyl dihydrogen phosphate (MDP) contained primer worked with the abraded alloy surface, whereas it did not work with the non-abraded alloy surface.
+    explanation: Requirement for alumina air-abrasion for MDP primer bonding to Ag-Pd-Cu-Au.
+clinical_performance:
+- name: Cast crowns and bridges, 3-year clinical evaluation
+  measure_type: OTHER
+  follow_up_years: 3.0
+  population: 22 patients recalled 3 years after insertion of crowns and bridges made from silver-palladium alloy Albacast and low-gold alloy Midas (high-gold alloy JS C as reference)
+  comparator: Low-gold alloy Midas and high-gold reference alloy JS C
+  description: Qualitative clinical assessment using tarnish, plaque, gingival and margin indices plus California Dental Association quality criteria; Albacast crowns were judged well suited for clinical use, with intermittent tarnish. No numerical survival rate is reported in the abstract, so measure_type is OTHER.
+  evidence:
+  - reference: PMID:2251921
+    reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the purpose of evaluating the quality of dental casting alloys, 22 patients were recalled for clinical examination 3 years after insertion of crowns and bridges made from the low-gold alloy Midas and the silver-palladium alloy Albacast. A high-gold alloy, JS C, served as a reference alloy.
+    explanation: Study cohort and comparators.
+  - reference: PMID:2251921
+    reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: From the results of the present study it can be concluded that the crowns made from the alloy Midas in the annealed condition and the alloy Albacast are well suited for clinical use. Some tarnish appeared, but this may occur intermittently.
+    explanation: 3-year clinical suitability and intermittent tarnish.
+- name: Cast restorations, 5-year intra-patient comparison against gold alloy
+  measure_type: OTHER
+  follow_up_years: 5.0
+  population: Comparative clinical study of silver-palladium castings (Albacast and Ney 76) and gold alloy castings (Firmilay) placed in the same patients, evaluated at baseline, 3 months, 6 months, 1.5, 3 and 5 years
+  comparator: Gold casting alloy (Firmilay)
+  description: Evaluated surface tarnish, discoloration, polish and plaque accumulation; the reference gold alloy performed slightly better than Ney 76 and similarly to Albacast. No numerical survival rate is stated in the abstract, so measure_type is OTHER.
+  evidence:
+  - reference: PMID:2033540
+    reference_title: 'Clinical behavior of silver-palladium alloy castings: a five-year comparative clinical study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A 5-year clinical comparison between silver palladium alloys (Albacast and Ney 76) and gold alloy (Firmilay) was conducted. ... The results indicated that gold alloys responded slightly better than Ney 76 alloy, but similar to Albacast alloy with adequate correlation between the four criteria evaluated.
+    explanation: Five-year comparative clinical behavior.
+adverse_effects:
+- name: Surface tarnishing and discoloration
+  effect_category: ESTHETIC
+  description: Intermittent surface tarnish occurs on cast silver-palladium restorations in clinical service; in vitro, galvanic coupling between the Cu- and Pd-rich phase and the Ag-rich phase accelerates tarnish of the Ag-rich phase, especially after age-hardening, whereas annealing reduces tarnishing in vivo.
+  evidence:
+  - reference: PMID:2251921
+    reference_title: A 3-year clinical study of alternatives to high noble dental casting alloys type 3.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Some tarnish appeared, but this may occur intermittently.
+    explanation: Intermittent clinical tarnish on Albacast crowns and bridges.
+  - reference: PMID:6588085
+    reference_title: Tarnish and corrosion of a commercial dental Ag-Pd-Cu-Au casting alloy.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The presence of A considerably increased the tarnish rate of B, due to galvanic coupling. Age-hardening of the alloy increased the proportion of the tarnish- and corrosion-prone component B.
+    explanation: Galvanic mechanism of tarnish in Ag-Pd-Cu-Au alloy.
+- name: Gingival-fibroblast cytotoxicity and local tissue inflammation
+  effect_category: TOXICITY
+  description: Extracts of an Ag-Pd alloy showed cytotoxic effects on human gingival fibroblasts in vitro (less than Ni-Cr, unlike non-cytotoxic cpTi), worsened in artificial saliva. After 7-week subcutaneous implantation in guinea pigs, an Ag-Pd-Cu-Au alloy induced a vascularized immature collagen capsule, and its CuPd-rich phase provoked acute inflammation with granulation tissue whereas the Ag-rich phase provoked only a slight reaction.
+  evidence:
+  - reference: PMID:36561578
+    reference_title: Cytotoxicity of Commercially Pure Titanium (cpTi), Silver-Palladium (Ag-Pd), and Nickel-Chromium (Ni-Cr) Alloys Commonly Used in the Fabrication of Dental Prosthetic Restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In the case of morphological examination of HGF and MTT assessment, only cpTi alloy specimens didn't display any cytotoxic effect. Ni-Cr was the most cytotoxic alloy of the three. Also, MTT activities of all three alloys were decreased when they were incubated in artificial saliva.
+    explanation: In vitro cytotoxicity to human gingival fibroblasts.
+  - reference: PMID:4066727
+    reference_title: The biocompatibility of a dental Ag-Pd-Cu-Au-based casting alloy and its structural components.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The Ag-Pd-Cu-Au alloy was surrounded by a capsule of immature collagen with fibroblasts and an increased vascular supply. The CuPd-rich component induced and maintained an acute inflammation with highly vascularized granulation tissue. The tissue reaction to the Ag-rich component and the Au-based alloy was slight.
+    explanation: Subcutaneous tissue reaction in guinea pigs (animal in vivo study, marked OTHER).
+- name: Palladium sensitization
+  effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+  effect_term:
+    preferred_term: palladium allergy / allergic contact dermatitis
+    term:
+      id: MONDO:0006525
+      label: allergic contact dermatitis
+  frequency: 2.8% sensitization in a European study; 8.3% in unselected Austrian eczema patients (clinical relevance to dental alloys unestablished)
+  description: Increasing dental use of palladium-silver alloys has been paralleled by reports of palladium allergy, though the authors note a lack of clear clinical relevance; in guinea pigs sensitized to PdCl2 prior to subcutaneous implantation, tissue reactions to Ag-Pd-Cu-Au were not enhanced apart from increased mast cells. MONDO:0006525 (allergic contact dermatitis) covers cutaneous sensitization rather than oral mucosal presentations.
+  evidence:
+  - reference: PMID:8462294
+    reference_title: Palladium in dental alloys--the dermatologists' responsibility to warn?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Recently a European study reported a sensitization rate of 2.8%. In Austria, where palladium has started to displace amalgam in dental fillings because of concerns about mercury toxicity, and gold due to price factors, we have found a sensitization rate of 8.3% in unselected eczema patients. Despite the current lack of clear clinical relevance of this finding, these numbers should motivate us to question this substance as "the alloy of the future".
+    explanation: Palladium sensitization rates and caveat on clinical relevance; narrative commentary.
+  - reference: PMID:4066727
+    reference_title: The biocompatibility of a dental Ag-Pd-Cu-Au-based casting alloy and its structural components.
+    supports: PARTIAL
+    evidence_source: OTHER
+    snippet: Ten of the guinea pigs were sensitized to PdCl2 prior to the implantation period, but this caused no enhanced tissue reaction, except for an increase in the number of mast cells around three of the alloys.
+    explanation: Animal sensitization model showing no enhanced overall tissue reaction beyond mast-cell increase.
+regulatory_status:
+- agency: FDA
+  status: EXEMPT
+  regulation_number: '872.3060'
+  regulation_title: Noble metal alloy
+  device_class: CLASS_II
+  product_codes:
+  - EJS
+  pathways:
+  - EXEMPT_510K
+  special_controls:
+  - 'Class II Special Controls Guidance Document: Dental Noble Metal Alloys'
+  identification: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+  approved_uses:
+  - name: Fabrication of cast crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  - name: Fabrication of porcelain-fused-to-metal crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3060
+  notes: Paragraph (a) explicitly names palladium and silver among noble metals. Product code EJS (Alloy, Other Noble Metal) is recorded because silver-palladium alloys are not gold-based (EJT is Alloy, Gold-Based Noble Metal; EIT is a rapid wax applicator laboratory accessory and is excluded). All three codes under 872.3060 were verified via openFDA on 2026-12-15 (EJS class 2, submission_type_id 4 [510(k) Exempt]). No brand-level listing was curated here.
+  evidence:
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: Identification paragraph (a), naming palladium and silver.
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Classification. Class II (special controls).
+    explanation: Classification paragraph (b), Class II with special controls.
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: The devices are exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
+    explanation: Paragraph (b), 510(k)-exempt subject to 21 CFR 872.9.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EJS%22
+    reference_title: FDA Product Classification Database via openFDA, product code EJS
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Alloy, Other Noble Metal
+    explanation: Device name for EJS (class 2, 510(k)-exempt, regulation 872.3060), verified via openFDA on 2026-12-15.
+discussions:
+- discussion_id: composition-threshold-silver-palladium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - description
+  - composition
+  prompt: OHD defines silver-palladium alloy metal as composed predominantly of silver with at least 25% by weight of palladium to provide nobility. No source read this session states that 25 wt% threshold or typical elemental weight-percentage ranges for commercial silver-palladium dental alloys, so the threshold was omitted from the description.
+  rationale: The stub's 25 wt% threshold had no supporting quote in the fetched sources.
+- discussion_id: porcelain-discoloration-silver-palladium
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - adverse_effects
+  prompt: Silver-containing noble metal-ceramic alloys are classically associated with green discoloration ("greening") of veneering porcelain during firing, but PMID:6581303 has no PubMed abstract available to quote. A primary source with a quotable abstract or a local signed excerpt is needed to document this esthetic complication.
+  rationale: Unverified claims cannot be added without a quotable source.
+notes: 'Terms. OHD has no silver-palladium-specific dental procedures, so the parent noble metal crown (OHD:0000142), porcelain fused to noble metal crown (OHD:0000160), and general fixed partial denture (OHD:0000313) procedures are bound. MONDO:0006525 (allergic contact dermatitis) covers cutaneous palladium sensitization, not oral mucosal reactions.
+
+  Evidence sources. PMID:31147298 and PMID:8462294 are narrative reviews/commentaries and are marked OTHER. PMID:4066727 is a guinea-pig subcutaneous implantation study (animal in vivo, neither HUMAN_CLINICAL nor IN_VITRO) and is marked OTHER. PMID:2251921 was previously logged REJECT when curating High noble metal because its focus is low-gold and silver-palladium alternatives; it is newly accepted here because it directly evaluates silver-palladium (Albacast) crowns and bridges.
+
+  Standards. ISO 22674, recorded on the parent Noble metal record, is not repeated here because no source read this session names it for silver-palladium alloys.
+
+  Regulatory. 21 CFR 872.3060 scopes to product code EJS (Alloy, Other Noble Metal), verified via openFDA on 2026-12-15.'
 parents:
-  - OHD:0000146
+- OHD:0000146
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Silver-palladium_Alloy_Metal.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Silver-palladium_Alloy_Metal.
+- timestamp: '2026-12-15T19:50:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (leaving out OHD''s unsourced 25 wt% palladium threshold), added synonyms, casting, composition (Ag, Pd, Cu, Au, Zn), three clinical uses (cast crowns, bridges/FDPs, PFM restorations), four property entries (microstructural tarnish/corrosion, recasting degradation, HGF cytotoxicity, alumina air-abrasion resin bonding), two clinical performance rows (3-year and 5-year studies), three adverse effects, 21 CFR 872.3060 regulatory status (EJS verified 2026-12-15), and two knowledge-gap discussions.'
+updated_date: '2026-12-15'

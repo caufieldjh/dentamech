@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: leucite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/leucite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T194555Z-antigravity-3705de
+  timestamp: '2026-12-15T19:45:55Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated leucite based synthetic glass matrix ceramic from stub to PROPOSED
+  details: 'Curated from 11 PubMed sources and 21 CFR 872.6660: description with verbatim evidence (dropping
+    OHD''s unsourced K2OAl2O34SiO2 formula), synonyms, heat-pressing and milling, composition (leucite
+    bound to CHEBI:48730 and glassy matrix), four clinical uses (laminate veneers, inlays, onlays, single
+    crowns), four property entries (pressable and CAD/CAM flexural strength, fracture toughness, 14-year
+    in vivo wear), five clinical performance rows, two adverse effects, 21 CFR 872.6660 regulatory status
+    (EIH verified 2026-12-15), and two discussions.'

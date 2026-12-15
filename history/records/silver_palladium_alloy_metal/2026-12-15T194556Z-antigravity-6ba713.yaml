@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_palladium_alloy_metal
+  path: kb/materials/silver_palladium_alloy_metal.yaml
+session:
+  id: 2026-12-15T194556Z-antigravity-6ba713
+  timestamp: '2026-12-15T19:45:56Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated silver-palladium alloy metal from stub to PROPOSED
+  details: 'Curated from 11 PubMed sources and 21 CFR 872.3060: description with verbatim evidence (dropping
+    OHD''s unsourced 25 wt% palladium threshold), synonyms, casting, composition (Ag, Pd, Cu, Au, Zn),
+    three clinical uses (cast crowns, bridges/FDPs, PFM restorations), four property entries (microstructural
+    tarnish/corrosion, recasting degradation, HGF cytotoxicity, alumina air-abrasion resin bonding), two
+    clinical performance rows (3-year and 5-year studies), three adverse effects, 21 CFR 872.3060 regulatory
+    status (EJS verified 2026-12-15), and two knowledge-gap discussions.'

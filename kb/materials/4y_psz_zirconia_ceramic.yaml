@@ -1,22 +1,444 @@
 id: OHD:0001036
 name: 4Y-PSZ zirconia ceramic
-description: A zirconia polycrystalline ceramic dental restoration material that contains the next generation of dental zirconia with the addition of transparent, non-birefringent, cubic-phase stabilized with higher yttrium oxide (of approximately 25% of the cubic phase achieved with 4 mol% of yttrium oxide) with increased translucency in relation to 3Y-TZP for monolithic applications.
+description: 4Y-PSZ zirconia ceramic is a translucent polycrystalline dental zirconia partially stabilized with 4 mol% yttrium oxide (also referred to as 4Y-TZP in some studies). Increasing yttria content while decreasing alumina yields cubic-phase zirconia (which may exceed 50% cubic phase, with ~65 wt% measured in one commercial 4Y-PSZ) that provides higher translucency than 3Y-TZP with reduced mechanical properties. In a systematic review of 78 laboratory studies, 4Y-PSZ had an overall flexural strength of 803 ± 233 MPa, significantly higher than 5Y-PSZ (570 ± 116 MPa). It is sintered for single crowns and three-unit posterior fixed dental prostheses; in a five-year multicenter randomized controlled trial of 4Y-TZP three-unit posterior FDPs, 5-year survival was 94.7% for monolithic and 100% for partially and fully veneered designs, with minor chipping occurring exclusively in veneered groups (33% and 38% vs 0% for monolithic).
+description_evidence:
+- reference: PMID:41366762
+  reference_title: 'Effect of sintering speed and surface treatment on the flexural strength of 3Y-PSZ and 4Y-PSZ zirconia: an in vitro study.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: A total of 160 Bar-shaped specimens were fabricated from 3 mol% and 4 mol% yttria-partially stabilized zirconia (3Y-PSZ and 4Y-PSZ) and sintered using either conventional or speed sintering protocols.
+  explanation: 4 mol% yttria-partially stabilized zirconia (4Y-PSZ) and sintering.
+- reference: PMID:42462803
+  reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: All FDPs were fabricated from 4 mol% Y₂O₃ partially stabilized zirconia (4Y-TZP).
+  explanation: 4 mol% yttrium oxide partially stabilized zirconia, also referred to as 4Y-TZP.
+- reference: PMID:38521694
+  reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: The current approach to improving the translucency of zirconia is to decrease the alumina content while increasing the yttria content. The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties.
+  explanation: Higher yttria and lower alumina increase translucency and cubic phase (>50%) while decreasing mechanical properties; narrative review.
+- reference: PMID:30853208
+  reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size'
+  explanation: Measured ~65 wt% cubic phase in one commercial 4Y-PSZ (Katana STML).
+- reference: PMID:30853208
+  reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The translucency was similar among layers, and also between UTML and STML, which were superior to ML.
+  explanation: 4Y-PSZ (STML) translucency was superior to 3Y-PSZ (ML).
+- reference: PMID:40738693
+  reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: A total of 78 laboratory studies met the inclusion criteria. The overall flexural strength values were significantly higher for 4Y-PSZ (803± 233 MPa) than for 5Y-PSZ materials (570 ± 116 MPa) (P = 0.005).
+  explanation: Pooled laboratory flexural strength of 4Y-PSZ vs 5Y-PSZ.
+- reference: PMID:35840737
+  reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Multi-layer 4Y-TZP crowns in three thicknesses (0.5 mm/1.0 mm/1.5 mm) were sintered by high-speed (Zolid RS) or conventional (Zolid Gen-X) sintering.
+  explanation: Single crowns fabricated from 4Y-TZP and sintered.
+- reference: PMID:42462803
+  reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Survival at 5 years was 94.7% for MONO-FDPs, 100% for FV-FDPs and 100% for PV-FDPs. Technical complications occurred exclusively in PV-FDP (33%) and FV-FDP (38%) groups and consisted of minor, polishable chipping; no chipping or fractures were recorded in MONO-FDPs (0%) with statistically significant difference between MONO-FDP and the other two groups (p ≤ 0.014).
+  explanation: Five-year survival and chipping rates for monolithic, partially veneered, and fully veneered 4Y-TZP three-unit posterior FDPs.
 record_term:
   id: OHD:0001036
   label: 4Y-PSZ zirconia ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- 4Y-PSZ
+- 4Y-TZP
+- 4 mol% yttria-partially stabilized zirconia
+- 4 mol% yttria-stabilized zirconia
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
+composition:
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: Partially stabilized in a mixture of cubic and tetragonal phases. One commercial 4Y-PSZ (Katana STML) contained approximately 65 wt% cubic phase by XRD with a 2.81 ± 0.17 μm average grain size, and a review notes 4Y-PSZ may contain more than 50% cubic phase.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size'
+    explanation: Cubic phase fraction and grain size of Katana STML (4Y-PSZ) by XRD and FE-SEM.
+  - reference: PMID:38521694
+    reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties.
+    explanation: Cubic phase content of 4Y-PSZ as described in a narrative review.
+- name: Yttrium oxide
+  role: STABILIZER
+  proportion: 4 mol%
+  chemical:
+    preferred_term: yttria
+  description: The phase stabilizer at 4 mol% Y2O3, which defines the 4Y-PSZ grade. Yttrium oxide has no ChEBI term, so the chemical is left unbound.
+  evidence:
+  - reference: PMID:41366762
+    reference_title: 'Effect of sintering speed and surface treatment on the flexural strength of 3Y-PSZ and 4Y-PSZ zirconia: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A total of 160 Bar-shaped specimens were fabricated from 3 mol% and 4 mol% yttria-partially stabilized zirconia (3Y-PSZ and 4Y-PSZ) and sintered using either conventional or speed sintering protocols.
+    explanation: 4 mol% yttria stabilizer.
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All FDPs were fabricated from 4 mol% Y₂O₃ partially stabilized zirconia (4Y-TZP).
+    explanation: 4 mol% Y2O3 partially stabilized zirconia.
+clinical_uses:
+- name: Three-unit posterior fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: fixed partial denture restoration
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Monolithic, partially veneered, and fully veneered three-unit posterior FDPs fabricated from 4Y-TZP, evaluated over 5 years in a multicenter RCT and supported by a systematic review under ISO 6872. OHD:0000313 covers fixed partial dentures generally; OHD has no zirconia-specific FDP procedure term.
+  evidence:
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Sixty-four patients requiring three-unit posterior FDPs were randomly allocated to monolithic (MONO-FDP), partially veneered (PV-FDP), or fully veneered (FV-FDP) groups. All FDPs were fabricated from 4 mol% Y₂O₃ partially stabilized zirconia (4Y-TZP).
+    explanation: Clinical RCT of 4Y-TZP three-unit posterior FDPs.
+  - reference: PMID:40738693
+    reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Our findings support the clinical use of 4Y-PSZ for three-unit fixed dental prostheses (FDPs) and 5Y-PSZ for three-unit FDPs in the anterior region based on ISO 6872.
+    explanation: Systematic review conclusion supporting 4Y-PSZ for three-unit FDPs.
+- name: Single crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: monolithic 4Y-PSZ ceramic crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  description: Multi-layer 4Y-TZP crowns evaluated in vitro across 0.5, 1.0, and 1.5 mm thicknesses; authors advise a minimum thickness of 1.0 mm for satisfactory long-term performance. OHD:0000155 covers ceramic crowns generally.
+  evidence:
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: High-speed sintered crowns with a minimum thickness of 1.0 mm showed sufficient mechanical properties to withstand masticatory forces, even after a simulated aging period of 5 years.
+    explanation: 4Y-TZP single crowns at minimum 1.0 mm thickness.
+- name: Double crowns (telescopic prostheses)
+  use_context: PROSTHODONTIC
+  description: Primary and secondary double crowns fabricated from 4Y-PSZ, studied in vitro across taper angles of 2°, 4°, and 6° over 10,000 insertion-removal cycles. No OHD procedure term covers telescopic double crowns.
+  evidence:
+  - reference: PMID:39807467
+    reference_title: Evaluation of Retentive Force and Long-Term Performance of 4 Mol% Yttria Partially Stabilized Zirconia (4Y-PSZ) Double Crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Primary and secondary crowns were fabricated using 4Y-PSZ with taper angles of 2°, 4°, and 6° (n=15).
+    explanation: 4Y-PSZ double crowns, in vitro.
+properties:
+- name: Flexural strength (pooled across laboratory studies)
+  property_type: FLEXURAL_STRENGTH
+  value: 803 ± 233
+  unit: MPa
+  test_method: Pooled across in vitro flexural strength test methods (systematic review of 78 studies)
+  conditions: In vitro; commercially available 4Y-PSZ materials published 2013 to 2025
+  description: Overall mean flexural strength of 4Y-PSZ was significantly higher than 5Y-PSZ (570 ± 116 MPa, P = 0.005). Across the pooled studies, specimen processing, surface treatments, and test methods did not significantly affect 4Y-PSZ strength (P > 0.05), unlike 5Y-PSZ (P < 0.001).
+  evidence:
+  - reference: PMID:40738693
+    reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of 78 laboratory studies met the inclusion criteria. The overall flexural strength values were significantly higher for 4Y-PSZ (803± 233 MPa) than for 5Y-PSZ materials (570 ± 116 MPa) (P = 0.005). Specimen processing, surface treatments, and test methods significantly affected the flexural strength values for 5Y-PSZ (P < 0.001) but not for 4Y-PSZ (P > 0.05).
+    explanation: Pooled flexural strength and sensitivity analysis for 4Y-PSZ.
+- name: Flexural strength response to speed sintering, grinding and cyclic fatigue
+  property_type: FLEXURAL_STRENGTH
+  test_method: Four-point bending (bar specimens, n = 20 per group, before and after 2 million load cycles) and biaxial flexural strength (1.0 and 1.5 mm discs, n = 20)
+  conditions: In vitro; two independent studies (4Y-PSZ bars under conventional vs speed sintering and four surface treatments; Zolid HT+ 4Y-TZP under 1450 °C conventional vs 1570 °C and 1590 °C high-speed sintering)
+  description: Individual studies show protocol-dependent effects. In 4-point bending of bar specimens, speed sintering (p < 0.001), grinding (p < 0.001), and 2 million cyclic loading cycles (p < 0.001) each significantly reduced 4Y-PSZ flexural strength, with polished 4Y-PSZ achieving a Weibull modulus of 12.8. By contrast, in Zolid HT+ discs, biaxial flexural strength remained unchanged after high-speed sintering at 1590 °C.
+  evidence:
+  - reference: PMID:41366762
+    reference_title: 'Effect of sintering speed and surface treatment on the flexural strength of 3Y-PSZ and 4Y-PSZ zirconia: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Speed sintering did not affect 3Y-PSZ (p = 0.10) but significantly decreased the strength of 4Y-PSZ (p < 0.001). After cyclic loading, 3Y-PSZ maintained stable strength (p = 0.082), whereas 4Y-PSZ exhibited a significant reduction (p < 0.001). The highest Weibull modulus values were recorded in polished 4Y-PSZ (12.8) and glass-bead treated 3Y-PSZ (12.9).
+    explanation: Speed sintering and cyclic loading reduced 4Y-PSZ strength in 4-point bending; Weibull modulus 12.8 when polished.
+  - reference: PMID:41366762
+    reference_title: 'Effect of sintering speed and surface treatment on the flexural strength of 3Y-PSZ and 4Y-PSZ zirconia: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Glass bead treatment significantly improved the flexural strength of 3Y-PSZ (p < 0.001), while grinding significantly reduced it in both zirconia types (p < 0.001).
+    explanation: Grinding reduced flexural strength.
+  - reference: PMID:30982619
+    reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: ZD and HT+ showed significantly lower translucency for high-speed sintering protocols (P≤.001), but the biaxial flexural strength remained the same after the high-speed sintering protocol at 1590 °C.
+    explanation: Biaxial flexural strength of Zolid HT+ (4Y-TZP) remained unchanged after high-speed sintering at 1590 °C.
+- name: Translucency and sintering-temperature sensitivity
+  property_type: TRANSLUCENCY
+  test_method: Optical translucency measurement on polished specimens (1.0 to 3.0 mm thicknesses) and multi-layered Katana specimens
+  conditions: In vitro; Katana STML (4Y-PSZ) against ML (3Y-PSZ) and UTML (5Y-PSZ); Zolid HT+ (4Y-TZP) under conventional (1450 °C) vs high-speed (1570 °C and 1590 °C) sintering
+  description: Katana STML (4Y-PSZ) had translucency superior to 3Y-PSZ (ML) and similar to 5Y-PSZ (UTML). In Zolid HT+, high-speed sintering significantly reduced translucency (P ≤ .001) while increasing grain size with final sintering temperature, and translucency decreased with increasing thickness. No numerical translucency values are stated in either abstract.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The translucency was similar among layers, and also between UTML and STML, which were superior to ML.
+    explanation: 4Y-PSZ (STML) translucency relative to 3Y-PSZ (ML) and 5Y-PSZ (UTML).
+  - reference: PMID:30982619
+    reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: ZD and HT+ showed significantly lower translucency for high-speed sintering protocols (P≤.001), but the biaxial flexural strength remained the same after the high-speed sintering protocol at 1590 °C. Grain sizes increased with increasing final sintering temperature for ZI and HT+, whereas translucency generally decreased with increasing material thickness.
+    explanation: High-speed sintering reduced translucency and enlarged grains in Zolid HT+ (4Y-TZP).
+- name: Hydrothermal aging and monoclinic phase stability
+  property_type: OTHER
+  test_method: Water aging at 120 °C for 12 h with XRD; Raman spectrometry after sintering; autoclave aging at 134 °C, 2 bar for 1 and 5 h with biaxial flexural testing
+  conditions: In vitro; Katana STML (4Y-PSZ), Zolid HT+ (4Y-TZP), and a five-zirconia aging study including 4Y-PSZ
+  description: Katana STML (4Y-PSZ) showed no detectable monoclinic phase after water aging at 120 °C for 12 h, unlike 3Y-PSZ (ML). No monoclinic phase was detected in Zolid HT+ after conventional or high-speed sintering. Across five zirconia grades (including 4Y-PSZ), 1 to 5 h autoclave aging at 134 °C produced no significant effect of aging time on biaxial flexural strength (pooled across materials). Recorded as OTHER because PropertyTypeEnum has no phase-stability value.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After water aging at 120 °C for 12 h, greater monoclinic content was found in ML. UTML and STML did not show detectable monoclinic phase.
+    explanation: Resistance of 4Y-PSZ (STML) to low-temperature monoclinic transformation.
+  - reference: PMID:30982619
+    reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No monoclinic phase was detected in any group.
+    explanation: No monoclinic phase detected by Raman spectrometry in Zolid HT+ (4Y-TZP) across sintering protocols.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Statistically significant differences in flexural strength were observed among the materials and the material thicknesses (p < 0.05), while there were no significant differences among the aging times (p > 0.05).
+    explanation: Pooled result across five zirconia grades including 4Y-PSZ, not 4Y-PSZ alone.
+- name: Crown fracture load by thickness and simulated aging
+  property_type: OTHER
+  value: 797.3-1429 (0.5 mm); 2087-2634 (1.0 mm); 2683-3715 (1.5 mm)
+  unit: N
+  test_method: Fracture load test before and after thermomechanical aging (1,200,000 mechanical and 6,000 thermal cycles; n = 16 per subgroup)
+  conditions: In vitro; multi-layer 4Y-TZP crowns (Zolid RS high-speed sintered and Zolid Gen-X conventionally sintered) at 0.5, 1.0, and 1.5 mm wall thickness
+  description: Fracture load of the crown restoration (not intrinsic material strength, so property_type is OTHER) rose significantly with thickness (p < 0.001) and was negatively impacted by aging in most groups (p < 0.001-0.002). High-speed sintered Zolid RS had similar or lower fracture load than conventionally sintered Zolid Gen-X.
+  evidence:
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Both 4Y-TZPs showed an increased FL with an increasing thickness (0.5(797.3-1429 N) < 1.0(2087-2634 N) < 1.5(2683-3715 N)mm; p < 0.001). For most groups, aging negatively impacted FL (p < 0.001-0.002).
+    explanation: Crown fracture load ranges by thickness and effect of aging.
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: High-speed sintered Zolid RS presented similar (p = 0.325-0.633) or reduced (p < 0.001-0.047) FL as Zolid Gen-X.
+    explanation: Comparison between high-speed and conventionally sintered 4Y-TZP crowns.
+- name: Two-body wear of crowns and enamel antagonists
+  property_type: WEAR_RESISTANCE
+  test_method: 3D scanning and superimposition before and after 1,200,000 mechanical and 6,000 thermal cycles (n = 16 per subgroup)
+  conditions: In vitro; multi-layer 4Y-TZP crowns (Zolid RS and Zolid Gen-X) against enamel antagonists
+  description: Material and sintering protocol did not significantly influence two-body wear of either the 4Y-TZP crowns (p = 0.908) or the opposing enamel antagonists (p = 0.059). No numerical wear values are given in the abstract.
+  evidence:
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Material/sintering protocol did not influence 2BW (crowns: p = 0.908, antagonists: p = 0.059).'
+    explanation: Crown and antagonist wear unaffected by material/sintering protocol.
+- name: Retentive force of double crowns over insertion-removal cycles
+  property_type: OTHER
+  value: 10.36 to 5.98 (4° taper); 1.64 to 0.03 (6° taper)
+  unit: N
+  test_method: Retention force measured at 0, 2,500, 5,000, 7,500, and 10,000 insertion-removal cycles after 50 N and 100 N seating loads (n = 15)
+  conditions: In vitro; 4Y-PSZ primary and secondary double crowns at 2°, 4°, and 6° taper angles
+  description: Retention force declined significantly with repeated insertion-removal cycles (p < 0.01), falling from 10.36 N to 5.98 N at 4° taper and from 1.64 N to 0.03 N at 6° taper after 10,000 cycles. Recorded as OTHER because PropertyTypeEnum has no retention-force value.
+  evidence:
+  - reference: PMID:39807467
+    reference_title: Evaluation of Retentive Force and Long-Term Performance of 4 Mol% Yttria Partially Stabilized Zirconia (4Y-PSZ) Double Crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For a taper angle of 4°, the initial retention force of 10.36 N decreased significantly to 5.98 N after 10,000 cycles (p<0.01). For a taper angle of 6°, the initial retention force of 1.64 N dropped to 0.03 N after 10,000 cycles.
+    explanation: Double-crown retention force at baseline and after 10,000 cycles.
+clinical_performance:
+- name: Three-unit posterior monolithic FDPs, 5-year survival
+  measure_type: SURVIVAL_RATE
+  value: '94.7'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Multicenter randomized controlled trial of 64 patients requiring three-unit posterior FDPs (63 evaluated at baseline, 54 at 5 years)
+  comparator: Partially veneered (100%) and fully veneered (100%) 4Y-TZP three-unit posterior FDPs
+  description: All FDPs were fabricated from 4 mol% Y2O3 partially stabilized zirconia (4Y-TZP). No chipping or fractures occurred in the monolithic group (0%).
+  evidence:
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 63 FDPs were evaluated at baseline, 57 at 3 years, and 54 at 5 years. Survival at 5 years was 94.7% for MONO-FDPs, 100% for FV-FDPs and 100% for PV-FDPs.
+    explanation: Five-year survival of monolithic 4Y-TZP FDPs.
+- name: Three-unit posterior partially and fully veneered FDPs, 5-year survival
+  measure_type: SURVIVAL_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Same multicenter randomized controlled trial of 64 patients requiring three-unit posterior 4Y-TZP FDPs (54 evaluated at 5 years)
+  comparator: Monolithic 4Y-TZP three-unit posterior FDPs (94.7%)
+  description: Both partially veneered (PV-FDP) and fully veneered (FV-FDP) 4Y-TZP groups had 100% survival at 5 years, though both experienced minor veneer chipping.
+  evidence:
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Survival at 5 years was 94.7% for MONO-FDPs, 100% for FV-FDPs and 100% for PV-FDPs.
+    explanation: Five-year survival of partially and fully veneered 4Y-TZP FDPs.
+- name: Three-unit posterior FDPs, veneer chipping complication rate
+  measure_type: COMPLICATION_RATE
+  value: 0 (monolithic); 33 (partially veneered); 38 (fully veneered)
+  unit: '%'
+  follow_up_years: 5.0
+  population: Same multicenter randomized controlled trial of 4Y-TZP three-unit posterior FDPs (54 evaluated at 5 years)
+  comparator: Monolithic (0%) vs partially veneered (33%) and fully veneered (38%), p ≤ 0.014
+  description: Technical complications consisted of minor, polishable chipping limited exclusively to the partially and fully veneered groups; no chipping or fractures occurred in monolithic FDPs.
+  evidence:
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Technical complications occurred exclusively in PV-FDP (33%) and FV-FDP (38%) groups and consisted of minor, polishable chipping; no chipping or fractures were recorded in MONO-FDPs (0%) with statistically significant difference between MONO-FDP and the other two groups (p ≤ 0.014).
+    explanation: Chipping rates across the three 4Y-TZP FDP designs.
+adverse_effects:
+- name: Veneer ceramic chipping in veneered 4Y-PSZ FDPs
+  effect_category: MECHANICAL_FAILURE
+  frequency: 33% (partially veneered) and 38% (fully veneered) at 5 years; 0% in monolithic FDPs
+  description: Minor, polishable ceramic chipping occurred in partially and fully veneered 4Y-TZP three-unit posterior FDPs, whereas monolithic 4Y-TZP FDPs had no chipping or fractures over 5 years (p ≤ 0.014).
+  evidence:
+  - reference: PMID:42462803
+    reference_title: 'Clinical performance of monolithic and veneered zirconia three-unit posterior FDPs: A five-year multicenter randomized controlled trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Technical complications occurred exclusively in PV-FDP (33%) and FV-FDP (38%) groups and consisted of minor, polishable chipping; no chipping or fractures were recorded in MONO-FDPs (0%) with statistically significant difference between MONO-FDP and the other two groups (p ≤ 0.014).
+    explanation: Chipping restricted to veneered 4Y-TZP FDPs.
+- name: Fracture and cracking of thin (0.5 mm) monolithic crowns under aging
+  effect_category: MECHANICAL_FAILURE
+  description: In an in vitro aging study of multi-layer 4Y-TZP crowns, five 0.5 mm specimens fractured and four developed cracks during and after simulated 5-year thermomechanical aging; the authors recommend a minimum thickness of 1.0 mm even when manufacturers indicate 0.5 mm.
+  evidence:
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Five 0.5 mm specimens fractured, four showed cracks during and after aging.
+    explanation: Failure of 0.5 mm 4Y-TZP crowns under simulated aging.
+  - reference: PMID:35840737
+    reference_title: Impact of the material and sintering protocol, layer thickness, and thermomechanical aging on the two-body wear and fracture load of 4Y-TZP crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Despite the manufacturer indicating a thickness of 0.5 mm to be suitable for single crowns, a minimum thickness of 1.0 mm should be used to ensure long-term satisfactory results.
+    explanation: Authors' minimum thickness recommendation.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). No brand-level 510(k) was curated here.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+discussions:
+- discussion_id: chebi-term-yttrium-oxide
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: ChEBI lacks a term for yttrium oxide (yttria, Y2O3); searching `yttrium` via `ols:chebi` returns elemental yttrium, cations, chlorides and nitrates, but no oxide. Request a ChEBI term or bind once available.
+  rationale: Yttrium oxide is the defining phase stabilizer of 4Y-PSZ and cannot be bound without a ChEBI term.
+- discussion_id: cubic-phase-range-4y-psz
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - description
+  - composition
+  prompt: OHD's stub definition cited approximately 25% cubic phase for 4Y-PSZ, whereas the primary XRD study read (PMID:30853208) measured ~65 wt% cubic content in Katana STML and the review (PMID:38521694) notes 4Y- and 5Y-PSZ may contain more than 50% cubic phase. A broader XRD comparison across commercial 4Y-PSZ formulations would establish the class range of cubic phase fraction.
+  rationale: OHD's 25% figure was dropped from the description because no source read supported it and the read sources report higher cubic fractions.
+- discussion_id: fracture-toughness-4y-psz
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: No source read this session reports a numerical fracture toughness (K_Ic) value unambiguously attributed to 4Y-PSZ in its abstract (PMID:33267975 used letter codes O, T, ET and HT without mapping them to yttria grades in the abstract). Adding a primary source with explicit 4Y-PSZ K_Ic values would complete the mechanical profile.
+  rationale: Fracture toughness is a key discriminator between 3Y-TZP, 4Y-PSZ and 5Y-PSZ.
+notes: 'Nomenclature. Several cited studies (PMID:30982619, PMID:35840737, PMID:42462803) refer to 4 mol% yttria partially stabilized zirconia as 4Y-TZP rather than 4Y-PSZ; both refer to this material and 4Y-TZP is listed as a synonym.
+
+  Terms. OHD:0000313 (fixed partial denture restoration procedure) and OHD:0000155 (ceramic crown restoration procedure) are broader than 4Y-PSZ; OHD has no zirconia-grade-specific procedures. Yttrium oxide is unbound because ChEBI has no yttrium oxide term (searched `yttrium` via `ols:chebi`).
+
+  Setting. SINTERING and MILLING are kept from the stub; milling is the standard CAD/CAM route for zirconia blanks (PMID:38521694) and sintering is tested directly in PMID:30982619, PMID:35840737 and PMID:41366762.
+
+  Standards. ISO 6872 is included because PMID:40738693 explicitly grounds its 4Y-PSZ three-unit FDP indication in ISO 6872.
+
+  Evidence sources. PMID:38521694 is a narrative review and is marked OTHER. PMID:39164712 reports aging-time non-significance pooled across five zirconia grades including 4Y-PSZ and is marked PARTIAL.
+
+  Regulatory. 21 CFR 872.6660 follows 3Y-TZP zirconia ceramic and Polycrystalline ceramic, with product code EIH re-verified via openFDA on 2026-12-15.'
 parents:
-  - OHD:0001034
+- OHD:0001034
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry 4Y-PSZ_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry 4Y-PSZ_Zirconia_Ceramic.
+- timestamp: '2026-12-15T19:40:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (replacing OHD''s unsourced 25% cubic-phase figure), added synonyms, composition (zirconium dioxide and 4 mol% yttrium oxide), three clinical uses (three-unit posterior FDPs, single crowns, double crowns), seven property entries, three 5-year RCT clinical performance rows, two mechanical adverse effects, 21 CFR 872.6660 regulatory status (EIH verified 2026-12-15), ISO 6872 standard, and three discussions.'
+updated_date: '2026-12-15'
