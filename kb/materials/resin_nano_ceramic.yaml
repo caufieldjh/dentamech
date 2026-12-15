@@ -118,14 +118,14 @@ clinical_uses:
     term:
       id: OHD:0000096
       label: resin inlay restoration procedure
-  description: Chairside CAD/CAM-milled inlays bonded with self-adhesive or multi-step adhesive resin cements. OHD has no resin-nanoceramic-specific inlay term; OHD:0000096 (resin inlay) is bound because commercial RNC blocks are polymer-matrix composites cleared under FDA resin restorative code EBF.
+  description: Chairside CAD/CAM-milled inlays bonded with self-adhesive or universal adhesive/resin cements. OHD has no resin-nanoceramic-specific inlay term; OHD:0000096 (resin inlay) is bound because commercial RNC blocks are polymer-matrix composites cleared under FDA resin restorative code EBF.
   evidence:
   - reference: PMID:35388956
     reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
-    snippet: A total of 70 inlay/onlay restorations made from Cerasmart (GC, Tokyo, Japan) resin nanoceramic blocks using CEREC Omnicam (Sirona Dental, Bensheim, Germany) were placed in 53 patients.
-    explanation: Clinical trial of CAD/CAM resin nanoceramic inlays and onlays.
+    snippet: A total of 70 inlay/onlay restorations made from Cerasmart (GC, Tokyo, Japan) resin nanoceramic blocks using CEREC Omnicam (Sirona Dental, Bensheim, Germany) were placed in 53 patients. The restorations were cemented with RelyX U200 Automix (3M ESPE, Seefeld, Germany) self-adhesive resin cement (RXU) after selective enamel etching or with G-CEM LinkForce (GC, Tokyo, Japan) adhesive resin cement (GCL) in combination with a universal adhesive (G-Premio Bond) in selective etch mode.
+    explanation: Clinical trial of CAD/CAM resin nanoceramic inlays/onlays bonded with self-adhesive or universal adhesive/resin cements.
   - reference: PMID:28552287
     reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
     supports: SUPPORT
@@ -539,4 +539,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, milling, composition (methacrylate matrix and nanoceramic filler), four clinical uses, eight properties, four clinical performance rows, three adverse effects, 21 CFR 872.3690 regulatory status (EBF), two verified FDA-cleared products (Lava Ultimate K110131, CERASMART K133824), ISO 6872, and a composition knowledge-gap discussion.'
+- timestamp: '2026-12-15T21:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: quoted the self-adhesive and universal adhesive/resin cement protocols from PMID:35388956 directly under clinical_uses[0] and aligned description wording.'
 updated_date: '2026-12-15'

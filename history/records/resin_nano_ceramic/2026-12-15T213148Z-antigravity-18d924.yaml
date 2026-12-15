@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_nano_ceramic
+  path: kb/materials/resin_nano_ceramic.yaml
+session:
+  id: 2026-12-15T213148Z-antigravity-18d924
+  timestamp: '2026-12-15T21:31:48Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/117
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  summary: 'Addressed PR #117 review note on resin nano ceramic inlay cements'
+  details: Quoted the RelyX U200 self-adhesive and G-CEM LinkForce / G-Premio Bond universal adhesive/resin
+    cement protocols from PMID:35388956 directly under clinical_uses[0] and aligned description wording.
