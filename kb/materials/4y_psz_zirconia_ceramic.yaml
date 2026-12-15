@@ -24,8 +24,8 @@ description_evidence:
   reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
   supports: SUPPORT
   evidence_source: IN_VITRO
-  snippet: 'STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size'
-  explanation: Measured ~65 wt% cubic phase in one commercial 4Y-PSZ (Katana STML).
+  snippet: 'STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size, and ML: 3Y-PSZ with <50 wt% cubic content and a 0.63 (±0.03) μm average grain size.'
+  explanation: Identifies STML as 4Y-PSZ (~65 wt% cubic phase) and ML as 3Y-PSZ (<50 wt% cubic phase).
 - reference: PMID:30853208
   reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
   supports: SUPPORT
@@ -222,6 +222,12 @@ properties:
   conditions: In vitro; Katana STML (4Y-PSZ) against ML (3Y-PSZ) and UTML (5Y-PSZ); Zolid HT+ (4Y-TZP) under conventional (1450 °C) vs high-speed (1570 °C and 1590 °C) sintering
   description: Katana STML (4Y-PSZ) had translucency superior to 3Y-PSZ (ML) and similar to 5Y-PSZ (UTML). In Zolid HT+, high-speed sintering significantly reduced translucency (P ≤ .001) while increasing grain size with final sintering temperature, and translucency decreased with increasing thickness. No numerical translucency values are stated in either abstract.
   evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content and a 4.05 (±0.85) μm average grain size, STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size, and ML: 3Y-PSZ with <50 wt% cubic content and a 0.63 (±0.03) μm average grain size.'
+    explanation: Identifies UTML as 5Y-PSZ, STML as 4Y-PSZ, and ML as 3Y-PSZ.
   - reference: PMID:30853208
     reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
     supports: SUPPORT
@@ -508,4 +514,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Third-round review fixes and products on PR #116: added PMID:38212154 to quote both milled and 3D-printed 4Y-TZP (supporting MILLING and ADDITIVE_MANUFACTURING) and XRD tetragonal/cubic phases on Zirconium dioxide, and curated products (Ceramill Zolid HT+ white with K171876, Katana STML, 3DMAT).'
+- timestamp: '2026-12-15T20:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Fourth-round review fix on PR #116: expanded PMID:30853208 snippets in description_evidence and the translucency property to quote the identification of ML as 3Y-PSZ and UTML as 5Y-PSZ alongside STML as 4Y-PSZ.'
 updated_date: '2026-12-15'
