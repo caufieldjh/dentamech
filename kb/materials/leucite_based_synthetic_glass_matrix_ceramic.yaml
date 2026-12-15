@@ -257,7 +257,13 @@ properties:
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: IPS e.max CAD showed the highest FS, which was significantly greater than that of both Celtra Duo and IPS Empress CAD. The combination of polishing and glazing surface treatment resulted in significantly higher flexural strength than polishing alone for all three materials tested.
-    explanation: Comparison against lithium disilicate and ZLS, and effect of polishing plus glazing.
+    explanation: Comparison against lithium disilicate and effect of polishing plus glazing.
+  - reference: PMID:33940666
+    reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For each surface treatment, Celtra Duo showed significantly lower flexural strength than IPS e.max CAD. However, it displayed higher flexural strength than IPS Empress CAD, although the difference was only significant for glazing and the combination of polishing and glazing.
+    explanation: Significant difference between Celtra Duo and IPS Empress CAD only for glazing and polishing plus glazing.
 - name: Fracture toughness
   property_type: FRACTURE_TOUGHNESS
   value: 1.063 to 1.225 (three pressable brands; see note on abstract unit)
@@ -533,4 +539,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Third-round review fix and products on PR #116: scoped the lithium disilicate flexural-strength comparison in description to the CAD/CAM block (matching PMID:33940666), and curated products (IPS Empress with K913372, IPS Empress CAD).'
+- timestamp: '2026-12-15T20:46:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Fifth-round review fix on PR #116: added the PMID:33940666 sentence quoting that Celtra Duo had significantly higher flexural strength than IPS Empress CAD only for glazing and polishing plus glazing.'
 updated_date: '2026-12-15'

@@ -194,6 +194,12 @@ properties:
     reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
     supports: SUPPORT
     evidence_source: IN_VITRO
+    snippet: a 4 mol% yttria-stabilized tetragonal zirconia polycrystal (4Y-TZP), Zolid HT+ (n=150)-and 5 thicknesses (1.0, 1.5, 2.0, 2.5, and 3.0 mm; n=30) were sintered according to 2 high-speed sintering protocols (final temperature 1570 °C and 1590 °C; n=10) and a reference sintering protocol (1450 °C; n=10).
+    explanation: Identifies Zolid HT+ as 4Y-TZP and states the conventional (1450 °C) and high-speed (1570 °C, 1590 °C) sintering protocols.
+  - reference: PMID:30982619
+    reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
     snippet: ZD and HT+ showed significantly lower translucency for high-speed sintering protocols (P≤.001), but the biaxial flexural strength remained the same after the high-speed sintering protocol at 1590 °C.
     explanation: Biaxial flexural strength of Zolid HT+ (4Y-TZP) remained unchanged after high-speed sintering at 1590 °C.
 - name: Biaxial flexural strength, 3D-printed vs milled 4Y-TZP
@@ -234,6 +240,12 @@ properties:
     evidence_source: IN_VITRO
     snippet: The translucency was similar among layers, and also between UTML and STML, which were superior to ML.
     explanation: 4Y-PSZ (STML) translucency relative to 3Y-PSZ (ML) and 5Y-PSZ (UTML).
+  - reference: PMID:30982619
+    reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: a 4 mol% yttria-stabilized tetragonal zirconia polycrystal (4Y-TZP), Zolid HT+ (n=150)-and 5 thicknesses (1.0, 1.5, 2.0, 2.5, and 3.0 mm; n=30) were sintered according to 2 high-speed sintering protocols (final temperature 1570 °C and 1590 °C; n=10) and a reference sintering protocol (1450 °C; n=10).
+    explanation: Specimen thicknesses (1.0 to 3.0 mm) and conventional (1450 °C) vs high-speed (1570 °C, 1590 °C) sintering protocols for Zolid HT+ (4Y-TZP).
   - reference: PMID:30982619
     reference_title: Impact of high-speed sintering on translucency, phase content, grain sizes, and flexural strength of 3Y-TZP and 4Y-TZP zirconia materials.
     supports: SUPPORT
@@ -520,4 +532,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Fourth-round review fix on PR #116: expanded PMID:30853208 snippets in description_evidence and the translucency property to quote the identification of ML as 3Y-PSZ and UTML as 5Y-PSZ alongside STML as 4Y-PSZ.'
+- timestamp: '2026-12-15T20:46:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Fifth-round review fix on PR #116: added the PMID:30982619 protocol sentence quoting all three sintering temperatures (1450 °C, 1570 °C, 1590 °C) and specimen thicknesses (1.0 to 3.0 mm) to both the speed-sintering flexural strength and translucency properties.'
 updated_date: '2026-12-15'
