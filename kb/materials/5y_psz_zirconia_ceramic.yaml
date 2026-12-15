@@ -160,16 +160,6 @@ clinical_uses:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: Our findings support the clinical use of 4Y-PSZ for three-unit fixed dental prostheses (FDPs) and 5Y-PSZ for three-unit FDPs in the anterior region based on ISO 6872.
     explanation: Anterior three-unit FDP indication under ISO 6872.
-- name: Translucent top layers of multilayer CAD/CAM disks
-  use_context: INDIRECT_RESTORATION
-  description: Combined with more fracture-resistant 3Y-TZP at the bottom layers of multilayer CAD/CAM zirconia disks.
-  evidence:
-  - reference: PMID:38521694
-    reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
-    supports: SUPPORT
-    evidence_source: OTHER
-    snippet: The market trend for zirconia is the production of CAD/CAM disks containing more fracture resistant 3Y-TZP at the bottom layers and more translucent 5Y-PSZ at the top.
-    explanation: Multilayer disk architecture; narrative review.
 properties:
 - name: Flexural strength (pooled across laboratory studies)
   property_type: FLEXURAL_STRENGTH
@@ -462,4 +452,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 review note: broadened clinical_uses[0].anatomical_site from UBERON:0018578 (lower first secondary molar tooth) to UBERON:0003655 (molar tooth) so it fits both PMID:41219104 (mandibular first molars) and PMID:39138093 (first molars, arch unspecified).'
+- timestamp: '2026-12-15T22:02:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 third-review note: removed multilayer CAD/CAM disk top-layer layout from clinical_uses (kept in description and description_evidence from PMID:38521694, as disk layering is a product layout rather than a clinical use).'
 updated_date: '2026-12-15'
