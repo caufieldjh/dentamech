@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: fluorapatite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/fluorapatite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T225617Z-antigravity-9077ba
+  timestamp: '2026-12-15T22:56:17Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - properties
+  summary: 'PR #118 third-review notes: dropped unquoted ''and other substructures'' and split FRACTURE_TOUGHNESS
+    and ELASTIC_MODULUS property rows'
+  details: Dropped unquoted 'and other substructures' from description so it covers zirconia substructures
+    matching cited sources, and split relative fracture toughness (FRACTURE_TOUGHNESS) and elastic modulus
+    (ELASTIC_MODULUS) from the FLEXURAL_STRENGTH row into dedicated PropertyTypeEnum rows backed by PMID:28595102.

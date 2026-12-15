@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: fluorapatite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/fluorapatite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T224038Z-antigravity-95d8c1
+  timestamp: '2026-12-15T22:40:38Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - synonyms
+  - composition
+  - clinical_uses
+  - notes
+  summary: 'Addressed PR #118 review notes on veneer procedure binding and IPS d.SIGN co-phase overlap'
+  details: Unbound OHD:0000046 on clinical_uses[2] because PMID:40004327 does not distinguish laminate
+    veneers from framework veneering layers, dropped the overlapping fluorapatite-leucite synonym, marked
+    the leucite co-phase composition row PARTIAL, and explained the IPS d.SIGN co-phase overlap with leucite_based_synthetic_glass_matrix_ceramic.yaml
+    in notes.

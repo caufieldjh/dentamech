@@ -1,0 +1,35 @@
+history_version: 1
+target:
+  kind: record
+  slug: gold_foil
+  path: kb/materials/gold_foil.yaml
+session:
+  id: 2026-12-15T224037Z-antigravity-ec5e3e
+  timestamp: '2026-12-15T22:40:37Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - products
+  - discussions
+  - notes
+  summary: 'Addressed PR #118 review warnings on gold foil scope and PMID:8415167 denominators'
+  details: Separated PMID:8415167 populations (n=265 placement reasons, n=875 in-situ ages, unstated denominator
+    for replacement reasons), narrowed synonyms and products to gold foil only (removing Goldent, E-Z
+    Gold, and Stopfgold from products and removing broader direct-gold synonyms), and marked powdered,
+    granular, and unspecified compacted-gold evidence PARTIAL.

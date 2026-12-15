@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_toughened_alumina_ceramic
+  path: kb/materials/zirconia_toughened_alumina_ceramic.yaml
+session:
+  id: 2026-12-15T225616Z-antigravity-b1d253
+  timestamp: '2026-12-15T22:56:16Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - synonyms
+  - clinical_uses
+  - properties
+  - notes
+  summary: 'PR #118 third-review fixes: dropped glass-infiltrated synonym, pooled PMID:24902400 flexural
+    strength, and unattributed RBFDP resin-cement phrasing'
+  details: Removed synonym 'zirconia-reinforced alumina ceramic' (used in cited literature for glass-infiltrated
+    In-Ceram Zirconia), removed pooled PMID:24902400 three-point bending range across In-Ceram Spinell/Alumina/Zirconia
+    from properties[0] and notes (logged as REJECT in curation/paper_log.tsv), and removed unattributed
+    resin-cement phrasing from clinical_uses[2].

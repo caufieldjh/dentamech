@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: gold_foil
+  path: kb/materials/gold_foil.yaml
+session:
+  id: 2026-12-15T230307Z-antigravity-7214f2
+  timestamp: '2026-12-15T23:03:07Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - products
+  summary: 'PR #118 fourth-review note: replaced synthetic semicolons in K022206 PDF evidence snippet
+    with ellipses'
+  details: Replaced synthetic semicolons joining separate header lines in products[0].submissions[0].evidence[1].snippet
+    with ellipses so every quoted span matches the FDA K022206 clearance letter and Indications for Use
+    PDF verbatim.

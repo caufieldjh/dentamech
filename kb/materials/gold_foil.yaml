@@ -1,21 +1,356 @@
 id: OHD:0000034
 name: Gold foil
-description: A metal dental restoration material in which the principal ingredient is gold.
+description: Gold foil is a direct-filling metallic dental restoration material consisting of pure gold compacted by cold working (condensation) directly into prepared tooth cavities. Compacted gold foil exhibits long-term microstructural stability—annealing kinetics between 100 and 300 °C indicate a 50% recrystallization time exceeding 100 years—and compacted gold demonstrated minimal marginal leakage alongside high-copper amalgam in Class V cavities in vitro. In a practice survey, 875 compacted gold restorations in situ had median and mean ages of approximately 17 and 18 years; in the same survey, 265 compacted gold placements were mainly for primary caries (40%), failed compacted gold (26%), replacing other restorations (18%), and repairing cast margins (16%), while inclusion into larger restorations (29%) and secondary caries (21%) were the leading reasons for replacement (replacement-sample size not stated in the abstract). In a human premolar study of related hand-condensed powdered direct gold (Goldent), unlined restorations provoked pulpal reactions attributed to microleakage, whereas cavity lining prevented pulpal damage and the gold material per se did not seriously affect pulpal tissue.
+description_evidence:
+- reference: PMID:8957914
+  reference_title: 'E-Z Gold: the new Goldent.'
+  supports: PARTIAL
+  evidence_source: OTHER
+  snippet: 'It is a mixture of pure gold powder and wax (less than 0.01% organic wax), wrapped in gold foil introduced to the dental profession in the late 1980s, and similar metallurgically to gold foil and powdered gold (Goldent) in that, when properly and thoroughly compacted, it has comparable properties: inertness (biocompatibility) and permanence.'
+  explanation: Notes metallurgical similarity of gold-foil-wrapped powdered gold (E-Z Gold, Goldent) to pure gold foil (marked PARTIAL because the paper focuses on powdered direct gold rather than foil alone).
+- reference: PMID:267102
+  reference_title: Recrystallization of compacted gold foil specimens.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Gold foil specimens were compacted by a technique commonly used in preparing dental restorations. Their recrystallization behavior for temperatures between 100 and 300 C was followed by the associated decrease in hardness, discontinuous increase in grain size, and disappearance of X-ray line broadening. ... indicating a recrystallization time greater than 100 years.
+  explanation: Compaction by cold working and >100-year recrystallization stability of compacted gold foil.
+- reference: PMID:6997471
+  reference_title: Marginal leakage of compacted gold, composite resin, and high-copper amalgam restorations.
+  supports: PARTIAL
+  evidence_source: IN_VITRO
+  snippet: Amalgam and compacted gold were found to have the least marginal leakage in Class V cavities. ... High-copper amalgam and compacted gold are the materials of choice for Class V restorations when esthetics are not of primary concern.
+  explanation: Minimal marginal leakage of compacted gold in Class V cavities (marked PARTIAL because the abstract says compacted gold without specifying foil vs powdered gold).
+- reference: PMID:8415167
+  reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+  supports: PARTIAL
+  evidence_source: HUMAN_CLINICAL
+  snippet: The main reasons for the placement of compacted gold restorations (n = 265) were treatment of primary caries (40%), failure of an existing compacted gold restoration (26%), removal of another type of restoration (18%), and repair of a defective margin of a casting (16%). The main reasons for replacement of compacted gold restorations were inclusion into larger restorations (29%) and secondary caries (21%). ... The ages of 2564 gold restorations in situ, 1689 castings, and 875 compacted gold restorations were recorded. The median and mean ages for gold castings were about 15 and 16 years and for compacted gold restorations about 17 and 18 years.
+  explanation: Placement reasons (n = 265), replacement reasons (denominator not stated), and in-situ ages (n = 875) for compacted gold restorations (marked PARTIAL because compacted gold may include non-foil direct gold forms).
+- reference: PMID:8456254
+  reference_title: Human pulpal response to direct filling gold restorations.
+  supports: PARTIAL
+  evidence_source: HUMAN_CLINICAL
+  snippet: Class V cavities were prepared in 47 caries-free premolars ... A powdered gold filling material, Goldent, which can be hand condensed, was used for direct fillings. ... only in Group B, i.e. when the cavity was filled with Goldent, was the risk of a pulpal reaction obvious, although the material per se (Group D) did not influence the pulpal tissue to any serious degree. Probably the Goldent material cannot provide a marginal seal tight enough to prevent microleakage, allowing microorganisms to give rise to pulp damage and inflammation. In those cases where the cavity had been isolated with Tubulitec liner before the gold restoration was made, the pulp was effectively protected from damage caused by microorganisms.
+  explanation: Human premolar pulpal response tested on powdered direct gold (Goldent) rather than pure gold foil (so PARTIAL).
 record_term:
   id: OHD:0000034
   label: gold foil dental restoration material
 category: METAL
+synonyms:
+- compacted gold foil
 setting_mechanisms:
-  - COLD_WORKING
+- COLD_WORKING
+composition:
+- name: Gold
+  role: MATRIX
+  chemical:
+    preferred_term: gold
+    term:
+      id: CHEBI:29287
+      label: gold atom
+  description: Pure elemental gold in foil form compacted into a coherent metallic mass by cold working. Bound to CHEBI:29287 (gold atom) consistently with metal.yaml, noble_metal.yaml, and high_noble_metal.yaml. Exact fineness/purity percentage is not stated in read abstracts.
+  evidence:
+  - reference: PMID:267102
+    reference_title: Recrystallization of compacted gold foil specimens.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Gold foil specimens were compacted by a technique commonly used in preparing dental restorations.
+    explanation: Compacted gold foil dental restoration material.
+  - reference: PMID:8957914
+    reference_title: 'E-Z Gold: the new Goldent.'
+    supports: PARTIAL
+    evidence_source: OTHER
+    snippet: It is a mixture of pure gold powder and wax (less than 0.01% organic wax), wrapped in gold foil ... similar metallurgically to gold foil and powdered gold (Goldent)
+    explanation: Notes metallurgical similarity of pure gold powder wrapped in gold foil to gold foil (narrative report on powdered gold, so PARTIAL / OTHER).
+clinical_uses:
+- name: Direct compacted gold restorations (primary caries, replacement, and casting margin repair)
+  use_context: DIRECT_RESTORATION
+  procedure:
+    preferred_term: gold foil filling
+    term:
+      id: OHD:0000039
+      label: gold filling restoration procedure
+  anatomical_site:
+    preferred_term: tooth
+    term:
+      id: UBERON:0001091
+      label: calcareous tooth
+  description: Direct metallic restorations compacted in prepared cavities for primary caries (40% of 265 surveyed compacted gold placements), replacement of failed compacted gold (26%) or other restorations (18%), and repair of defective margins of cast restorations (16%). Placing gold foils is best learned in an operating study club with an experienced mentor and is rarely taught in dental schools.
+  evidence:
+  - reference: PMID:8415167
+    reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reasons for the placement of compacted gold restorations (n = 265) were treatment of primary caries (40%), failure of an existing compacted gold restoration (26%), removal of another type of restoration (18%), and repair of a defective margin of a casting (16%).
+    explanation: Clinical placement indications across 265 compacted gold restorations (marked PARTIAL because compacted gold includes foil and related direct-gold forms).
+  - reference: PMID:19552358
+    reference_title: The use of direct gold in restorative dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Placing gold foils is best learned in an operating study club environment with an experienced mentor. The technique is rarely (if ever) taught in any dental school, although a few schools have electives that expose students to this classic method of operative dentistry.
+    explanation: Clinical training context and limited contemporary dental-school instruction (narrative article, so OTHER).
+- name: Direct Class V restorations
+  use_context: DIRECT_RESTORATION
+  procedure:
+    preferred_term: gold foil filling
+    term:
+      id: OHD:0000039
+      label: gold filling restoration procedure
+  anatomical_site:
+    preferred_term: tooth
+    term:
+      id: UBERON:0001091
+      label: calcareous tooth
+  description: Direct Class V cavity restorations when esthetics are not of primary concern, where compacted gold showed minimal marginal leakage in vitro alongside high-copper amalgam, and hand-condensed powdered direct gold (Goldent) was evaluated with and without cavity liners in human premolars.
+  evidence:
+  - reference: PMID:6997471
+    reference_title: Marginal leakage of compacted gold, composite resin, and high-copper amalgam restorations.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: High-copper amalgam and compacted gold are the materials of choice for Class V restorations when esthetics are not of primary concern.
+    explanation: Class V restorative indication for compacted gold (marked PARTIAL because foil vs powdered gold is not specified in the abstract).
+  - reference: PMID:8456254
+    reference_title: Human pulpal response to direct filling gold restorations.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Class V cavities were prepared in 47 caries-free premolars intended to be extracted for orthodontic reasons. A powdered gold filling material, Goldent, which can be hand condensed, was used for direct fillings.
+    explanation: Class V human premolar direct restorations using powdered gold (Goldent) rather than pure foil (so PARTIAL).
+properties:
+- name: Recrystallization stability of compacted gold foil
+  property_type: OTHER
+  value: '>100 (50% recrystallization time)'
+  unit: years
+  test_method: Isothermal annealing between 100 and 300 °C monitored by hardness decrease, grain-size increase, and X-ray diffraction line broadening
+  conditions: In vitro; compacted gold foil specimens prepared by dental restorative compaction technique
+  description: Empirical kinetics for 50% recrystallization time t (minutes) vs annealing temperature T (K) followed log10 t = -12.3 + 6.5 × 1,000/T, indicating a recrystallization time greater than 100 years (long-term stability of the cold-worked, work-hardened state). Recorded as OTHER because PropertyTypeEnum has no recrystallization or microstructural-stability value.
+  evidence:
+  - reference: PMID:267102
+    reference_title: Recrystallization of compacted gold foil specimens.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Gold foil specimens were compacted by a technique commonly used in preparing dental restorations. Their recrystallization behavior for temperatures between 100 and 300 C was followed by the associated decrease in hardness, discontinuous increase in grain size, and disappearance of X-ray line broadening. The empirical dependence of time, t, (in minutes) for 50% recrystallization on annealing temperature (in K), T, is approximately log10 t=-12.3+6.5X1,000/T, indicating a recrystallization time greater than 100 years.
+    explanation: Annealing kinetics showing >100-year recrystallization stability of cold-worked gold foil.
+- name: Marginal leakage in Class V cavities (compacted gold)
+  property_type: OTHER
+  value: least marginal leakage alongside high-copper amalgam
+  conditions: In vitro; Class V cavities comparing compacted gold, high-copper amalgam, and composite resin with and without acid etching
+  description: Compacted gold and high-copper amalgam showed the least marginal leakage in Class V cavities, outperforming unetched composite resin (acid-etched composite resin performed at an acceptable level). Recorded as OTHER because PropertyTypeEnum has no marginal-leakage value; marked PARTIAL because the abstract says compacted gold without specifying gold foil specifically.
+  evidence:
+  - reference: PMID:6997471
+    reference_title: Marginal leakage of compacted gold, composite resin, and high-copper amalgam restorations.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Amalgam and compacted gold were found to have the least marginal leakage in Class V cavities. Composite resin with acid etching performed at an acceptable level. Without acid etching the marginal seal was unsatisfactory.
+    explanation: Minimal Class V marginal leakage for compacted gold (form of compacted gold not specified, so PARTIAL).
+- name: Shear strength relative to granular direct gold (Stopfgold)
+  property_type: OTHER
+  value: lower than Stopfgold (Stopfgold reported 50% higher shear strength than gold foil)
+  description: A descriptive report on Stopfgold (a granular direct gold introduced in 1989) states a 50% increase in shear strength compared to gold foil, without reporting numerical MPa values or laboratory test conditions in the abstract. Recorded as OTHER because PropertyTypeEnum has no shear strength value; marked PARTIAL because it is an indirect narrative comparison from a product report on granular gold.
+  evidence:
+  - reference: PMID:8183727
+    reference_title: 'Stopfgold: a new direct filling gold.'
+    supports: PARTIAL
+    evidence_source: OTHER
+    snippet: A new direct gold material that is considerably different from other direct golds has been available since 1989. The advantages of this material are that the final restoration exhibits greater density than other forms of granular gold and has a 50% increase in shear strength when compared to gold foil.
+    explanation: Narrative shear-strength comparison of granular Stopfgold against gold foil without laboratory data in abstract (so PARTIAL / OTHER).
+- name: Pulpal biocompatibility (powdered direct gold, Goldent)
+  property_type: BIOCOMPATIBILITY
+  test_method: Histological examination of human premolars extracted 1 to 200 days after Class V restoration
+  conditions: In vivo; 47 caries-free human premolars restored with hand-condensed powdered direct gold (Goldent) alone (Group B), lined with Tubulitec (Group C), or sealed with IRM (Group D)
+  description: Powdered direct filling gold (Goldent) per se did not seriously affect pulpal tissue when sealed with IRM (Group D), and lining cavities with Tubulitec (Group C) protected the pulp; however, unlined Goldent alone (Group B) carried an obvious risk of pulpal inflammation attributed to microleakage of microorganisms. Marked PARTIAL because the trial tested powdered gold (Goldent) rather than pure gold foil.
+  evidence:
+  - reference: PMID:8456254
+    reference_title: Human pulpal response to direct filling gold restorations.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Class V cavities were prepared in 47 caries-free premolars intended to be extracted for orthodontic reasons. A powdered gold filling material, Goldent, which can be hand condensed, was used for direct fillings. The following test groups were used: (A) cavity preparation, no filling, (B) cavity filled with Goldent only, (C) cavity lined with Tubulitec and filled with Goldent, (D) cavity with Goldent filling, sealed with IRM, and (E) positive and negative controls. The teeth were extracted after 1-200 days and the pulpal response was histologically examined.'
+    explanation: Human histological trial design on powdered direct gold (Goldent) rather than pure gold foil (so PARTIAL).
+  - reference: PMID:8456254
+    reference_title: Human pulpal response to direct filling gold restorations.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The results revealed that only in Group B, i.e. when the cavity was filled with Goldent, was the risk of a pulpal reaction obvious, although the material per se (Group D) did not influence the pulpal tissue to any serious degree. Probably the Goldent material cannot provide a marginal seal tight enough to prevent microleakage, allowing microorganisms to give rise to pulp damage and inflammation. In those cases where the cavity had been isolated with Tubulitec liner before the gold restoration was made, the pulp was effectively protected from damage caused by microorganisms.
+    explanation: Pulpal biocompatibility and microleakage results for powdered gold (Goldent) rather than pure gold foil (so PARTIAL).
+clinical_performance:
+- name: Cross-sectional age of compacted gold restorations in situ
+  measure_type: OTHER
+  value: ~17 (median); ~18 (mean)
+  unit: years
+  population: Practice survey of 875 compacted gold restorations in situ (out of 2,564 gold restorations surveyed alongside 1,689 gold castings)
+  comparator: Cast gold restorations (~15 years median, ~16 years mean)
+  description: Cross-sectional in-situ ages (not prospective Kaplan-Meier survival, so measure_type is OTHER) averaged ~18 years (median ~17 years) for 875 compacted gold restorations in situ. Separately, across 111 failed cast and compacted gold restorations combined, mean age at failure was ~18.5 years (range 5-41 years). Marked PARTIAL because compacted gold may include non-foil direct golds and the failure-age sample pools castings and compacted gold.
+  evidence:
+  - reference: PMID:8415167
+    reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The ages of 2564 gold restorations in situ, 1689 castings, and 875 compacted gold restorations were recorded. The median and mean ages for gold castings were about 15 and 16 years and for compacted gold restorations about 17 and 18 years.
+    explanation: Cross-sectional median and mean in-situ ages of 875 compacted gold restorations (compacted gold encompasses foil and other direct-gold forms, so PARTIAL).
+  - reference: PMID:8415167
+    reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The longevity of failed gold restorations was recorded for 111 restorations. The mean age for failed cast and compacted gold restorations was about 18.5 years (range 5-41 years).
+    explanation: Mean age at failure pooled across cast and compacted gold restorations (not gold foil alone, so PARTIAL).
+- name: Reasons for replacement of compacted gold restorations
+  measure_type: OTHER
+  value: 29% inclusion into larger restorations; 21% secondary caries
+  population: Replaced compacted gold restorations in a multi-practice survey (denominator for replacement reasons not stated in the abstract; 265 compacted gold restorations were surveyed for placement reasons)
+  description: In a multi-practice survey of gold restorations, inclusion into larger restorations (29%) and secondary caries (21%) were the main reasons for replacement of compacted gold restorations (the abstract reports n = 265 for placement reasons but does not state the replacement-sample denominator). Recorded as OTHER rather than COMPLICATION_RATE because these percentages are a breakdown of replacement reasons with no overall failure-rate denominator. Marked PARTIAL because compacted gold encompasses foil and other direct-gold forms.
+  evidence:
+  - reference: PMID:8415167
+    reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reasons for the placement of compacted gold restorations (n = 265) were treatment of primary caries (40%), failure of an existing compacted gold restoration (26%), removal of another type of restoration (18%), and repair of a defective margin of a casting (16%). The main reasons for replacement of compacted gold restorations were inclusion into larger restorations (29%) and secondary caries (21%).
+    explanation: Surveyed replacement reasons for compacted gold restorations (denominator not stated; compacted gold not restricted to foil alone, so PARTIAL).
+adverse_effects:
+- name: Secondary caries
+  effect_category: SECONDARY_CARIES
+  effect_term:
+    preferred_term: carious teeth
+    term:
+      id: HP:0000670
+      label: Carious teeth
+  frequency: 21% of replaced compacted gold restorations (denominator not stated in PMID:8415167)
+  description: Second leading reason for replacement of compacted gold restorations (21%) in a multi-practice survey (replacement-sample denominator not stated in the abstract; marked PARTIAL because compacted gold encompasses foil and related direct-gold forms).
+  evidence:
+  - reference: PMID:8415167
+    reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The main reasons for replacement of compacted gold restorations were inclusion into larger restorations (29%) and secondary caries (21%).
+    explanation: Secondary caries accounted for 21% of compacted gold replacements (compacted gold not restricted to foil alone, so PARTIAL).
+- name: Pulpal inflammation in unlined powdered gold restorations (Goldent)
+  effect_category: PULPAL_RESPONSE
+  description: Unlined Class V restorations placed with hand-condensed powdered direct gold (Goldent) produced obvious histological pulpal reactions in human premolars over 1 to 200 days, attributed to bacterial microleakage rather than direct toxicity of gold; lining cavities with Tubulitec effectively prevented pulpal damage. Marked PARTIAL because the study tested powdered gold (Goldent) rather than pure gold foil.
+  evidence:
+  - reference: PMID:8456254
+    reference_title: Human pulpal response to direct filling gold restorations.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The results revealed that only in Group B, i.e. when the cavity was filled with Goldent, was the risk of a pulpal reaction obvious, although the material per se (Group D) did not influence the pulpal tissue to any serious degree. Probably the Goldent material cannot provide a marginal seal tight enough to prevent microleakage, allowing microorganisms to give rise to pulp damage and inflammation. In those cases where the cavity had been isolated with Tubulitec liner before the gold restoration was made, the pulp was effectively protected from damage caused by microorganisms.
+    explanation: Microleakage-driven pulpal inflammation under unlined powdered gold (Goldent) rather than pure gold foil (so PARTIAL).
+regulatory_status:
+- agency: FDA
+  status: EXEMPT
+  regulation_number: '872.3060'
+  regulation_title: Noble metal alloy
+  device_class: CLASS_II
+  product_codes:
+  - EJT
+  pathways:
+  - EXEMPT_510K
+  special_controls:
+  - 'Class II Special Controls Guidance Document: Dental Noble Metal Alloys'
+  identification: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+  approved_uses:
+  - name: Fabrication of cast or porcelain-fused-to-metal crown and bridge restorations
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3060
+  notes: FDA classifies direct-filling pure gold foil under 21 CFR 872.3060 (product code EJT, Alloy, Gold-Based Noble Metal) even though paragraph (a) describes noble metal alloys for cast and porcelain-fused-to-metal crown and bridge restorations rather than direct-filling pure gold. This classification is established directly from FDA's official August 29, 2002 510(k) clearance letter and summary for Jensen Gold Foil (K022206, https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf, clearing pure gold direct filling gold foil for Class I, Class V, Class VI, and pit preparations under 21 CFR 872.3060 / EJT, citing predicate EZ Gold K915626 and pre-amendment Williams Gold Foil) and current openFDA registration listing (Jensen Industries, Inc., Gold Foil, EJT/872.3060, verified 2026-12-15). Under current paragraph (b) (69 FR 51766, Aug. 23, 2004), 872.3060 devices are Class II (special controls) and 510(k)-exempt subject to 872.9 (EJS [other noble metal alloy] and EIT [rapid wax applicator] are excluded here).
+  evidence:
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: '(b) Classification. Class II (special controls). The special control for these devices is FDA''s “Class II Special Controls Guidance Document: Dental Noble Metal Alloys.” The devices are exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.'
+    explanation: Classification paragraph (b), Class II with special controls and 510(k) exemption subject to 872.9.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EJT%22
+    reference_title: FDA Product Classification Database via openFDA, product code EJT
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Alloy, Gold-Based Noble Metal
+    explanation: Device name for EJT (class 2, submission_type_id 4 [510(k) exempt], regulation 872.3060), verified via openFDA on 2026-12-15.
+products:
+- name: Jensen Gold Foil
+  manufacturer: Jensen Industries, Inc.
+  description: Commercial dental gold foil cleared by FDA under K022206 (2002-08-29, product code EJT, regulation 872.3060) prior to the August 2004 510(k) exemption for 21 CFR 872.3060.
+  submissions:
+  - agency: FDA
+    submission_number: K022206
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2002-08-29'
+    product_code: EJT
+    regulation_number: '872.3060'
+    indications_for_use: Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.
+    source_url: https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K022206
+      reference_title: FDA 510(k) database via openFDA, K022206
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: JENSEN GOLD FOIL
+      explanation: Device name of K022206; applicant Jensen Industries, Inc., decision date 2002-08-29, Substantially Equivalent, product code EJT, regulation 872.3060. Verified via openFDA on 2026-12-15.
+    - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf
+      reference_title: FDA 510(k) Summary and Clearance Letter, K022206 (Jensen Gold Foil)
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: 'Trade/Device Name: Jensen Gold Foil ... Regulation Number: 21 CFR 872.3060 ... Product Code: EJT ... Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.'
+      explanation: Official FDA August 29, 2002 clearance letter and Indications for Use statement confirming direct-filling pure gold foil under 21 CFR 872.3060 / EJT (verified 2026-12-15).
+discussions:
+- discussion_id: gold-foil-mechanical-values-and-purity
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  - clinical_performance
+  prompt: No source read this session states the exact gold purity specification (e.g., 99.99% Au), Knoop or Brinell hardness, compacted density (g/cm^3), tensile strength, or shear strength in MPa of compacted gold foil, nor prospective Kaplan-Meier clinical survival rates or pulpal-response data specifically on pure gold foil (PMID:8456254 tested powdered gold Goldent, and PMID:8415167 reported cross-sectional compacted-gold ages). Full-text operative dentistry material studies or ADA/ANSI specification data would fill these gaps.
+  rationale: Numerical purity, hardness, density, strength, and gold-foil-specific clinical/pulpal figures cannot be recorded without a quotable source.
+notes: 'Scope (gold foil vs broader direct-filling golds). OHD:0000034 specifically names gold foil. Broader direct-gold forms—powdered gold wrapped in foil (Goldent, E-Z Gold) and granular direct gold (Stopfgold)—are not listed as products or synonyms of gold foil. Because OHD has no separate terms for powdered or granular direct gold, evidence from powdered gold (PMID:8456254, PMID:8957914), granular gold (PMID:8183727), and unspecified compacted gold (PMID:6997471, PMID:8415167) is retained with supports: PARTIAL.
+
+  Terms. CHEBI:29287 (gold atom) is bound consistently with metal.yaml, noble_metal.yaml, and high_noble_metal.yaml. OHD:0000039 (gold filling restoration procedure) is the exact OHD procedure for direct gold restorations.
+
+  Regulatory pathway. FDA classifies direct-filling pure gold foil under 21 CFR 872.3060 (EJT), an alloy regulation whose identification paragraph (a) describes cast and PFM alloys rather than direct-filling gold foil. This placement is confirmed directly by FDA''s August 29, 2002 K022206 clearance letter and Indications for Use statement (https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf) and openFDA device listing. The class-level status is EXEMPT (EXEMPT_510K) reflecting the August 2004 amendment (69 FR 51766), whereas K022206 records the earlier 2002 510(k) clearance.
+
+  Evidence sources. PMID:8957914, PMID:8183727, and PMID:19552358 are descriptive/narrative articles and are marked OTHER.'
 parents:
-  - OHD:0000048
+- OHD:0000048
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Gold_Foil.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Gold_Foil.
+- timestamp: '2026-12-15T22:20:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, composition (CHEBI:29287 gold), direct clinical uses (OHD:0000039), four properties (recrystallization stability, Class V marginal leakage, relative shear strength, pulpal biocompatibility), two clinical performance rows, two adverse effects, 21 CFR 872.3060 regulatory status (EJT, EXEMPT_510K), four products (including FDA-cleared Jensen Gold Foil K022206), and a mechanical-properties/purity knowledge-gap discussion.'
+- timestamp: '2026-12-15T22:40:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 review fixes: separated PMID:8415167 denominators (n=265 placements, n=875 in-situ ages, unstated replacement denominator), narrowed synonyms and products to gold foil only (removing Goldent, E-Z Gold, Stopfgold from products and broad direct-gold synonyms), and marked powdered/granular/unspecified compacted-gold evidence PARTIAL.'
+- timestamp: '2026-12-15T22:50:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 second-review fixes: confirmed K022206 directly from FDA''s official 510(k) clearance letter PDF (cdrh_docs/pdf2/K022206.pdf) and openFDA device listing, stated plainly in regulatory notes that 872.3060(a) does not describe direct-filling pure gold foil, added K022206 indications_for_use and PDF evidence, and removed unquoted "technique-sensitive" phrasing from clinical_uses[0].'
+- timestamp: '2026-12-15T23:00:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 third-review notes: narrowed composition[0].description to "Pure elemental gold in foil form" matching the gold-foil scope, and changed clinical_performance[1].measure_type from COMPLICATION_RATE to OTHER with rationale.'
+- timestamp: '2026-12-15T23:05:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 fourth-review note: replaced synthetic semicolons between separate clearance-letter lines in K022206 PDF evidence snippet with ellipses.'
+updated_date: '2026-12-15'

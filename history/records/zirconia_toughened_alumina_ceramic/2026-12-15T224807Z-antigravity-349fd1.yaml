@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_toughened_alumina_ceramic
+  path: kb/materials/zirconia_toughened_alumina_ceramic.yaml
+session:
+  id: 2026-12-15T224807Z-antigravity-349fd1
+  timestamp: '2026-12-15T22:48:07Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_performance
+  summary: Matched PMID:38706266 wording ('In-Ceram ceramics') in RBFDP survival value
+  details: 'Addressed PR #118 second-review note: changed clinical_performance[3].value from ''In-Ceram
+    alumina/spinell'' to ''In-Ceram ceramics'' to match PMID:38706266 verbatim.'

@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: gold_foil
+  path: kb/materials/gold_foil.yaml
+session:
+  id: 2026-12-15T224805Z-antigravity-8a4ace
+  timestamp: '2026-12-15T22:48:05Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  - regulatory_status
+  - products
+  - notes
+  summary: Confirmed K022206 from FDA 510(k) clearance PDF and tightened clinical_uses[0] wording
+  details: 'Addressed PR #118 second-review warning and note: verified K022206 directly from FDA''s official
+    August 29, 2002 510(k) clearance letter PDF (cdrh_docs/pdf2/K022206.pdf) and openFDA device listing,
+    stated plainly in regulatory_status[0].notes that 21 CFR 872.3060(a) does not describe direct-filling
+    pure gold foil, added indications_for_use and PDF evidence under K022206, and removed unquoted technique-sensitive
+    phrasing from clinical_uses[0].'

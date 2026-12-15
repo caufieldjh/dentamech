@@ -1,0 +1,38 @@
+history_version: 1
+target:
+  kind: record
+  slug: fluorapatite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/fluorapatite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T222645Z-antigravity-8c1292
+  timestamp: '2026-12-15T22:26:45Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - setting_mechanisms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - discussions
+  - notes
+  summary: Curated fluorapatite based synthetic glass matrix ceramic stub (OHD:0001055) to PROPOSED
+  details: Rewrote description with verbatim evidence from 10 PubMed sources (moving OHD's unsourced thermal-expansion
+    claim to a KNOWLEDGE_GAP discussion), added synonyms, SINTERING and HEAT_PRESSING setting mechanisms,
+    composition (CHEBI:52257 fluorapatite, unbound glass matrix and leucite co-phase), three clinical
+    uses (molar crowns, over-pressed zirconia implant FDPs, veneers), five properties, two clinical performance
+    rows (3-yr crowns, 5-yr implant FDPs), three adverse effects, 21 CFR 872.6660 regulatory status (EIH),
+    three products (IPS e.max Ceram, IPS e.max ZirPress, IPS d.SIGN), and a numerical-properties/CTE KNOWLEDGE_GAP
+    discussion. Rejected PMID:30090113 (reports fracture toughness in MPa) and PMID:30867348 (experimental
+    mica-based glass-ceramic).
