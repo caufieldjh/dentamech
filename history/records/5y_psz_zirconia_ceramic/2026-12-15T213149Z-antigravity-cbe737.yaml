@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: 5y_psz_zirconia_ceramic
+  path: kb/materials/5y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T213149Z-antigravity-cbe737
+  timestamp: '2026-12-15T21:31:49Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/117
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: 'Addressed PR #117 review note on 5Y-PSZ clinical wear property'
+  details: Removed single-trial value/unit from properties[5] (clinical antagonist enamel wear) and changed
+    PMID:41219104 from REFUTE to SUPPORT of the conflicting-findings description, keeping REFUTE on adverse_effects[1]
+    and the CONTROVERSY discussion.

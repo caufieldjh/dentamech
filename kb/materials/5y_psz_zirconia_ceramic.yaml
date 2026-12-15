@@ -275,11 +275,9 @@ properties:
     explanation: Five-zirconia autoclave aging protocol and pooled result across grades including 5Y-PSZ (not 5Y-PSZ alone, so PARTIAL).
 - name: Clinical antagonist enamel wear opposing polished molar crowns
   property_type: WEAR_RESISTANCE
-  value: 0.042 ± 0.005 (2-year antagonist enamel volume loss in PMID:39138093)
-  unit: mm^3
   test_method: 3D intraoral scan and cast superimposition over 1 year (PMID:41219104) and 2 years at 6-month intervals (PMID:39138093)
   conditions: In vivo; polished monolithic Lava Esthetic (5 mol% yttria / 5Y-TZP) molar crowns in 24 patients (n = 12/group, PMID:39138093) and 11 split-mouth patients (PMID:41219104)
-  description: Clinical findings conflict across two trials of polished Lava Esthetic molar crowns. In a 2-year randomized trial (n = 12/group), antagonist enamel volume loss (0.042 ± 0.005 mm^3) did not differ from natural enamel controls (0.046 ± 0.004 mm^3, P > .05) or from IPS e.max CAD (0.048 ± 0.006 mm^3). By contrast, a 1-year split-mouth trial (n = 11) found opposing molar enamel wear significantly higher than natural enamel opposing natural enamel (P < .001), though similar to polished 3Y-TZP (Lava Plus, P = .582).
+  description: Clinical findings conflict across two trials of polished Lava Esthetic molar crowns. In a 2-year randomized trial (n = 12/group), antagonist enamel volume loss (0.042 ± 0.005 mm^3) did not differ from natural enamel controls (0.046 ± 0.004 mm^3, P > .05) or from IPS e.max CAD (0.048 ± 0.006 mm^3). By contrast, a 1-year split-mouth trial (n = 11) found opposing molar enamel wear significantly higher than natural enamel opposing natural enamel (P < .001), though similar to polished 3Y-TZP (Lava Plus, P = .582). Both trials are marked SUPPORT for this description of conflicting results; the paired adverse_effects entry uses REFUTE and the CONTROVERSY discussion tracks the conflict.
   evidence:
   - reference: PMID:39138093
     reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
@@ -295,16 +293,16 @@ properties:
     explanation: Two-year RCT group abbreviation definitions (ZTE, LTE, ZCE, LCE) and null finding on antagonist enamel volume loss.
   - reference: PMID:41219104
     reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
-    supports: REFUTE
+    supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
     snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited. Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) ... impressions were made immediately after cementation (baseline) and 1 year after cementation. Scanned casts were superimposed over each other using a 3-dimensional (3D) software program to evaluate wear on the OZ crowns, TZ crowns, ... the natural enamel opposing OZ crowns in the premolar and molar region (NE-OZ-PM and NE-OZ-M), the natural enamel opposing TZ crowns in the premolar and molar region (NE-TZ-PM and NE-TZ-M), and the natural enamel opposing natural enamel in the molar and premolar regions (NE-M and NE-PM).
     explanation: One-year split-mouth RCT cohort (n = 11), 3D cast superimposition protocol, and abbreviation definitions (OZ, TZ, NE-OZ-M, NE-TZ-M, NE-M).
   - reference: PMID:41219104
     reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
-    supports: REFUTE
+    supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
     snippet: Wear of NE-OZ-M and NE-TZ-M was statistically higher than wear of NE-M (P<.001, CI=-12.17 to 21.94 and P<.001, CI=-12.52 to 22.09 respectively). The mean wear of OZ crowns was statistically similar to that of the TZ crowns (P=.64), and the mean wear of NE-TZ-M was statistically similar to the mean wear of NE-OZ-M (P=.582, CI=-1.2 to 0.74).
-    explanation: One-year split-mouth RCT finding higher opposing molar enamel wear than enamel-vs-enamel control (refutes the null finding of PMID:39138093).
+    explanation: One-year split-mouth RCT finding higher opposing molar enamel wear than enamel-vs-enamel control (supports the conflicting-findings description).
 clinical_performance:
 - name: Ultra-thin no-prep anterior veneers, 2-year survival
   measure_type: SURVIVAL_RATE
@@ -452,4 +450,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (dropping OHD''s unsourced 5-8% mol upper bound), added synonyms, composition (zirconium dioxide and 5 mol% yttrium oxide), four clinical uses, six properties (including conflicting clinical enamel-wear evidence), 2-year veneer survival performance, two adverse effects, 21 CFR 872.6660 regulatory status (EIH), three products (Katana UTML, Lava Esthetic, Prettau Skin), ISO 6872, and three discussions.'
+- timestamp: '2026-12-15T21:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: removed single-trial value/unit from properties[5] (clinical wear) and changed PMID:41219104 from REFUTE to SUPPORT of the conflicting-findings description (keeping REFUTE on adverse_effects[1] and the CONTROVERSY discussion).'
 updated_date: '2026-12-15'
