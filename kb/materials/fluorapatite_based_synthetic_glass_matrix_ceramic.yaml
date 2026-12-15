@@ -1,6 +1,6 @@
 id: OHD:0001055
 name: Fluorapatite based synthetic glass matrix ceramic
-description: Fluorapatite-based synthetic glass-matrix ceramic is an aesthetic veneering and restorative glass-ceramic containing dispersed fluorapatite crystals (alone, as in nano-fluorapatite IPS e.max Ceram and pressable IPS e.max ZirPress, or combined with leucite, as in fluorapatite-leucite IPS d.SIGN) within a synthetic glass matrix, processed by firing/glazing or over-pressing onto zirconia and other substructures. In vitro, fluorapatite glass-ceramic shows lower flexural strength, fracture toughness, elastic modulus, and crystallinity than lithium disilicate, leucite, and feldspathic glass-ceramics—and can develop surface microfracture and higher steatite antagonist wear during prolonged sliding—though IPS e.max Ceram showed higher flexural strength and greater acid-immersion microhardness stability than fluorapatite-leucite IPS d.SIGN, and glazing reduces gastric-acid roughening and substance loss. Clinically, IPS e.max Ceram hand-veneered zirconia molar crowns achieved 100% 3-year survival with occlusal volumetric wear (-0.75 mm^3) comparable to monolithic lithium disilicate (-0.68 mm^3), whereas over-pressed zirconia/fluorapatite implant-supported three-unit FDPs achieved 100% survival at ~4.5 years post-insertion (5 years after implant placement) but only 38.5% USPHS success due to significant occlusal roughness and veneer chipping.
+description: Fluorapatite-based synthetic glass-matrix ceramic is an aesthetic veneering and restorative glass-ceramic containing dispersed fluorapatite crystals (alone, as in nano-fluorapatite IPS e.max Ceram and pressable IPS e.max ZirPress, or combined with leucite, as in fluorapatite-leucite IPS d.SIGN) within a synthetic glass matrix, processed by firing/glazing or over-pressing onto zirconia substructures. In vitro, fluorapatite glass-ceramic shows lower flexural strength, fracture toughness, elastic modulus, and crystallinity than lithium disilicate, leucite, and feldspathic glass-ceramics—and can develop surface microfracture and higher steatite antagonist wear during prolonged sliding—though IPS e.max Ceram showed higher flexural strength and greater acid-immersion microhardness stability than fluorapatite-leucite IPS d.SIGN, and glazing reduces gastric-acid roughening and substance loss. Clinically, IPS e.max Ceram hand-veneered zirconia molar crowns achieved 100% 3-year survival with occlusal volumetric wear (-0.75 mm^3) comparable to monolithic lithium disilicate (-0.68 mm^3), whereas over-pressed zirconia/fluorapatite implant-supported three-unit FDPs achieved 100% survival at ~4.5 years post-insertion (5 years after implant placement) but only 38.5% USPHS success due to significant occlusal roughness and veneer chipping.
 description_evidence:
 - reference: PMID:40004327
   reference_title: 'Fluorapatite Glass-Ceramics in Dentistry: Synthesis, Properties, Forming Technology, Applications, Challenges, and Future Perspectives.'
@@ -155,19 +155,19 @@ clinical_uses:
     snippet: Fluorapatite glass-ceramics (FGC) have been widely used in dental ceramics due to their excellent aesthetic properties and biocompatibility. ... application of FGC in dental veneers, coatings, composites, and other restorations.
     explanation: Veneer and coating applications of fluorapatite glass-ceramics (narrative review, so OTHER).
 properties:
-- name: Relative flexural strength, fracture toughness, elastic modulus, and acid-erosion stability
+- name: Relative flexural strength and acid-erosion stability
   property_type: FLEXURAL_STRENGTH
   value: lower than lithium disilicate, leucite, and feldspathic glass-ceramics; IPS e.max Ceram higher than IPS d.SIGN
   test_method: Three-point bending (n = 10/material in PMID:28595102; n = 15/group across 8 storage conditions in PMID:21552708); four-point bending of veneered zirconia (n = 30/group at 1.0 mm/min in PMID:36792368)
   conditions: In vitro; fluorapatite (FLU) vs lithium disilicate (LD), leucite (LEU), and feldspathic (FEL) glass-ceramics; IPS e.max Ceram vs IPS d.SIGN after cyclic acidic immersion (7 cycles totaling 245 min, or 16 h 4% acetic acid at 80 °C); IPS e.max Ceram conventionally layered on IPS e.max Zir CAD
-  description: Among four monolithic/veneering glass-ceramics, fluorapatite glass-ceramic had the lowest three-point flexural strength, fracture toughness, elastic modulus, and crystallinity (PMID:28595102). Between fluorapatite products, IPS e.max Ceram had significantly higher flexural strength than fluorapatite-leucite IPS d.SIGN across all groups (p < 0.05), and cyclic erosive immersion did not significantly reduce flexural strength of either ceramic (p > 0.05, PMID:21552708). When conventionally layered onto IPS e.max Zir CAD, IPS e.max Ceram yielded the highest bilayer four-point flexural strength among five zirconia-veneer groups (PMID:36792368). Absolute MPa values are not reported in these abstracts.
+  description: Among four monolithic/veneering glass-ceramics, fluorapatite glass-ceramic had the lowest three-point flexural strength (PMID:28595102). Between fluorapatite products, IPS e.max Ceram had significantly higher flexural strength than fluorapatite-leucite IPS d.SIGN across all groups (p < 0.05), and cyclic erosive immersion did not significantly reduce flexural strength of either ceramic (p > 0.05, PMID:21552708). When conventionally layered onto IPS e.max Zir CAD, IPS e.max Ceram yielded the highest bilayer four-point flexural strength among five zirconia-veneer groups (PMID:36792368). Absolute MPa values are not reported in these abstracts.
   evidence:
   - reference: PMID:28595102
     reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: Bar (N = 40, n = 10) and disk (N = 32, n = 8) specimens were prepared from (A) lithium disilicate glass-ceramic (LD), (B) leucite reinforced glass-ceramic (LEU), (C) feldspathic glass-ceramic (FEL), and (D) fluorapatite glass-ceramic (FLU). The bar specimens were tested for three-point flexural strength, hardness, fracture toughness and elastic modulus. ... LD showed the highest fracture toughness, flexural strength, elastic modulus and crystallinity, followed by LEU and FEL, and FLU showed the lowest.
-    explanation: Mechanical ranking of fluorapatite glass-ceramic vs lithium disilicate, leucite, and feldspathic glass-ceramics.
+    explanation: Relative three-point flexural strength ranking of fluorapatite glass-ceramic vs lithium disilicate, leucite, and feldspathic glass-ceramics.
   - reference: PMID:21552708
     reference_title: Flexural strength of fluorapatite-leucite and fluorapatite porcelains exposed to erosive agents in cyclic immersion.
     supports: SUPPORT
@@ -180,6 +180,32 @@ properties:
     evidence_source: IN_VITRO
     snippet: IPS e.max Zir CAD (ZC) ... IPS e.max Ceram (EC) and Vita VM9 (VM9) were used for veneering. ... A total of one hundred and fifty specimens in five groups (n = 30) were prepared for FS and tested in universal machine at 1.0 mm/min. ... ZC veneered with EC had the highest mean FS and the lowest was obtained in groups veneered through resin cement.
     explanation: Highest bilayer four-point flexural strength for IPS e.max Zir CAD conventionally veneered with IPS e.max Ceram.
+- name: Relative fracture toughness
+  property_type: FRACTURE_TOUGHNESS
+  value: lower than lithium disilicate, leucite, and feldspathic glass-ceramics
+  test_method: Bar specimen fracture toughness testing (N = 40, n = 10/material)
+  conditions: In vitro; fluorapatite (FLU) vs lithium disilicate (LD), leucite (LEU), and feldspathic (FEL) glass-ceramics
+  description: Among four monolithic/veneering glass-ceramics, fluorapatite glass-ceramic exhibited the lowest fracture toughness (behind lithium disilicate, leucite, and feldspathic glass-ceramics). Absolute MPa·m^0.5 values are not stated in the abstract.
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar (N = 40, n = 10) and disk (N = 32, n = 8) specimens were prepared from (A) lithium disilicate glass-ceramic (LD), (B) leucite reinforced glass-ceramic (LEU), (C) feldspathic glass-ceramic (FEL), and (D) fluorapatite glass-ceramic (FLU). The bar specimens were tested for three-point flexural strength, hardness, fracture toughness and elastic modulus. ... LD showed the highest fracture toughness, flexural strength, elastic modulus and crystallinity, followed by LEU and FEL, and FLU showed the lowest.
+    explanation: Relative fracture toughness ranking of fluorapatite glass-ceramic vs lithium disilicate, leucite, and feldspathic glass-ceramics.
+- name: Relative elastic modulus
+  property_type: ELASTIC_MODULUS
+  value: lower than lithium disilicate, leucite, and feldspathic glass-ceramics
+  test_method: Bar specimen elastic modulus testing (N = 40, n = 10/material)
+  conditions: In vitro; fluorapatite (FLU) vs lithium disilicate (LD), leucite (LEU), and feldspathic (FEL) glass-ceramics
+  description: Among four monolithic/veneering glass-ceramics, fluorapatite glass-ceramic exhibited the lowest elastic modulus (behind lithium disilicate, leucite, and feldspathic glass-ceramics). Absolute GPa values are not stated in the abstract.
+  evidence:
+  - reference: PMID:28595102
+    reference_title: A comparative study of progressive wear of four dental monolithic, veneered glass-ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Bar (N = 40, n = 10) and disk (N = 32, n = 8) specimens were prepared from (A) lithium disilicate glass-ceramic (LD), (B) leucite reinforced glass-ceramic (LEU), (C) feldspathic glass-ceramic (FEL), and (D) fluorapatite glass-ceramic (FLU). The bar specimens were tested for three-point flexural strength, hardness, fracture toughness and elastic modulus. ... LD showed the highest fracture toughness, flexural strength, elastic modulus and crystallinity, followed by LEU and FEL, and FLU showed the lowest.
+    explanation: Relative elastic modulus ranking of fluorapatite glass-ceramic vs lithium disilicate, leucite, and feldspathic glass-ceramics.
 - name: Vickers microhardness and chemical stability in acidic media
   property_type: HARDNESS
   value: higher than lithium disilicate; IPS e.max Ceram stable under cyclic acid immersion while IPS d.SIGN decreased
@@ -417,4 +443,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 second-review fixes: recategorized acid-induced chemical degradation adverse effect from ESTHETIC to OTHER, clarified ~4.5-year post-insertion (5-year post-implant) follow-up in description and clinical_performance[1] while quoting patient satisfaction from PMID:28940708, and tightened FLU vs LD self-wear wording in properties[2].'
+- timestamp: '2026-12-15T23:00:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 third-review notes: dropped unquoted "and other substructures" from description, and split FRACTURE_TOUGHNESS and ELASTIC_MODULUS into dedicated property rows matching PropertyTypeEnum.'
 updated_date: '2026-12-15'
