@@ -63,7 +63,6 @@ category: CERAMIC
 synonyms:
 - fluorapatite glass-ceramic
 - fluorapatite veneering porcelain
-- fluorapatite-leucite glass-ceramic
 setting_mechanisms:
 - SINTERING
 - HEAT_PRESSING
@@ -95,14 +94,14 @@ composition:
     explanation: Elemental constituents (Na, K, Zr, Al, Si) detected by EDX in IPS d.SIGN and IPS e.max Ceram.
 - name: Leucite (in fluorapatite-leucite formulations)
   role: CRYSTALLINE_PHASE
-  description: Secondary leucite crystalline phase combined with fluorapatite in fluorapatite-leucite veneering ceramics such as IPS d.SIGN. ChEBI lacks a leucite term, so no ChEBI term is bound here.
+  description: Secondary leucite crystalline phase combined with fluorapatite in fluorapatite-leucite veneering ceramics such as IPS d.SIGN (marked PARTIAL because fluorapatite-leucite co-phase products overlap with leucite_based_synthetic_glass_matrix_ceramic.yaml). ChEBI lacks a leucite term, so no ChEBI term is bound here.
   evidence:
   - reference: PMID:21552708
     reference_title: Flexural strength of fluorapatite-leucite and fluorapatite porcelains exposed to erosive agents in cyclic immersion.
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: IN_VITRO
     snippet: One hundred and twenty bar-shaped specimens were made from each of fluorapatite-leucite porcelain (IPS d.SIGN) and fluorapatite porcelain (IPS e.max Ceram)
-    explanation: Combined fluorapatite-leucite crystalline composition in IPS d.SIGN.
+    explanation: Combined fluorapatite-leucite crystalline composition in IPS d.SIGN (co-phase overlapping with leucite glass-ceramics, so PARTIAL).
 clinical_uses:
 - name: Hand-layered veneering ceramic on zirconia molar crowns
   use_context: INDIRECT_RESTORATION
@@ -145,14 +144,9 @@ clinical_uses:
     evidence_source: IN_VITRO
     snippet: YZ veneered by a pressable fluorapatite glass-ceramic (IPS e.max® Zir-CAD + IPS e.max® Zir-Press)
     explanation: Commercial pressable fluorapatite veneering ceramic (IPS e.max Zir-Press) on zirconia.
-- name: Aesthetic veneers and dental ceramic coatings
+- name: Dental veneers and ceramic coatings
   use_context: INDIRECT_RESTORATION
-  procedure:
-    preferred_term: fluorapatite ceramic laminate veneer
-    term:
-      id: OHD:0000046
-      label: porcelain laminate veneer restoration procedure
-  description: Aesthetic veneers and surface coatings utilizing fluorapatite glass-ceramics for their optical appearance and biocompatibility (narrative review). OHD:0000046 covers porcelain laminate veneers generally.
+  description: Dental veneers and surface coatings utilizing fluorapatite glass-ceramics for their optical appearance and biocompatibility (narrative review). Left without an OHD procedure binding because PMID:40004327 says "dental veneers, coatings" without distinguishing laminate veneers (OHD:0000046) from veneering ceramic layers over frameworks.
   evidence:
   - reference: PMID:40004327
     reference_title: 'Fluorapatite Glass-Ceramics in Dentistry: Synthesis, Properties, Forming Technology, Applications, Challenges, and Future Perspectives.'
@@ -383,7 +377,9 @@ discussions:
   rationale: Absolute mechanical, thermal-expansion, and phase-fraction numbers cannot be recorded without a quotable source.
 notes: 'Stub thermal-expansion claim. OHD''s stub notes thermal expansion compatibility with metals, which no read abstract quotes directly; that claim is omitted from the description and tracked in the open KNOWLEDGE_GAP discussion.
 
-  Terms. CHEBI:52257 (fluorapatite) is bound for the defining crystalline phase; the synthetic glass matrix (exact oxide wt% not stated) and optional leucite co-phase (ChEBI lacks a leucite term) are left unbound. OHD:0000155 (ceramic crown), OHD:0000313 (fixed partial denture), and OHD:0000046 (porcelain laminate veneer) are broader than fluorapatite veneering ceramics; OHD has no fluorapatite-specific procedure terms. UBERON:0003655 (molar tooth) matches the molar crowns in PMID:33065218.
+  Co-phase overlap (IPS d.SIGN). OHD''s definition of OHD:0001055 explicitly covers synthetic glass-matrix ceramics combining apatite crystals with leucite; IPS d.SIGN (fluorapatite-leucite porcelain) is therefore included here while noting its overlap with leucite_based_synthetic_glass_matrix_ceramic.yaml, removing the broader co-phase synonym, and marking the leucite co-phase row PARTIAL.
+
+  Terms. CHEBI:52257 (fluorapatite) is bound for the defining crystalline phase; the synthetic glass matrix (exact oxide wt% not stated) and optional leucite co-phase (ChEBI lacks a leucite term) are left unbound. OHD:0000155 (ceramic crown) and OHD:0000313 (fixed partial denture) are broader than fluorapatite veneering ceramics; OHD has no fluorapatite-specific procedure terms. clinical_uses[2] leaves procedure unbound because PMID:40004327 ("dental veneers, coatings") does not distinguish laminate veneers from framework veneering layers. UBERON:0003655 (molar tooth) matches the molar crowns in PMID:33065218.
 
   Evidence sources. PMID:40004327 is a narrative review and is marked OTHER.'
 parents:
@@ -403,4 +399,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (moving OHD''s unsourced thermal-expansion claim to a KNOWLEDGE_GAP discussion), added synonyms, SINTERING and HEAT_PRESSING setting mechanisms, composition (fluorapatite CHEBI:52257, unbound glass matrix and leucite co-phase), three clinical uses, five properties, two clinical performance rows (3-year molar crowns and 5-year implant FDPs), three adverse effects, 21 CFR 872.6660 regulatory status (EIH), three commercial products (IPS e.max Ceram, IPS e.max ZirPress, IPS d.SIGN), and a numerical-properties/CTE knowledge-gap discussion.'
+- timestamp: '2026-12-15T22:40:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 review notes: unbound OHD:0000046 on clinical_uses[2] because PMID:40004327 does not distinguish laminate veneers from framework veneering layers, dropped the overlapping fluorapatite-leucite synonym, marked the leucite co-phase composition row PARTIAL, and explained the IPS d.SIGN co-phase overlap with leucite_based_synthetic_glass_matrix_ceramic.yaml in notes.'
 updated_date: '2026-12-15'
