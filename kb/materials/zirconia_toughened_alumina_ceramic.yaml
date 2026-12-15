@@ -170,7 +170,7 @@ properties:
   property_type: FRACTURE_TOUGHNESS
   value: '5.63'
   unit: MPa·m^0.5
-  test_method: Indentation fracture toughness on milled, sintered (1600 °C), two-sided polished disks
+  test_method: Fracture toughness test on milled, sintered (1600 °C), two-sided polished disks (specific fracture-toughness method not stated in abstract)
   conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C, 2.2 bar
   description: Milled experimental 80/20 ZTA exhibited a fracture toughness of 5.63 MPa·m^0.5, which remained unaltered after 20 h hydrothermal autoclave aging (marked PARTIAL because experimental).
   evidence:
@@ -426,4 +426,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 third-review fixes: removed synonym "zirconia-reinforced alumina ceramic" (used in cited literature for glass-infiltrated In-Ceram Zirconia), dropped pooled PMID:24902400 flexural strength across Spinell/Alumina/Zirconia from properties[0] and notes (logged as REJECT in paper_log.tsv), and removed unattributed resin-cement phrasing from clinical_uses[2].'
+- timestamp: '2026-12-15T23:05:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 fourth-review fix: removed unquoted "Indentation" from properties[1].test_method (PMID:38598918 does not name the fracture-toughness test method in its abstract).'
 updated_date: '2026-12-15'

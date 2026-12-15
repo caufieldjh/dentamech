@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_toughened_alumina_ceramic
+  path: kb/materials/zirconia_toughened_alumina_ceramic.yaml
+session:
+  id: 2026-12-15T230306Z-antigravity-67db10
+  timestamp: '2026-12-15T23:03:06Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  summary: 'PR #118 fourth-review fix: removed unquoted ''Indentation'' from fracture toughness test_method
+    and cleaned unused PMID:24902400 ACCEPT row'
+  details: Changed properties[1].test_method to note that PMID:38598918 does not state the specific fracture-toughness
+    test method in its abstract, and removed the unused branch-only ACCEPT row for PMID:24902400 in curation/paper_log.tsv
+    leaving only its REJECT row.
