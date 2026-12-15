@@ -298,7 +298,7 @@ clinical_performance:
     explanation: 10-year survival among 17 of 18 attended patients and veneer fracture patient counts for glass-infiltrated In-Ceram Zirconia FDPs (so PARTIAL).
 - name: Resin-bonded fixed dental prostheses, 3- to 10-year survival (systematic review)
   measure_type: SURVIVAL_RATE
-  value: higher than In-Ceram alumina/spinell (85.3-94.8%); 76-100% across all-ceramic RBFDPs
+  value: higher than In-Ceram ceramics (85.3-94.8%); 76-100% across all-ceramic RBFDPs
   unit: '%'
   population: Systematic review of 14 clinical studies on full-ceramic RBFDPs (3 to 10 years follow-up)
   comparator: In-Ceram ceramics (85.3%-94.8%) and IPS e.max ZirCAD
@@ -421,4 +421,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 review fixes: aligned with glass-free polycrystalline_ceramic.yaml by removing the infiltrating glass phase from composition and VITA In-Ceram Zirconia from products and marking all glass-infiltrated In-Ceram Zirconia evidence PARTIAL; fixed PMID:26757325 counts to patients (2 patients in InZ group among 17 of 18 patients attending 10-year follow-up).'
+- timestamp: '2026-12-15T22:50:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 second-review note: matched PMID:38706266 wording ("In-Ceram ceramics") in clinical_performance[3].value.'
 updated_date: '2026-12-15'
