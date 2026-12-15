@@ -75,7 +75,7 @@ clinical_uses:
     term:
       id: UBERON:0001091
       label: calcareous tooth
-  description: Direct metallic restorations compacted in prepared cavities for primary caries (40% of 265 surveyed compacted gold placements), replacement of failed compacted gold (26%) or other restorations (18%), and repair of defective margins of cast restorations (16%). Placement is technique-sensitive and rarely taught in dental schools outside operating study clubs.
+  description: Direct metallic restorations compacted in prepared cavities for primary caries (40% of 265 surveyed compacted gold placements), replacement of failed compacted gold (26%) or other restorations (18%), and repair of defective margins of cast restorations (16%). Placing gold foils is best learned in an operating study club with an experienced mentor and is rarely taught in dental schools.
   evidence:
   - reference: PMID:8415167
     reference_title: Reasons for placement, replacement, and age of gold restorations in selected practices.
@@ -248,7 +248,7 @@ regulatory_status:
   - name: Fabrication of cast or porcelain-fused-to-metal crown and bridge restorations
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.3060
-  notes: Although 21 CFR 872.3060(a) names cast and porcelain-fused-to-metal crown and bridge restorations, FDA cleared Jensen Gold Foil (K022206, 2002-08-29, prior to the 2004 510(k) exemption at 69 FR 51766) under product code EJT (Alloy, Gold-Based Noble Metal, 872.3060). Under current paragraph (b), 872.3060 devices are Class II (special controls) and 510(k)-exempt subject to 872.9 (verified via openFDA on 2026-12-15; EJS [other noble metal alloy] and EIT [rapid wax applicator] are excluded here).
+  notes: FDA classifies direct-filling pure gold foil under 21 CFR 872.3060 (product code EJT, Alloy, Gold-Based Noble Metal) even though paragraph (a) describes noble metal alloys for cast and porcelain-fused-to-metal crown and bridge restorations rather than direct-filling pure gold. This classification is established directly from FDA's official August 29, 2002 510(k) clearance letter and summary for Jensen Gold Foil (K022206, https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf, clearing pure gold direct filling gold foil for Class I, Class V, Class VI, and pit preparations under 21 CFR 872.3060 / EJT, citing predicate EZ Gold K915626 and pre-amendment Williams Gold Foil) and current openFDA registration listing (Jensen Industries, Inc., Gold Foil, EJT/872.3060, verified 2026-12-15). Under current paragraph (b) (69 FR 51766, Aug. 23, 2004), 872.3060 devices are Class II (special controls) and 510(k)-exempt subject to 872.9 (EJS [other noble metal alloy] and EIT [rapid wax applicator] are excluded here).
   evidence:
   - reference: CFR:872.3060
     reference_title: 21 CFR 872.3060 Noble metal alloy
@@ -280,7 +280,8 @@ products:
     decision_date: '2002-08-29'
     product_code: EJT
     regulation_number: '872.3060'
-    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K022206
+    indications_for_use: Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.
+    source_url: https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf
     evidence:
     - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K022206
       reference_title: FDA 510(k) database via openFDA, K022206
@@ -288,6 +289,12 @@ products:
       evidence_source: REGULATORY_DOCUMENT
       snippet: JENSEN GOLD FOIL
       explanation: Device name of K022206; applicant Jensen Industries, Inc., decision date 2002-08-29, Substantially Equivalent, product code EJT, regulation 872.3060. Verified via openFDA on 2026-12-15.
+    - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf
+      reference_title: FDA 510(k) Summary and Clearance Letter, K022206 (Jensen Gold Foil)
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: 'Trade/Device Name: Jensen Gold Foil; Regulation Number: 21 CFR 872.3060; Regulatory Class: II; Product Code: EJT ... Jensen Gold Foil is pure gold direct filling gold foil suitable for use by dentists in filling Class I, Class V, Class VI, and Pit dental preparations.'
+      explanation: Official FDA August 29, 2002 clearance letter and Indications for Use statement confirming direct-filling pure gold foil under 21 CFR 872.3060 / EJT (verified 2026-12-15).
 discussions:
 - discussion_id: gold-foil-mechanical-values-and-purity
   kind: KNOWLEDGE_GAP
@@ -302,7 +309,7 @@ notes: 'Scope (gold foil vs broader direct-filling golds). OHD:0000034 specifica
 
   Terms. CHEBI:29287 (gold atom) is bound consistently with metal.yaml, noble_metal.yaml, and high_noble_metal.yaml. OHD:0000039 (gold filling restoration procedure) is the exact OHD procedure for direct gold restorations.
 
-  Regulatory pathway. Jensen Gold Foil (K022206, 2002) establishes that FDA classifies dental gold foil under 21 CFR 872.3060 (EJT); the class-level status is EXEMPT (EXEMPT_510K) reflecting the August 2004 amendment (69 FR 51766), whereas K022206 records the earlier 2002 510(k) clearance. Note that 872.3060(a) names cast and PFM alloys, so K022206 should be confirmed by a human reviewer.
+  Regulatory pathway. FDA classifies direct-filling pure gold foil under 21 CFR 872.3060 (EJT), an alloy regulation whose identification paragraph (a) describes cast and PFM alloys rather than direct-filling gold foil. This placement is confirmed directly by FDA''s August 29, 2002 K022206 clearance letter and Indications for Use statement (https://www.accessdata.fda.gov/cdrh_docs/pdf2/K022206.pdf) and openFDA device listing. The class-level status is EXEMPT (EXEMPT_510K) reflecting the August 2004 amendment (69 FR 51766), whereas K022206 records the earlier 2002 510(k) clearance.
 
   Evidence sources. PMID:8957914, PMID:8183727, and PMID:19552358 are descriptive/narrative articles and are marked OTHER.'
 parents:
@@ -328,4 +335,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 review fixes: separated PMID:8415167 denominators (n=265 placements, n=875 in-situ ages, unstated replacement denominator), narrowed synonyms and products to gold foil only (removing Goldent, E-Z Gold, Stopfgold from products and broad direct-gold synonyms), and marked powdered/granular/unspecified compacted-gold evidence PARTIAL.'
+- timestamp: '2026-12-15T22:50:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 second-review fixes: confirmed K022206 directly from FDA''s official 510(k) clearance letter PDF (cdrh_docs/pdf2/K022206.pdf) and openFDA device listing, stated plainly in regulatory notes that 872.3060(a) does not describe direct-filling pure gold foil, added K022206 indications_for_use and PDF evidence, and removed unquoted "technique-sensitive" phrasing from clinical_uses[0].'
 updated_date: '2026-12-15'
