@@ -112,10 +112,10 @@ clinical_uses:
       id: OHD:0000155
       label: ceramic crown restoration procedure
   anatomical_site:
-    preferred_term: mandibular first molar
+    preferred_term: molar tooth
     term:
-      id: UBERON:0018578
-      label: lower first secondary molar tooth
+      id: UBERON:0003655
+      label: molar tooth
   description: Polished monolithic 5 mol% yttria crowns (Lava Esthetic) evaluated clinically on first molars in two randomized trials (bilateral mandibular first molars in PMID:41219104; tooth-supported first molars in PMID:39138093). OHD:0000155 covers ceramic crowns generally.
   evidence:
   - reference: PMID:41219104
@@ -426,7 +426,7 @@ discussions:
   rationale: Directly conflicting human clinical trial results on the same commercial 5Y-PSZ product.
 notes: 'Nomenclature. Several cited studies (PMID:39138093, PMID:41007221) refer to 5 mol% yttria zirconia as 5Y-TZP rather than 5Y-PSZ; both are listed as synonyms.
 
-  Terms. OHD:0000155 (ceramic crown), OHD:0000046 (porcelain laminate veneer), and OHD:0000313 (fixed partial denture) are broader than 5Y-PSZ; OHD has no zirconia-grade-specific procedure terms. UBERON:0018578 (lower first secondary molar tooth) matches the bilateral mandibular first molars in PMID:41219104. Yttrium oxide is unbound because ChEBI lacks a yttrium oxide term.
+  Terms. OHD:0000155 (ceramic crown), OHD:0000046 (porcelain laminate veneer), and OHD:0000313 (fixed partial denture) are broader than 5Y-PSZ; OHD has no zirconia-grade-specific procedure terms. UBERON:0003655 (molar tooth) covers both bilateral mandibular first molars in PMID:41219104 and first molars (arch unspecified) in PMID:39138093. Yttrium oxide is unbound because ChEBI lacks a yttrium oxide term.
 
   Setting. SINTERING and MILLING are kept from the stub; PMID:39138093 quotes CAD-CAM fabrication and PMID:35683212 quotes cutting in pre-sintered or fully sintered stages.
 
@@ -456,4 +456,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 review note: removed single-trial value/unit from properties[5] (clinical wear) and changed PMID:41219104 from REFUTE to SUPPORT of the conflicting-findings description (keeping REFUTE on adverse_effects[1] and the CONTROVERSY discussion).'
+- timestamp: '2026-12-15T21:55:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: broadened clinical_uses[0].anatomical_site from UBERON:0018578 (lower first secondary molar tooth) to UBERON:0003655 (molar tooth) so it fits both PMID:41219104 (mandibular first molars) and PMID:39138093 (first molars, arch unspecified).'
 updated_date: '2026-12-15'
