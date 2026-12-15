@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: 4y_psz_zirconia_ceramic
+  path: kb/materials/4y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T203503Z-antigravity-343e6b
+  timestamp: '2026-12-15T20:35:03Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address fourth-round PR #116 review note on PMID:30853208 material mapping'
+  details: Expanded the PMID:30853208 snippets in description_evidence and the translucency property to
+    explicitly quote that ML is 3Y-PSZ and UTML is 5Y-PSZ alongside STML as 4Y-PSZ, so the translucency
+    comparison stands on quoted text alone.

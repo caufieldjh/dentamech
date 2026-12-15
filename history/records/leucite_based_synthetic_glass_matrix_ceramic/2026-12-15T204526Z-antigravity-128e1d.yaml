@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: leucite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/leucite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T204526Z-antigravity-128e1d
+  timestamp: '2026-12-15T20:45:26Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address fifth-round PR #116 review note on PMID:33940666 Celtra Duo comparison'
+  details: Added the PMID:33940666 sentences quoting that Celtra Duo displayed higher flexural strength
+    than IPS Empress CAD with significance only for glazing and polishing plus glazing.

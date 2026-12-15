@@ -1,19 +1,548 @@
 id: OHD:0001053
 name: Leucite based synthetic glass matrix ceramic
-description: A synthetic glass matrix ceramic that contains a leucite (K2OAl2O34SiO2) crystalline phase dispersed in a glass matrix.
+description: Leucite-reinforced glass-ceramic is a silica-based dental ceramic containing tetragonal leucite (and small amounts of cubic leucite) crystals dispersed within a glassy matrix. Restorations are fabricated by heat-pressing prefired ingots or from prefabricated CAD/CAM ceramic blocks. Across read in vitro studies, biaxial flexural strength of commercial formulations ranged from 89.34 MPa (untreated CAD/CAM block, lower than CAD/CAM lithium disilicate across tested surface treatments) to 163.95 MPa (unetched pressable core ceramic). Clinically, it is used for laminate veneers, inlays, onlays, and single crowns; a meta-analysis reported a pooled laminate-veneer survival rate of 93.70% at 10.4 years (with 29.87% technical complications), and prospective trials of bonded inlays and onlays reported cumulative failure rates of 16% at 12 years and 12% at 14 years, with bulk fracture as the main failure mode.
+description_evidence:
+- reference: PMID:38220160
+  reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Based on this narrative review of the literature, the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs.
+  explanation: Silica-based ceramic; leucite-reinforced glass (LRG) recommended for laminate veneers; narrative review.
+- reference: PMID:10079624
+  reference_title: The biaxial flexural strength of two pressable ceramic systems.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: X-ray diffraction revealed the presence of tetragonal leucite and small amounts of cubic leucite.
+  explanation: Tetragonal and small amounts of cubic leucite crystalline phases.
+- reference: PMID:8648409
+  reference_title: Microstructure of etched "IPS Empress" heat-pressed ceramics observed by SEM.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The ingot is heated, softened and press-injected into the cavity, and ceramic restorations are fabricated by the lost wax casting method. The leucite crystal present in the ingot are scattered and distributed into the glassy phase in a more homogeneous manner through this pressing procedure, and the resulting ceramics are of higher flexural strength than conventional ones.
+  explanation: Leucite crystals dispersed in a glassy phase; heat-pressing of prefired ingots.
+- reference: PMID:33940666
+  reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: '120 rectangular specimens were fabricated from three different types of CAD-CAM ceramic blocks and were divided into three groups: zirconia-reinforced lithium silicate (Celtra Duo, Group 1), leucite-reinforced glass-ceramic (IPS Empress CAD, Group 2), and lithium disilicate ceramic (IPS e.max CAD, Group 3).'
+  explanation: CAD/CAM milling from prefabricated leucite-reinforced glass-ceramic blocks.
+- reference: PMID:33940666
+  reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Group NS2 showed the lowest FS (89.34 ± 25.30 MPa).
+  explanation: 89.34 MPa mean biaxial flexural strength for untreated IPS Empress CAD.
+- reference: PMID:33940666
+  reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: IPS e.max CAD showed the highest FS, which was significantly greater than that of both Celtra Duo and IPS Empress CAD.
+  explanation: Lower flexural strength than lithium disilicate (IPS e.max CAD).
+- reference: PMID:25489158
+  reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Core material Performance Plus had the lowest biaxial strength of 124.89 MPa, Cergo had strength of 152.22 MPa and the highest value of 163.95 was reported for Esthetic Empress.
+  explanation: Up to 163.95 MPa biaxial flexural strength in pressable leucite-based core ceramics.
+- reference: PMID:39523553
+  reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years.
+  explanation: Pooled laminate-veneer survival rate of 93.70% at 10.4 years.
+- reference: PMID:39523553
+  reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: 'Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years.'
+  explanation: Pooled technical complication rate of 29.87% at 10.4 years.
+- reference: PMID:19058686
+  reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Fifteen of the 96 restorations had to be replaced (failure rate 16%; Kaplan-Meier); 12 of them suffered bulk fractures.
+  explanation: 12-year cumulative failure rate of 16% for inlays and onlays, predominantly bulk fractures.
+- reference: PMID:35760206
+  reference_title: Fourteen years clinical evaluation of leucite-reinforced ceramic inlays luted using two different adhesion strategies.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Ten restorations had to be replaced (failure rate 12%); four (SV-group) showed bulk fractures and two (RX-group) exhibited marginal fractures at the 14-year recall.
+  explanation: 14-year cumulative failure rate of 12% for inlays and onlays.
+- reference: PMID:12626277
+  reference_title: Longevity and clinical performance of IPS-Empress ceramic restorations--a literature review.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: IPS-Empress crowns had a survival rate ranging from 92% to 99% at 3 to 3.5 years; crown failure was also mainly due to fracture.
+  explanation: Clinical use for single crowns; narrative review.
 record_term:
   id: OHD:0001053
   label: leucite based synthetic glass matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- leucite-reinforced glass-ceramic
+- LRGC
+- leucite glass-ceramic
+- leucite-based ceramic
+setting_mechanisms:
+- HEAT_PRESSING
+- MILLING
+composition:
+- name: Leucite
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: leucite (tetragonal and cubic crystalline phases)
+    term:
+      id: CHEBI:48730
+      label: aluminosilicate mineral
+  description: Predominantly tetragonal leucite with small amounts of cubic leucite dispersed in the glassy matrix. Bound to CHEBI:48730 (aluminosilicate mineral), the closest broader ChEBI term (direct parent of feldspar), because ChEBI has no term for leucite specifically. No source read gives the commercial crystal volume or weight fraction.
+  evidence:
+  - reference: PMID:10079624
+    reference_title: The biaxial flexural strength of two pressable ceramic systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: X-ray diffraction revealed the presence of tetragonal leucite and small amounts of cubic leucite.
+    explanation: Crystalline phases confirmed by XRD in IPS Empress and Optimal pressable ceramics.
+  - reference: PMID:10079624
+    reference_title: The biaxial flexural strength of two pressable ceramic systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Leucite crystal agglomerates were evident for the Empress shaded material and a uniform distribution of fine leucite crystals (1.9 +/- 1.8 micron 2) for the Empress unshaded ceramic.
+    explanation: Microstructural distribution and crystal size in IPS Empress.
+- name: Glassy matrix
+  role: MATRIX
+  description: Continuous amorphous glass phase in which the leucite crystals are dispersed. No source read gives the oxide proportions of the glass phase in commercial formulations.
+  evidence:
+  - reference: PMID:8648409
+    reference_title: Microstructure of etched "IPS Empress" heat-pressed ceramics observed by SEM.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The leucite crystal present in the ingot are scattered and distributed into the glassy phase in a more homogeneous manner through this pressing procedure, and the resulting ceramics are of higher flexural strength than conventional ones.
+    explanation: Glassy matrix surrounding the leucite crystals.
+clinical_uses:
+- name: Laminate veneers
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: leucite-reinforced ceramic laminate veneer
+    term:
+      id: OHD:0000046
+      label: porcelain laminate veneer restoration procedure
+  description: Anterior and premolar ceramic laminate veneers; OHD:0000046 covers porcelain laminate veneers generally.
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Feldspathic, LRGC and LDS laminate-veneers showed high survival-rates at long-term observation.
+    explanation: Long-term clinical use of leucite-reinforced glass-ceramic laminate veneers.
+  - reference: PMID:38220160
+    reference_title: 'Clinical performance of laminate veneers: A review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Based on this narrative review of the literature, the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs.
+    explanation: Recommended for laminate veneers; narrative review.
+- name: Inlays
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: leucite-reinforced ceramic inlay
+    term:
+      id: OHD:0000094
+      label: ceramic inlay restoration procedure
+  description: Adhesively bonded leucite-reinforced glass-ceramic inlays; OHD:0000094 covers ceramic inlays generally.
+  evidence:
+  - reference: PMID:19058686
+    reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the course of a prospective clinical long-term trial, 96 ceramic inlays and onlays were placed in 34 patients using one adhesive (Syntac) and four different luting composites (Tetric, Variolink Low, Variolink Ultra, Dual Cement).
+    explanation: 12-year clinical trial of IPS Empress inlays and onlays.
+  - reference: PMID:35760206
+    reference_title: Fourteen years clinical evaluation of leucite-reinforced ceramic inlays luted using two different adhesion strategies.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 83 IPS-Empress-inlays/onlays were placed in 30 patients.
+    explanation: 14-year prospective evaluation of IPS Empress inlays and onlays.
+- name: Onlays
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: leucite-reinforced ceramic onlay
+    term:
+      id: OHD:0000095
+      label: ceramic onlay restoration procedure
+  description: Adhesively bonded leucite-reinforced glass-ceramic onlays; OHD:0000095 covers ceramic onlays generally.
+  evidence:
+  - reference: PMID:19058686
+    reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: IPS Empress inlays and onlays exhibited satisfactory clinical outcomes over a 12-year clinical period.
+    explanation: 12-year clinical performance of IPS Empress onlays.
+  - reference: PMID:40805325
+    reference_title: In Vivo Wear Analysis of Leucite-Reinforced Ceramic Inlays/Onlays After 14 Years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This in vivo study aimed to assess the wear behavior of IPS Empress® glass-ceramic inlays and onlays over 14 years, considering the influence of different antagonist materials.
+    explanation: 14-year in vivo evaluation of IPS Empress inlays and onlays.
+- name: Single crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: leucite-reinforced ceramic crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  contraindications:
+  - Posterior crowns were not recommended in a 2002 review pending longer-term clinical trials (PMID:12626277)
+  description: All-ceramic crowns fabricated from leucite-reinforced glass-ceramic (IPS Empress); OHD:0000155 covers ceramic crowns generally.
+  evidence:
+  - reference: PMID:12626277
+    reference_title: Longevity and clinical performance of IPS-Empress ceramic restorations--a literature review.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A total of 6 clinical trials on the performance of IPS-Empress inlays and onlays and a total of 3 clinical trials on the performance of IPS-Empress crowns were identified.
+    explanation: Clinical crown trials reviewed; narrative review.
+  - reference: PMID:12626277
+    reference_title: Longevity and clinical performance of IPS-Empress ceramic restorations--a literature review.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The use of IPS-Empress crowns in the posterior of the mouth is not recommended until the results of more long-term clinical trials are available.
+    explanation: Caution against posterior crowns.
+properties:
+- name: Biaxial flexural strength, pressable formulations
+  property_type: FLEXURAL_STRENGTH
+  value: 120.1 to 163.95 (unetched study means)
+  unit: MPa
+  test_method: Biaxial flexural strength; piston-on-three-ball per ASTM F394-78 (1991) at 0.15 mm/min in PMID:10079624 (n = 21/group) and biaxial disc test in PMID:25489158 (n = 10/group)
+  conditions: In vitro; commercial pressable leucite-based ceramics (IPS Empress shaded/unshaded, Optimal shaded/unshaded, Esthetic Empress, Cergo, Performance Plus), unetched and after 9% hydrofluoric acid etching
+  description: Unetched means were 120.1 ± 20.5 MPa (IPS Empress shaded, Weibull m = 6.1), 135.8 ± 16.0 MPa (IPS Empress unshaded, m = 10.2), 139.1 ± 14.3 MPa (Optimal shaded, m = 12.8) and 138.0 ± 11.5 MPa (Optimal unshaded, m = 13.9) in PMID:10079624; and 124.89 MPa (Performance Plus), 152.22 MPa (Cergo) and 163.95 MPa (Esthetic Empress) in PMID:25489158. Etching with 9% HF acid reduced strength to 98.37, 117.42 and 143.74 MPa, respectively.
+  evidence:
+  - reference: PMID:10079624
+    reference_title: The biaxial flexural strength of two pressable ceramic systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Mean strengths (MPa +/- SD) were: Ems 120.1 +/- 20.5, Emus 135.8 +/- 16.0, Opcs 139.1 +/- 14.3 and Opcus 138.0 +/- 11.5.'
+    explanation: Biaxial flexural strength of shaded and unshaded IPS Empress and Optimal pressable ceramics.
+  - reference: PMID:10079624
+    reference_title: The biaxial flexural strength of two pressable ceramic systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Weibull analysis provided m values: Ems 6.1, Emus 10.2, Opcs 12.8 and Opcus 13.9 and 1% and 5% probabilities of failure.'
+    explanation: Weibull moduli for the same four pressable groups.
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ninety glass ceramic specimens were fabricated from three commercially available leucite based core ceramic material (1) Esthetic Empress, (2) Cergo, and (3) Performance Plus.
+    explanation: Identifies Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramic materials.
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Core material Performance Plus had the lowest biaxial strength of 124.89 MPa, Cergo had strength of 152.22 MPa and the highest value of 163.95 was reported for Esthetic Empress. For samples treated 9 % HF, Performance Plus had the lowest biaxial strength of 98.37 MPa, Cergo had strength of 117.42 MPa and the highest value of 143.74 was reported for Esthetic Empress.
+    explanation: Unetched and 9% HF-etched biaxial flexural strength of three pressable leucite-based ceramics.
+- name: Biaxial flexural strength, CAD/CAM milled block (IPS Empress CAD)
+  property_type: FLEXURAL_STRENGTH
+  value: 89.34 ± 25.30 (untreated)
+  unit: MPa
+  test_method: Biaxial flexural strength on 14.5 × 12.5 × 1.5 mm rectangular specimens
+  conditions: In vitro; IPS Empress CAD against Celtra Duo (ZLS) and IPS e.max CAD (lithium disilicate), untreated, polished, glazed, or polished and glazed
+  description: Untreated IPS Empress CAD had the lowest strength (89.34 ± 25.30 MPa). IPS Empress CAD had significantly lower flexural strength than IPS e.max CAD under every surface treatment, and significantly lower than Celtra Duo when glazed or polished and glazed. Polishing plus glazing raised strength significantly over polishing alone across all three ceramics.
+  evidence:
+  - reference: PMID:33940666
+    reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Group NS2 showed the lowest FS (89.34 ± 25.30 MPa).
+    explanation: Untreated IPS Empress CAD (Group NS2) mean biaxial flexural strength.
+  - reference: PMID:33940666
+    reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: IPS e.max CAD showed the highest FS, which was significantly greater than that of both Celtra Duo and IPS Empress CAD. The combination of polishing and glazing surface treatment resulted in significantly higher flexural strength than polishing alone for all three materials tested.
+    explanation: Comparison against lithium disilicate and effect of polishing plus glazing.
+  - reference: PMID:33940666
+    reference_title: Biaxial flexural strength of various CAD-CAM glass-ceramic materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For each surface treatment, Celtra Duo showed significantly lower flexural strength than IPS e.max CAD. However, it displayed higher flexural strength than IPS Empress CAD, although the difference was only significant for glazing and the combination of polishing and glazing.
+    explanation: Significant difference between Celtra Duo and IPS Empress CAD only for glazing and polishing plus glazing.
+- name: Fracture toughness
+  property_type: FRACTURE_TOUGHNESS
+  value: 1.063 to 1.225 (three pressable brands; see note on abstract unit)
+  unit: MPa·m^0.5
+  test_method: Fracture toughness testing of pressable discs (n = 10/group, PMID:25489158) and SEVNB in 4-point bending before and after 30,000 thermocycles at 5/55 °C (n = 20/material, PMID:30849010)
+  conditions: In vitro; Performance Plus, Cergo and Esthetic Empress pressable discs; IPS Empress CAD against eight other CAD/CAM materials
+  description: Pressable leucite-based ceramics gave 1.063 (Performance Plus), 1.112 (Cergo) and 1.225 (Esthetic Empress); note that the abstract of PMID:25489158 misprints the unit as MPa instead of MPa·m^0.5. Among nine CAD/CAM materials tested by SEVNB, IPS Empress CAD had significantly the lowest initial KIc (p < 0.001), but its fracture toughness remained stable after 30,000 thermocycles, unlike most resin-containing CAD/CAM materials.
+  evidence:
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ninety glass ceramic specimens were fabricated from three commercially available leucite based core ceramic material (1) Esthetic Empress, (2) Cergo, and (3) Performance Plus.
+    explanation: Identifies Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramic materials.
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Core material Performance Plus had the lowest fracture toughness of 1.063 MPa, Cergo had strength of 1.112 MPa and the highest value of 1.225 was reported for Esthetic Empress.
+    explanation: Fracture toughness of three pressable leucite-based ceramics (abstract omits m^0.5 from the unit).
+  - reference: PMID:30849010
+    reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Comparing initial KIc values, lithium disilicate ceramic IPS e.max CAD showed significantly the highest and leucite-reinforced ceramic IPS Empress CAD significantly the lowest KIc values (p<0.001).
+    explanation: Relative initial SEVNB fracture toughness of IPS Empress CAD.
+  - reference: PMID:30849010
+    reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: With one exception (Ambarino High-Class), thermocycling affected the fracture toughness of materials with a resin component negatively, whereas the leucite and lithium disilicate ceramic showed stability.
+    explanation: Thermocycling stability of leucite-reinforced ceramic fracture toughness.
+- name: In vivo occlusal wear of inlays and onlays over 14 years
+  property_type: WEAR_RESISTANCE
+  value: -0.536 ± 0.249 (mean linear wear after 14 years)
+  unit: mm
+  test_method: 3D superimposition of digitized epoxy resin models at baseline, 2, 4 and 14 years
+  conditions: In vivo; 54 IPS Empress inlays and onlays in 21 patients
+  description: Occlusal wear increased across recall intervals and gradually stabilized over 14 years, reaching a mean linear wear of -0.536 ± 0.249 mm. The abstract also prints an integrated distance figure of -18,935 ± 11,711 mm3 (likely using a comma decimal separator; not normalized here). Wear was significantly greater with gold as the opposing antagonist (p ≤ 0.03).
+  evidence:
+  - reference: PMID:40805325
+    reference_title: In Vivo Wear Analysis of Leucite-Reinforced Ceramic Inlays/Onlays After 14 Years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Significant differences in substance loss were found between the follow-up time points, both for mean (-0.536 ± 0.249 mm after 14a) and integrated distance (-18,935 ± 11,711 mm3 after 14a). In addition, significantly higher wear was observed after 14 years with gold as antagonist compared to other materials (p ≤ 0.03).
+    explanation: 14-year in vivo occlusal wear and antagonist effect.
+clinical_performance:
+- name: Laminate veneers, pooled survival
+  measure_type: SURVIVAL_RATE
+  value: '93.70'
+  unit: '%'
+  follow_up_years: 10.4
+  population: Systematic review and meta-analysis of 29 clinical studies of anterior and premolar ceramic laminate veneers, minimum follow-up 1 year
+  comparator: Feldspathic porcelain (96.13%) and lithium disilicate (96.81%); no statistically significant difference in survival between materials
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials.
+    explanation: Pooled LRGC laminate-veneer survival rate.
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Twenty-nine studies were included.
+    explanation: Study count.
+- name: Laminate veneers, technical complication rate
+  measure_type: COMPLICATION_RATE
+  value: '29.87'
+  unit: '%'
+  follow_up_years: 10.4
+  population: Same meta-analysis of 29 clinical studies of ceramic laminate veneers
+  comparator: Feldspathic porcelain (41.48%) and lithium disilicate (6.1%)
+  description: Esthetic and biological complication rates for leucite-reinforced laminate veneers were 17.89% and 4.4% at 10.4 years.
+  evidence:
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years.'
+    explanation: Technical, esthetic and biological complication rates.
+- name: Inlays and onlays, 12-year cumulative failure rate
+  measure_type: OTHER
+  value: '16'
+  unit: '%'
+  follow_up_years: 12.0
+  population: Prospective controlled clinical trial of 96 IPS Empress inlays and onlays in 34 patients luted with Syntac adhesive and four resin composites
+  description: Kaplan-Meier cumulative failure rate (15 of 96 replaced); 12 failures were bulk fractures. Restorations luted with light-curing composite suffered significantly more bulk fractures than those luted with dual-cured resin composites (p < 0.05). Secondary caries was not observed. Recorded as OTHER because PerformanceMeasureEnum has no cumulative failure rate value.
+  evidence:
+  - reference: PMID:19058686
+    reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen of the 96 restorations had to be replaced (failure rate 16%; Kaplan-Meier); 12 of them suffered bulk fractures. After twelve years of clinical service, significantly more bulk fractures were found when light-curing composite was used for luting (p < 0.05).
+    explanation: 12-year Kaplan-Meier failure rate and bulk fracture dependence on luting composite.
+  - reference: PMID:19058686
+    reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Secondary caries was not observed.
+    explanation: Absence of secondary caries over 12 years.
+- name: Inlays and onlays, 14-year cumulative failure rate
+  measure_type: OTHER
+  value: '12'
+  unit: '%'
+  follow_up_years: 14.0
+  population: Prospective clinical study of 83 IPS Empress inlays and onlays in 30 patients (54 restorations in 22 patients available at 14-year recall)
+  comparator: Self-adhesive resin cement (RelyX Unicem, n = 43) vs etch-and-rinse multi-step adhesive with Variolink II low (n = 40)
+  description: Ten restorations had to be replaced over 14 years; four bulk fractures (SV group) and two marginal fractures (RX group) were recorded at the 14-year recall. Recorded as OTHER because PerformanceMeasureEnum has no cumulative failure rate value.
+  evidence:
+  - reference: PMID:35760206
+    reference_title: Fourteen years clinical evaluation of leucite-reinforced ceramic inlays luted using two different adhesion strategies.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: After 14 years, 54 restorations in 22 patients were evaluated (eight patients equalling 29 inlays not available). Ten restorations had to be replaced (failure rate 12%); four (SV-group) showed bulk fractures and two (RX-group) exhibited marginal fractures at the 14-year recall.
+    explanation: 14-year failure rate and fracture counts.
+- name: Single crowns, 3 to 3.5-year survival (literature review)
+  measure_type: SURVIVAL_RATE
+  value: 92 to 99
+  unit: '%'
+  population: Narrative literature review of 3 clinical trials of IPS Empress crowns (follow-up 3 to 3.5 years); the same review reported 96% at 4.5 years to 91% at 7 years across 6 inlay/onlay trials
+  description: Range of reported survival rates across 3 crown trials at 3 to 3.5 years; follow_up_years is left unset because the review reports a duration range. Crown failure was mainly due to fracture.
+  evidence:
+  - reference: PMID:12626277
+    reference_title: Longevity and clinical performance of IPS-Empress ceramic restorations--a literature review.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: IPS-Empress crowns had a survival rate ranging from 92% to 99% at 3 to 3.5 years; crown failure was also mainly due to fracture.
+    explanation: Crown survival range and primary failure mode; narrative review.
+adverse_effects:
+- name: Bulk and marginal fracture of restorations
+  effect_category: MECHANICAL_FAILURE
+  frequency: 12 of 96 inlays/onlays (12-year trial); 4 bulk and 2 marginal fractures at 14-year recall (54 evaluated); main failure mode in crown trials
+  description: Bulk fracture is the predominant clinical failure mode for leucite-reinforced glass-ceramic inlays, onlays and crowns, with significantly higher bulk fracture rates in inlays/onlays luted with light-cured rather than dual-cured composite (p < 0.05). Microstructurally, crystal and matrix microcracking was observed in most pressable specimens in vitro.
+  evidence:
+  - reference: PMID:19058686
+    reference_title: Leucite-reinforced glass ceramic inlays and onlays after 12 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifteen of the 96 restorations had to be replaced (failure rate 16%; Kaplan-Meier); 12 of them suffered bulk fractures. After twelve years of clinical service, significantly more bulk fractures were found when light-curing composite was used for luting (p < 0.05).
+    explanation: Bulk fracture as main cause of inlay/onlay replacement.
+  - reference: PMID:12626277
+    reference_title: Longevity and clinical performance of IPS-Empress ceramic restorations--a literature review.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Survival rates for IPS-Empress inlays and onlays ranged from 96% at 4.5 years to 91% at 7 years; most failures were due to bulk fracture. IPS-Empress crowns had a survival rate ranging from 92% to 99% at 3 to 3.5 years; crown failure was also mainly due to fracture.
+    explanation: Fracture as primary failure mode across inlay/onlay and crown trials.
+  - reference: PMID:10079624
+    reference_title: The biaxial flexural strength of two pressable ceramic systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Crystal and matrix microcracking were present in most of the material microstructures, together with porosity and tabular alumina platelets in the Optimal ceramics.
+    explanation: Inherent crystal/matrix microcracking in pressable leucite ceramics.
+- name: Marginal integrity deterioration and luting-gap discoloration
+  effect_category: ESTHETIC
+  description: Over 14 years of clinical service, bonded IPS Empress inlays and onlays showed statistically significant deterioration in colour match, marginal integrity and tooth integrity (p < 0.05), with greater luting-gap discoloration when cemented with self-adhesive resin cement compared to a multi-step etch-and-rinse adhesive protocol (p < 0.05).
+  evidence:
+  - reference: PMID:35760206
+    reference_title: Fourteen years clinical evaluation of leucite-reinforced ceramic inlays luted using two different adhesion strategies.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Overall, the SV-group revealed significantly better results regarding discoloration of the luting gap (p<0.05) compared to the RX-group. ... However, statistically significant deteriorations were detected for both luting procedures over 14 years regarding "colour match", "marginal integrity" and "tooth integrity" (p<0.05).
+    explanation: Long-term esthetic and marginal deterioration.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramics (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). A representative brand-level clearance (IPS Empress, K913372) is recorded under products.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: IPS Empress
+  manufacturer: Ivoclar North America, Inc.
+  description: Heat-pressed leucite-reinforced glass-ceramic ingot system evaluated in PMID:8648409, PMID:10079624, PMID:19058686, PMID:35760206, PMID:40805325, and PMID:12626277.
+  submissions:
+  - agency: FDA
+    submission_number: K913372
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '1991-10-25'
+    product_code: EIH
+    regulation_number: '872.6660'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K913372
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K913372
+      reference_title: FDA 510(k) database via openFDA, K913372
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: IPS EMPRESS
+      explanation: Device name of K913372; applicant Ivoclar North America, Inc., decision date 1991-10-25, Substantially Equivalent, product code EIH, regulation 872.6660. Verified via openFDA on 2026-12-15.
+- name: IPS Empress CAD
+  description: CAD/CAM leucite-reinforced glass-ceramic milling block tested for biaxial flexural strength (PMID:33940666) and SEVNB fracture toughness (PMID:30849010). No separate 510(k) entry under this device name was returned by openFDA.
+discussions:
+- discussion_id: chebi-term-leucite
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: ChEBI has no term for leucite (KAlSi2O6); searching `leucite` and `aluminosilicate` via `ols:chebi` returns CHEBI:48730 (aluminosilicate mineral), which is bound as the closest broader term. Bind a more specific term if added to ChEBI.
+  rationale: Leucite is the defining crystalline phase of this ceramic class.
+- discussion_id: composition-proportions-leucite-ceramic
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - description
+  prompt: OHD's stub description gave the formula K2OAl2O34SiO2 for leucite, but no source read this session states the chemical formula, oxide composition of the glass matrix, or weight/volume percentage of leucite crystals in commercial leucite-reinforced glass-ceramics. A materials-characterization source would fill these proportions.
+  rationale: The stub formula was left out of the description because no fetched source quoted it.
+notes: 'Terms. CHEBI:48730 (aluminosilicate mineral) is bound for leucite as the closest broader ChEBI term (direct parent of feldspar, CHEBI:48733); searched `leucite` and `aluminosilicate` via `ols:chebi`. OHD:0000046 (porcelain laminate veneer), OHD:0000094 (ceramic inlay), OHD:0000095 (ceramic onlay), and OHD:0000155 (ceramic crown) are broader than leucite-reinforced ceramic; OHD has no leucite-specific procedure terms.
+
+  Units and reporting quirks. PMID:25489158 misprints fracture toughness units in its abstract as MPa rather than MPa·m^0.5. PMID:40805325 prints 14-year integrated volumetric wear as "-18,935 ± 11,711 mm3", which appears to use a comma decimal separator; the record quotes it verbatim and records the unambiguous linear wear (-0.536 ± 0.249 mm) as the property value.
+
+  Evidence sources. PMID:12626277 and PMID:38220160 are narrative reviews and are marked OTHER. PMID:15705433 (8-year interim report of the same 96-restoration cohort as PMID:19058686) was excluded to avoid double-counting.
+
+  Standards. ISO 6872 is not added here because no source read this session names it for leucite-reinforced glass-ceramic.
+
+  Regulatory. 21 CFR 872.6660 follows Feldspathic glass matrix ceramic and 3Y-TZP zirconia ceramic, with product code EIH verified via openFDA on 2026-12-15.'
 parents:
-  - OHD:0001052
+- OHD:0001052
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Leucite_Based_Synthetic_Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Leucite_Based_Synthetic_Glass_Matrix_Ceramic.
+- timestamp: '2026-12-15T19:45:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (leaving out OHD''s unsourced K2OAl2O34SiO2 formula), added synonyms, heat-pressing and milling, composition (leucite and glassy matrix), four clinical uses (laminate veneers, inlays, onlays, single crowns), four property entries (pressable and CAD/CAM flexural strength, fracture toughness, 14-year in vivo wear), five clinical performance rows, two adverse effects, 21 CFR 872.6660 regulatory status (EIH verified 2026-12-15), and two discussions.'
+- timestamp: '2026-12-15T20:03:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Review fix on PR #116: added the PMID:25489158 sentence identifying Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramics to both the pressable flexural strength and fracture toughness properties.'
+- timestamp: '2026-12-15T20:22:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Third-round review fix and products on PR #116: scoped the lithium disilicate flexural-strength comparison in description to the CAD/CAM block (matching PMID:33940666), and curated products (IPS Empress with K913372, IPS Empress CAD).'
+- timestamp: '2026-12-15T20:46:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Fifth-round review fix on PR #116: added the PMID:33940666 sentence quoting that Celtra Duo had significantly higher flexural strength than IPS Empress CAD only for glazing and polishing plus glazing.'
+updated_date: '2026-12-15'

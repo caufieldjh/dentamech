@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: 4y_psz_zirconia_ceramic
+  path: kb/materials/4y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T202215Z-antigravity-591c46
+  timestamp: '2026-12-15T20:22:15Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address third-round PR #116 review notes and add 4Y-PSZ products'
+  details: Added PMID:38212154 to directly quote milled and 3D-printed 4Y-TZP (supporting MILLING and
+    ADDITIVE_MANUFACTURING) and XRD tetragonal and cubic phases on Zirconium dioxide, and added products
+    (Ceramill Zolid HT+ white with K171876, Katana STML, 3DMAT).

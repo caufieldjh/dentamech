@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_palladium_alloy_metal
+  path: kb/materials/silver_palladium_alloy_metal.yaml
+session:
+  id: 2026-12-15T202217Z-antigravity-61de6b
+  timestamp: '2026-12-15T20:22:17Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: Add silver-palladium products and defer PMID:6581303 in paper log
+  details: Added commercial silver-palladium casting alloys tested in the cited clinical studies (Albacast,
+    Ney 76) to products, and switched DOI:10.1016/0022-3913(83)90109-9 (PMID:6581303) in curation/paper_log.tsv
+    from REJECT to DEFER.

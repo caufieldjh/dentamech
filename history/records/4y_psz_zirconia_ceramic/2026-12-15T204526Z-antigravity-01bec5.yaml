@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: 4y_psz_zirconia_ceramic
+  path: kb/materials/4y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T204526Z-antigravity-01bec5
+  timestamp: '2026-12-15T20:45:26Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address fifth-round PR #116 review note on PMID:30982619 sintering temperatures'
+  details: Added the PMID:30982619 protocol sentence quoting all three sintering temperatures (1450 C,
+    1570 C, 1590 C) and specimen thicknesses (1.0 to 3.0 mm) to both the speed-sintering flexural strength
+    and translucency properties.

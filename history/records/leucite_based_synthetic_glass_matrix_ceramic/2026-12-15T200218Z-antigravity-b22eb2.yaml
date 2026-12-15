@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: leucite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/leucite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T200218Z-antigravity-b22eb2
+  timestamp: '2026-12-15T20:02:18Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Address PR #116 review note on PMID:25489158 material-identity quote'
+  details: Added the PMID:25489158 sentence identifying Esthetic Empress, Cergo, and Performance Plus
+    as leucite-based glass-ceramics to both the pressable flexural strength and fracture toughness properties.

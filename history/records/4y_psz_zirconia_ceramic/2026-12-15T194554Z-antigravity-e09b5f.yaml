@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: 4y_psz_zirconia_ceramic
+  path: kb/materials/4y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T194554Z-antigravity-e09b5f
+  timestamp: '2026-12-15T19:45:54Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated 4Y-PSZ zirconia ceramic from stub to PROPOSED
+  details: 'Curated from 9 PubMed sources and 21 CFR 872.6660: description with verbatim evidence (dropping
+    OHD''s unsourced 25% cubic-phase figure), synonyms, composition (zirconium dioxide and 4 mol% yttrium
+    oxide), three clinical uses (three-unit posterior FDPs, single crowns, double crowns), seven property
+    entries, three 5-year RCT clinical performance rows, two mechanical adverse effects, 21 CFR 872.6660
+    regulatory status (EIH verified 2026-12-15), ISO 6872 standard, and three discussions.'
