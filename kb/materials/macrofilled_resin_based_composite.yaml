@@ -50,7 +50,7 @@ setting_mechanisms:
 composition:
 - name: Organic resin matrix
   role: MATRIX
-  description: Polymeric organic resin matrix of macro-filled composite restorative materials. PMID:6958229 references the resin matrix in the context of wear testing and PMID:8183974 identifies chemically activated macrofilled composite resins, but no macrofilled-specific source read this session states the exact monomer chemistry (such as Bis-GMA or diluent methacrylates) or weight fraction in its abstract, so no ChEBI term is bound here (tracked in the open KNOWLEDGE_GAP discussion).
+  description: Polymeric organic resin matrix of macro-filled composite restorative materials. PMID:6958229 references the resin matrix in the context of wear testing without describing monomer chemistry; no macrofilled-specific source read this session states exact monomers (such as Bis-GMA or diluent methacrylates) or weight fraction in its abstract, so no ChEBI term is bound here (tracked in the open KNOWLEDGE_GAP discussion).
   evidence:
   - reference: PMID:6958229
     reference_title: In vitro wear tests on macro-filled composite restorative materials.
@@ -58,12 +58,6 @@ composition:
     evidence_source: OTHER
     snippet: Minimum requirements to clinically relevant in vitro tests on macro-filled composites are suggested. ... the abrasion resistance of the resin matrix proper may be properties worthwhile exploring in future laboratory studies.
     explanation: Mentions the resin matrix of macro-filled composites (narrative literature review, so OTHER; does not describe monomer chemistry).
-  - reference: PMID:8183974
-    reference_title: Clinical performance of three anterior restorative materials over 10 years.
-    supports: SUPPORT
-    evidence_source: HUMAN_CLINICAL
-    snippet: The long-term performance of two chemically activated composite resins was compared to that of one silicate cement. ... The macrofilled composite resins showed better clinical performance than the microfilled restorations
-    explanation: Identifies macrofilled composites as chemically activated composite resins.
 - name: Macrosize inorganic filler
   role: FILLER
   description: Coarse-to-fine macrofiller inorganic particles reinforcing the resin matrix. No source read this session states the specific filler oxide/mineral chemistry (e.g., quartz or glass), micrometer particle-size range, or commercial filler weight percentage for macrofilled composites, so no ChEBI term is bound here.
@@ -380,4 +374,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 second-review notes: narrowed description wear claim to one macrofilled composite (Quixfil) together with compomer Compoglass F, added PMID:8183974 alongside PMID:6958229 on composition[0] while noting the monomer-chemistry gap explicitly, and aligned the OFW exclusion note with docs/regulatory.md after confirming OFW on FDA cfPCD classification.cfm.'
+- timestamp: '2026-12-15T22:02:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 third-review note: dropped PMID:8183974 from composition[0] evidence (keeping PMID:6958229 alone for the resin matrix attestation).'
 updated_date: '2026-12-15'
