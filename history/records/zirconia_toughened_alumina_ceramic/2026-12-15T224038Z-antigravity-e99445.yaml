@@ -1,0 +1,35 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_toughened_alumina_ceramic
+  path: kb/materials/zirconia_toughened_alumina_ceramic.yaml
+session:
+  id: 2026-12-15T224038Z-antigravity-e99445
+  timestamp: '2026-12-15T22:40:38Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - products
+  - discussions
+  - notes
+  summary: 'Addressed PR #118 review warnings on glass-infiltrated In-Ceram Zirconia scope and PMID:26757325
+    counts'
+  details: Aligned with glass-free polycrystalline_ceramic.yaml by removing the infiltrating glass phase
+    from composition and VITA In-Ceram Zirconia from products, marking all glass-infiltrated In-Ceram
+    Zirconia evidence PARTIAL, and fixing PMID:26757325 counts to patients (2 patients in the InZ group
+    among 17 of 18 patients attending 10-year follow-up).
