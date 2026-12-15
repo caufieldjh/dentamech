@@ -51,7 +51,6 @@ category: CERAMIC
 synonyms:
 - ZTA
 - ZTA ceramic
-- zirconia-reinforced alumina ceramic
 setting_mechanisms:
 - SINTERING
 - MILLING
@@ -144,7 +143,7 @@ clinical_uses:
     term:
       id: OHD:0000313
       label: fixed partial denture restoration procedure
-  description: Conservative all-ceramic resin-bonded fixed dental prostheses using glass-infiltrated In-Ceram Zirconia frameworks adhesively bonded with resin cements (marked PARTIAL because glass-infiltrated). OHD:0000313 covers fixed partial dentures generally.
+  description: Conservative all-ceramic resin-bonded fixed dental prostheses using glass-infiltrated In-Ceram Zirconia frameworks (marked PARTIAL because glass-infiltrated). OHD:0000313 covers fixed partial dentures generally.
   evidence:
   - reference: PMID:38706266
     reference_title: 'Full-ceramic resin-bonded fixed dental prostheses: A systematic review.'
@@ -153,13 +152,13 @@ clinical_uses:
     snippet: A total of 14 studies were reviewed based on the eligibility criteria. ... Adhesive resin cements were the most frequently used type of cement. The survival rate of In-Ceram ceramics (85.3%-94.8%) was lower than that of In-Ceram zirconia and IPS e.max ZirCAD.
     explanation: Clinical use of glass-infiltrated In-Ceram Zirconia in full-ceramic RBFDPs (so PARTIAL).
 properties:
-- name: Flexural strength (experimental 80/20 CAD/CAM ZTA and glass-infiltrated In-Ceram blocks)
+- name: Flexural strength (experimental 80/20 CAD/CAM ZTA)
   property_type: FLEXURAL_STRENGTH
-  value: 464 (characteristic biaxial, experimental 80/20 ZTA); 376.9-405.5 (three-point range across glass-infiltrated In-Ceram blocks)
+  value: '464 (characteristic biaxial, Weibull modulus 17)'
   unit: MPa
-  test_method: Biaxial flexural strength per ISO 6872:2015 on milled, sintered (1600 °C) disks (n = 70, PMID:38598918); three-point bending per ISO 6872:2008 (PMID:24902400)
-  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C, 2.2 bar (PMID:38598918); commercial glass-infiltrated CAD/CAM blocks (In-Ceram Spinell, In-Ceram Alumina, In-Ceram Zirconia, PMID:24902400)
-  description: Experimental pre-sintered 80% Al2O3/20% ZrO2 CAD/CAM ZTA sintered at 1600 °C achieved a Weibull characteristic biaxial strength of 464 MPa (Weibull modulus 17), unaltered after 20 h autoclave aging (marked PARTIAL because experimental). In ISO 6872:2008 three-point bending of three commercial glass-infiltrated In-Ceram blocks (including In-Ceram Zirconia), mean strengths spanned 376.9-405.5 MPa (Weibull modulus 7.5-11.5, characteristic strength 393.7-427.0 MPa) with no significant difference among the three (P = 0.254; marked PARTIAL because In-Ceram Zirconia's standalone value is not separated in the abstract).
+  test_method: Biaxial flexural strength per ISO 6872:2015 on milled, sintered (1600 °C), two-sided polished disks (n = 70)
+  conditions: In vitro; experimental 80% Al2O3/20% ZrO2 CAD/CAM ZTA before and after 20 h autoclave aging at 134 °C and 2.2 bar
+  description: Experimental pre-sintered 80% Al2O3/20% ZrO2 CAD/CAM ZTA sintered at 1600 °C achieved a Weibull characteristic biaxial strength of 464 MPa (Weibull modulus 17), unaltered after 20 h autoclave aging (marked PARTIAL because experimental).
   evidence:
   - reference: PMID:38598918
     reference_title: 'Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems.'
@@ -167,12 +166,6 @@ properties:
     evidence_source: IN_VITRO
     snippet: disk-shaped specimens projected to comply with ISO 6872:2015. Seventy specimens were produced through machining of the blocks, samples were sintered at 1600 °C and two-sided polished. Half of the samples were subjected to accelerated autoclave hydrothermal aging (20h at 134 °C and 2.2 bar). ... a characteristic strength of 464 MPa and Weibull modulus of 17, with no significant alterations after aging.
     explanation: ISO 6872:2015 biaxial flexural strength and Weibull modulus of experimental 80/20 CAD/CAM ZTA (marked PARTIAL because experimental).
-  - reference: PMID:24902400
-    reference_title: 'Flexural resistance of Cerec CAD/CAM system ceramic blocks. Part 2: Outsourcing materials.'
-    supports: PARTIAL
-    evidence_source: IN_VITRO
-    snippet: 'Following the recent ISO Standard (ISO 6872:2008), 11 types of ceramic blocks were tested: ... In-Ceram SPINELL, In-Ceram Alumina and In-Ceram Zirconia (glass-infiltrated materials) ... tested in a three-point bending test apparatus. ... No statistically significant difference was found (P = 0.254) in glass infiltrated materials (sigma = 376.9 +/- 405.5 MPa, m = 7.5 +/- 11.5, sigma0 = 393.7 +/- 427.0 MPa).'
-    explanation: ISO 6872:2008 three-point bending range pooled across the three In-Ceram glass-infiltrated blocks including In-Ceram Zirconia (so PARTIAL).
 - name: Fracture toughness (experimental 80/20 CAD/CAM ZTA)
   property_type: FRACTURE_TOUGHNESS
   value: '5.63'
@@ -397,7 +390,7 @@ notes: 'Scope & microstructure. OHD places zirconia toughened alumina ceramic (O
 
   Terms. CHEBI:30187 (aluminium oxide) and CHEBI:747200 (zirconium dioxide) match alumina_toughened_zirconia_ceramic.yaml. OHD:0000313 (fixed partial denture restoration procedure) is broader than tooth-supported, implant-supported, or resin-bonded FDPs; OHD has no ZTA-specific procedure terms.
 
-  Standards. ISO 6872 is included because PMID:38598918 (ISO 6872:2015) and PMID:24902400 (ISO 6872:2008) explicitly test ZTA / In-Ceram Zirconia under ISO 6872.'
+  Standards. ISO 6872 is included because PMID:38598918 explicitly tests experimental 80/20 CAD/CAM ZTA under ISO 6872:2015.'
 parents:
 - OHD:0001040
 creation_date: '2026-09-04'
@@ -427,4 +420,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #118 second-review note: matched PMID:38706266 wording ("In-Ceram ceramics") in clinical_performance[3].value.'
+- timestamp: '2026-12-15T23:00:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #118 third-review fixes: removed synonym "zirconia-reinforced alumina ceramic" (used in cited literature for glass-infiltrated In-Ceram Zirconia), dropped pooled PMID:24902400 flexural strength across Spinell/Alumina/Zirconia from properties[0] and notes (logged as REJECT in paper_log.tsv), and removed unattributed resin-cement phrasing from clinical_uses[2].'
 updated_date: '2026-12-15'
