@@ -128,7 +128,7 @@ clinical_uses:
 - name: Single crowns
   use_context: INDIRECT_RESTORATION
   procedure:
-    preferred_term: monolithic 4Y-PSZ ceramic crown
+    preferred_term: multi-layer 4Y-PSZ ceramic crown
     term:
       id: OHD:0000155
       label: ceramic crown restoration procedure
@@ -441,4 +441,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (replacing OHD''s unsourced 25% cubic-phase figure), added synonyms, composition (zirconium dioxide and 4 mol% yttrium oxide), three clinical uses (three-unit posterior FDPs, single crowns, double crowns), seven property entries, three 5-year RCT clinical performance rows, two mechanical adverse effects, 21 CFR 872.6660 regulatory status (EIH verified 2026-12-15), ISO 6872 standard, and three discussions.'
+- timestamp: '2026-12-15T20:03:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Review fix on PR #116: changed Single crowns procedure preferred_term from "monolithic 4Y-PSZ ceramic crown" to "multi-layer 4Y-PSZ ceramic crown" to match PMID:35840737 wording.'
 updated_date: '2026-12-15'

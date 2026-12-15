@@ -230,6 +230,12 @@ properties:
     reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
     supports: SUPPORT
     evidence_source: IN_VITRO
+    snippet: Ninety glass ceramic specimens were fabricated from three commercially available leucite based core ceramic material (1) Esthetic Empress, (2) Cergo, and (3) Performance Plus.
+    explanation: Identifies Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramic materials.
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
     snippet: Core material Performance Plus had the lowest biaxial strength of 124.89 MPa, Cergo had strength of 152.22 MPa and the highest value of 163.95 was reported for Esthetic Empress. For samples treated 9 % HF, Performance Plus had the lowest biaxial strength of 98.37 MPa, Cergo had strength of 117.42 MPa and the highest value of 143.74 was reported for Esthetic Empress.
     explanation: Unetched and 9% HF-etched biaxial flexural strength of three pressable leucite-based ceramics.
 - name: Biaxial flexural strength, CAD/CAM milled block (IPS Empress CAD)
@@ -260,6 +266,12 @@ properties:
   conditions: In vitro; Performance Plus, Cergo and Esthetic Empress pressable discs; IPS Empress CAD against eight other CAD/CAM materials
   description: Pressable leucite-based ceramics gave 1.063 (Performance Plus), 1.112 (Cergo) and 1.225 (Esthetic Empress); note that the abstract of PMID:25489158 misprints the unit as MPa instead of MPa·m^0.5. Among nine CAD/CAM materials tested by SEVNB, IPS Empress CAD had significantly the lowest initial KIc (p < 0.001), but its fracture toughness remained stable after 30,000 thermocycles, unlike most resin-containing CAD/CAM materials.
   evidence:
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ninety glass ceramic specimens were fabricated from three commercially available leucite based core ceramic material (1) Esthetic Empress, (2) Cergo, and (3) Performance Plus.
+    explanation: Identifies Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramic materials.
   - reference: PMID:25489158
     reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
     supports: SUPPORT
@@ -487,4 +499,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (leaving out OHD''s unsourced K2OAl2O34SiO2 formula), added synonyms, heat-pressing and milling, composition (leucite and glassy matrix), four clinical uses (laminate veneers, inlays, onlays, single crowns), four property entries (pressable and CAD/CAM flexural strength, fracture toughness, 14-year in vivo wear), five clinical performance rows, two adverse effects, 21 CFR 872.6660 regulatory status (EIH verified 2026-12-15), and two discussions.'
+- timestamp: '2026-12-15T20:03:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Review fix on PR #116: added the PMID:25489158 sentence identifying Esthetic Empress, Cergo, and Performance Plus as leucite-based glass-ceramics to both the pressable flexural strength and fracture toughness properties.'
 updated_date: '2026-12-15'
