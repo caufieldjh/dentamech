@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: macrofilled_resin_based_composite
+  path: kb/materials/macrofilled_resin_based_composite.yaml
+session:
+  id: 2026-12-15T215325Z-antigravity-9866eb
+  timestamp: '2026-12-15T21:53:25Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/117
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - composition
+  - regulatory_status
+  summary: Narrowed macrofilled wear description, added PMID:8183974 to matrix, and reconciled OFW in
+    docs/regulatory.md
+  details: 'Addressed PR #117 second-review notes: narrowed description wear sentence to name one macrofilled
+    composite (Quixfil) together with compomer Compoglass F, added PMID:8183974 alongside PMID:6958229
+    on composition[0] while explicitly noting the monomer-chemistry KNOWLEDGE_GAP, and verified OFW against
+    both FDA cfPCD classification.cfm and openFDA (restorative instrument and component tray, convenience
+    kit under enforcement discretion) and updated docs/regulatory.md accordingly.'

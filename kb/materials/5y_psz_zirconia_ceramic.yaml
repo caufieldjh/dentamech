@@ -1,22 +1,461 @@
 id: OHD:0001037
 name: 5Y-PSZ zirconia ceramic
-description: A zirconia polycrystalline ceramic dental restoration material that contains zirconia with increased yttrium oxide (5-8% mol)
+description: 5Y-PSZ zirconia ceramic is a high-translucency polycrystalline dental zirconia partially stabilized with 5 mol% yttrium oxide (also called 5Y-TZP in some studies), with a predominantly cubic microstructure (~75 wt% cubic phase measured in Katana UTML) that can match the translucency of lithium disilicate at the expense of lower mechanical strength and edge chipping toughness than 3Y-TZP. Across 78 laboratory studies in a systematic review, 5Y-PSZ had a pooled flexural strength of 570 ± 116 MPa (significantly lower than 4Y-PSZ at 803 ± 233 MPa) and was sensitive to processing, surface treatments, and test methods; alumina air-abrasion significantly reduced the strength of one commercial 5Y-PSZ from 562 ± 68 MPa to 358 ± 58 MPa. It is fabricated by CAD/CAM milling and sintering for monolithic crowns, ultra-thin anterior veneers (99.5% 24-month survival in a 201-veneer retrospective series), anterior three-unit fixed dental prostheses under ISO 6872, and the translucent top layers of multilayer CAD/CAM disks.
+description_evidence:
+- reference: PMID:30853208
+  reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content and a 4.05 (±0.85) μm average grain size, STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size, and ML: 3Y-PSZ with <50 wt% cubic content and a 0.63 (±0.03) μm average grain size.'
+  explanation: 5 mol% yttria-partially stabilized zirconia (5Y-PSZ) with ~75 wt% cubic content in Katana UTML.
+- reference: PMID:33581865
+  reference_title: Edge chipping of translucent zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic. Katana UTML and IPS e.max Press had a statistically similar (P>.05) translucency that was significantly (P<.05) greater than that of Lava Esthetic and Lava Plus. The edge toughness of Katana UTML was 304 N/mm, IPS e.max Press was 354 N/mm, Lava Esthetic was 394 N/mm, and Lava Plus was 717 N/mm, with significance rankings of Katana UTM<IPS e.max Press=Lava Esthetic<Lava Plus.
+  explanation: Predominantly cubic microstructure, translucency matching lithium disilicate (Katana UTML vs IPS e.max Press), and lower edge toughness than 3Y-TZP (Lava Plus).
+- reference: PMID:40738693
+  reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: A total of 78 laboratory studies met the inclusion criteria. The overall flexural strength values were significantly higher for 4Y-PSZ (803± 233 MPa) than for 5Y-PSZ materials (570 ± 116 MPa) (P = 0.005). Specimen processing, surface treatments, and test methods significantly affected the flexural strength values for 5Y-PSZ (P < 0.001) but not for 4Y-PSZ (P > 0.05).
+  explanation: Pooled 5Y-PSZ flexural strength (570 ± 116 MPa) vs 4Y-PSZ (803 ± 233 MPa) and sensitivity to processing, surface treatments, and test methods.
+- reference: PMID:35683212
+  reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The used material was cut into half of the specimens in a fully sintered stage, the other half was cut when pre-sintered. ... For 5Y-PSZ groups air abrasion of the specimens with alumina particles significantly reduced the flexural strength of 562 ± 68 MPa to 358 ± 58 MPa.
+  explanation: Pre-sintered / sintered processing and strength loss of 5Y-PSZ after alumina air-abrasion.
+- reference: PMID:39138093
+  reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A tooth-supported first molar 5Y-TZP Lava Esthetic Fluorescent Zirconia crown or an IPS e.max CAD lithium disilicate crown was randomly provided for 24 participants (n=12). ... The crowns were fabricated using computer-aided design and computer-aided manufacturing (CAD-CAM) technology and then polished.
+  explanation: 5Y-TZP nomenclature, CAD/CAM fabrication, and monolithic molar crowns.
+- reference: PMID:41007221
+  reference_title: 'Two-Year Clinical Performance of Ultra-Thin No-Prep Veneers from 5Y-TZP Zirconia: A Retrospective Study.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: 'A total of 201 veneers (Prettau® Skin, 5Y-TZP zirconia) were placed in the anterior maxilla and mandible. ... At 24 months, no debonding events were recorded. The survival rate was 99.5% (95% CI: 97.3-99.9).'
+  explanation: Ultra-thin anterior 5Y-TZP veneers with 99.5% 24-month survival.
+- reference: PMID:40738693
+  reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Our findings support the clinical use of 4Y-PSZ for three-unit fixed dental prostheses (FDPs) and 5Y-PSZ for three-unit FDPs in the anterior region based on ISO 6872.
+  explanation: Anterior three-unit FDP indication under ISO 6872.
+- reference: PMID:38521694
+  reference_title: 'Recent advances in dental zirconia: 15 years of material and processing evolution.'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: The market trend for zirconia is the production of CAD/CAM disks containing more fracture resistant 3Y-TZP at the bottom layers and more translucent 5Y-PSZ at the top.
+  explanation: Top translucent layers of multilayer CAD/CAM disks; narrative review.
 record_term:
   id: OHD:0001037
   label: 5Y-PSZ zirconia ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- 5Y-PSZ
+- 5Y-TZP
+- 5 mol% yttria-partially stabilized zirconia
+- 5 mol% yttria-stabilized zirconia
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
+composition:
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: Predominantly in the optically isotropic cubic phase, reducing the tetragonal phase available for transformation toughening. XRD measured approximately 75 wt% cubic content and a 4.05 ± 0.85 μm average grain size in Katana UTML (5Y-PSZ), and confirmed predominantly cubic phase in both Katana UTML and Lava Esthetic.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content and a 4.05 (±0.85) μm average grain size'
+    explanation: Cubic phase fraction and grain size of Katana UTML (5Y-PSZ) by XRD and FE-SEM.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic.
+    explanation: Predominantly cubic phase in Katana UTML and Lava Esthetic.
+- name: Yttrium oxide
+  role: STABILIZER
+  proportion: 5 mol%
+  chemical:
+    preferred_term: yttria
+  description: Phase stabilizer at 5 mol% Y2O3, which increases the cubic phase fraction and translucency relative to 3Y-TZP and 4Y-PSZ. Yttrium oxide has no ChEBI term, so the chemical is left unbound.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content and a 4.05 (±0.85) μm average grain size'
+    explanation: 5 mol% yttria stabilizer.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table.
+    explanation: 5 mol% yttria in Lava Esthetic.
+clinical_uses:
+- name: Monolithic crowns on molars
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: monolithic 5Y-PSZ ceramic crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  anatomical_site:
+    preferred_term: molar tooth
+    term:
+      id: UBERON:0003655
+      label: molar tooth
+  description: Polished monolithic 5 mol% yttria crowns (Lava Esthetic) evaluated clinically on first molars in two randomized trials (bilateral mandibular first molars in PMID:41219104; tooth-supported first molars in PMID:39138093). OHD:0000155 covers ceramic crowns generally.
+  evidence:
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited. Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table.
+    explanation: Monolithic 5 mol% yttria crowns on bilateral mandibular first molars.
+  - reference: PMID:39138093
+    reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A tooth-supported first molar 5Y-TZP Lava Esthetic Fluorescent Zirconia crown or an IPS e.max CAD lithium disilicate crown was randomly provided for 24 participants (n=12).
+    explanation: First molar 5Y-TZP crowns in a 2-year randomized clinical trial.
+- name: Ultra-thin no-prep anterior laminate veneers
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: 5Y-TZP zirconia laminate veneer
+    term:
+      id: OHD:0000046
+      label: porcelain laminate veneer restoration procedure
+  description: Ultra-thin no-prep 5Y-TZP veneers (Prettau Skin) bonded with MDP adhesive and dual-cure resin cement in the anterior maxilla and mandible. OHD:0000046 covers porcelain laminate veneers generally; OHD has no zirconia-specific veneer procedure.
+  evidence:
+  - reference: PMID:41007221
+    reference_title: 'Two-Year Clinical Performance of Ultra-Thin No-Prep Veneers from 5Y-TZP Zirconia: A Retrospective Study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 201 veneers (Prettau® Skin, 5Y-TZP zirconia) were placed in the anterior maxilla and mandible. Veneers were air-abraded with 50 µm Al2O3 (0.25 MPa, ~10 mm, 20 s) and bonded using an MDP-containing adhesive (Tokuyama Bond, Tokuyama Dental, Japan) and dual-cure resin cement (Estecem II, Tokuyama Dental, Japan) following enamel etching with 37% H3PO4 (Etching Gel, Cerkamed, Poland).
+    explanation: Anterior 5Y-TZP laminate veneers and MDP adhesive / dual-cure resin cement bonding protocol.
+- name: Anterior three-unit fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: anterior 5Y-PSZ fixed partial denture
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Supported for anterior three-unit FDPs based on ISO 6872 flexural strength criteria in a systematic review of 78 laboratory studies. OHD:0000313 covers fixed partial dentures generally.
+  evidence:
+  - reference: PMID:40738693
+    reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Our findings support the clinical use of 4Y-PSZ for three-unit fixed dental prostheses (FDPs) and 5Y-PSZ for three-unit FDPs in the anterior region based on ISO 6872.
+    explanation: Anterior three-unit FDP indication under ISO 6872.
+properties:
+- name: Flexural strength (pooled across laboratory studies)
+  property_type: FLEXURAL_STRENGTH
+  value: 570 ± 116
+  unit: MPa
+  test_method: Pooled across in vitro flexural strength test methods (systematic review of 78 laboratory studies)
+  conditions: In vitro; commercially available 5Y-PSZ and 4Y-PSZ laboratory studies included in systematic review
+  description: Overall mean flexural strength of 5Y-PSZ (570 ± 116 MPa) was significantly lower than 4Y-PSZ (803 ± 233 MPa, P = 0.005). Unlike 4Y-PSZ, 5Y-PSZ flexural strength was significantly affected by specimen processing, surface treatments, and test methods (P < 0.001).
+  evidence:
+  - reference: PMID:40738693
+    reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: A total of 78 laboratory studies met the inclusion criteria. The overall flexural strength values were significantly higher for 4Y-PSZ (803± 233 MPa) than for 5Y-PSZ materials (570 ± 116 MPa) (P = 0.005). Specimen processing, surface treatments, and test methods significantly affected the flexural strength values for 5Y-PSZ (P < 0.001) but not for 4Y-PSZ (P > 0.05).
+    explanation: Pooled flexural strength and processing/surface-treatment sensitivity of 5Y-PSZ.
+- name: Flexural strength by air-abrasion, cutting stage, aging, and laboratory survey
+  property_type: FLEXURAL_STRENGTH
+  value: 338.3 to 562 (study means across protocols)
+  unit: MPa
+  test_method: Ball-on-three-balls and piston-on-three-balls biaxial flexural tests (PMID:35683212, PMID:39164712); standard flexural strength testing in ADA laboratory (PMID:42238979)
+  conditions: In vitro; Katana UTML (120 specimens) with and without 50 µm alumina air-abrasion at 1 bar; 5-zirconia disc study (12 mm diameter, 0.8 and 1.5 mm thick) after 1 and 5 h autoclave aging at 134 °C and 2 bar; 32 specimens from 17 zirconia blanks across 9 dental laboratories
+  description: Alumina air-abrasion significantly reduced Katana UTML flexural strength from 562 ± 68 MPa to 358 ± 58 MPa, while cutting pre-sintered versus fully sintered had no significant effect (ball-on-three-balls read ~20% higher than piston-on-three-balls). In a five-zirconia aging study, 5Y-PSZ had the lowest mean strength (338.3 ± 34.8 MPa at 1.5 mm, 5 h aging). In a nine-laboratory survey, 5 mol% yttria specimens averaged 373 (104) MPa versus 584 (158) MPa for 3 mol% yttria.
+  evidence:
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A total of 120 specimens for each material group, 3Y-TZP zirconia (Katana HT, Kuraray) and the 4 different layers of multilayered 5Y-PSZ zirconia (Katana UTML, Kuraray), were produced. ... Each subgroup was divided into 3 different surface treatment groups being air abraded with 50 µm alumina particles at 1 bar pressure, ground with 600 SiC paper or polished up to 1 µm with a polycristalline diamond suspension.
+    explanation: Katana UTML 5Y-PSZ specimens and 50 µm alumina air-abrasion at 1 bar.
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For 5Y-PSZ groups air abrasion of the specimens with alumina particles significantly reduced the flexural strength of 562 ± 68 MPa to 358 ± 58 MPa. Cutting and surface treatment in pre-sintered or fully sintered state had no significant influence. Flexural strength testing with the ball-on-three-balls test resulted in about 20% higher strengths compared to the piston-on-three-balls test.
+    explanation: Alumina air-abrasion strength drop, cutting-stage insensitivity, and biaxial test-design offset.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 300 disc-shaped samples (12 mm diameter, 0.8 and 1.5 mm thicknesses) were made from 5 different zirconia materials 3Y-TZP LA, 4Y-PSZ, 5Y-PSZ, 3 + 5Y-PSZ and 4 + 5Y-PSZ. Experimental groups were artificially aged in an autoclave at 134 °C, 2 bar pressure for 1 and 5 h; control groups were not subjected to any treatment. ... The impact of aging on flexural strength was investigated with the use of the biaxial flexural strength test. ... The lowest values were observed in the case of the 5 Y-PSZ-1.5 mm-5 h (338.3 ± 34.8 MPa) group.
+    explanation: Five-zirconia disc protocol, biaxial flexural strength test, and lowest group mean (5Y-PSZ, 1.5 mm, 5 h autoclave aging at 134 °C, 2 bar).
+  - reference: PMID:42238979
+    reference_title: Survey of the mechanical and physical behaviors of yttria-stabilized zirconia from multiple dental laboratories.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In a double-blinded manner, 9 laboratories provided 32 specimens from 17 different zirconia blanks, which were tested in the American Dental Association laboratory. ... However, when the strength values were recalculated on the basis of yttria content, the strengths (SD) were 584 (158) MPa for 3 mol% yttria and 373 (104) MPa for 5 mol% yttria.
+    explanation: Multi-laboratory survey flexural strength for 5 mol% vs 3 mol% yttria zirconia.
+- name: Edge chipping toughness
+  property_type: OTHER
+  value: 304 (Katana UTML); 394 (Lava Esthetic)
+  unit: N/mm
+  test_method: Edge chipping with diamond indenter in a universal testing machine (n = 20)
+  conditions: In vitro; Katana UTML and Lava Esthetic against IPS e.max Press (354 N/mm) and Lava Plus 3Y-TZP (717 N/mm)
+  description: Edge chipping toughness of Katana UTML (304 N/mm) was significantly lower than IPS e.max Press (354 N/mm) and Lava Esthetic (394 N/mm), and all three were significantly lower than Lava Plus 3Y-TZP (717 N/mm). Recorded as OTHER because PropertyTypeEnum has no edge-chipping value.
+  evidence:
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Two translucent zirconia products, Katana and Lava Esthetic; one 3Y-TZP, Lava Plus; and one lithium disilicate, IPS e.max Press were prepared and tested for phase composition via X-ray diffraction (XRD) (n=3), translucency via a spectrophotometer (n=20), and edge chipping via a universal testing machine with a custom-machined specimen holder and diamond indenter (n=20).
+    explanation: Materials and edge-chipping test method.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The edge toughness of Katana UTML was 304 N/mm, IPS e.max Press was 354 N/mm, Lava Esthetic was 394 N/mm, and Lava Plus was 717 N/mm, with significance rankings of Katana UTM<IPS e.max Press=Lava Esthetic<Lava Plus.
+    explanation: Edge toughness values and significance ranking.
+- name: Translucency
+  property_type: TRANSLUCENCY
+  test_method: Spectrophotometer (n = 20 in PMID:33581865) and optical characterization across multi-layered Katana grades (PMID:30853208)
+  conditions: In vitro; Katana UTML and Lava Esthetic against IPS e.max Press and Lava Plus; Katana UTML against STML (4Y-PSZ) and ML (3Y-PSZ)
+  description: Katana UTML achieved translucency statistically similar to IPS e.max Press (P > .05) and significantly greater than Lava Esthetic and Lava Plus (P < .05). Within the Katana multi-layered system, UTML (5Y-PSZ) had translucency similar to STML (4Y-PSZ) and superior to ML (3Y-PSZ). No numerical translucency values are reported in either abstract.
+  evidence:
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Katana UTML and IPS e.max Press had a statistically similar (P>.05) translucency that was significantly (P<.05) greater than that of Lava Esthetic and Lava Plus.
+    explanation: Katana UTML translucency matching lithium disilicate and exceeding Lava Esthetic and 3Y-TZP.
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content and a 4.05 (±0.85) μm average grain size, STML: 4Y-PSZ with ˜65 wt% cubic content and a 2.81 (±0.17) μm average grain size, and ML: 3Y-PSZ with <50 wt% cubic content and a 0.63 (±0.03) μm average grain size. ... The translucency was similar among layers, and also between UTML and STML, which were superior to ML.'
+    explanation: UTML (5Y-PSZ) translucency relative to STML (4Y-PSZ) and ML (3Y-PSZ).
+- name: Hydrothermal aging and monoclinic phase stability
+  property_type: OTHER
+  test_method: Water aging at 120 °C for 12 h with XRD (PMID:30853208); autoclave aging at 134 °C, 2 bar for 1 and 5 h with biaxial flexural testing (PMID:39164712)
+  conditions: In vitro; Katana UTML (5Y-PSZ) and five-zirconia aging study including 5Y-PSZ
+  description: Katana UTML (5Y-PSZ) showed no detectable monoclinic phase after water aging at 120 °C for 12 h, unlike 3Y-PSZ (ML). Across five zirconia grades (including 5Y-PSZ), 1 to 5 h autoclave aging at 134 °C produced no significant effect of aging time on biaxial flexural strength (pooled across materials). Recorded as OTHER because PropertyTypeEnum has no phase-stability value.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After water aging at 120 °C for 12 h, greater monoclinic content was found in ML. UTML and STML did not show detectable monoclinic phase.
+    explanation: Resistance of 5Y-PSZ (UTML) to low-temperature monoclinic phase transformation.
+  - reference: PMID:39164712
+    reference_title: The impact of aging and thickness on flexural strength of various zirconia ceramics.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: 300 disc-shaped samples (12 mm diameter, 0.8 and 1.5 mm thicknesses) were made from 5 different zirconia materials 3Y-TZP LA, 4Y-PSZ, 5Y-PSZ, 3 + 5Y-PSZ and 4 + 5Y-PSZ. Experimental groups were artificially aged in an autoclave at 134 °C, 2 bar pressure for 1 and 5 h ... The impact of aging on flexural strength was investigated with the use of the biaxial flexural strength test. ... Statistically significant differences in flexural strength were observed among the materials and the material thicknesses (p < 0.05), while there were no significant differences among the aging times (p > 0.05).
+    explanation: Five-zirconia autoclave aging protocol and pooled result across grades including 5Y-PSZ (not 5Y-PSZ alone, so PARTIAL).
+- name: Clinical antagonist enamel wear opposing polished molar crowns
+  property_type: WEAR_RESISTANCE
+  test_method: 3D intraoral scan and cast superimposition over 1 year (PMID:41219104) and 2 years at 6-month intervals (PMID:39138093)
+  conditions: In vivo; polished monolithic Lava Esthetic (5 mol% yttria / 5Y-TZP) molar crowns in 24 patients (n = 12/group, PMID:39138093) and 11 split-mouth patients (PMID:41219104)
+  description: Clinical findings conflict across two trials of polished Lava Esthetic molar crowns. In a 2-year randomized trial (n = 12/group), antagonist enamel volume loss (0.042 ± 0.005 mm^3) did not differ from natural enamel controls (0.046 ± 0.004 mm^3, P > .05) or from IPS e.max CAD (0.048 ± 0.006 mm^3). By contrast, a 1-year split-mouth trial (n = 11) found opposing molar enamel wear significantly higher than natural enamel opposing natural enamel (P < .001), though similar to polished 3Y-TZP (Lava Plus, P = .582). Both trials are marked SUPPORT for this description of conflicting results; the paired adverse_effects entry uses REFUTE and the CONTROVERSY discussion tracks the conflict.
+  evidence:
+  - reference: PMID:39138093
+    reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A tooth-supported first molar 5Y-TZP Lava Esthetic Fluorescent Zirconia crown or an IPS e.max CAD lithium disilicate crown was randomly provided for 24 participants (n=12). ... The data were gathered every 6 months at recall appointments with an intraoral scanner and a polyvinyl siloxane impression. A 3-dimensional (3D) comparative software program was used to measure the maximum vertical and volume loss on opposing enamel, as well as on the enamel control on the opposite side of the mouth.
+    explanation: Two-year RCT cohort (n = 12/group) and 6-month 3D intraoral scan/impression wear protocol.
+  - reference: PMID:39138093
+    reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No significant difference was found in the average volume loss between the crown's antagonist enamel (ZTE 0.042 ±0.005 mm3, LTE 0.048 ±0.006 mm3) and the enamel control (ZCE 0.046 ±0.004 mm3, LCE 0.050 ±0.005 mm3) (P>.05). ... (antagonist enamel of zirconia group [ZTE] 0.7 ±0.3 µm, antagonist enamel of lithium disilicate group [LTE] 0.6 ±0.3 µm) and the enamel control (enamel control of zirconia group [ZCE] 0.7 ±0.3 µm, enamel control of lithium disilicate group [LCE] 0.5 ±0.2 µm)
+    explanation: Two-year RCT group abbreviation definitions (ZTE, LTE, ZCE, LCE) and null finding on antagonist enamel volume loss.
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited. Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) ... impressions were made immediately after cementation (baseline) and 1 year after cementation. Scanned casts were superimposed over each other using a 3-dimensional (3D) software program to evaluate wear on the OZ crowns, TZ crowns, ... the natural enamel opposing OZ crowns in the premolar and molar region (NE-OZ-PM and NE-OZ-M), the natural enamel opposing TZ crowns in the premolar and molar region (NE-TZ-PM and NE-TZ-M), and the natural enamel opposing natural enamel in the molar and premolar regions (NE-M and NE-PM).
+    explanation: One-year split-mouth RCT cohort (n = 11), 3D cast superimposition protocol, and abbreviation definitions (OZ, TZ, NE-OZ-M, NE-TZ-M, NE-M).
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Wear of NE-OZ-M and NE-TZ-M was statistically higher than wear of NE-M (P<.001, CI=-12.17 to 21.94 and P<.001, CI=-12.52 to 22.09 respectively). The mean wear of OZ crowns was statistically similar to that of the TZ crowns (P=.64), and the mean wear of NE-TZ-M was statistically similar to the mean wear of NE-OZ-M (P=.582, CI=-1.2 to 0.74).
+    explanation: One-year split-mouth RCT finding higher opposing molar enamel wear than enamel-vs-enamel control (supports the conflicting-findings description).
+clinical_performance:
+- name: Ultra-thin no-prep anterior veneers, 2-year survival
+  measure_type: SURVIVAL_RATE
+  value: '99.5'
+  unit: '%'
+  follow_up_years: 2.0
+  population: Single-cohort retrospective series of 201 ultra-thin no-prep 5Y-TZP zirconia veneers (Prettau Skin) in the anterior maxilla and mandible, evaluated by modified FDI criteria
+  description: 95% CI 97.3% to 99.9%. Fracture rate was 0.5% (95% CI 0.1% to 2.8%) and no debonding events occurred at 24 months; color match was rated "very good" in 96.0% and patient satisfaction was 100%. No conventional control group was included.
+  evidence:
+  - reference: PMID:41007221
+    reference_title: 'Two-Year Clinical Performance of Ultra-Thin No-Prep Veneers from 5Y-TZP Zirconia: A Retrospective Study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'This single-cohort retrospective series did not include a conventional control group. A total of 201 veneers (Prettau® Skin, 5Y-TZP zirconia) were placed in the anterior maxilla and mandible. ... Clinical performance was assessed using the modified FDI criteria after two years. RESULTS: At 24 months, no debonding events were recorded. The survival rate was 99.5% (95% CI: 97.3-99.9). Fracture rate was 0.5% (95% CI: 0.1-2.8). Most veneers received "very good" scores for ... color match (96.0%, 95% CI: 92.0-98.0) ... Patient satisfaction remained consistently high (100%, 95% CI: 98.1-100).'
+    explanation: Modified FDI evaluation, 2-year survival, fracture rate, zero debonding, color match, and patient satisfaction for 5Y-TZP anterior veneers.
+adverse_effects:
+- name: Strength degradation after alumina air-abrasion and lower edge toughness
+  effect_category: MECHANICAL_FAILURE
+  description: Because 5Y-PSZ is predominantly cubic and has reduced transformation toughening, it exhibits lower flexural strength and edge chipping toughness than 3Y-TZP, and air-abrasion with 50 µm alumina particles at 1 bar significantly reduced Katana UTML flexural strength from 562 ± 68 MPa to 358 ± 58 MPa in vitro.
+  evidence:
+  - reference: PMID:35683212
+    reference_title: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 4 different layers of multilayered 5Y-PSZ zirconia (Katana UTML, Kuraray), were produced. ... air abraded with 50 µm alumina particles at 1 bar pressure ... For 5Y-PSZ groups air abrasion of the specimens with alumina particles significantly reduced the flexural strength of 562 ± 68 MPa to 358 ± 58 MPa.
+    explanation: Severe strength reduction of Katana UTML 5Y-PSZ after 50 µm alumina air-abrasion at 1 bar.
+  - reference: PMID:33581865
+    reference_title: Edge chipping of translucent zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: More translucent dental zirconias have been developed by incorporating the cubic phase and reducing the tetragonal phase content that undergoes transformation toughening, leading to reduced mechanical properties. ... as translucency increased with increased cubic content, edge toughness decreased.
+    explanation: Reduced transformation toughening and lower edge toughness with higher cubic phase.
+- name: Potential opposing enamel wear on molar crowns
+  effect_category: ANTAGONIST_WEAR
+  description: In a 1-year split-mouth clinical trial of 11 patients, polished 5 mol% yttria crowns (Lava Esthetic) were associated with statistically greater wear of opposing molar enamel than natural enamel opposing natural enamel (P < .001), whereas a 2-year randomized trial (n = 24) of the same product found no significant difference versus natural enamel controls (P > .05).
+  evidence:
+  - reference: PMID:41219104
+    reference_title: 'Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited. Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) ... Wear of NE-OZ-M and NE-TZ-M was statistically higher than wear of NE-M (P<.001, CI=-12.17 to 21.94 and P<.001, CI=-12.52 to 22.09 respectively). ... OZ and TZ crowns were associated with more wear of the opposing enamel as compared with wear of natural enamel opposing natural enamel.
+    explanation: Greater antagonist enamel wear (P < .001) in 1-year split-mouth clinical trial of 11 patients.
+  - reference: PMID:39138093
+    reference_title: A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns.
+    supports: REFUTE
+    evidence_source: HUMAN_CLINICAL
+    snippet: A tooth-supported first molar 5Y-TZP Lava Esthetic Fluorescent Zirconia crown or an IPS e.max CAD lithium disilicate crown was randomly provided for 24 participants (n=12). ... No significant difference was found in the average volume loss between the crown's antagonist enamel (ZTE 0.042 ±0.005 mm3, LTE 0.048 ±0.006 mm3) and the enamel control (ZCE 0.046 ±0.004 mm3, LCE 0.050 ±0.005 mm3) (P>.05). ... A 2-year clinical investigation found that polished lithium disilicate and 5Y-TZP crowns did not affect enamel wear more than enamel against enamel, contrary to laboratory studies.
+    explanation: Two-year RCT (n = 24) finding no excess antagonist enamel wear (P > .05).
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). Paragraph (b) assigns Class II with no 510(k) exemption. Product code EIH verified via openFDA on 2026-12-15 (1 product code under 872.6660, class 2, submission_type_id 1 [510(k)]). No grade-specific 510(k) for Katana UTML or Lava Esthetic was returned by openFDA.
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
+    reference_title: FDA Product Classification Database via openFDA, product code EIH
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Powder, Porcelain
+    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+products:
+- name: Katana UTML
+  manufacturer: Kuraray Noritake
+  description: Ultra Translucent Multi-layered 5Y-PSZ zirconia CAD/CAM blank evaluated for cubic phase fraction (~75 wt%), translucency, edge toughness, and alumina air-abrasion strength loss in PMID:30853208, PMID:33581865, and PMID:35683212. No grade-specific 510(k) was verified here.
+- name: Lava Esthetic
+  synonyms:
+  - Lava Esthetic Fluorescent Zirconia
+  description: 5 mol% yttria translucent zirconia evaluated for edge chipping toughness and translucency (PMID:33581865) and in two clinical trials of polished molar crowns (PMID:41219104, PMID:39138093). Manufacturer not stated in the cited abstracts; no product-specific 510(k) returned by openFDA.
+- name: Prettau Skin
+  description: Ultra-thin no-prep 5Y-TZP anterior zirconia veneers evaluated in a 201-veneer retrospective cohort (PMID:41007221). Manufacturer not stated in the abstract; no 510(k) record was looked up.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+discussions:
+- discussion_id: chebi-term-yttrium-oxide-5y
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: ChEBI lacks a term for yttrium oxide (yttria, Y2O3); searching `yttrium` via `ols:chebi` returns elemental yttrium, cations, chlorides and nitrates, but no oxide. Request a ChEBI term or bind once available.
+  rationale: Yttrium oxide is the defining phase stabilizer of 5Y-PSZ and cannot be bound without a ChEBI term.
+- discussion_id: yttria-range-5y-psz
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - description
+  - composition
+  prompt: OHD's stub definition states 5-8 mol% yttrium oxide for 5Y-PSZ, whereas the primary studies read this session evaluate 5 mol% yttria (5Y-PSZ/5Y-TZP) and PMID:38521694 refers generally to "4Y-, 5Y-, and above 5 mol% PSZs" without an 8 mol% upper bound. The 5-8 mol% range was omitted from the description until a primary source confirms it.
+  rationale: Unsourced ranges from stub text are not carried into the description.
+- discussion_id: enamel-antagonist-wear-5y-psz
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties
+  - adverse_effects
+  prompt: 'Two randomized clinical trials of polished monolithic Lava Esthetic (5 mol% yttria) molar crowns reached opposite conclusions regarding opposing enamel wear vs natural enamel controls: PMID:41219104 (1-year split-mouth, n = 11) found statistically higher wear (P < .001), whereas PMID:39138093 (2-year parallel, n = 24) found no significant difference (P > .05). Larger and longer-term clinical trials are needed to settle the discrepancy.'
+  rationale: Directly conflicting human clinical trial results on the same commercial 5Y-PSZ product.
+notes: 'Nomenclature. Several cited studies (PMID:39138093, PMID:41007221) refer to 5 mol% yttria zirconia as 5Y-TZP rather than 5Y-PSZ; both are listed as synonyms.
+
+  Terms. OHD:0000155 (ceramic crown), OHD:0000046 (porcelain laminate veneer), and OHD:0000313 (fixed partial denture) are broader than 5Y-PSZ; OHD has no zirconia-grade-specific procedure terms. UBERON:0003655 (molar tooth) covers both bilateral mandibular first molars in PMID:41219104 and first molars (arch unspecified) in PMID:39138093. Yttrium oxide is unbound because ChEBI lacks a yttrium oxide term.
+
+  Setting. SINTERING and MILLING are kept from the stub; PMID:39138093 quotes CAD-CAM fabrication and PMID:35683212 quotes cutting in pre-sintered or fully sintered stages.
+
+  Standards. ISO 6872 is included because PMID:40738693 explicitly grounds its 5Y-PSZ anterior three-unit FDP indication in ISO 6872.
+
+  Evidence sources. PMID:38521694 is a narrative review and is marked OTHER. PMID:39164712 reports aging-time non-significance pooled across five zirconia grades and is marked PARTIAL. Conflicting clinical wear results (PMID:41219104 vs PMID:39138093) are both retained with REFUTE and a CONTROVERSY discussion.'
 parents:
-  - OHD:0001034
+- OHD:0001034
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry 5Y-PSZ_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry 5Y-PSZ_Zirconia_Ceramic.
+- timestamp: '2026-12-15T21:10:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence (dropping OHD''s unsourced 5-8% mol upper bound), added synonyms, composition (zirconium dioxide and 5 mol% yttrium oxide), four clinical uses, six properties (including conflicting clinical enamel-wear evidence), 2-year veneer survival performance, two adverse effects, 21 CFR 872.6660 regulatory status (EIH), three products (Katana UTML, Lava Esthetic, Prettau Skin), ISO 6872, and three discussions.'
+- timestamp: '2026-12-15T21:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: removed single-trial value/unit from properties[5] (clinical wear) and changed PMID:41219104 from REFUTE to SUPPORT of the conflicting-findings description (keeping REFUTE on adverse_effects[1] and the CONTROVERSY discussion).'
+- timestamp: '2026-12-15T21:55:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: broadened clinical_uses[0].anatomical_site from UBERON:0018578 (lower first secondary molar tooth) to UBERON:0003655 (molar tooth) so it fits both PMID:41219104 (mandibular first molars) and PMID:39138093 (first molars, arch unspecified).'
+- timestamp: '2026-12-15T22:02:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 third-review note: removed multilayer CAD/CAM disk top-layer layout from clinical_uses (kept in description and description_evidence from PMID:38521694, as disk layering is a product layout rather than a clinical use).'
+updated_date: '2026-12-15'

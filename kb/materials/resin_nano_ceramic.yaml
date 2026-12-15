@@ -1,19 +1,555 @@
 id: OHD:0001048
 name: Resin nano ceramic
-description: A resin matrix ceramic dental restoration material that contains nano ceramic filler, typically to improve esthetics, strength, and wear resistance.
+description: Resin nano ceramic (RNC) is a CAD/CAM-milled resin-matrix ceramic composed of a methacrylate polymer matrix filled with nanoceramic particles, represented commercially by blocks such as Lava Ultimate and Cerasmart. Compared with CAD/CAM glass-ceramics such as lithium disilicate, RNC blocks offer higher machinability with less milling edge chipping and cause less wear of opposing teeth, but have lower wear resistance, lower fracture toughness after thermocycling, and can elute trace methacrylate monomers below estimated daily limits in solvent. In vitro flexural strength ranges across test geometries from 159.1 to 231.0 MPa for Lava Ultimate and 165.4 to 249.7 MPa for Cerasmart. Clinically, RNC blocks are used for inlays, onlays, ultrathin occlusal veneers, and endocrowns, with reported survival rates of 91.4% to 94.3% at 18 months (inlays/onlays), 84.7% up to 3 years (occlusal veneers), and 86.8% at a mean of 45 months (posterior restorations), with chipping, fracture, debonding, and surface degradation as reported failure modes.
+description_evidence:
+- reference: PMID:37109832
+  reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Lava Ultimate (resin matrix filled with nanoceramic) and Vita Enamic (polymer-infiltrated ceramic) blocks were the most tested.
+  explanation: Resin matrix filled with nanoceramic particles; CAD/CAM blocks.
+- reference: PMID:32488490
+  reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'When the monomer release from RCBs was evaluated, it was shown that these materials released methacrylate-based monomers except VE, especially if they were kept in a solvent solution for a long time such as 3 m. CLINICAL SIGNIFICANCE: The novel resin-based CAD/CAM blocks might monomer release, which may cause cytotoxic effects. But, the detected amount of monomer release is below the estimated daily limit.'
+  explanation: Methacrylate polymer matrix and trace monomer elution below estimated daily limit.
+- reference: PMID:28552287
+  reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The materials tested in this study were a PICN material (Vita Enamic), 2 composite resin nanoceramics (Lava Ultimate; 3M ESPE and Cerasmart; GCDental Products), and a lithium disilicate glass-ceramic (IPS e.max CAD).
+  explanation: Lava Ultimate and Cerasmart as representative commercial resin nano ceramics.
+- reference: PMID:28024821
+  reference_title: Machinability of CAD-CAM materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Lava Ultimate and Enamic have greater machinability and less edge chipping than e.max CAD and Celtra Duo.
+  explanation: Higher machinability and less milling edge chipping than lithium disilicate (e.max CAD).
+- reference: PMID:35459543
+  reference_title: 'CAD-CAM resin-ceramic material wear: A systematic review.'
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Lithium disilicate glass-ceramics have a higher wear resistance than resin-ceramic materials, but they cause more wear of the opposing teeth.
+  explanation: Lower wear resistance than lithium disilicate but less opposing tooth wear.
+- reference: PMID:30849010
+  reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: After thermal cycling, the highest KIc values were measured for lithium disilicate ceramic IPS e.max CAD, followed by resin composite materials Ambarino High-Class (p<0.001-0.006) and hybrid material VITA Enamic (p<0.001-0.016), while the significantly lowest values were reflected for the resin composite materials Cerasmart, LAVA Ultimate (p<0.001-0.006), and Katana Avencia (p<0.001-0.009).
+  explanation: Lowest fracture toughness after thermocycling for Cerasmart and Lava Ultimate.
+- reference: PMID:30527587
+  reference_title: Uniaxial/biaxial flexure strengths and elastic properties of resin-composite block materials for CAD/CAM.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 'Four resin-composite blocks for CAD/CAM, namely, VE (Vita Enamic), LU (Lava Ultimate), MD (Mazic Duro), and CS (Cerasmart), were investigated. ... The mean uniaxial and biaxial strengths and Weibull moduli of the specimen groups were as follows: uniaxial VE (140.1±7.0, 24.1), LU (159.1±6.3, 31.5), MD (144.9±13.3, 13.6), and CS (165.4±16.9, 11.2) and biaxial VE (153.6±10.4, 19.0), LU (231.0±29.3, 9.7), MD (148.9±23.8, 7.4), and CS (249.7±22.4, 13.8).'
+  explanation: Uniaxial and biaxial flexural strength ranges for Lava Ultimate (LU) and Cerasmart (CS).
+- reference: PMID:35388956
+  reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A total of 70 inlay/onlay restorations made from Cerasmart (GC, Tokyo, Japan) resin nanoceramic blocks using CEREC Omnicam (Sirona Dental, Bensheim, Germany) were placed in 53 patients. ... At GCL group, three restorations were lost due to debondings (2) and ceramic fracture (1). The survival rates of RXU (94.3%) and GCL group (91.4%) exhibited no statistically significant difference (p = 0.661).
+  explanation: Inlay/onlay clinical use, 18-month survival (91.4% to 94.3%), debonding, and fracture.
+- reference: PMID:35750501
+  reference_title: 'Ultrathin CAD-CAM glass-ceramic and composite resin occlusal veneers for the treatment of severe dental erosion: An up to 3-year randomized clinical trial.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Five partial failures, in the form of chipping (all scored 4), were observed in the composite resin group (Lava Ultimate). The Kaplan-Meier survival rates were 100% for ceramic and 84.7% (SE 0.065%) for composite resin. ... In the surviving restorations, significant difference (P=.003) was found for surface roughness as restorations in the composite resin group experienced some surface degradation.
+  explanation: Ultrathin occlusal veneers, up to 3-year survival (84.7%), chipping, and surface degradation.
+- reference: PMID:33283974
+  reference_title: A clinical evaluation of resin nanoceramic CEREC Omnicam restorations associated with several factors.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: Fifty-seven Lava Ultimate posterior restorations were placed in 44 patients by one operator. ... The survival rates of Lava Ultimate were 86.8%. A total of 5 (13.2%) failures were found. After a mean time of 45-month survival rate of vital and non-vital teeth were 90 and 83.3% respectively.
+  explanation: Posterior restorations, 86.8% survival at mean 45 months.
+- reference: PMID:35727259
+  reference_title: 'A Completely Digital Workflow for Nanoceramic Endocrowns: A 5-Year Prospective Study.'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: a monolithic restoration was made from a nanoparticle resin-based hybrid composite (#10 Cerasmart [CS]; #10 Lava Ultimate [LU], 3M Espe) or a polymer-infiltrated ceramic (#10 Vita Enamic [VE]). ... Four chippings (two LU, two CS), three fractures (three LU), and two debonding of the restorations (two CS) occurred.
+  explanation: Monolithic endocrown use and 5-year chipping, fracture, and debonding events.
 record_term:
   id: OHD:0001048
   label: resin nano ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- resin nanoceramic
+- RNC
+- composite resin nanoceramic
+setting_mechanisms:
+- MILLING
+composition:
+- name: Methacrylate polymer matrix
+  role: MATRIX
+  description: Cross-linked methacrylate polymer matrix; HPLC elution testing in 75%/25% ethanol/water detected methacrylate monomers including UDMA from Lava Ultimate and BisEMA from Cerasmart. Left unbound because CHEBI:25218 ('methacrylate') is the methacrylate anion (monocarboxylic acid anion), not a polymer resin, and exact monomer/polymer formulations are not stated in read abstracts.
+  evidence:
+  - reference: PMID:37109832
+    reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Lava Ultimate (resin matrix filled with nanoceramic) and Vita Enamic (polymer-infiltrated ceramic) blocks were the most tested.
+    explanation: Resin matrix of Lava Ultimate.
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Five different RCBs were used in the study: GC Cerasmart (CS), Voco Grandio blocs (GR), 3M Lava Ultimate (LU), Shofu Block (SB), and Vita Enamic (VE). ... an extraction solution was mixed with %75/%25 ethanol/water. ... analyzed using HPLC. ... TEGDMA after 3-m of immersion was only released from the SB group, and also BisEMA was released from the CS group. Among the specimens immersed for 1 h, UDMA was released the least from the LU group and the most from the GR group (p < 0.05). ... it was shown that these materials released methacrylate-based monomers except VE'
+    explanation: HPLC testing in 75%/25% ethanol/water; methacrylate-based monomers (including UDMA and BisEMA) eluted from Lava Ultimate (LU) and Cerasmart (CS).
+- name: Nanoceramic filler
+  role: FILLER
+  description: Dispersed nanoceramic particles reinforcing the polymer matrix. No source read this session states the specific oxide composition (e.g., silica or zirconia nanoparticles) or filler weight fraction, so no ChEBI term is bound here.
+  evidence:
+  - reference: PMID:37109832
+    reference_title: Effectiveness of Self-Adhesive Resin Luting Cement in CAD-CAM Blocks-A Systematic Review and Meta-Analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Lava Ultimate (resin matrix filled with nanoceramic) and Vita Enamic (polymer-infiltrated ceramic) blocks were the most tested.
+    explanation: Nanoceramic filler dispersed in a resin matrix.
+clinical_uses:
+- name: CAD/CAM inlays
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin nanoceramic inlay
+    term:
+      id: OHD:0000096
+      label: resin inlay restoration procedure
+  description: Chairside CAD/CAM-milled inlays bonded with self-adhesive or universal adhesive/resin cements. OHD has no resin-nanoceramic-specific inlay term; OHD:0000096 (resin inlay) is bound because commercial RNC blocks are polymer-matrix composites cleared under FDA resin restorative code EBF.
+  evidence:
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 70 inlay/onlay restorations made from Cerasmart (GC, Tokyo, Japan) resin nanoceramic blocks using CEREC Omnicam (Sirona Dental, Bensheim, Germany) were placed in 53 patients. The restorations were cemented with RelyX U200 Automix (3M ESPE, Seefeld, Germany) self-adhesive resin cement (RXU) after selective enamel etching or with G-CEM LinkForce (GC, Tokyo, Japan) adhesive resin cement (GCL) in combination with a universal adhesive (G-Premio Bond) in selective etch mode.
+    explanation: Clinical trial of CAD/CAM resin nanoceramic inlays/onlays bonded with self-adhesive or universal adhesive/resin cements.
+  - reference: PMID:28552287
+    reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: identical cavities were prepared in 60 human mandibular extracted molars (n=15) and optically scanned to receive mesioocclusodistal inlays milled with the 4 materials tested in a CEREC Inlab milling machine.
+    explanation: CAD/CAM milled MOD inlays of Lava Ultimate and Cerasmart.
+- name: CAD/CAM onlays
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin nanoceramic onlay
+    term:
+      id: OHD:0000169
+      label: resin onlay restoration procedure
+  description: Chairside CAD/CAM-milled posterior onlays; OHD:0000169 (resin onlay) is bound as the closest OHD procedure.
+  evidence:
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The two resin cement systems showed acceptable clinical performance for the cementation of resin nanoceramic CEREC Omnicam inlay/onlay restorations.
+    explanation: Clinical performance of CAD/CAM resin nanoceramic onlays.
+- name: Ultrathin posterior occlusal veneers
+  use_context: INDIRECT_RESTORATION
+  description: Bonded ultrathin CAD/CAM occlusal veneers (Lava Ultimate) for restoring worn posterior teeth with severe dental erosion. No OHD procedure term covers posterior occlusal veneers specifically.
+  evidence:
+  - reference: PMID:35750501
+    reference_title: 'Ultrathin CAD-CAM glass-ceramic and composite resin occlusal veneers for the treatment of severe dental erosion: An up to 3-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eleven participants (mean age, 30.4 years) had their posterior teeth restored with 24 ceramic (e.max CAD) and 36 composite resin (Lava Ultimate) ultrathin occlusal veneers.
+    explanation: Randomized clinical trial of Lava Ultimate ultrathin occlusal veneers.
+- name: Monolithic endocrowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin nanoceramic endocrown
+    term:
+      id: OHD:0000154
+      label: resin crown restoration procedure
+  description: CAD/CAM monolithic endocrowns fabricated from Lava Ultimate and Cerasmart on devitalized molars and premolars. OHD:0000154 covers resin crowns generally; OHD has no endocrown-specific procedure.
+  evidence:
+  - reference: PMID:35727259
+    reference_title: 'A Completely Digital Workflow for Nanoceramic Endocrowns: A 5-Year Prospective Study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty-three patients requiring restoration of devitalized molars or premolars were included in the study. The preparation was scanned using an intraoral scanner (Cerec Bluecam, Dentsply Sirona), and a monolithic restoration was made from a nanoparticle resin-based hybrid composite (#10 Cerasmart [CS]; #10 Lava Ultimate [LU], 3M Espe) or a polymer-infiltrated ceramic (#10 Vita Enamic [VE]).
+    explanation: Prospective 5-year clinical study of Lava Ultimate and Cerasmart endocrowns.
+properties:
+- name: Uniaxial and biaxial flexural strength
+  property_type: FLEXURAL_STRENGTH
+  value: 159.1-231.0 (Lava Ultimate); 165.4-249.7 (Cerasmart)
+  unit: MPa
+  test_method: Three-point bending (4.0 × 1.4 × 18.0 mm^3 in PMID:30527587; 18 × 3 × 3 mm at 0.5 mm/min per ISO DIS 6872:2013 in PMID:28552287) and ball-on-ring biaxial flexure (12-14 mm × 1.5 mm in PMID:30527587)
+  conditions: In vitro; commercial CAD/CAM blocks (Lava Ultimate and Cerasmart) compared with Vita Enamic and IPS e.max CAD
+  description: In PMID:30527587, mean uniaxial / biaxial flexural strengths (Weibull moduli) were 159.1 ± 6.3 MPa (m = 31.5) / 231.0 ± 29.3 MPa (m = 9.7) for Lava Ultimate and 165.4 ± 16.9 MPa (m = 11.2) / 249.7 ± 22.4 MPa (m = 13.8) for Cerasmart. In PMID:28552287 (ISO DIS 6872:2013 three-point bend), Cerasmart reached 216.5 ± 28.3 MPa, the highest of the four blocks tested.
+  evidence:
+  - reference: PMID:30527587
+    reference_title: Uniaxial/biaxial flexure strengths and elastic properties of resin-composite block materials for CAD/CAM.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Four resin-composite blocks for CAD/CAM, namely, VE (Vita Enamic), LU (Lava Ultimate), MD (Mazic Duro), and CS (Cerasmart), were investigated. Beam specimens (4.0×1.4×18.0mm3) and disks (12-14mmϕ×1.5mm) were prepared to determine the uniaxial (three-point bending) and biaxial (ball-on-ring, BOR) flexural strengths and flexural moduli.
+    explanation: Specimens, block identities (LU, CS), and test geometries.
+  - reference: PMID:30527587
+    reference_title: Uniaxial/biaxial flexure strengths and elastic properties of resin-composite block materials for CAD/CAM.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The mean uniaxial and biaxial strengths and Weibull moduli of the specimen groups were as follows: uniaxial VE (140.1±7.0, 24.1), LU (159.1±6.3, 31.5), MD (144.9±13.3, 13.6), and CS (165.4±16.9, 11.2) and biaxial VE (153.6±10.4, 19.0), LU (231.0±29.3, 9.7), MD (148.9±23.8, 7.4), and CS (249.7±22.4, 13.8).'
+    explanation: Uniaxial and biaxial flexural strengths and Weibull moduli for Lava Ultimate and Cerasmart.
+  - reference: PMID:28552287
+    reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical properties were evaluated according to ISO norm DIS 6872:2013. Bar-shaped specimens (18×3×3 mm) were prepared and submitted to a 3-point bend test using a universal testing machine at a cross-head speed of 0.5 mm/min. ... The mean flexural strength of the tested blocks ranged from 148.7 ±9.5 MPa (Vita Enamic) to 216.5 ±28.3 MPa (Cerasmart). ... The mechanical properties of the CAD-CAM block materials tested were within the acceptable range for fabrication of single restorations according to the ISO standard for ceramics (ISO 6872:2008).
+    explanation: ISO DIS 6872:2013 three-point flexural strength of Cerasmart and ISO 6872:2008 single-restoration acceptability conclusion.
+- name: Fracture toughness and thermocycling degradation
+  property_type: FRACTURE_TOUGHNESS
+  value: 1.2 ± 0.17 (Cerasmart, ISO DIS 6872:2013)
+  unit: MPa·m^0.5
+  test_method: ISO DIS 6872:2013 (PMID:28552287); SEVNB in 4-point bending before and after 30,000 thermocycles at 5/55 °C, 30 s dwell (n = 20/material, PMID:30849010)
+  conditions: In vitro; Cerasmart and Lava Ultimate against Vita Enamic, IPS e.max CAD, and other CAD/CAM blocks
+  description: Cerasmart had a mean fracture toughness of 1.2 ± 0.17 MPa·m^0.5 (against 1.8 ± 0.29 MPa·m^0.5 for IPS e.max CAD). In SEVNB testing across nine CAD/CAM materials, thermocycling negatively affected materials with a resin component, leaving Cerasmart, Lava Ultimate, and Katana Avencia with significantly the lowest post-thermocycling KIc values (p < 0.001-0.006).
+  evidence:
+  - reference: PMID:28552287
+    reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical properties were evaluated according to ISO norm DIS 6872:2013. ... The mean fracture toughness ranged from 1.2 ±0.17 MPa.m1/2 (Cerasmart) to 1.8 ±0.29 MPa.m1/2 (IPS e.max CAD).
+    explanation: ISO DIS 6872:2013 fracture toughness of Cerasmart vs IPS e.max CAD.
+  - reference: PMID:30849010
+    reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The fracture toughness (critical intensity factor, KIc) values of 9 CAD/CAM restorative materials (Ambarino High-Class, Brilliant Crios, Cerasmart, exp. CAD/CAM composite, Katana Avencia, Lava Ultimate, VITA Enamic, IPS Empress CAD, and IPS e.max CAD) were determined using the SEVNB method in a four-point bending setup. Twenty bending bars of each material with a 4 × 3 cross and a minimum length of 12 mm were cut out of CAD/CAM milling blocks. ... The others were thermocycled in distilled water for 30,000× (5/55°C; 30-second dwell time) before testing. ... while the significantly lowest values were reflected for the resin composite materials Cerasmart, LAVA Ultimate (p<0.001-0.006), and Katana Avencia (p<0.001-0.009). ... thermocycling affected the fracture toughness of materials with a resin component negatively
+    explanation: SEVNB four-point bending protocol (n = 20/material, 30,000 thermocycles) and post-thermocycling KIc ranking for Cerasmart and Lava Ultimate.
+- name: Vickers hardness
+  property_type: HARDNESS
+  value: 0.66 ± 0.02 (Cerasmart)
+  unit: GPa
+  test_method: Vickers hardness per ISO DIS 6872:2013
+  conditions: In vitro; Cerasmart compared with Vita Enamic, Lava Ultimate, and IPS e.max CAD
+  description: Cerasmart showed the lowest mean Vickers hardness among the four blocks tested (0.66 ± 0.02 GPa versus 5.98 ± 0.69 GPa for IPS e.max CAD).
+  evidence:
+  - reference: PMID:28552287
+    reference_title: Mechanical properties and internal fit of 4 CAD-CAM block materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The materials tested in this study were a PICN material (Vita Enamic), 2 composite resin nanoceramics (Lava Ultimate; 3M ESPE and Cerasmart; GCDental Products), and a lithium disilicate glass-ceramic (IPS e.max CAD). Mechanical properties were evaluated according to ISO norm DIS 6872:2013. ... The mean Vickers hardness ranged from 0.66 ±0.02 GPa (Cerasmart) to 5.98 ±0.69 GPa (IPS e.max CAD).
+    explanation: ISO DIS 6872:2013 Vickers hardness of Cerasmart among the four tested blocks.
+- name: Elastic modulus ranking
+  property_type: ELASTIC_MODULUS
+  test_method: Uniaxial 3-point bending, ball-on-ring biaxial bending, and compression with digital image correlation (8 × 4 × 18 mm^3)
+  conditions: In vitro; Vita Enamic (VE), Lava Ultimate (LU), Mazic Duro (MD), and Cerasmart (CS)
+  description: Across all loading methods, elastic modulus ranked VE >> LU ≈ MD > CS, though numerical values are not stated in the abstract.
+  evidence:
+  - reference: PMID:30527587
+    reference_title: Uniaxial/biaxial flexure strengths and elastic properties of resin-composite block materials for CAD/CAM.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Four resin-composite blocks for CAD/CAM, namely, VE (Vita Enamic), LU (Lava Ultimate), MD (Mazic Duro), and CS (Cerasmart), were investigated. Beam specimens (4.0×1.4×18.0mm3) and disks (12-14mmϕ×1.5mm) were prepared to determine the uniaxial (three-point bending) and biaxial (ball-on-ring, BOR) flexural strengths and flexural moduli. A compression test (8×4×18mm3) with DIC analysis was utilized to measure the elastic modulus and Poisson''s ratio. ... The elastic modulus values of the materials varied significantly under the different test loadings, although they were in the same order regardless of the test method: VE>>LU≈MD>CS.'
+    explanation: Block definitions, test methods, and relative elastic modulus ranking of Lava Ultimate and Cerasmart vs Vita Enamic.
+- name: Machinability (milling tool penetration rate)
+  property_type: OTHER
+  value: 3.21 ± 0.46 (Lava Ultimate)
+  unit: mm/min
+  test_method: Custom milling apparatus, E4D Tapered 2016000 bur at 40,000 RPM and 0.98 N for 6 min on 4 mm thick specimens (n = 5/material)
+  conditions: In vitro; Lava Ultimate against Vita Enamic (2.53 ± 0.57 mm/min), IPS e.max CAD (1.12 ± 0.32 mm/min), and Celtra Duo (0.80 ± 0.21 mm/min)
+  description: Lava Ultimate achieved the highest milling penetration rate, significantly greater than IPS e.max CAD and Celtra Duo, with less edge chipping than the ceramic-based CAD/CAM blocks. Recorded as OTHER because PropertyTypeEnum has no machinability value.
+  evidence:
+  - reference: PMID:28024821
+    reference_title: Machinability of CAD-CAM materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The materials were sectioned into 4-mm-thick specimens (n=5/material) and polished with 320-grit SiC paper. Each specimen was loaded into a custom milling apparatus. The apparatus pushed the specimens against a milling tool (E4D Tapered 2016000) rotating at 40 000 RPM with a constant force of 0.98 N. After a 6-minute timed milling cycle, the length of each milling cut was measured ... The penetration rate of Lava Ultimate (3.21 ±0.46 mm/min) and Enamic (2.53 ±0.57 mm/min) was significantly greater than that of e.max CAD (1.12 ±0.32 mm/min) or Celtra Duo (0.80 ±0.21 mm/min) materials. ... Lava Ultimate and Enamic have greater machinability and less edge chipping than e.max CAD and Celtra Duo.
+    explanation: Specimen size, milling protocol, penetration rate, and edge-chipping comparison for Lava Ultimate.
+- name: Wear resistance and opposing tooth wear (systematic review)
+  property_type: WEAR_RESISTANCE
+  test_method: Systematic review (PRISMA) of 26 attrition and abrasion wear studies (25 in vitro, 1 clinical)
+  conditions: Lava Ultimate and Cerasmart compared with Vita Enamic and IPS e.max CAD
+  description: Resin nanoceramics had lower wear resistance than both polymer-infiltrated ceramic network (Vita Enamic) and lithium disilicate (IPS e.max CAD), but caused less wear of opposing teeth than lithium disilicate. Between the two RNCs, Cerasmart showed less attrition wear and less opposing tooth wear than Lava Ultimate.
+  evidence:
+  - reference: PMID:35459543
+    reference_title: 'CAD-CAM resin-ceramic material wear: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Two independent researchers conducted the systematic review by following the preferred reporting items for systematic reviews and meta-analyses (PRISMA) guidelines ... Of a total of 310 articles, 26 were selected, including only 1 clinical study. ... Two types of wear were used to compare the materials: attrition and abrasion. The most commonly studied materials were 2 RNCs (Lava Ultimate and Cerasmart), 1 PICN (Vita Enamic), and 1 ceramic (IPS e.max CAD). Among the resin-ceramic materials, the PICN (Vita Enamic) showed less wear than the RNCs. Of the RNCs, Cerasmart had less attrition wear and less wear of the opposing teeth. CONCLUSIONS: Lithium disilicate glass-ceramics have a higher wear resistance than resin-ceramic materials, but they cause more wear of the opposing teeth.'
+    explanation: PRISMA review scope, studied materials, and relative wear resistance and antagonist wear of RNCs vs PICN and lithium disilicate.
+- name: Monomer elution in ethanol/water
+  property_type: BIOCOMPATIBILITY
+  value: 6.7 (Lava Ultimate); 13.2 (Cerasmart) after 3 months
+  unit: μg/mL
+  test_method: HPLC after immersion in 75%/25% ethanol/water at 1 h, 24 h, and 90 days (5 × 5 × 4 mm specimens, n = 5)
+  conditions: In vitro; Lava Ultimate (LU) and Cerasmart (CS) compared with Shofu Block (16.7 μg/mL), Grandio blocs (13.4 μg/mL), and Vita Enamic
+  description: After 3 months of solvent immersion, total released methacrylate monomers were 6.7 μg/mL for Lava Ultimate and 13.2 μg/mL for Cerasmart (including BisEMA from Cerasmart; UDMA release at 1 h was lowest for Lava Ultimate, p < 0.05). Detected amounts remained below the estimated daily limit.
+  evidence:
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Five different RCBs were used in the study: GC Cerasmart (CS), Voco Grandio blocs (GR), 3M Lava Ultimate (LU), Shofu Block (SB), and Vita Enamic (VE). Fifteen samples from each material were prepared ... at 5 × 5 × 4 mm size. ... an extraction solution was mixed with %75/%25 ethanol/water. The samples were stored in the amber-colored bottles during three different immersed periods as 1 h, 24 h, and 90 days (n = 5). After immersion, 0.5 ml solutions were taken from each bottle and analyzed using HPLC.'
+    explanation: Material abbreviations and HPLC monomer elution protocol in 75%/25% ethanol/water.
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A total of 16.7 μg/ml of monomers from SB, 13.4 μg/ml of monomers from GR, 13.2 μg/ml of monomers from CS, and 6.7 μg/ml of monomers from LU were found after 3-m immersion. TEGDMA after 3-m of immersion was only released from the SB group, and also BisEMA was released from the CS group. Among the specimens immersed for 1 h, UDMA was released the least from the LU group and the most from the GR group (p < 0.05). ... But, the detected amount of monomer release is below the estimated daily limit.
+    explanation: 3-month monomer concentrations, eluted monomer identities, and daily-limit comparison for Lava Ultimate (LU) and Cerasmart (CS).
+- name: Endocrown fracture load under axial and lateral loading
+  property_type: OTHER
+  value: 2675 ± 588 (axial); 838 ± 169 (lateral)
+  unit: N
+  test_method: Static axial and lateral loading at 1 mm/min after 10,000 thermocycles (n = 10/group)
+  conditions: In vitro; 60 sound human molars restored with Lava Ultimate vs IPS e.max CAD endocrowns, silica-coated/silanized and luted with Variolink II
+  description: Restoration fracture load (not intrinsic material strength, so property_type is OTHER) of Lava Ultimate molar endocrowns did not differ from IPS e.max CAD under axial loading (2675 ± 588 vs 2428 ± 566 N, p > 0.05), but was significantly lower under lateral loading (838 ± 169 vs 1118 ± 173 N, p < 0.05).
+  evidence:
+  - reference: PMID:26935018
+    reference_title: Fracture strength, failure type and Weibull characteristics of lithium disilicate and multiphase resin composite endocrowns under axial and lateral forces.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Sound human molars (N=60, n=10 per group) were randomly divided into 6 groups: Group C: Control, no preparation or restoration; Group LI: Endocrown made of Li2Si2O5 (IPS e.max CAD) and Group LA: Endocrown made of multiphase resin composite material (Lava Ultimate). ... their cementation surfaces were silica coated (CoJet System) and silanized (ESPE-Sil). Endocrowns were then adhesively cemented (Variolink II). All specimens were thermocycled (×10,000 cycles). While half of the specimens in each group were subjected to axial (C(A), LI(A), LA(A)), the other half was subjected to lateral static (C(L), LI(L), LA(L)) loading (1mm/min). ... Under axial loading, mean fracture strength (N) did not show significant difference between groups: LAA (2675±588)(a), LIA (2428±566)(a), CA (2151±672)(a) (p>0.05) and under lateral loading, LAL (838±169)(A) presented significantly lower mean values than those of other groups: CL (1499±418)(B), LIL (1118±173)(B) (p<0.05).'
+    explanation: Group definitions, cementation/thermocycling/loading protocol, and axial and lateral endocrown fracture loads for Lava Ultimate (LA) vs IPS e.max CAD (LI) and intact molars (C).
+clinical_performance:
+- name: CAD/CAM inlays and onlays, 18-month survival
+  measure_type: SURVIVAL_RATE
+  value: 94.3 (self-adhesive cement); 91.4 (universal adhesive/resin cement)
+  unit: '%'
+  follow_up_years: 1.5
+  population: Randomized controlled clinical trial of 70 Cerasmart CAD/CAM inlays and onlays in 53 patients
+  comparator: RelyX U200 self-adhesive resin cement (94.3%) vs G-CEM LinkForce with G-Premio Bond (91.4%), p = 0.661
+  description: Two teeth in the RelyX U200 group required endodontic treatment due to hypersensitivity; three restorations in the G-CEM LinkForce group were lost due to debonding (2) and fracture (1).
+  evidence:
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 70 inlay/onlay restorations made from Cerasmart (GC, Tokyo, Japan) resin nanoceramic blocks using CEREC Omnicam (Sirona Dental, Bensheim, Germany) were placed in 53 patients. The restorations were cemented with RelyX U200 Automix (3M ESPE, Seefeld, Germany) self-adhesive resin cement (RXU) after selective enamel etching or with G-CEM LinkForce (GC, Tokyo, Japan) adhesive resin cement (GCL) in combination with a universal adhesive (G-Premio Bond) in selective etch mode. ... After 18 months, two teeth at RXU group were endodontically treated due to hypersensitivities. At GCL group, three restorations were lost due to debondings (2) and ceramic fracture (1). The survival rates of RXU (94.3%) and GCL group (91.4%) exhibited no statistically significant difference (p = 0.661).
+    explanation: Cement group definitions (RXU, GCL), 18-month inlay/onlay survival rates, and failures.
+- name: Posterior CAD/CAM restorations, 45-month survival
+  measure_type: SURVIVAL_RATE
+  value: '86.8'
+  unit: '%'
+  follow_up_years: 3.75
+  population: 57 Lava Ultimate posterior CAD/CAM restorations placed in 44 patients (38 restorations in 26 patients evaluated at mean 45 months)
+  description: Five failures (13.2%) occurred over a mean follow-up of 45 months; survival was 90% on vital teeth and 83.3% on non-vital teeth, with no statistically significant influence of vitality, arch, region, or restoration size.
+  evidence:
+  - reference: PMID:33283974
+    reference_title: A clinical evaluation of resin nanoceramic CEREC Omnicam restorations associated with several factors.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Fifty-seven Lava Ultimate posterior restorations were placed in 44 patients by one operator. ... Thirty-eight restorations in 26 patients were evaluated at recall examinations by two evaluators other than the clinician who had placed the restorations who were blinded to groups. The survival rates of Lava Ultimate were 86.8%. A total of 5 (13.2%) failures were found. After a mean time of 45-month survival rate of vital and non-vital teeth were 90 and 83.3% respectively. The failures were not significantly influenced by gender, tooth arch, restoration size, the treated region and vitality.
+    explanation: Cohort size, recall count, 45-month survival rate, and factor analysis for Lava Ultimate posterior restorations.
+- name: Ultrathin posterior occlusal veneers, up to 3-year survival
+  measure_type: SURVIVAL_RATE
+  value: '84.7'
+  unit: '%'
+  follow_up_years: 3.0
+  population: Randomized clinical trial of 11 patients receiving 36 Lava Ultimate and 24 IPS e.max CAD ultrathin occlusal veneers on worn posterior teeth
+  comparator: IPS e.max CAD (100% survival), P = .124
+  description: Kaplan-Meier survival 84.7% (SE 0.065%) with no restorations lost; five partial chipping failures occurred in Lava Ultimate, and surviving Lava Ultimate veneers showed significantly greater surface roughness/degradation (P = .003).
+  evidence:
+  - reference: PMID:35750501
+    reference_title: 'Ultrathin CAD-CAM glass-ceramic and composite resin occlusal veneers for the treatment of severe dental erosion: An up to 3-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Eleven participants (mean age, 30.4 years) had their posterior teeth restored with 24 ceramic (e.max CAD) and 36 composite resin (Lava Ultimate) ultrathin occlusal veneers. ... No restorations were lost. Five partial failures, in the form of chipping (all scored 4), were observed in the composite resin group (Lava Ultimate). The Kaplan-Meier survival rates were 100% for ceramic and 84.7% (SE 0.065%) for composite resin. Differences between the 2 groups were not statistically significant (P=.124). In the surviving restorations, significant difference (P=.003) was found for surface roughness as restorations in the composite resin group experienced some surface degradation.
+    explanation: Trial cohort, up to 3-year Kaplan-Meier survival, chipping failures, and surface degradation of Lava Ultimate ultrathin occlusal veneers.
+- name: Monolithic endocrowns, 5-year survival (pooled cohort including PICN)
+  measure_type: SURVIVAL_RATE
+  value: '87.5'
+  unit: '%'
+  follow_up_years: 5.0
+  population: Prospective study of 23 patients receiving 30 CAD/CAM monolithic endocrowns (10 Cerasmart, 10 Lava Ultimate, and 10 Vita Enamic)
+  description: Five-year restorative survival was 87.5% and restorative success was 70.8% across all three materials combined (not separated by material, so evidence is marked PARTIAL). Specific RNC complications were 4 chippings (2 Lava Ultimate, 2 Cerasmart), 3 fractures (3 Lava Ultimate), and 2 debondings (2 Cerasmart).
+  evidence:
+  - reference: PMID:35727259
+    reference_title: 'A Completely Digital Workflow for Nanoceramic Endocrowns: A 5-Year Prospective Study.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty-three patients requiring restoration of devitalized molars or premolars were included in the study. ... a monolithic restoration was made from a nanoparticle resin-based hybrid composite (#10 Cerasmart [CS]; #10 Lava Ultimate [LU], 3M Espe) or a polymer-infiltrated ceramic (#10 Vita Enamic [VE]). ... After 5 years, the restorative success rate was 70.8%, the restorative survival rate was 87.5%, and the tooth survival was 91.6%. Four chippings (two LU, two CS), three fractures (three LU), and two debonding of the restorations (two CS) occurred.
+    explanation: Cohort breakdown and 5-year pooled survival/success across 20 RNC (LU, CS) and 10 PICN (VE) endocrowns, with material-specific RNC complications.
+adverse_effects:
+- name: Chipping, fracture, and debonding
+  effect_category: MECHANICAL_FAILURE
+  frequency: 5 of 36 occlusal veneers chipped up to 3 years; 4 chippings, 3 fractures, and 2 debondings among 20 RNC endocrowns at 5 years; 2 debondings and 1 fracture among 70 inlays/onlays at 18 months
+  description: Technical failures of bonded resin nano ceramic restorations include restorable chipping, bulk fracture, and adhesive debonding across inlay/onlay, occlusal veneer, and endocrown trials.
+  evidence:
+  - reference: PMID:35750501
+    reference_title: 'Ultrathin CAD-CAM glass-ceramic and composite resin occlusal veneers for the treatment of severe dental erosion: An up to 3-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Five partial failures, in the form of chipping (all scored 4), were observed in the composite resin group (Lava Ultimate).
+    explanation: Partial chipping failures in Lava Ultimate occlusal veneers.
+  - reference: PMID:35727259
+    reference_title: 'A Completely Digital Workflow for Nanoceramic Endocrowns: A 5-Year Prospective Study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Four chippings (two LU, two CS), three fractures (three LU), and two debonding of the restorations (two CS) occurred.
+    explanation: Chipping, fracture, and debonding in Lava Ultimate and Cerasmart endocrowns.
+  - reference: PMID:35388956
+    reference_title: 'A randomized, controlled clinical evaluation of two resin cement systems in the adhesion of CAD/CAM-fabricated resin nanoceramic restorations: 18-month preliminary results.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At GCL group, three restorations were lost due to debondings (2) and ceramic fracture (1).
+    explanation: Debonding and fracture in Cerasmart inlays/onlays.
+- name: Clinical surface degradation and roughening
+  effect_category: ESTHETIC
+  description: Surviving Lava Ultimate ultrathin occlusal veneers exhibited significantly higher surface roughness and surface degradation than IPS e.max CAD over up to 3 years (P = .003), and color match was the lowest-rated USPHS criterion over 5 years in a nanoceramic endocrown cohort.
+  evidence:
+  - reference: PMID:35750501
+    reference_title: 'Ultrathin CAD-CAM glass-ceramic and composite resin occlusal veneers for the treatment of severe dental erosion: An up to 3-year randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the surviving restorations, significant difference (P=.003) was found for surface roughness as restorations in the composite resin group experienced some surface degradation.
+    explanation: Surface degradation of Lava Ultimate occlusal veneers in vivo.
+  - reference: PMID:35727259
+    reference_title: 'A Completely Digital Workflow for Nanoceramic Endocrowns: A 5-Year Prospective Study.'
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: The USPHS ratings were high, except for color match, which was rated the lowest at all time intervals.
+    explanation: Color match rated lowest across the 5-year endocrown cohort (pooled across 20 RNC and 10 PICN restorations, so PARTIAL).
+- name: Trace methacrylate monomer elution
+  effect_category: TOXICITY
+  description: Prolonged immersion in 75%/25% ethanol/water eluted methacrylate-based monomers from Lava Ultimate (6.7 μg/mL) and Cerasmart (13.2 μg/mL) over 3 months; although the authors note potential cytotoxic relevance, detected levels remained below the estimated daily limit.
+  evidence:
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Five different RCBs were used in the study: GC Cerasmart (CS), Voco Grandio blocs (GR), 3M Lava Ultimate (LU), Shofu Block (SB), and Vita Enamic (VE). ... an extraction solution was mixed with %75/%25 ethanol/water. ... A total of 16.7 μg/ml of monomers from SB, 13.4 μg/ml of monomers from GR, 13.2 μg/ml of monomers from CS, and 6.7 μg/ml of monomers from LU were found after 3-m immersion. ... The novel resin-based CAD/CAM blocks might monomer release, which may cause cytotoxic effects. But, the detected amount of monomer release is below the estimated daily limit.'
+    explanation: Solvent elution quantities for Lava Ultimate (LU) and Cerasmart (CS) and cytotoxic/daily-limit caveat.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: Although OHD places resin nano ceramic under the ceramic branch (OHD:0001047), FDA clears commercial RNC CAD/CAM blocks (Lava Ultimate K110131/K122569 and CERASMART K133824) under 21 CFR 872.3690 (Tooth shade resin material) with product code EBF (Material, Tooth Shade, Resin). OFW (the second code under 872.3690, verified against both FDA cfPCD classification.cfm and openFDA on 2026-12-15; see docs/regulatory.md) is Restorative Instrument And Component Tray, a convenience kit under enforcement discretion (May 20, 1997 guidance, no 510(k) required), and is excluded here.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EBF%22
+    reference_title: FDA Product Classification Database via openFDA, product code EBF
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Material, Tooth Shade, Resin
+    explanation: Device name for EBF (class 2, 510(k), regulation 872.3690), verified via openFDA on 2026-12-15.
+products:
+- name: Lava Ultimate
+  manufacturer: 3M Espe Dental Products
+  description: CAD/CAM resin nanoceramic block (resin matrix filled with nanoceramic) evaluated in PMID:28552287, PMID:30527587, PMID:30849010, PMID:28024821, PMID:32488490, PMID:33283974, PMID:35727259, PMID:35750501, and PMID:26935018. Cleared under K110131 (2011) and updated under K122569 (2012).
+  submissions:
+  - agency: FDA
+    submission_number: K110131
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2011-01-21'
+    product_code: EBF
+    regulation_number: '872.3690'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K110131
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K110131
+      reference_title: FDA 510(k) database via openFDA, K110131
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: LAVA ULTIMATE CAD/CAM RESTORATIVE FOR CEREC / E4D, LAVA ULTIMATE IMPLANT CROWN RESTORATIVE
+      explanation: Device name of K110131; applicant 3M Espe Dental Products, decision date 2011-01-21, Substantially Equivalent, product code EBF, regulation 872.3690. Verified via openFDA on 2026-12-15.
+  - agency: FDA
+    submission_number: K122569
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2012-09-12'
+    product_code: EBF
+    regulation_number: '872.3690'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K122569
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K122569
+      reference_title: FDA 510(k) database via openFDA, K122569
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: LAVA ULTIMATE CAD/CAM RESTORATIVE FOR CEREC LAVA ULTIMATE CAD/CAM RESTORATIVE FOR E4D LAVA ULTIMATE IMPLANT CROWN RESTOR
+      explanation: Device name of K122569; applicant 3M Company, decision date 2012-09-12, Substantially Equivalent, product code EBF, regulation 872.3690. Verified via openFDA on 2026-12-15.
+- name: CERASMART
+  synonyms:
+  - Cerasmart
+  manufacturer: GC America, Inc.
+  description: CAD/CAM resin nanoceramic block evaluated in PMID:28552287, PMID:30527587, PMID:30849010, PMID:32488490, PMID:35388956, PMID:35459543, and PMID:35727259.
+  submissions:
+  - agency: FDA
+    submission_number: K133824
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2014-03-14'
+    product_code: EBF
+    regulation_number: '872.3690'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K133824
+    evidence:
+    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K133824
+      reference_title: FDA 510(k) database via openFDA, K133824
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: CERASMART
+      explanation: Device name of K133824; applicant GC America, Inc., decision date 2014-03-14, Substantially Equivalent, product code EBF, regulation 872.3690. Verified via openFDA on 2026-12-15.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+discussions:
+- discussion_id: composition-nanoceramic-filler-details
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: No source read this session states the specific oxide composition (e.g., silica and zirconia nanoparticles or nanoclusters), particle sizes, or filler weight fraction of commercial resin nano ceramic blocks in its abstract. A materials-characterization paper or manufacturer technical profile would fill these details.
+  rationale: Specific filler oxides and weight percentages cannot be recorded without a quotable source.
+notes: 'Classification vs regulation. OHD places resin nano ceramic (OHD:0001048) under resin matrix ceramic (OHD:0001047) in the ceramic branch, so category remains CERAMIC; however, FDA clears commercial RNC blocks (Lava Ultimate, CERASMART) under 21 CFR 872.3690 (Tooth shade resin material, EBF).
+
+  Terms. The methacrylate polymer matrix is left unbound because CHEBI:25218 (methacrylate) is the methacrylate anion (monocarboxylic acid anion) rather than a resin polymer, and exact monomer ratios are not quoted in read abstracts. OHD:0000096 (resin inlay), OHD:0000169 (resin onlay), and OHD:0000154 (resin crown) are bound as the closest OHD procedures; OHD has no resin-nanoceramic-specific or endocrown-specific procedure terms.
+
+  Standards. ISO 6872 is a ceramics standard, included here because PMID:28552287 evaluates Lava Ultimate and Cerasmart under ISO DIS 6872:2013 and concludes their mechanical properties meet ISO 6872:2008 for single restorations (quoted under properties[0]).'
 parents:
-  - OHD:0001047
+- OHD:0001047
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Resin_Nano_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Resin_Nano_Ceramic.
+- timestamp: '2026-12-15T21:15:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, milling, composition (methacrylate matrix and nanoceramic filler), four clinical uses, eight properties, four clinical performance rows, three adverse effects, 21 CFR 872.3690 regulatory status (EBF), two verified FDA-cleared products (Lava Ultimate K110131, CERASMART K133824), ISO 6872, and a composition knowledge-gap discussion.'
+- timestamp: '2026-12-15T21:35:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 review note: quoted the self-adhesive and universal adhesive/resin cement protocols from PMID:35388956 directly under clinical_uses[0] and aligned description wording.'
+- timestamp: '2026-12-15T21:55:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 second-review note: aligned the OFW exclusion note in regulatory_status[0] with docs/regulatory.md after confirming OFW as a convenience-kit tray on FDA cfPCD classification.cfm.'
+- timestamp: '2026-12-15T22:02:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'PR #117 third-review fixes: removed inaccurate CHEBI:25218 (methacrylate anion) binding from composition[0] (Methacrylate polymer matrix), quoted PMID:28552287 ISO 6872:2008 single-restoration conclusion under properties[0], and noted that ISO 6872 is a ceramics standard applied to resin-matrix blocks.'
+updated_date: '2026-12-15'

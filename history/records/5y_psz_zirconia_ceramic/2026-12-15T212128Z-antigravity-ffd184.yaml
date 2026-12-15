@@ -1,0 +1,37 @@
+history_version: 1
+target:
+  kind: record
+  slug: 5y_psz_zirconia_ceramic
+  path: kb/materials/5y_psz_zirconia_ceramic.yaml
+session:
+  id: 2026-12-15T212128Z-antigravity-ffd184
+  timestamp: '2026-12-15T21:21:28Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - standards
+  - discussions
+  - notes
+  summary: Curated 5Y-PSZ zirconia ceramic stub (OHD:0001037) to PROPOSED
+  details: Rewrote description with verbatim evidence from 10 PubMed sources (dropping OHD's unsourced
+    5-8 mol% upper bound in favor of a KNOWLEDGE_GAP discussion), added synonyms, composition (zirconium
+    dioxide CHEBI:747200 and unbound 5 mol% yttria with CURATION_TODO), four clinical uses, six properties
+    (including conflicting clinical antagonist enamel wear from PMID:39138093 and PMID:41219104 with REFUTE
+    and CONTROVERSY discussion), 2-year veneer survival (PMID:41007221), two adverse effects, 21 CFR 872.6660
+    regulatory status (EIH), three products (Katana UTML, Lava Esthetic, Prettau Skin), and ISO 6872.
+    Excluded PMID:32493658 because it classifies Katana STML as 5Y-PSZ, conflicting with PMID:30853208.
