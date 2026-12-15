@@ -1,0 +1,40 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_nano_ceramic
+  path: kb/materials/resin_nano_ceramic.yaml
+session:
+  id: 2026-12-15T212129Z-antigravity-3ff8e9
+  timestamp: '2026-12-15T21:21:29Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - synonyms
+  - setting_mechanisms
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - products
+  - standards
+  - discussions
+  - notes
+  summary: Curated resin nano ceramic stub (OHD:0001048) to PROPOSED
+  details: Rewrote description with verbatim evidence from 12 PubMed sources, added synonyms, MILLING
+    setting mechanism, composition (methacrylate matrix CHEBI:25218 and unbound nanoceramic filler with
+    KNOWLEDGE_GAP discussion), four clinical uses (inlays, onlays, ultrathin occlusal veneers, monolithic
+    endocrowns), eight properties (uniaxial/biaxial flexural strength, fracture toughness and thermocycling
+    degradation, Vickers hardness, elastic modulus ranking, machinability, systematic review of wear,
+    HPLC monomer elution, endocrown fracture load), four clinical performance rows (18-month inlays/onlays,
+    45-month posterior restorations, 3-year occlusal veneers, 5-year pooled endocrowns marked PARTIAL),
+    three adverse effects, 21 CFR 872.3690 regulatory status (EBF, excluding OFW tray), two FDA-cleared
+    products verified via openFDA (Lava Ultimate K110131 and K122569; CERASMART K133824), and ISO 6872.

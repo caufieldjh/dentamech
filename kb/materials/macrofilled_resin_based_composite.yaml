@@ -1,19 +1,391 @@
 id: OHD:0001014
 name: Macrofilled resin-based composite
-description: A resin-based composite dental restoration material that contains macrosize filler particles.
+description: Macrofilled resin-based composite is a direct tooth-colored restorative resin composed of an organic resin matrix (such as Bis-GMA) reinforced with macrosize inorganic filler particles, including chemically activated formulations. Relative to microfilled composites, macrofiller-containing composites exhibit roughly three times higher bending elastic modulus, roughly twice the transverse strength (close to dental amalgam), and significantly fewer Class IV bulk fractures in anterior restorations; in a 10-year anterior trial, chemically activated macrofilled composites also outperformed microfilled restorations with similar bulk and marginal discoloration. However, in posterior Class I and Class II restorations, macrofilled composites suffer significantly greater loss of anatomical form and shorter longevity than hybrid and microfilled composites, and showed the highest in vitro two-body wear among 14 direct restorative materials tested.
+description_evidence:
+- reference: CFR:872.3690
+  reference_title: 21 CFR 872.3690 Tooth shade resin material
+  supports: SUPPORT
+  evidence_source: REGULATORY_DOCUMENT
+  snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  explanation: Regulatory identification of tooth shade resin restorative materials and Bis-GMA matrix.
+- reference: PMID:3463750
+  reference_title: Modulus of elasticity in bending of composites and amalgams.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The modulus of elasticity of microfilled composites is approximately one-third that of the macrofiller-containing composites. ... The transverse strength of microfilled composites is approximately one half that of the macrofiller-containing composite, which, in turn, is close in value to the transverse strength of amalgam.
+  explanation: Bending elastic modulus and transverse strength of macrofiller-containing composites relative to microfilled composites and amalgam.
+- reference: PMID:8183974
+  reference_title: Clinical performance of three anterior restorative materials over 10 years.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: The long-term performance of two chemically activated composite resins was compared to that of one silicate cement. ... The macrofilled composite resins showed better clinical performance than the microfilled restorations, as well as similar incidences of bulk and marginal discoloration.
+  explanation: Chemically activated formulations and 10-year anterior clinical performance vs microfilled composites.
+- reference: PMID:25773188
+  reference_title: Clinical effectiveness of direct anterior restorations--a meta-analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: The main reason for the replacement of Class IV restorations was bulk fractures, which occurred significantly more frequently with microfilled composites than with hybrid and macrofilled composites.
+  explanation: Lower Class IV bulk fracture frequency than microfilled composites in anterior restorations.
+- reference: PMID:23082310
+  reference_title: Clinical effectiveness of direct class II restorations - a meta-analysis.
+  supports: SUPPORT
+  evidence_source: SYSTEMATIC_REVIEW
+  snippet: Restorations with macrofilled composites and compomer suffered significantly more loss of anatomical form than restorations with other types of material. ... Compomer restorations, restorations placed with macrofilled composites, and resin restorations with no-etching or self-etching adhesives demonstrated significant shortcomings and shorter longevity.
+  explanation: Posterior Class I/II loss of anatomical form and shorter longevity than hybrid and microfilled composites.
+- reference: PMID:21316610
+  reference_title: Two-body wear of dental restorative materials.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: Eight standardized specimens were prepared from 14 dental restorative materials (nano-, micro-, hybrid-, macrofilled composites; compomer, silorane, ormocer) ... Significantly highest wear was found for the macrofilled composite Quixfil and the compomer Compoglass F.
+  explanation: Highest in vitro two-body wear among 14 direct restorative materials tested.
 record_term:
   id: OHD:0001014
   label: macrofilled resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+- macro-filled composite
+- macrofill composite
+setting_mechanisms:
+- SELF_CURED
+composition:
+- name: Resin matrix (such as Bis-GMA)
+  role: MATRIX
+  chemical:
+    preferred_term: bisphenol A glycidyl methacrylate (Bis-GMA)
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  description: Organic polymer resin matrix; CHEBI:34580 is bound from the general FDA tooth shade resin regulation (21 CFR 872.3690) because no read macrofilled-specific abstract states exact monomer formulations or percentages.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA)
+    explanation: FDA identification naming Bis-GMA as an archetypal matrix monomer for tooth shade resin materials.
+  - reference: PMID:6958229
+    reference_title: In vitro wear tests on macro-filled composite restorative materials.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Minimum requirements to clinically relevant in vitro tests on macro-filled composites are suggested. ... the abrasion resistance of the resin matrix proper may be properties worthwhile exploring in future laboratory studies.
+    explanation: Identifies the resin matrix of macro-filled composites (narrative literature review, so OTHER).
+- name: Macrosize inorganic filler
+  role: FILLER
+  description: Coarse-to-fine macrofiller inorganic particles reinforcing the resin matrix. No source read this session states the specific filler oxide/mineral chemistry (e.g., quartz or glass), micrometer particle-size range, or commercial filler weight percentage for macrofilled composites, so no ChEBI term is bound here.
+  evidence:
+  - reference: PMID:3463750
+    reference_title: Modulus of elasticity in bending of composites and amalgams.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Composites containing a relatively coarse-sized macrofiller have a higher elastic modulus than those containing a finer macrofiller.
+    explanation: Macrofiller particle phase and coarseness effect on elastic modulus.
+  - reference: PMID:21316610
+    reference_title: Two-body wear of dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Eight standardized specimens were prepared from 14 dental restorative materials (nano-, micro-, hybrid-, macrofilled composites; compomer, silorane, ormocer) ... Vickers hardness (HV) and inorganic filler weight were determined.
+    explanation: Inorganic filler phase in direct composite restoratives including macrofilled composite.
+clinical_uses:
+- name: Direct anterior Class III and Class IV restorations
+  use_context: DIRECT_RESTORATION
+  procedure:
+    preferred_term: resin filling
+    term:
+      id: OHD:0000042
+      label: resin filling restoration procedure
+  anatomical_site:
+    preferred_term: tooth
+    term:
+      id: UBERON:0001091
+      label: calcareous tooth
+  description: Direct anterior restorations, including Class III and Class IV cavities, where macrofilled composites had significantly fewer Class IV bulk fractures than microfilled composites in meta-analysis and outperformed microfilled composites over 10 years in a clinical trial.
+  evidence:
+  - reference: PMID:25773188
+    reference_title: Clinical effectiveness of direct anterior restorations--a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Of the 84 clinical trials, 21 studies met the inclusion criteria, 14 of them for Class III restorations, 6 for Class IV restorations and 1 for closure of diastemata; the latter was included in the Class IV group. ... The main reason for the replacement of Class IV restorations was bulk fractures, which occurred significantly more frequently with microfilled composites than with hybrid and macrofilled composites.
+    explanation: Clinical use in direct anterior Class III and Class IV restorations and Class IV fracture resistance vs microfilled composites.
+  - reference: PMID:8183974
+    reference_title: Clinical performance of three anterior restorative materials over 10 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The long-term performance of two chemically activated composite resins was compared to that of one silicate cement. ... The macrofilled composite resins showed better clinical performance than the microfilled restorations, as well as similar incidences of bulk and marginal discoloration.
+    explanation: Ten-year anterior clinical performance of chemically activated macrofilled composite resins.
+- name: Direct posterior Class I and Class II restorations
+  use_context: DIRECT_RESTORATION
+  procedure:
+    preferred_term: resin filling
+    term:
+      id: OHD:0000042
+      label: resin filling restoration procedure
+  anatomical_site:
+    preferred_term: tooth
+    term:
+      id: UBERON:0001091
+      label: calcareous tooth
+  description: Historically placed in direct posterior Class I and Class II restorations in premolars and molars, though clinical trials and meta-analysis documented significantly greater loss of anatomical form and shorter longevity than hybrid and microfilled composites (and Adaptic Radiopaque served as a negative control in PMID:3464721).
+  evidence:
+  - reference: PMID:23082310
+    reference_title: Clinical effectiveness of direct class II restorations - a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Of the 373 clinical trials, 59 studies met the inclusion criteria. In 70% of the studies, Class II and Class I restorations had been placed. ... Restorations with macrofilled composites and compomer suffered significantly more loss of anatomical form than restorations with other types of material.
+    explanation: Posterior Class I and Class II clinical use and loss of anatomical form.
+  - reference: PMID:3464721
+    reference_title: Composite versus amalgam restorations. A three-year clinical evaluation.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the study, 232 Class I or II restorations in premolars and molars were made by three operators in a group of forty-nine adult patients. ... The materials within a series were a strontium glass filled composite (Profile), a microfilled composite (Estic MF), a macrofilled composite (Adaptic Radiopaque) and a high copper amalgam (Dispersalloy). The last two materials served as a negative and positive controls respectively.
+    explanation: Posterior premolar and molar Class I/II trial with macrofilled Adaptic Radiopaque as negative control.
+properties:
+- name: Bending elastic modulus relative to microfilled composites
+  property_type: ELASTIC_MODULUS
+  value: approximately 3× that of microfilled composites
+  test_method: Bending modulus of elasticity
+  conditions: In vitro; macrofiller-containing composites compared with microfilled composites and amalgams
+  description: Microfilled composites had an elastic modulus in bending approximately one-third that of macrofiller-containing composites, and composites with coarser macrofiller had a higher elastic modulus than those with finer macrofiller. Absolute values in GPa are not stated in the abstract.
+  evidence:
+  - reference: PMID:3463750
+    reference_title: Modulus of elasticity in bending of composites and amalgams.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In this study, the modulus of elasticity in bending (a measure of rigidity) and transverse strength (a measure of edge strength) were determined for composites and amalgams. ... The modulus of elasticity of microfilled composites is approximately one-third that of the macrofiller-containing composites. Composites containing a relatively coarse-sized macrofiller have a higher elastic modulus than those containing a finer macrofiller.
+    explanation: Relative bending elastic modulus of macrofiller-containing composites and effect of filler coarseness.
+- name: Transverse strength relative to microfilled composites and amalgam
+  property_type: FLEXURAL_STRENGTH
+  value: approximately 2× that of microfilled composites; close to amalgam
+  test_method: Transverse strength (edge strength) in bending
+  conditions: In vitro; macrofiller-containing composites compared with microfilled composites and dental amalgams
+  description: Microfilled composites had a transverse strength approximately one-half that of macrofiller-containing composites, whose transverse strength was close to that of amalgam. Mapped to FLEXURAL_STRENGTH as the nearest property type because the abstract reports transverse bending strength without numerical values.
+  evidence:
+  - reference: PMID:3463750
+    reference_title: Modulus of elasticity in bending of composites and amalgams.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The transverse strength of microfilled composites is approximately one half that of the macrofiller-containing composite, which, in turn, is close in value to the transverse strength of amalgam.
+    explanation: Relative transverse strength of macrofiller-containing composite vs microfilled composite and amalgam.
+- name: Two-body wear resistance
+  property_type: WEAR_RESISTANCE
+  value: significantly highest wear among 14 direct restoratives (Quixfil)
+  test_method: Pin-on-block mastication simulation (50 N, 1.2 × 10^5 cycles, 1.2 Hz) with simultaneous thermal cycling (600 cycles, 5/55 °C, 2 min/cycle) and steatite ball antagonists; 3D laser scanning of cast replicas (n = 8/material)
+  conditions: In vitro; macrofilled composite Quixfil compared with 13 other direct restorative materials (nano-, micro-, hybrid composites, compomer, silorane, ormocer), veneering composite Sinfony, and enamel
+  description: Macrofilled composite Quixfil and compomer Compoglass F showed significantly the highest vertical substance and volume loss among the 14 direct restorative materials tested (lowest was microfilled composite Heliomolar, comparable to enamel). Numerical wear values for Quixfil are not stated in the abstract.
+  evidence:
+  - reference: PMID:21316610
+    reference_title: Two-body wear of dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Eight standardized specimens were prepared from 14 dental restorative materials (nano-, micro-, hybrid-, macrofilled composites; compomer, silorane, ormocer); a veneering composite (Sinfony) and enamel were used for reference. ... Specimens were subjected to mastication simulation using a mastication simulator (50 N, 1.2×10(5) cycles, 1.2 Hz) in a pin-on-block design and simultaneous thermal cycling (600 cycles, 5/55 °C, 2 min/cycle). Steatite balls were used as antagonists. Vertical substance and volume loss were determined using cast replicas and a 3D laser scanning device.
+    explanation: Mastication simulation protocol, specimen count, and comparators.
+  - reference: PMID:21316610
+    reference_title: Two-body wear of dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Significantly lowest vertical substance and volume loss were detected for the microfilled composite Heliomolar; enamel yielded similar vertical substance and volume loss. ... Significantly highest wear was found for the macrofilled composite Quixfil and the compomer Compoglass F.
+    explanation: Highest vertical substance and volume loss for macrofilled Quixfil.
+- name: Wall-to-wall polymerization contraction versus macrofiller loading (experimental)
+  property_type: POLYMERIZATION_SHRINKAGE
+  value: decreases with increasing macrofiller concentration
+  test_method: Wall-to-wall polymerization contraction in dentin cavities in vitro
+  conditions: In vitro; experimental light-curable unfilled resin mixed with varying concentrations of macrofiller, microfiller, condensed microfiller, or prepolymer plus microfiller
+  description: In experimental light-curable resin/filler mixtures, increasing macrofiller concentration reduced wall-to-wall polymerization contraction in dentin cavities, whereas increasing microfiller did not. Marked PARTIAL because the mixtures were experimental rather than commercial macrofilled products.
+  evidence:
+  - reference: PMID:2962270
+    reference_title: Wall-to-wall polymerization contraction of composite resins versus filler content.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Various amounts of microfiller, condensed microfiller, prepolymer plus microfiller, or macrofiller were added to an unfilled light-curable resin. The marginal adaptation of these experimental resin/filler mixtures was studied by measuring the wall-to-wall polymerization contraction (wtw-contraction) in dentin cavities in vitro. The investigation showed that increasing amounts of microfiller did not affect the wtw-contraction. However, mixtures made by the three other fillers showed a decreasing wtw-contraction with increasing filler concentration.
+    explanation: Experimental light-curable macrofiller mixtures (so PARTIAL) showed decreasing wall-to-wall contraction with higher filler concentration.
+- name: Surface roughness and resin-matrix abrasion in laboratory wear testing
+  property_type: OTHER
+  quality_term:
+    preferred_term: surface roughness
+    term:
+      id: PATO:0000700
+      label: rough
+  description: A 1982 critical literature review concluded that existing in vitro wear tests on macro-filled composites failed to meet minimum criteria for clinical relevance and identified maximum surface roughness and abrasion resistance of the resin matrix proper as key properties for food-chewing abrasion testing. Recorded as OTHER because PropertyTypeEnum has no surface roughness value.
+  evidence:
+  - reference: PMID:6958229
+    reference_title: In vitro wear tests on macro-filled composite restorative materials.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Minimum requirements to clinically relevant in vitro tests on macro-filled composites are suggested. Based on literature studies, it is demonstrated that none of the current known tests fulfil these requirements, a fact that probably explains their failing usefulness. ... With special emphasis on the abrasion by chewing of food, the maximum surface roughness of the composite as obtained by a specified method as well as the abrasion resistance of the resin matrix proper may be properties worthwhile exploring in future laboratory studies.
+    explanation: Narrative literature review (so OTHER) identifying maximum surface roughness and resin matrix abrasion resistance as key laboratory wear properties for macro-filled composites.
+clinical_performance:
+- name: Posterior Class I and II restorations, loss of anatomical form and longevity
+  measure_type: SURVIVAL_RATE
+  value: shorter longevity than hybrid and microfilled composites
+  population: Meta-analysis of 59 prospective clinical trials (at least 2 years follow-up, minimum 20 restorations at recall; 70% placing Class I and Class II restorations)
+  comparator: Hybrid and microfilled composites (and amalgam)
+  description: Across 59 prospective posterior clinical trials, restorations with macrofilled composites suffered significantly more loss of anatomical form than other material types and demonstrated significant shortcomings and shorter longevity than hybrid and microfilled composites placed with enamel etching and rubber dam. Separate numerical survival percentages for macrofilled composites are not given in the abstract.
+  evidence:
+  - reference: PMID:23082310
+    reference_title: Clinical effectiveness of direct class II restorations - a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'The inclusion criteria were: (1) prospective clinical trial with at least 2 years of observation; (2) minimum number of restorations at last recall = 20 ... Of the 373 clinical trials, 59 studies met the inclusion criteria. In 70% of the studies, Class II and Class I restorations had been placed. ... Restorations with macrofilled composites and compomer suffered significantly more loss of anatomical form than restorations with other types of material.'
+    explanation: Meta-analysis inclusion criteria, trial count, and posterior loss of anatomical form for macrofilled composites.
+  - reference: PMID:23082310
+    reference_title: Clinical effectiveness of direct class II restorations - a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Restorations with hybrid and microfilled composites that were placed with the enamel-etching technique and rubber-dam showed the best overall performance; the longevity of these restorations was similar to amalgam restorations. Compomer restorations, restorations placed with macrofilled composites, and resin restorations with no-etching or self-etching adhesives demonstrated significant shortcomings and shorter longevity.
+    explanation: Shorter posterior longevity of macrofilled composites compared with hybrid and microfilled composites.
+- name: Posterior Class I and II restorations, 3-year USPHS evaluation (Adaptic Radiopaque)
+  measure_type: COMPLICATION_RATE
+  value: unacceptable anatomic form after 3 years
+  follow_up_years: 3.0
+  population: 232 Class I and II restorations in premolars and molars placed by 3 operators in 49 adult patients
+  comparator: Microfilled composite (Estic MF), strontium glass-filled composite (Profile), and high-copper amalgam (Dispersalloy)
+  description: Evaluated annually over 3 years by USPHS criteria (overall replacement across all four materials was 8 restorations, 3.6%). Colour match, marginal adaptation, and marginal staining remained acceptable for all three composites, including macrofilled Adaptic Radiopaque (negative control), but only microfilled Estic MF remained acceptable for anatomic form after 3 years.
+  evidence:
+  - reference: PMID:3464721
+    reference_title: Composite versus amalgam restorations. A three-year clinical evaluation.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For the study, 232 Class I or II restorations in premolars and molars were made by three operators in a group of forty-nine adult patients. ... The materials within a series were a strontium glass filled composite (Profile), a microfilled composite (Estic MF), a macrofilled composite (Adaptic Radiopaque) and a high copper amalgam (Dispersalloy). The last two materials served as a negative and positive controls respectively. For a period of 3 years the clinical behaviour was evaluated yearly with the USPHS criteria (anatomic form, marginal adaptation, colour match, marginal staining and caries).
+    explanation: Trial population, materials, controls, and 3-year USPHS evaluation design.
+  - reference: PMID:3464721
+    reference_title: Composite versus amalgam restorations. A three-year clinical evaluation.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The number of restorations replaced after 3 years in clinical service was eight (= 3.6%). ... The behaviour of the three composites with respect to colour match, marginal adaptation and marginal staining was acceptable. For anatomic form, however, only the behaviour of the microfilled composite Estic MF was still acceptable after 3 years.
+    explanation: Overall replacement rate and unacceptable 3-year anatomic form of macrofilled Adaptic Radiopaque.
+- name: Anterior Class IV restorations, bulk fracture frequency
+  measure_type: COMPLICATION_RATE
+  value: significantly lower bulk fracture frequency than microfilled composites
+  population: Meta-analysis of 21 prospective anterior clinical trials (at least 2 years follow-up, minimum 20 restorations at recall; 14 Class III, 6 Class IV, and 1 diastema closure included in Class IV)
+  comparator: Microfilled and hybrid composites
+  description: Across 21 prospective anterior trials, estimated median 10-year overall success without replacement across all composite classes was 95% for Class III and 90% for Class IV. Bulk fractures were the main reason for Class IV replacement and occurred significantly more frequently with microfilled composites than with hybrid and macrofilled composites.
+  evidence:
+  - reference: PMID:25773188
+    reference_title: Clinical effectiveness of direct anterior restorations--a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'The inclusion criteria were: (1) prospective clinical trial with at least 2 years of observation; (2) minimal number of restorations at last recall=20 ... Of the 84 clinical trials, 21 studies met the inclusion criteria, 14 of them for Class III restorations, 6 for Class IV restorations and 1 for closure of diastemata; the latter was included in the Class IV group. ... The estimated median overall success rate (without replacement) after 10 years for Class III composite resin restorations was 95% and for Class IV restorations 90%. The main reason for the replacement of Class IV restorations was bulk fractures, which occurred significantly more frequently with microfilled composites than with hybrid and macrofilled composites.'
+    explanation: Anterior trial count, pooled 10-year median success context, and lower Class IV bulk fracture rate for macrofilled vs microfilled composites.
+- name: Anterior chemically activated restorations, 10-year clinical performance
+  measure_type: SUCCESS_RATE
+  value: better clinical performance than microfilled composite
+  follow_up_years: 10.0
+  population: 10-year comparative clinical evaluation of two chemically activated composite resins (macrofilled and microfilled) and one silicate cement in anterior teeth
+  comparator: Chemically activated microfilled composite resin and silicate cement
+  description: Evaluated by direct USPHS criteria and an indirect photographic method over 10 years, macrofilled composite resins showed better overall clinical performance than microfilled restorations with similar incidences of bulk and cavosurface marginal discoloration. Numerical survival percentages are not stated in the abstract.
+  evidence:
+  - reference: PMID:8183974
+    reference_title: Clinical performance of three anterior restorative materials over 10 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The long-term performance of two chemically activated composite resins was compared to that of one silicate cement. Bulk and cavosurface marginal discoloration was evaluated with both an indirect photographic method and the direct US Public Health Service evaluation system. ... The macrofilled composite resins showed better clinical performance than the microfilled restorations, as well as similar incidences of bulk and marginal discoloration.
+    explanation: Ten-year anterior comparative performance of chemically activated macrofilled vs microfilled composites.
+adverse_effects:
+- name: Loss of anatomical form and occlusal wear
+  effect_category: MECHANICAL_FAILURE
+  description: Macrofilled posterior restorations experience significantly more loss of anatomical form than hybrid and microfilled composites in meta-analysis, failed to maintain acceptable anatomic form by 3 years in a posterior clinical trial (Adaptic Radiopaque), and exhibited the highest two-body in vitro wear among 14 direct restorative materials (Quixfil).
+  evidence:
+  - reference: PMID:23082310
+    reference_title: Clinical effectiveness of direct class II restorations - a meta-analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Restorations with macrofilled composites and compomer suffered significantly more loss of anatomical form than restorations with other types of material.
+    explanation: Significantly greater posterior loss of anatomical form in meta-analysis.
+  - reference: PMID:3464721
+    reference_title: Composite versus amalgam restorations. A three-year clinical evaluation.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For anatomic form, however, only the behaviour of the microfilled composite Estic MF was still acceptable after 3 years.
+    explanation: Unacceptable 3-year anatomic form of macrofilled Adaptic Radiopaque in Class I/II restorations.
+  - reference: PMID:21316610
+    reference_title: Two-body wear of dental restorative materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Significantly highest wear was found for the macrofilled composite Quixfil and the compomer Compoglass F.
+    explanation: Highest two-body vertical substance and volume loss in vitro for macrofilled Quixfil.
+- name: Bulk and cavosurface marginal discoloration
+  effect_category: ESTHETIC
+  description: Bulk and cavosurface marginal discoloration occurred in chemically activated anterior macrofilled composite restorations over 10 years, at incidences similar to microfilled restorations.
+  evidence:
+  - reference: PMID:8183974
+    reference_title: Clinical performance of three anterior restorative materials over 10 years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Bulk and cavosurface marginal discoloration was evaluated with both an indirect photographic method and the direct US Public Health Service evaluation system. ... The macrofilled composite resins showed better clinical performance than the microfilled restorations, as well as similar incidences of bulk and marginal discoloration.
+    explanation: Ten-year bulk and cavosurface marginal discoloration in anterior macrofilled restorations.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: DIRECT_RESTORATION
+    procedure:
+      preferred_term: resin filling
+      term:
+        id: OHD:0000042
+        label: resin filling restoration procedure
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: FDA regulates direct tooth-colored resin restorative composites under 21 CFR 872.3690 (Class II, 510(k)) with product code EBF (Material, Tooth Shade, Resin). OFW (the second code under 872.3690 in openFDA, verified 2026-12-15) is Restorative Instrument And Component Tray and is excluded here.
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EBF%22
+    reference_title: FDA Product Classification Database via openFDA, product code EBF
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Material, Tooth Shade, Resin
+    explanation: Device name for EBF (class 2, 510(k), regulation 872.3690), verified via openFDA on 2026-12-15.
+products:
+- name: Adaptic Radiopaque
+  description: Commercial macrofilled composite evaluated as a negative control in posterior Class I and Class II restorations over 3 years in PMID:3464721. Manufacturer is not stated in the abstract, and no exact 510(k) for Adaptic Radiopaque was found in openFDA (checked 2026-12-15; openFDA lists related Johnson & Johnson Adaptic variants such as K832062 ADAPTIC*FAST SET and K841518 ADAPTIC II, which are not attached here).
+- name: Quixfil
+  description: Commercial macrofilled composite evaluated in two-body mastication wear testing in PMID:21316610. Manufacturer is not stated in the abstract, and no exact 510(k) under the name Quixfil was found in openFDA (checked 2026-12-15).
+discussions:
+- discussion_id: composition-macrofiller-identity-and-size
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  - properties
+  prompt: No source read this session states the specific inorganic filler chemistry (e.g., quartz or radiopaque glass), micrometer particle-size range, commercial filler weight fraction, or absolute numerical bending modulus (GPa) and flexural strength (MPa) of macrofilled resin-based composites in its abstract. Full-text historical characterization studies or textbook-cited primary papers would fill these details.
+  rationale: Specific filler minerals, particle-size bounds, and absolute mechanical values cannot be recorded without a quotable source.
+notes: 'Setting mechanisms. Only SELF_CURED is listed because PMID:8183974 explicitly describes chemically activated macrofilled composite resins; PMID:2962270 tested experimental light-curable resin with macrofiller rather than a commercial light-cured macrofilled product, and PMID:21316610 does not state the curing mode of Quixfil in its abstract.
+
+  Terminology. Papers that refer only to "conventional composite resins" (e.g., Concise in PMID:292720 and PMID:6958862) without calling them macrofilled were not cited here to avoid equating terminology without an explicit source quote.
+
+  Terms. CHEBI:34580 (Bisphenol A glycidylmethacrylate) is bound from 21 CFR 872.3690 as the archetypal tooth-shade resin matrix monomer; OHD:0000042 (resin filling restoration procedure) is bound as the direct restorative procedure.'
 parents:
-  - OHD:0000036
+- OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Macrofilled_Resin-based_Composite.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Macrofilled_Resin-based_Composite.
+- timestamp: '2026-12-15T21:30:00+00:00'
+  curator: antigravity
+  llm_assisted: true
+  model: gemini-4-neon
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: rewrote description with verbatim evidence, added synonyms, self-cured setting mechanism, composition (Bis-GMA matrix and macrosize inorganic filler), anterior and posterior direct clinical uses, five properties, four clinical performance rows, two adverse effects, 21 CFR 872.3690 regulatory status (EBF), two commercial products (Adaptic Radiopaque, Quixfil), and a composition/properties knowledge-gap discussion.'
+updated_date: '2026-12-15'
