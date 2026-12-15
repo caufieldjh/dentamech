@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: fluorapatite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/fluorapatite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-15T224806Z-antigravity-4d111b
+  timestamp: '2026-12-15T22:48:06Z'
+  actors:
+  - type: ai_agent
+    name: antigravity
+    model: gemini-4-neon
+    agent_tool: antigravity
+links:
+  prs:
+  - https://github.com/caufieldjh/dentamech/pull/118
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - properties
+  - clinical_performance
+  - adverse_effects
+  summary: Recategorized acid degradation adverse effect to OTHER and tightened wear/follow-up wording
+  details: 'Addressed PR #118 second-review warning and notes: changed adverse_effects[2].effect_category
+    from ESTHETIC to OTHER for acid-induced chemical degradation, clarified ~4.5-year post-insertion (5-year
+    post-implant) follow-up in description and clinical_performance[1] with quoted patient-satisfaction
+    conclusion from PMID:28940708, and tightened FLU vs LD self-wear wording in properties[2].'
