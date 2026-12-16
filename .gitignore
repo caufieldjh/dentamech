@@ -26,3 +26,8 @@ docs/downloads.md
 # DOI_10.1016_j.example.md), or in a DOI-named folder at the repo root.
 local_full_text/
 /10.*/
+
+# Local secrets, such as API keys. Never commit these.
+.env
+.env.*
+!.env.example
