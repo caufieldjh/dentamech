@@ -1,6 +1,6 @@
 reference_id: DOI:10.3390/ma16247541
 title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
-source_char_count: 50511
+source_char_count: 45740
 excerpts:
 - text: Considering that the aging kinetics of zirconia can occur faster in the oral environment than in in vitro simulations, extrapolations to in vivo settings should be made with caution
   verification:
@@ -110,3 +110,39 @@ excerpts:
     source_sha256: dc594ea7f0b8403ca1202b5e3a4a7e616b7ee611de14abd3256ea844a7b1bb22
     validator_version: 0.8.0
     verified_at: '2026-12-04'
+- text: '(1) ML: multi-layered zirconia composed of 3Y-TZP; (2) STML: super-translucent multi-layered zirconia composed of 4Y-PSZ; and (3) UTML: ultra-translucent multi-layered zirconia composed of 5Y-PSZ'
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Materials provided with a layered structure composed of different compositions of dental zirconias
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Multichromatic zirconia was introduced in dentistry through the addition of layers with different pigments to provide a graded shade between the cervical and the incisal portion of the restoration to mimic the natural tooth appearance
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: the microstructural analysis of multichromatic systems, commercially called “multilayer” by some companies, revealed the same yttrium content and cubic fractions in the different layers of each material. Pigment compositions were the only difference among the layers
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Materials provided with a layered structure composed of different compositions of dental zirconias have been suggested to provide graded structures that mimic not only the shade, but the translucency and esthetic appearance of natural teeth.
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Pigment compositions were the only difference among the layers
+  verification:
+    method: local_full_text
+    source_sha256: 6c50544d04c0d867408e0d29a2bc71e82f4b80c40782ef85331d22598e975b26
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'

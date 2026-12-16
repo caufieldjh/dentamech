@@ -1,0 +1,52 @@
+reference_id: DOI:10.1186/s12903-025-06903-5
+title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+source_char_count: 40170
+excerpts:
+- text: A total of 28 participants were randomly assigned to two groups (n = 14) based on the cementation protocol. ... onlay fabrication (SHOFU Block HC, Shofu Dental Corporation), and cementation. Restorations were evaluated at baseline, 6, 12, and 18 months
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: All 28 participants completed the 18-month follow-up
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: At 18 months, 92.86% of restorations in the injectable resin composite group received an Alpha score (clinically excellent) for marginal discoloration, compared to 57.14% in the dual-cure resin cement group
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: SHOFU BLOCK HC ... Silica powder, Zirconium silicate, UDMA, TEGDMA, Micro fumed silica, Pigments and others
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: The onlays were fabricated using a milling machine (inLab MC X5, CEREC 3D, Dentsply Sirona) from hybrid ceramic blocks (SHOFU Block HC, Shofu Dental Corporation)
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: no restorations failed (Charlie score) in either group over the 18-month follow-up period
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: participants aged 22–40 years with a vital, asymptomatic, broken-down lower molar
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: with downgrades in USPHS scores (from Alpha to Bravo or Charlie) defined as events
+  verification:
+    method: local_full_text
+    source_sha256: 708d2aac8f9556b76af9acb6d28e6bd09ffbade89ff4e846f62cabc2f75587e5
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'

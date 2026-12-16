@@ -1,0 +1,28 @@
+reference_id: DOI:10.1155/2021/8828954
+title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+source_char_count: 19166
+excerpts:
+- text: HC ... 120.38 (6.54) D ... 8.26 (0.55) D
+  verification:
+    method: local_full_text
+    source_sha256: 774df9baca802931083fc535b78da8f7ccfed660ce313651ed633d19dca22e68
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Shofu block HC ... UDMA, TEGMA, 61 wt% silica powder, micro fumed silica, zirconium silicate
+  verification:
+    method: local_full_text
+    source_sha256: 774df9baca802931083fc535b78da8f7ccfed660ce313651ed633d19dca22e68
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: The materials showed flexural strength ranging from 120.38 (HC) to 186.02 MPa (GR), flexural modulus from 8.26 (HC) to 16.95 GPa (GR)
+  verification:
+    method: local_full_text
+    source_sha256: 774df9baca802931083fc535b78da8f7ccfed660ce313651ed633d19dca22e68
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: flexural modulus from 8.26 (HC) to 16.95 GPa (GR)
+  verification:
+    method: local_full_text
+    source_sha256: 774df9baca802931083fc535b78da8f7ccfed660ce313651ed633d19dca22e68
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'

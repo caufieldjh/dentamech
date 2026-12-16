@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: multichromatic_zirconia_ceramic
+  path: kb/materials/multichromatic_zirconia_ceramic.yaml
+session:
+  id: 2026-12-16T214027Z-claude-code-80680b
+  timestamp: '2026-12-16T21:40:27Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated the stub to PROPOSED
+  details: 'Filled every section from PubMed abstracts, the open-access review OHD draws on (DOI:10.3390/ma16247541,
+    signed excerpts), 21 CFR 872.6660 and the K190436 clearance for Katana STML. A source is used here
+    only when it, or a paper classifying the product, says the layers differ in pigment and not in yttria.
+    Not settled: whether Katana STML is 4Y or 5Y, and whether translucency varies between layers; both
+    are open discussions. Not found: survival on natural teeth beyond two years, and a ChEBI term for
+    yttrium oxide. An independent audit before the pull request added the disagreement over phase content
+    between Katana STML layers and the evidence that yttria made no significant mechanical difference
+    in a second set of grades.'

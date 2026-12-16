@@ -1,22 +1,527 @@
 id: OHD:0001039
 name: Multilayered zirconia ceramic
-description: A zirconia polycrystalline ceramic dental restoration material that contains layered structure composed of different compositions of dental zirconias to provide graded structures that mimic not only the shade, but the translucency and esthetic appearance of natural teeth.
+description: A yttria-stabilized zirconia ceramic built from layers of different zirconia compositions, so that strength and translucency, and not only shade, change through the blank. In the products studied, the enamel (incisal) layer holds more cubic phase and is more translucent but weaker, and the body (dentin) layer is stronger. Where a restoration is milled within the blank therefore affects how strong it is. Materials whose layers differ only in pigment are multichromatic zirconia (OHD:0001038).
+description_evidence:
+- reference: DOI:10.3390/ma16247541
+  reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Materials provided with a layered structure composed of different compositions of dental zirconias have been suggested to provide graded structures that mimic not only the shade, but the translucency and esthetic appearance of natural teeth.
+  explanation: Layers of different compositions and what they are meant to do. Narrative review, so marked OTHER; the OHD definition follows its wording.
+- reference: PMID:36914432
+  reference_title: Layer characteristics in strength-gradient multilayered yttria-stabilized zirconia.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: For both multilayer zirconia grades, the 'enamel' layer contains a higher amount of c-ZrO2, which resulted in higher translucency but lower flexural strength than the 'body' layers.
+  explanation: 'Enamel layer: more cubic phase, more translucent, weaker than the body layers, in two products.'
+- reference: PMID:36907821
+  reference_title: Microstructure, composition, and flexural strength of different layers within zirconia materials with strength gradient.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: the milling position in the blanks must also be taken into account when using multilayer zirconia as restorative material
+  explanation: Position in the blank matters, from a study that found strength differences between layers.
+- reference: DOI:10.3390/ma16247541
+  reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Pigment compositions were the only difference among the layers
+  explanation: How the same review describes multichromatic systems, the sibling class.
 record_term:
   id: OHD:0001039
   label: multilayered zirconia ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- strength-gradient multilayer zirconia
+- strength-graded zirconia
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
+composition:
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: The balance of cubic and tetragonal phase changes with the layer. In five commercial blanks, X-ray diffraction showed 5Y-TZP in the enamel layers, 3Y-TZP in the dentin layers and product-specific mixtures between them; grain size tended to fall from top to bottom.
+  evidence:
+  - reference: PMID:36907821
+    reference_title: Microstructure, composition, and flexural strength of different layers within zirconia materials with strength gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: XRD indicated 5Y-TZP for enamel-layers, 3Y-TZP for dentine-layers, individual mixtures of 3Y-TZP, 4Y-TZP, or 5 Y-TZP for intermediate layers. SEM analysis showed grain sizes between approx. 0.15 and 4 µm. Grain size tended to decrease from top to bottom layers.
+    explanation: Phase and grain size by layer in five blanks, Cercon ht ML, Katana YML, SHOFU Disk ZR Lucent Supra, priti multidisc and IPS e.max ZirCAD Prime.
+- name: Yttrium oxide
+  role: STABILIZER
+  proportion: graded; highest in the enamel layer (3Y to 5Y, or 4Y to 5Y, depending on product)
+  chemical:
+    preferred_term: yttria
+  description: The component whose gradient defines the class. IPS e.max ZirCAD Prime runs from a 3Y bottom zone to a 5Y top zone, and IPS e.max ZirCAD MT Multi from 4Y to 5Y. The gradient is continuous in ZirCAD Prime and stepwise in Katana YML; sources disagree on the yttria range of Katana YML (see discussions). Left unbound because ChEBI has no yttrium oxide term.
+  evidence:
+  - reference: PMID:38555268
+    reference_title: 'Color- and strength-graded zirconia: Strength, light transmission, and composition.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The performance and composition of the color and strength graded material was consistent with it having a 3Y bottom zone and a 5Y top zone.
+    explanation: Yttria gradient of IPS e.max ZirCAD Prime.
+  - reference: PMID:36148725
+    reference_title: 'Mechanical characterization of a multi-layered zirconia: Flexural strength, hardness, and fracture toughness of the different layers.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: classified into three groups according to yttria content (4-YSZ, 4/5-YSZ and 5-YSZ)
+    explanation: Yttria levels of the layers of IPS e.max ZirCAD MT Multi.
+  - reference: PMID:42072256
+    reference_title: Characterization of Multilayer Structure-Graded Dental Zirconias.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'two commercially available multilayer zirconias with distinct gradient concepts: IPS e.max® ZirCAD Prime (continuous gradient) and KATANA™ Zirconia YML (stepwise gradient)'
+    explanation: Continuous and stepwise gradients.
+- name: Pigments
+  role: PIGMENT
+  proportion: graded with shade layer
+  description: Shade is layered as well as composition. Cercon yo ML is declared to FDA as built from different shade layers and yttrium oxide contents, and translucency in IPS e.max ZirCAD MT Multi depends on both phase and pigment. The pigment compounds are not named, so no term is bound.
+  evidence:
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Cercon® yo ML is a multilayer disk built out of different shade layers and yttrium oxide contents which create a natural gradient of the restoration after sintering.
+    explanation: FDA 510(k) summary.
+  - reference: PMID:36614380
+    reference_title: Optical Properties, Microstructure, and Phase Fraction of Multi-Layered Monolithic Zirconia with and without Yttria-Gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: in e.max MT Multi, it was caused by the difference in phase fraction and the pigmentation gradient
+    explanation: Pigment gradient alongside the phase gradient.
+clinical_uses:
+- name: Monolithic CAD/CAM crowns, anterior and posterior
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: multilayered zirconia crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  description: IPS e.max ZirCAD Prime crowns have been tested in randomized trials in the esthetic zone and on endodontically treated molars. OHD has no zirconia-specific crown procedure.
+  evidence:
+  - reference: PMID:40960104
+    reference_title: 'Clinical Evaluation of Shade Matching and Patient Satisfaction of Gradient Zirconia vs Lithium Disilicate Crowns in the Esthetic Zone: Randomized Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: This study compared the shade matching, color difference, and patient satisfaction of lithium disilicate (IPS e.max CAD) and the new gradient technology zirconia (5Y-TZP\3Y-TZP) (IPS e.max ZirCAD Prime) crowns in the esthetic zone.
+    explanation: Anterior crowns in a randomized trial.
+  - reference: PMID:41547826
+    reference_title: 'Wear of enamel antagonist to gradient zirconia vs full strength monolithic zirconia: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Twenty-six patients aged 21 to 35 years requiring a crown for endodontically treated molars were randomly divided into two groups. ... while the intervention group (ZirCAD Prime; Multilayer zirconia) included patients receiving gradient monolithic zirconia crowns
+    explanation: Molar crowns in a randomized trial.
+- name: Three-unit fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: multilayered zirconia fixed dental prosthesis
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Cleared for multi-unit bridges with at most two pontics between abutment crowns (Cercon yo ML). Laboratory work judged Katana YML suitable for anterior three-unit prostheses. No clinical study of bridges was found.
+  evidence:
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Multi-unit bridges (with a maximum of two pontics between abutment crowns)
+    explanation: Indication in the 510(k) summary for Cercon yo ML.
+  - reference: PMID:36078912
+    reference_title: Fracture Load and Fracture Patterns of Monolithic Three-Unit Anterior Fixed Dental Prostheses after In Vitro Artificial Aging-A Comparison between Color-Gradient and Strength-Gradient Multilayer Zirconia Materials with Varying Yttria Content.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Color-gradient multilayer zirconia materials and new strength-gradient zirconia materials with similar yttria levels in the basal layers show comparable mechanical properties and are suitable for anterior FDPs.
+    explanation: The authors' conclusion, from an in vitro study.
+- name: Implant-supported three-unit prostheses
+  use_context: IMPLANT
+  description: Called promising after laboratory fatigue testing; no clinical study was found.
+  evidence:
+  - reference: PMID:36801783
+    reference_title: Fatigue performance analysis of strength-graded zirconia polycrystals for monolithic three-unit implant-supported prostheses.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: The strength-graded monolithic zirconia, especially the 3Y-TZP/5Y-TZP, showed to be promising for use as monolithic three-unit implant-supported prosthesis.
+    explanation: The authors' conclusion, from an in vitro study.
+- name: Inlays, onlays and veneers
+  use_context: INDIRECT_RESTORATION
+  description: A cleared indication for Cercon yo ML; no clinical study of these uses was found. The indication names the three together, so no single OHD procedure is bound.
+  evidence:
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Inlays, onlays and veneers
+    explanation: Indication in the 510(k) summary for Cercon yo ML.
+properties:
+- name: Flexural strength by layer (four-point bending)
+  property_type: FLEXURAL_STRENGTH
+  value: 'Katana YML: 634 (enamel), 923 (body 2), 911 (body 3); IPS e.max ZirCAD Prime: 535 (enamel), 693 (transition), 989 (body)'
+  unit: MPa
+  test_method: Four-point bending, characteristic strength; biaxial strength across layers
+  conditions: In vitro; fully sintered bars cut from each layer
+  description: Body layers were much stronger than enamel layers. Specimens sectioned across the layers fell between the two, so the interfaces were not a weak link.
+  evidence:
+  - reference: PMID:36914432
+    reference_title: Layer characteristics in strength-gradient multilayered yttria-stabilized zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The characteristic 4-point flexural strength of the YML 'body 2' (923 MPa) and 'body 3' (911 MPa) layers, and of the Prime 'body' (989 MPa) layer were comparable and higher than for the YML 'enamel' (634 MPa), Prime 'transition' (693 MPa) and 'enamel' (535 MPa) layers. The biaxial strength of specimens sectioned across the layers was in-between that of the 'enamel' and 'body' layers for both YML and Prime, implying the interfaces did not form a weak link.
+    explanation: Strength by layer and across layers.
+- name: Flexural strength range across five commercial blanks
+  property_type: FLEXURAL_STRENGTH
+  value: 467.5 ± 97.5 (top layer, IPS e.max ZirCAD Prime) to 898.0 ± 188.5 (bottom layer, Cercon ht ML)
+  unit: MPa
+  test_method: Three-point bending on extra-thin bars
+  conditions: In vitro; bars from several layers of Cercon ht ML, Katana YML, SHOFU Disk ZR Lucent Supra, priti multidisc ZrO2 Multi Translucent and IPS e.max ZirCAD Prime
+  description: Strength differed significantly between individual layers.
+  evidence:
+  - reference: PMID:36907821
+    reference_title: Microstructure, composition, and flexural strength of different layers within zirconia materials with strength gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mean flexural strength varied between 467.5 ± 97.5 MPa (top layer, IPS e.max ZirCAD Prime) and 898.0 ± 188.5 MPa (bottom layer, Cercon ht ML) with significant (p ≤ 0.055) differences between the individual layers.
+    explanation: Lowest and highest layer means. The abstract prints the threshold as p ≤ 0.055.
+- name: Flexural strength by layer against ISO 6872 (four commercial materials)
+  property_type: FLEXURAL_STRENGTH
+  value: about 572 (lowest incisal layer mean) to 1143 (highest dentin layer mean)
+  unit: MPa
+  test_method: Three-point bending in accordance with ISO 6872
+  conditions: In vitro; 360 bars from incisal, transition and dentin layers of Cercon yo ML, Katana YML, 3D ProZir and IPS e.max ZirCAD Prime Esthetic
+  description: Only Cercon yo ML stayed above 800 MPa, the ISO threshold for unrestricted (class 5) use, in every layer.
+  evidence:
+  - reference: PMID:42346691
+    reference_title: Flexural Strength and Clinical Classification of Different Layers in 4/5Y-PSZ Zirconia Materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: dentin layers exhibited the highest strength, reaching mean values up to 1143 MPa, while incisal layers showed significantly lower values, with minima around 572 MPa. Only one material (CE) maintained flexural strength above the ISO threshold of 800 MPa across all layers, qualifying for unrestricted (class 5) clinical use.
+    explanation: Strength by layer and the ISO 6872 class.
+  - reference: PMID:42346691
+    reference_title: Flexural Strength and Clinical Classification of Different Layers in 4/5Y-PSZ Zirconia Materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: CE (Cercon yo ML, DentsplySirona), KA (Katana YML, Kuraray Noritake), PZ (3D ProZir, Aidite), PE (IPS e.max ZirCAD Prime esthetic)
+    explanation: The four materials; CE is Cercon yo ML.
+- name: Flexural strength against a shade-gradient material
+  property_type: FLEXURAL_STRENGTH
+  value: 'IPS e.max ZirCAD Prime: 743 ± 116 (dentin), 575 ± 102 (transition), 514 ± 120 (translucent), 531 ± 132 (across all layers)'
+  unit: MPa
+  test_method: Three-point bending
+  conditions: In vitro; bar-shaped specimens, n = 10 per group; Katana HTML, with one yttria content throughout, as comparison
+  description: Only the dentin layer matched the shade-gradient material; the other layers, and bars spanning all layers, were weaker.
+  evidence:
+  - reference: PMID:38571767
+    reference_title: 'Flexural Strength of Translucent Zirconia Materials Produced with Different Multilayer Technologies: An In Vitro Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Dentin Prime specimens had the highest flexural strength (743 ± 116 MPa) compared to those in the Translucent Prime (514 ± 120 MPa), Transition Prime (575 ± 102 MPa), and Multilayered Prime (531 ± 132 MPa) groups. ... Multilayered zirconia materials produced with different yttria contents by layer have lower flexural strength than those produced with gradient shade technology and the same yttria content for each layer.
+    explanation: Strength by layer, and the comparison with one-yttria material.
+- name: Fracture toughness by layer (IPS e.max ZirCAD MT Multi)
+  property_type: FRACTURE_TOUGHNESS
+  value: 3.90 (4Y layer); 3.66 (4Y/5Y layer)
+  unit: MPa·m^0.5
+  test_method: Fracture toughness test on bars (n = 10; method not named in the abstract)
+  conditions: In vitro; bars cut from each layer
+  description: The cervical 4Y layer was the toughest, though similar to the transition layer. The abstract gives no value for the 5Y layer. In a second study of ZirCAD Prime and Katana YML, regions with more yttria also had lower toughness.
+  evidence:
+  - reference: PMID:36148725
+    reference_title: 'Mechanical characterization of a multi-layered zirconia: Flexural strength, hardness, and fracture toughness of the different layers.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 4-YSZ showed higher values of flexural strength under monotonic and cyclic load application modes (sσ = 1114.73 MPa; fσ = 798.84 MPa), and fracture toughness (KIC = 3.90 MPa√m). 4/5-YSZ had an intermediate sσ; however, fσ was similar to 5-YSZ (404.00-429.36 MPa) and KIC similar to 4-YSZ (KIC = 3.66 MPa√m).
+    explanation: Toughness of the 4Y and transition layers.
+  - reference: PMID:42072256
+    reference_title: Characterization of Multilayer Structure-Graded Dental Zirconias.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Regions with increased yttria content showed higher t″ fractions and reduced fracture toughness and strength
+    explanation: The same direction in two other products.
+- name: Translucency by layer
+  property_type: TRANSLUCENCY
+  test_method: 'Spectrophotometer: average transmittance, translucency parameter and contrast ratio (PMID:36614380); translucency parameter (PMID:36914432)'
+  conditions: In vitro; IPS e.max ZirCAD MT Multi, IPS e.max ZirCAD Prime and Katana YML
+  description: Translucency rises from the dentin to the enamel layer, through both the phase gradient and the pigment gradient.
+  evidence:
+  - reference: PMID:36614380
+    reference_title: Optical Properties, Microstructure, and Phase Fraction of Multi-Layered Monolithic Zirconia with and without Yttria-Gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In both zirconia types, translucency increased from the dentin to enamel layer ... in e.max MT Multi, it was caused by the difference in phase fraction and the pigmentation gradient
+    explanation: Translucency gradient and its cause.
+  - reference: PMID:36914432
+    reference_title: Layer characteristics in strength-gradient multilayered yttria-stabilized zirconia.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For both multilayer zirconia grades, the 'enamel' layer contains a higher amount of c-ZrO2, which resulted in higher translucency but lower flexural strength than the 'body' layers.
+    explanation: More translucent enamel layer in Katana YML and ZirCAD Prime.
+- name: Sintering shrinkage
+  property_type: OTHER
+  value: 17.7-20.2 (micrometer); 17.7-20.1 (light microscopy); 17.8-21.1 (surface scan)
+  unit: '%'
+  test_method: 10 mm cubes measured before and after dense sintering, by micrometer screw gauge, light microscopy and surface scan
+  conditions: In vitro; values pooled over seven zirconia materials, five of them strength-gradient
+  description: Upper, middle and lower positions in the blank shrank alike, so the authors assume uniform shrinkage within a restoration.
+  evidence:
+  - reference: PMID:40731426
+    reference_title: Shrinkage Behavior of Strength-Gradient Multilayered Zirconia Materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the pooled shrinkage values of all tested zirconia materials varied between 17.7 and 20.2% for micrometer screw gauge, 17.7 and 20.1% for light microscopy, and 17.8 and 21.1% for surface scan measurements. The shrinkage values measured in the upper, middle, and lower multilayered vertical direction did not differ significantly in the global analysis for the multilayer materials.
+    explanation: Shrinkage range, which also includes two single-composition materials, and no effect of vertical position.
+- name: Fatigue of implant-supported three-unit prostheses
+  property_type: OTHER
+  test_method: Step-stress fatigue with Weibull analysis and fractography
+  conditions: In vitro; three-unit prostheses on two implants; 3Y/5Y (IPS e.max ZirCAD Prime) and 4Y/5Y (IPS e.max ZirCAD MT Multi) against porcelain-veneered 3Y-TZP
+  description: The 3Y/5Y material had the highest fatigue failure load and reliability. The 4Y/5Y material also outlasted the veneered prostheses, which failed within the porcelain.
+  evidence:
+  - reference: PMID:36801783
+    reference_title: Fatigue performance analysis of strength-graded zirconia polycrystals for monolithic three-unit implant-supported prostheses.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Group 3Y/5Y showed the highest FFL, CFF, probability of survival, and reliability (based on Weibull modulus). Group 4Y/5Y showed significantly superior FFL and probability of survival than group bilayer. Fractographic analysis revealed catastrophic flaws in the monolithic structure and cohesive fracture of porcelain in bilayer prostheses
+    explanation: Fatigue ranking and failure types.
+clinical_performance:
+- name: Shade match of anterior crowns over 12 months (IPS e.max ZirCAD Prime)
+  measure_type: OTHER
+  value: lower ΔE than lithium disilicate
+  follow_up_years: 1.0
+  population: Randomized trial; 24 crowns in the esthetic zone, 12 per material
+  comparator: Lithium disilicate (IPS e.max CAD) crowns
+  description: Color difference from the reference tooth, by intraoral spectrophotometer, was significantly smaller for the multilayered zirconia. Evaluators' shade-match scores and patient satisfaction did not differ. The abstract does not report survival.
+  evidence:
+  - reference: PMID:40960104
+    reference_title: 'Clinical Evaluation of Shade Matching and Patient Satisfaction of Gradient Zirconia vs Lithium Disilicate Crowns in the Esthetic Zone: Randomized Clinical Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: A total of 24 ceramic crowns were divided into two groups (n = 12) ... There was no statistically significant difference between group E and group Z (p-value = 1, effect size = 1.316) concerning the shade matching. ... IPS e.max CAD showed statistically significantly higher ΔE than IPS e.max ZirCAD Prime. ... There was no statistically significant difference concerning patient satisfaction between group E and group Z (p-value = 0.432, effect size = 0.298).
+    explanation: Shade match, color difference and satisfaction.
+- name: Wear of molar crowns at 1 year (IPS e.max ZirCAD Prime)
+  measure_type: OTHER
+  value: 73.57 (root mean square)
+  unit: µm
+  follow_up_years: 1.0
+  population: Randomized trial; 26 patients needing a crown on an endodontically treated molar, in two groups
+  comparator: 'Full-strength monolithic zirconia (Zolid HT): 89.47 µm'
+  description: Wear of the crowns themselves did not differ between the two zirconias. Wear of the opposing enamel did; see adverse_effects.
+  evidence:
+  - reference: PMID:41547826
+    reference_title: 'Wear of enamel antagonist to gradient zirconia vs full strength monolithic zirconia: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: at the 1-year follow-up, the RMS values remained statistically similar between Monolithic zirconia (89.47 μm) and Multilayer zirconia (73.57 μm), with a p-value of 0.4889
+    explanation: Wear of the restorations at 1 year.
+adverse_effects:
+- name: Greater wear of opposing enamel than full-strength zirconia
+  effect_category: ANTAGONIST_WEAR
+  description: In a randomized trial of molar crowns, enamel opposing IPS e.max ZirCAD Prime wore more than enamel opposing full-strength zirconia (Zolid HT), at 6 months and at 1 year (97.2 µm against 68.77 µm, root mean square). In a chewing simulator, enamel wear did not differ among ZirCAD Prime, Katana STML and lithium disilicate.
+  evidence:
+  - reference: PMID:41547826
+    reference_title: 'Wear of enamel antagonist to gradient zirconia vs full strength monolithic zirconia: a randomized clinical trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At the 1-year follow-up, Multilayer zirconia also exhibited significantly higher wear of opposing enamel (97.2 μm) compared to Monolithic zirconia (68.77 μm), with a p-value of 0.0046.
+    explanation: One-year enamel wear in patients.
+  - reference: PMID:32799133
+    reference_title: Comparison between novel strength-gradient and color-gradient multilayered zirconia using conventional and high-speed sintering.
+    supports: NO_EVIDENCE
+    evidence_source: IN_VITRO
+    snippet: Enamel antagonist wear ranged in the same values (p = 0.083-0.906).
+    explanation: Context only. It compares IPS e.max ZirCAD Prime with Katana STML and lithium disilicate, not with full-strength zirconia, and finds no difference in enamel wear.
+- name: Weaker crowns when milled high in the blank
+  effect_category: MECHANICAL_FAILURE
+  description: In vitro, Katana YML premolar crowns milled 1-2 mm below the top edge broke at lower force and more severely than crowns milled 3-4 mm below it. Aging that simulated five years lowered fracture force at every position. The authors advise lower positions for posterior restorations.
+  evidence:
+  - reference: PMID:41536756
+    reference_title: Effect of position within a blank and thermo-mechanical aging on fracture force and failure mode of strength-gradient multilayer zirconia crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Crowns from the 1 - 2 mm regions demonstrated significantly lower fracture force and more severe failure modes (Types I - V), while those from the 3 - 4 mm regions showed significantly higher fracture force and milder modes (Types I - III). Thermo-mechanical aging reduced fracture force in all groups
+    explanation: Effect of milling position and aging.
+  - reference: PMID:41536756
+    reference_title: Effect of position within a blank and thermo-mechanical aging on fracture force and failure mode of strength-gradient multilayer zirconia crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Lower blank positions provide better mechanical performance and are recommended for posterior restorations.
+    explanation: The authors' recommendation.
+- name: Low-temperature degradation
+  effect_category: MECHANICAL_FAILURE
+  description: In vitro autoclave aging transformed the layers, less so where yttria was higher, and lowered the load crowns could bear under single and repeated loading.
+  evidence:
+  - reference: PMID:38281620
+    reference_title: Effect of low-temperature degradation on the fatigue performance of dental strength-gradient multilayered zirconia restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After LTD, the phase transformation, surface roughness, depth of transformed zone, and residual stress were increased and inversely associated with the yttria content. ... The monotonic and fatigue load of multi-Zir restorations decreased, but their Weibull modulus increased
+    explanation: Degradation by layer and loss of load capacity, with higher Weibull modulus.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). No regulation names multilayered zirconia. Cercon yo ML, with layers of different yttrium oxide content, was cleared under it (K241557).
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device ... intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+    explanation: Identification paragraph (a); the full paragraph is in identification.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: FDA_PRODUCT_CODE:EIH
+    reference_title: Powder, Porcelain
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+    explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+products:
+- name: Cercon yo ML
+  manufacturer: Dentsply Sirona
+  description: Multilayer zirconia disk with layers of different shade and yttrium oxide content. Tested as a 4Y/5Y material in PMID:42346691.
+  submissions:
+  - agency: FDA
+    submission_number: K241557
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2024-08-28'
+    product_code: EIH
+    regulation_number: '872.6660'
+    indications_for_use: 'Cercon® yo ML is indicated in the anterior and posterior segments for: Crowns; Multi-unit bridges (with a maximum of two pontics between abutment crowns); Inlays, onlays and veneers'
+    source_url: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+    evidence:
+    - reference: FDA_PMN:K241557
+      reference_title: Cercon® yo ML
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: '510(k) number: K241557 Device name: Cercon® yo ML Applicant: Dentsply Sirona Product code: EIH Regulation number: 872.6660 Decision date: 2024-08-28 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
+    - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: 'Cercon® yo ML is indicated in the anterior and posterior segments for: ... Crowns ... Multi-unit bridges (with a maximum of two pontics between abutment crowns) ... Inlays, onlays and veneers'
+      explanation: Indications for use from the 510(k) summary.
+- name: Cercon ht ML
+  manufacturer: Dentsply Sirona
+  description: Strength-gradient zirconia blank (PMID:36907821). No 510(k) that names the ML version was found.
+- name: IPS e.max ZirCAD Prime
+  manufacturer: Ivoclar Vivadent
+  description: Continuous gradient from a 3Y bottom zone to a 5Y top zone (PMID:42072256, PMID:38555268). openFDA returned no 510(k) that names it.
+- name: IPS e.max ZirCAD Prime Esthetic
+  description: Multilayer zirconia tested as a 4Y/5Y material (PMID:42346691). openFDA returned no 510(k) that names it.
+- name: IPS e.max ZirCAD MT Multi
+  manufacturer: Ivoclar
+  description: Layers from 4Y to 5Y (PMID:36148725). openFDA returned no 510(k) that names it.
+- name: Katana YML
+  synonyms:
+  - KATANA Zirconia YML
+  manufacturer: Kuraray Noritake
+  description: Stepwise gradient in four layers, enamel and body 1-3 (PMID:36914432, PMID:42072256). No 510(k) that names YML was found.
+- name: SHOFU Disk ZR Lucent Supra
+  manufacturer: Shofu
+  description: Strength-gradient zirconia blank (PMID:36907821). openFDA returned no 510(k) that names it.
+- name: priti multidisc ZrO2 Multi Translucent
+  manufacturer: Pritidenta
+  description: Strength-gradient zirconia blank (PMID:36907821). No 510(k) was looked up.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+evidence:
+- reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241557.pdf
+  supports: SUPPORT
+  evidence_source: REGULATORY_DOCUMENT
+  snippet: ISO 6872:2015 Amd 1. 2018 Dentistry Ceramic Materials
+  explanation: Cercon yo ML was tested to, and conforms to, this standard.
 parents:
-  - OHD:0001034
+- OHD:0001034
+notes: 'Scope. A paper is cited here when a source says the layers differ in yttria, phase or strength. Papers on materials whose layers differ only in pigment belong on the Multichromatic zirconia ceramic record. The word "multilayer" alone does not decide it, so it is not a synonym on either record. PMID:41547826 names only the product, ZirCAD Prime, and calls it gradient zirconia; PMID:38555268 establishes its gradient.
+
+
+  Overlap. Each layer is one of the 3Y, 4Y or 5Y zirconias, which have their own records; this record covers the combination.
+
+
+  Terms. OHD procedure terms are the closest ceramic ones; OHD has none specific to zirconia.
+
+
+  Interfaces. PMID:36914432 found no weak link between layers here, while PMID:31727444, on the multichromatic record, found weaker specimens across layers. The materials and tests differ, and the authors of PMID:31727444 warn that the short beams they used across layers may carry major errors.
+
+
+  Quotes from DOI:10.3390/ma16247541 are from its open-access full text (CC BY 4.0) and are signed excerpts.'
+discussions:
+- discussion_id: katana-yml-yttria-range
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: What yttria grades make up Katana YML? PMID:36907821 found 5Y enamel layers and 3Y dentin layers by X-ray diffraction in five blanks, YML among them; PMID:42346691 calls it a 4Y/5Y material; PMID:41744915 describes its three materials, YML among them, as 4Y and 3Y/4Y.
+  rationale: The grades set the strength expected of each layer.
+  evidence:
+  - reference: PMID:36907821
+    reference_title: Microstructure, composition, and flexural strength of different layers within zirconia materials with strength gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: XRD indicated 5Y-TZP for enamel-layers, 3Y-TZP for dentine-layers
+    explanation: Measured, across five blanks including Katana YML.
+  - reference: PMID:42346691
+    reference_title: Flexural Strength and Clinical Classification of Different Layers in 4/5Y-PSZ Zirconia Materials.
+    supports: REFUTE
+    evidence_source: IN_VITRO
+    snippet: Multilayer 4Y/5Y-PSZ zirconia materials have been developed ... KA (Katana YML, Kuraray Noritake)
+    explanation: Called 4Y/5Y, without a measurement in the abstract.
+- discussion_id: multilayered-zirconia-clinical-survival
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: What is the survival of multilayered zirconia crowns and bridges? No clinical study reporting survival was found; the two randomized trials run one year and report shade and wear.
+  rationale: The 2-year survival study of "multilayer zirconia" crowns (PMID:42624766) used Katana STML, which is multichromatic.
+- discussion_id: chebi-term-yttrium-oxide-multilayered
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: ChEBI has no term for yttrium oxide (searched "yttrium oxide" and "yttria"); bind the stabilizer when one exists.
+  rationale: The same gap is open on the 3Y, 4Y and 5Y zirconia records.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Multilayered_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Multilayered_Zirconia_Ceramic.
+- timestamp: '2026-12-16T21:56:16+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: description with quoted evidence, synonyms, composition, four clinical uses, eight properties, two clinical performance rows, three adverse effects, 21 CFR 872.6660 status, eight products (Cercon yo ML with K241557), ISO 6872, scope notes separating it from multichromatic zirconia, and three discussions.'
+- timestamp: '2026-12-16T22:03:44+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review of PR #126: the in vitro enamel wear result is now NO_EVIDENCE, since it has no full-strength zirconia comparator.'
+- timestamp: '2026-12-16T22:09:33+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of PR #126: removed a wear measurement from the frequency field; it is in the description.'
+updated_date: '2026-12-16'

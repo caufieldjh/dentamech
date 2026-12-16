@@ -1,0 +1,22 @@
+reference_id: DOI:10.3390/ma14081986
+title: Characterisation of the Filler Fraction in CAD/CAM Resin-Based Composites
+source_char_count: 29171
+excerpts:
+- text: All fillers were based on silicon (Si) and oxygen (O). In the case of 3LU and SB, zirconium (Zr) was identified
+  verification:
+    method: local_full_text
+    source_sha256: b3f00b4df97f77a9e4a8bd4ed684f3820f1e4014c10c35c65144cc95b9985833
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: Shofu Block HC ... 61.6–62.5 ... 71.2–74.4 ... Si, Zr
+  verification:
+    method: local_full_text
+    source_sha256: b3f00b4df97f77a9e4a8bd4ed684f3820f1e4014c10c35c65144cc95b9985833
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: The fillers in Shofu Block HC featured a sphericity of ≈0.8, while it was <0.7 in all other RBCs. All RBCs featured only X-ray amorphous phases.
+  verification:
+    method: local_full_text
+    source_sha256: b3f00b4df97f77a9e4a8bd4ed684f3820f1e4014c10c35c65144cc95b9985833
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
