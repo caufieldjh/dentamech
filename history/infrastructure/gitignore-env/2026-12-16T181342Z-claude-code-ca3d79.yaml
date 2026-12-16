@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: gitignore-env
+  path: .gitignore
+session:
+  id: 2026-12-16T181342Z-claude-code-ca3d79
+  timestamp: '2026-12-16T18:13:42Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Ignore .env files so local API keys cannot be committed by accident
+  details: Added .env and .env.* to .gitignore, keeping .env.example committable. The repository is public
+    and the ignore rules did not cover .env. Checked with git check-ignore. No .env file appears in the
+    history of any branch.
