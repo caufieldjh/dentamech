@@ -4,12 +4,14 @@
 the section's eCFR page. To check a quote, the source fetches the section from
 eCFR's renderer API, which serves it as HTML, so the validator's own HTML
 flattening applies and a quote may run across the italic paragraph headings.
-eCFR's versioner API serves the same text as XML, which the validator caches
-unflattened (linkml/linkml-reference-validator#179), so it is not used here.
 
-The validator loads only JSON API sources from configuration, so this one is
-registered in-process: ``python -m dentamech.lrv`` runs the validator's
-command line with it, and code that calls the validator calls ``register()``.
+FDA product codes, 510(k) records and MeSH concepts need no code: ``sources:``
+in ``.linkml-reference-validator.yaml`` describes them. A configured source
+cannot do what this one does, which is to look up title 21's latest issue date
+first, read the section as of that date, and record the date as
+``source_revision``. So it is registered in-process: ``python -m dentamech.lrv``
+runs the validator's command line with it, and code that calls the validator
+calls ``register()``.
 """
 
 from __future__ import annotations

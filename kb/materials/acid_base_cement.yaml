@@ -388,7 +388,7 @@ regulatory_status:
       - name: Application to a tooth to protect the tooth pulp
         use_context: LINER_OR_BASE
     source_url: https://www.ecfr.gov/current/title-21/section-872.3275
-    notes: Paragraph (b) of the regulation. Its device is every dental cement other than zinc oxide-eugenol, so by its wording it covers the zinc phosphate, zinc polycarboxylate, glass polyalkenoate and resin-modified members of the class. A tooth-coloured member, resin-modified ones included, may instead be cleared under 872.3690 (tooth shade resin material, EBF/OFW); that route is recorded on the child entries. The same regulation also carries MZW (dental cement without zinc oxide-eugenol as an ulcer covering for pain relief, class 2) and NEA (cement, ear, nose and throat, class 2); neither is a dental restorative use, so neither is listed here.
+    notes: Paragraph (b) of the regulation. Its device is every dental cement other than zinc oxide-eugenol, so by its wording it covers the zinc phosphate, zinc polycarboxylate, glass polyalkenoate and resin-modified members of the class. A tooth-coloured member, resin-modified ones included, may instead be cleared under 872.3690 (tooth shade resin material, EBF); that route is recorded on the child entries. The same regulation also carries MZW (dental cement without zinc oxide-eugenol as an ulcer covering for pain relief, class 2) and NEA (cement, ear, nose and throat, class 2); neither is a dental restorative use, so neither is listed here.
     evidence:
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
@@ -402,12 +402,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: (2) Classification. Class II.
         explanation: Classification paragraph (b)(2), verified 2026-09-05.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
-        reference_title: FDA Product Classification Database, regulation 872.3275
+      - reference: FDA_PRODUCT_CODE:EMA
+        reference_title: Cement, Dental
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: EMA cement, dental Dental cement 872.3275 2
-        explanation: Product code EMA, device class 2, device name "cement, dental". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+        snippet: 'Product code: EMA Device name: Cement, Dental Device class: 2 Regulation number: 872.3275 Submission type: 1'
+        explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     jurisdiction: US
     status: EXEMPT
@@ -444,12 +444,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: (2) Classification. Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to § 872.9.
         explanation: Classification paragraph (a)(2), verified 2026-09-05.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3275
-        reference_title: FDA Product Classification Database, regulation 872.3275
+      - reference: FDA_PRODUCT_CODE:EMB
+        reference_title: Zinc Oxide Eugenol
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: EMB zinc oxide eugenol Dental cement 872.3275 1
-        explanation: Product code EMB, device class 1, device name "zinc oxide eugenol". Retrieved 2026-09-05 and re-verified 2026-10-10, when the listing carried a page-last-updated date of 10/05/2026 — the record was republished after the first retrieval, and the code and the class were unchanged across it.
+        snippet: 'Product code: EMB Device name: Zinc Oxide Eugenol Device class: 1 Regulation number: 872.3275 Submission type: 4'
+        explanation: Device name, class and regulation of product code EMB. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 standards:
   - identifier: ISO 9917-1:2025
     title: Dentistry - Water-based cements - Part 1 - Acid-base cements
@@ -506,4 +506,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 6 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text; pointed 2 source_url at eCFR.'
-updated_date: '2026-11-08'
+  - timestamp: '2026-12-16T18:37:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Cited 2 product-code quotes as FDA_PRODUCT_CODE:<code> instead of web pages, so they are checked by machine (#36). Dropped OFW from the 872.3690 note; it is a convenience kit, not a restorative material (docs/regulatory.md).
+updated_date: '2026-12-16'

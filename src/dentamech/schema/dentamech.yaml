@@ -45,6 +45,8 @@ prefixes:
   # FDA identifier spaces. A product code is three letters; a regulation
   # number is a section of 21 CFR part 872 (e.g. 872.3690).
   FDA_PRODUCT_CODE: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?start_search=1&productcode=
+  # A 510(k) premarket notification, by its K number.
+  FDA_PMN: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=
   CFR: https://www.ecfr.gov/current/title-21/section-
   # One prefix per ISO standard (src/dentamech/refsources.py, ISOSource). The
   # address is modelled on bioregistry's for ISO 15926
@@ -63,9 +65,11 @@ types:
     typeof: string
     description: >-
       A CURIE-style identifier for a citable source. Literature references use
-      PMID:, PMC:, DOI:, or PPR: (Europe PMC preprints). Web sources use url:.
-      Regulatory documents should be cited by url: pointing at the eCFR
-      section, the FDA 510(k)/PMA database record, or the guidance document.
+      PMID:, PMC:, DOI:, or PPR: (Europe PMC preprints). A 21 CFR section is
+      CFR:872.NNNN, an FDA product code FDA_PRODUCT_CODE:EBF, a 510(k)
+      FDA_PMN:K093412, an ISO standard ISO.20795:1_2013_2, and a MeSH concept
+      MESH:M0005841. Anything else on the web, such as an FDA guidance
+      document or a 510(k) summary PDF, uses url:.
     base: str
     uri: xsd:string
 

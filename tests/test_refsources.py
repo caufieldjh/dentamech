@@ -1,4 +1,4 @@
-"""CFR: references: fetched from the eCFR renderer API and checked like any other source."""
+"""Reference sources: CFR: and ISO: from refsources.py, and the JSON APIs the validator config names."""
 
 import re
 
@@ -277,3 +277,49 @@ def test_no_source_is_quoted_past_the_total_cap():
     over = {ref: sum(q.values()) for ref, q in quoted.items()
             if sum(q.values()) > caps.max_total_chars_per_reference}
     assert not over, over
+
+
+VALIDATOR_CONFIG = yaml.safe_load(
+    (REPO_ROOT / ".linkml-reference-validator.yaml").read_text(encoding="utf-8"))
+
+
+def test_configured_sources_are_declared_readable_and_not_skipped():
+    prefixes = yaml.safe_load(SCHEMA_PATH.read_text(encoding="utf-8"))["prefixes"]
+    for prefix in VALIDATOR_CONFIG["sources"]:
+        assert prefix in prefixes, f"{prefix} has no URI in the schema"
+        assert prefix not in VALIDATOR_CONFIG["validation"]["skip_prefixes"]
+        # The validator cannot split a prefix holding anything else (linkml/linkml-reference-validator#196).
+        assert re.fullmatch(r"[A-Za-z_]+", prefix), prefix
+
+
+@pytest.mark.parametrize(("reference", "payload", "good", "bad"), [
+    ("FDA_PRODUCT_CODE:EBF",
+     {"results": [{"product_code": "EBF", "device_name": "Material, Tooth Shade, Resin", "device_class": "2",
+                   "regulation_number": "872.3690", "submission_type_id": "1"}]},
+     "Device class: 2 Regulation number: 872.3690", "Device class: 3"),
+    ("FDA_PMN:K081273",
+     {"results": [{"k_number": "K081273", "device_name": "ULTRACAPS S", "applicant": "Sdi , Ltd.",
+                   "product_code": "OIV", "openfda": {"regulation_number": "872.3070"},
+                   "decision_date": "2008-07-10", "decision_description": "Substantially Equivalent"}]},
+     "Regulation number: 872.3070 Decision date: 2008-07-10", "Decision date: 2008-07-11"),
+    ("MESH:M0005841",
+     {"label": {"@value": "Dental Alloys"}, "scopeNote": {"@value": "A mixture of metallic elements."}},
+     "A mixture of metallic elements.", "A compound of metallic elements."),
+])
+def test_configured_json_sources_give_labelled_text(reference, payload, good, bad, monkeypatch, tmp_path):
+    from linkml_reference_validator.etl.sources import utils
+    from linkml_reference_validator.etl.sources.loader import register_custom_sources
+
+    class Response:
+        status_code = 200
+        text = ""
+
+        def json(self):
+            return payload
+
+    monkeypatch.setattr(ReferenceSourceRegistry, "_sources", list(ReferenceSourceRegistry._sources))
+    monkeypatch.setattr(utils.requests, "get", lambda url, **kwargs: Response())
+    register_custom_sources(config_file=REPO_ROOT / ".linkml-reference-validator.yaml")
+    validator = SupportingTextValidator(ReferenceValidationConfig(cache_dir=tmp_path, rate_limit_delay=0))
+    assert validator.validate(good, reference).is_valid
+    assert not validator.validate(bad, reference).is_valid
