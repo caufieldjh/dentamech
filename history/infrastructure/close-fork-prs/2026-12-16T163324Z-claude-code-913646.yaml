@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: close-fork-prs
+  path: .github/workflows/close-fork-prs.yaml
+session:
+  id: 2026-12-16T163324Z-claude-code-913646
+  timestamp: '2026-12-16T16:33:24Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Turn off the close-fork-prs workflow; GitHub now limits pull request creation to collaborators
+  details: 'Every close-fork-prs run since 2026-12-04 ended in startup_failure: GitHub blocks pull_request_target
+    on public repositories by default, and this repository has no Actions policy allowing it. At the maintainer''s
+    request, the repository setting pull_request_creation_policy was changed from all to collaborators_only
+    through the GitHub API and read back, and the workflow was turned off with copier update at the same
+    template version. CONTRIBUTING.md now says that only people with write access can open a pull request.
+    The review workflow still refuses fork pull requests. Not checked: GitHub''s pages do not say whether
+    the setting affects Dependabot or other GitHub Apps.'

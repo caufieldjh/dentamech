@@ -14,10 +14,11 @@ reviewed by people. Contributions from people are the review, and more.
 
 ## Pull requests
 
-Push a branch to this repository and open the pull request from it. Pull
-requests from forks are not accepted: automated review cannot run on them,
-and they are a way to inject instructions into the agent workflows. Ask in
-an issue to be given access to push branches.
+Push a branch to this repository and open the pull request from it. GitHub is
+set to let only people with write access open one. Pull requests from forks
+are not accepted: automated review cannot run on them, and they are a way to
+inject instructions into the agent workflows. Ask in an issue to be given
+access to push branches.
 
 Before opening a pull request:
 
