@@ -40,8 +40,8 @@ composition:
     role: POWDER
     description: The basic half of the acid-base pair. Zinc oxide in the zinc-based members, and an acid-degradable glass in the glass polyalkenoate members.
     evidence:
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: PARTIAL
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'dental cements are categorized on the basis of their chemical composition as follows: · Zinc phosphate cement · Zinc polycarboxylate cement · Glass polyalkenoate cement'
@@ -149,14 +149,14 @@ properties:
     conditions: FDA performance criteria for the Safety and Performance Based Pathway, covering all four families Table 2 lists, for luting and for base/lining applications. Net setting time is the one criterion in that guidance carrying no "as applicable" restriction, and its methodology cites both parts of ISO 9917, so it reaches the resin-modified members and not only the powder/liquid ones. It does not reach every member of the class, because the guidance's own scope section places the zinc oxide-eugenol member outside the whole document, so the absence of a per-item restriction extends these limits across Table 2's four families only.
     description: Luting applications allow up to 8 min; base/lining applications up to 6 min. These upper bounds hold for the four families Table 2 names, which include the resin-modified members but not the zinc oxide-eugenol member of the class. The lower bound applies only to the powder/liquid families, 2.5 min for zinc phosphate and zinc polycarboxylate luting cements and 1.5 min for glass polyalkenoate; the resin-modified members, which sit inside this class, carry an upper bound alone and no lower bound. The recorded range is therefore the envelope of the stated numeric limits, and its lower end is not a minimum for the four families either.
     evidence:
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Zinc Phosphate 2.5 min ≤ tsetting ≤ 8 min 2 min ≤ tsetting ≤ 6 min Zinc Polycarboxylate 2.5 min ≤ tsetting ≤ 8 min 2 min ≤ tsetting ≤ 6 min Glass Polyalkenoate 1.5 min ≤ tsetting ≤ 8 min 1.5 min ≤ tsetting ≤ 6 min Resin-modified (Class 1 and Class 3 materials only) tsetting ≤ 8 min tsetting ≤ 6 min
         explanation: Table 2, net setting time performance criteria, luting and base/lining columns, quoted complete. All four rows are given, including the resin-modified row, because test item 4 is the only one in the guidance with no "as applicable" scoping and its methodology cites both ISO 9917-1 and ISO 9917-2. The resin-modified row states an upper bound only.
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: PARTIAL
         evidence_source: REGULATORY_DOCUMENT
         snippet: Zinc oxide-eugenol cements under 21 CFR 872.3275 (product code EMB)
@@ -169,11 +169,11 @@ properties:
     conditions: FDA performance criterion for powder/liquid acid-base cements.
     description: The minimum the three compositional families must meet. Measured values for marketed cements vary widely with time after mixing.
     evidence:
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: '· Zinc phosphate: ≥50 MPa · Zinc polycarboxylate: ≥50 MPa · Glass polyalkenoate: ≥50 MPa for luting and base/lining applications'
+        snippet: '· Zinc phosphate: ≥50 MPa · Zinc polycarboxylate: ≥50 MPa ... · Glass polyalkenoate: ≥50 MPa for luting and base/lining applications'
         explanation: Compressive strength performance criteria, applicable to powder/liquid acid-base cements only. All three compositional families carry the same ≥50 MPa minimum; for glass polyalkenoate it is stated for the luting and base/lining applications. The three bullets are one list under one "Performance Criteria" heading, but a page break falls between the second and the third, so the quote joins text from pages 7 and 8 and omits the running header and page number between them. It is therefore verbatim in reading order rather than contiguous in a raw text extraction, and a byte-for-byte search of extracted PDF text will not find it as one string. Zinc oxide-eugenol is absent from this list, as it is from the guidance as a whole.
       - reference: PMID:11641841
         reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
@@ -208,8 +208,8 @@ properties:
     conditions: FDA performance criteria for powder/liquid acid-base cements.
     description: The permitted eroded depth differs by family, glass polyalkenoate being the most resistant and zinc polycarboxylate the least.
     evidence:
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: '· Zinc phosphate: ≤0.30mm · Zinc polycarboxylate: ≤0.40mm · Glass polyalkenoate: ≤0.17mm'
@@ -227,14 +227,14 @@ properties:
     test_method: ISO 9917-1 or ISO 9917-2
     conditions: FDA performance criterion for luting cements, within the guidance's own scope, which excludes the zinc oxide-eugenol member of the class (EMB). The guidance scopes this criterion by application and not by setting chemistry, and cites both parts of ISO 9917, so the 25 µm limit reaches the resin-modified luting members as well as the powder/liquid ones.
     evidence:
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Performance Criteria: Maximum film thickness of 25 µm'
         explanation: Film thickness criterion, stated for luting cements.
-      - reference: url:https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dental-cements-performance-criteria-safety-and-performance-based-pathway
-        reference_title: FDA guidance, Dental Cements - Performance Criteria for Safety and Performance Based Pathway (September 2024)
+      - reference: url:https://www.fda.gov/media/182280/download
+        reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
         supports: PARTIAL
         evidence_source: REGULATORY_DOCUMENT
         snippet: Zinc oxide-eugenol cements under 21 CFR 872.3275 (product code EMB)
@@ -407,7 +407,7 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EMA Device name: Cement, Dental Device class: 2 Regulation number: 872.3275 Submission type: 1'
-        explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). A search by regulation number returns EMA, EMB, MZW and NEA only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     jurisdiction: US
     status: EXEMPT
@@ -449,7 +449,7 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EMB Device name: Zinc Oxide Eugenol Device class: 1 Regulation number: 872.3275 Submission type: 4'
-        explanation: Device name, class and regulation of product code EMB. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code EMB. Submission type 4 is 510(k) exempt. A search by regulation number returns EMA, EMB, MZW and NEA only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 standards:
   - identifier: ISO 9917-1:2025
     title: Dentistry - Water-based cements - Part 1 - Acid-base cements
@@ -512,4 +512,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Cited 2 product-code quotes as FDA_PRODUCT_CODE:<code> instead of web pages, so they are checked by machine (#36). Dropped OFW from the 872.3690 note; it is a convenience kit, not a restorative material (docs/regulatory.md).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 7 page quotes checkable by machine (#36): pointed FDA cement guidance quotes to the guidance PDF. Stated which product codes openFDA lists under each regulation, from the review of #123.'
 updated_date: '2026-12-16'

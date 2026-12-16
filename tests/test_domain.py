@@ -10,7 +10,8 @@ from dentamech import validate
 
 RECORDS = {path.stem: validate.load(path) for path in validate.iter_records()}
 ALLOWED_REFERENCE_PREFIXES = ("PMID:", "PMC:", "DOI:", "PPR:", "CFR:", "FDA_PRODUCT_CODE:",
-                              "FDA_PMN:", "MESH:", "ISO.", "url:", "URL:")
+                              "FDA_PMN:", "FDA_LISTING:", "MESH:", "NCIT:", "CHEBI:", "CELEX:", "ISO.",
+                              "url:", "URL:")
 
 
 def walk_evidence(node, path="root"):

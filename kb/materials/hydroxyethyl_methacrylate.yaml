@@ -29,8 +29,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'closeMatch: ChEBI defines the compound; the OHD class is the compound as a dental restoration material.'
     evidence:
-      - reference: url:https://www.ebi.ac.uk/ols4/ontologies/chebi/classes?obo_id=CHEBI:34288
-        reference_title: ChEBI CHEBI:34288 2-hydroxyethyl methacrylate (via OLS)
+      - reference: CHEBI:34288
+        reference_title: 2-hydroxyethyl methacrylate
         supports: SUPPORT
         evidence_source: OTHER
         snippet: An enoate ester that is the monomethacryloyl derivative of ethylene glycol.
@@ -41,8 +41,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'closeMatch: NCIt defines the compound, framed by dentin desensitizing; the OHD class is the compound as a dental restoration material.'
     evidence:
-      - reference: url:https://www.ebi.ac.uk/ols4/ontologies/ncit/classes?obo_id=NCIT:C47791
-        reference_title: NCI Thesaurus C47791 2-Hydroxyethyl Methacrylate (via OLS)
+      - reference: NCIT:C47791
+        reference_title: 2-Hydroxyethyl Methacrylate
         supports: SUPPORT
         evidence_source: OTHER
         snippet: A hydroxyester compound and a resin monomer used in desensitizing dentin.
@@ -260,7 +260,7 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: KLE Device name: Agent, Tooth Bonding, Resin Device class: 2 Regulation number: 872.3200 Submission type: 1'
-        explanation: Device name, class and regulation of product code KLE. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code KLE. Submission type 1 is 510(k). A search by regulation number returns KLE only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     status: CLEARED
     regulation_number: '872.3275'
@@ -1002,4 +1002,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code> instead of a web page, so it is checked by machine (#36).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 2 page quotes checkable by machine (#36): pointed ontology definitions to their term ids. Stated which product codes openFDA lists under each regulation, from the review of #123.'
 updated_date: '2026-12-16'

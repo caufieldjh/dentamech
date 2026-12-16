@@ -28,6 +28,7 @@ def test_labels_are_readable():
     ("CFR:872.3275", "https://www.ecfr.gov/current/title-21/section-872.3275"),
     ("FDA_PRODUCT_CODE:EBF", "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?start_search=1&productcode=EBF"),
     ("FDA_PMN:K223182", "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223182"),
+    ("CELEX:32017R0852", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0852"),
     ("MESH:M0005841", "https://id.nlm.nih.gov/mesh/M0005841"),
 ])
 def test_curie_links(ref, url):

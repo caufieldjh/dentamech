@@ -5,6 +5,10 @@ the section's eCFR page. To check a quote, the source fetches the section from
 eCFR's renderer API, which serves it as HTML, so the validator's own HTML
 flattening applies and a quote may run across the italic paragraph headings.
 
+``CELEX:32017R0852`` cites an EU legal act by its CELEX number. The Publications
+Office serves its text as XHTML only to a request that asks for XHTML in
+English, and a configured source cannot send those headers for a page.
+
 FDA product codes, 510(k) records and MeSH concepts need no code: ``sources:``
 in ``.linkml-reference-validator.yaml`` describes them. A configured source
 cannot do what this one does, which is to look up title 21's latest issue date
@@ -18,9 +22,12 @@ from __future__ import annotations
 
 import re
 
+import requests
+from linkml_reference_validator.etl.extract.html import html_to_text
 from linkml_reference_validator.etl.sources.base import ReferenceSource, ReferenceSourceRegistry
 from linkml_reference_validator.etl.sources.url import URLSource
 from linkml_reference_validator.etl.sources.utils import get_json
+from linkml_reference_validator.models import ReferenceContent
 
 #: An ISO standard reference: ISO.<number>:[<part>_]<year>_<edition>.
 ISO_REFERENCE = re.compile(r"^ISO\.\d+:(?:\d+_)?\d{4}_\d+$")
@@ -119,6 +126,54 @@ class CFRSource(URLSource):
         return content
 
 
+CELLAR_URL = "http://publications.europa.eu/resource/celex/{}"
+#: A CELEX number for a legal act, e.g. 32017R0852.
+CELEX_NUMBER = re.compile(r"^3\d{4}[A-Z]{1,2}\d{4}$")
+
+
+def act_title(text: str) -> str | None:
+    """The act's title on one line: from its type and number to the enacting institutions.
+
+    >>> act_title("L 137/1\\nREGULATION (EU) 2017/852 OF THE COUNCIL\\nof 17 May 2017\\non mercury\\n"
+    ...           "(Text with EEA relevance)\\nTHE EUROPEAN PARLIAMENT AND")
+    'REGULATION (EU) 2017/852 OF THE COUNCIL of 17 May 2017 on mercury'
+    """
+    match = re.search(r"^((?:REGULATION|DIRECTIVE|DECISION|COMMISSION|COUNCIL)\b.*?)"
+                      r"\n(?:\(Text with EEA relevance\)|THE )", text, re.DOTALL | re.MULTILINE)
+    return " ".join(match.group(1).split()) if match else None
+
+
+class CELEXSource(ReferenceSource):
+    """An EU legal act, as first published, from the Publications Office's own service.
+
+    EUR-Lex pages answer automated readers with an empty page; this service is
+    the one the Publications Office offers them.
+
+    >>> CELEXSource.can_handle("CELEX:32017R0852"), CELEXSource.can_handle("CFR:872.3275")
+    (True, False)
+    """
+
+    @classmethod
+    def prefix(cls) -> str:
+        return "CELEX"
+
+    def fetch(self, identifier, config):
+        number = identifier.strip()
+        if not CELEX_NUMBER.match(number):
+            return None
+        url = CELLAR_URL.format(number)
+        try:
+            response = requests.get(url, timeout=60, headers={
+                "Accept": "application/xhtml+xml", "Accept-Language": "eng"})
+        except requests.RequestException:
+            return None
+        if response.status_code != 200 or "xhtml" not in response.headers.get("content-type", ""):
+            return None
+        text = html_to_text(response.content.decode("utf-8"))
+        return ReferenceContent(reference_id=f"CELEX:{number}", title=act_title(text) or f"CELEX {number}",
+                                content=text, content_type="url", source_url=url)
+
+
 class ISOSource(ReferenceSource):
     """An ISO standard: one prefix per standard, ``ISO.<number>``, and a local id of
     ``<part>_<year>_<edition>``. ``ISO.20795:1_2013_2`` is ISO 20795-1:2013, second
@@ -151,6 +206,7 @@ class ISOSource(ReferenceSource):
 
 
 def register() -> None:
-    """Make ``CFR:`` and ``ISO.<number>:`` known to the validator in this process. Safe to call twice."""
+    """Make ``CFR:``, ``CELEX:`` and ``ISO.<number>:`` known to the validator here. Safe to call twice."""
     ReferenceSourceRegistry.register(CFRSource)
+    ReferenceSourceRegistry.register(CELEXSource)
     ReferenceSourceRegistry.register(ISOSource)

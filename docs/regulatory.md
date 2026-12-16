@@ -110,8 +110,29 @@ name: OFW is listed under 872.3690, Tooth shade resin material, but is a tray.
 The 510(k) prefix is `FDA_PMN` because the validator cannot read a prefix that holds a digit
 (linkml/linkml-reference-validator#196). Links go to FDA's own pages, not to openFDA.
 
-Other FDA pages, such as guidance documents and 510(k) summary PDFs, are cited as `url:`, and their
-quotes are still checked by people (#36).
+### Citing other official pages
+
+| Source | Cite as | Example |
+|---|---|---|
+| FDA device listing | `FDA_LISTING:<registration number>+AND+<product code>` | `FDA_LISTING:3006444232+AND+ELZ` |
+| EU legal act, as first published | `CELEX:<number>` | `CELEX:32017R0852` |
+| NCI Thesaurus or ChEBI definition | the term's own id | `NCIT:C42634` |
+| FDA guidance, 510(k) summary PDF, Federal Register notice, other pages | `url:` | `url:https://www.fda.gov/media/182280/download` |
+
+These are machine-checked too: no prefix is skipped. For a `url:` citation:
+
+- Cite the document, not the page that links to it. FDA's guidance landing pages do not hold the
+  guidance's text; the `/media/…/download` PDF does.
+- `reference_title` is the title the fetched page or PDF carries. When it carries none, the cache
+  entry's title is the URL: leave `reference_title` out and say in `explanation` what the document is.
+- Join text that runs across a page break, or past a word the scan misreads, with `...`.
+- FDA's recognition of a standard is in the Federal Register, whose full text is open:
+  `https://www.federalregister.gov/documents/full_text/html/<yyyy>/<mm>/<dd>/<document number>.html`.
+- If a site refuses automated readers, do not work around it. Look for the interface it offers them, or
+  save the page yourself in a browser and sign the quote (`reference_excerpts/README.md`).
+
+Never commit openFDA's raw registration record. It names company officers and their telephone
+numbers; `FDA_LISTING` keeps only the establishment, code, regulation and product names.
 
 A quote is checked against the committed cache, not against FDA's database of the day. To refresh a
 record, delete its file in `references_cache/`, run `just fetch-reference` again, then

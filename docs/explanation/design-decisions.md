@@ -46,7 +46,7 @@ The decision register, in the style of [DisMech's](https://github.com/monarch-in
 
 ## 5. Evidence policy
 
-**Decision.** The DisMech evidence model, unchanged: reference, verbatim snippet, support level, source type, explanation. Snippets from literature are machine-checked, and so are those from CFR sections (eCFR), FDA product codes and 510(k) records (openFDA), and MeSH scope notes, each through an official API. Snippets from other web pages (`url:`) are still checked by people.
+**Decision.** The DisMech evidence model, unchanged: reference, verbatim snippet, support level, source type, explanation. Snippets from literature are machine-checked, and so are those from CFR sections (eCFR), FDA product codes and 510(k) records (openFDA), MeSH scope notes, ontology definitions and EU acts, each through an official API, and those from other web pages and PDFs (`url:`). No prefix is skipped. A page that refuses automated readers is quoted through a signed excerpt.
 
 ## 6. Ontology set
 

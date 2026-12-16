@@ -48,8 +48,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'broadMatch: NCIt''s Dental Material covers every dental substance; ceramic is one kind.'
     evidence:
-      - reference: url:https://www.ebi.ac.uk/ols4/ontologies/ncit/classes?obo_id=NCIT:C42634
-        reference_title: NCI Thesaurus C42634 Dental Material (via OLS)
+      - reference: NCIT:C42634
+        reference_title: Dental Material
         supports: SUPPORT
         evidence_source: OTHER
         snippet: Substances that are used in the clinical practice of dentistry for the production of fillings, restorations, impressions, and prostheses.
@@ -1122,4 +1122,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Cited 1 MeSH scope note as MESH:<concept id> instead of a web page, so it is checked by machine (#36).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 1 page quote checkable by machine (#36): pointed ontology definitions to their term ids.'
 updated_date: '2026-12-16'
