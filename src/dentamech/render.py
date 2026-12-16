@@ -60,6 +60,7 @@ CURIE_BASES = {
     "FDA_PRODUCT_CODE": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm"
                         "?start_search=1&productcode=",
     "FDA_PMN": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=",
+    # NLM's IRIs, and so the schema's prefix, are http; the page is linked over https.
     "MESH": "https://id.nlm.nih.gov/mesh/",
 }
 CURIE = re.compile(r"^[A-Za-z][A-Za-z0-9_.]*:[^\s]+$")
