@@ -180,8 +180,8 @@ clinical_uses:
   anatomical_site:
     preferred_term: lower molar
     term:
-      id: UBERON:0003655
-      label: molar tooth
+      id: UBERON:0013621
+      label: lower secondary molar tooth
   description: Shofu Block HC onlays on vital, broken-down lower molars.
   evidence:
   - reference: DOI:10.1186/s12903-025-06903-5
@@ -195,7 +195,7 @@ clinical_uses:
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
     snippet: participants aged 22–40 years with a vital, asymptomatic, broken-down lower molar
-    explanation: Tooth type.
+    explanation: Tooth type; at 22 to 40 years these are permanent (secondary) molars.
 - name: Full crowns
   use_context: INDIRECT_RESTORATION
   procedure:
@@ -429,7 +429,7 @@ clinical_performance:
   follow_up_years: 1.5
   population: Randomized trial of two cements; 28 participants, 14 per group, all followed to 18 months; modified USPHS criteria
   comparator: Injectable resin composite against dual-cure resin cement, both under Shofu Block HC onlays
-  description: No restoration failed (Charlie score) with either cement. The trial compares cements, not onlay materials, so it has no comparator for Shofu Block HC itself. Its Kaplan-Meier analysis counts any drop below Alpha as an event, so its significant group difference (P = 0.029) is not a difference in failures.
+  description: No restoration failed (Charlie score) with either cement. The trial compares cements, not onlay materials, so it has no comparator for Shofu Block HC itself. Its Kaplan-Meier analysis counts any drop below Alpha as an event, so its significant group difference (P = 0.029) is not a difference in failures. Margins discolored more with the dual-cure resin cement (57.14% Alpha against 92.86%), an effect of the cement, not shown to come from the block.
   evidence:
   - reference: DOI:10.1186/s12903-025-06903-5
     reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
@@ -449,18 +449,13 @@ clinical_performance:
     evidence_source: HUMAN_CLINICAL
     snippet: with downgrades in USPHS scores (from Alpha to Bravo or Charlie) defined as events
     explanation: How the survival analysis defines an event.
-adverse_effects:
-- name: Marginal discoloration of onlays
-  effect_category: ESTHETIC
-  frequency: At 18 months, 42.86% below Alpha with dual-cure resin cement and 7.14% with injectable resin composite (from 57.14% and 92.86% Alpha)
-  description: In the Shofu Block HC onlay trial, margins discolored more with the dual-cure resin cement. The effect belongs to the cement margin, not shown to come from the block.
-  evidence:
   - reference: DOI:10.1186/s12903-025-06903-5
     reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
     supports: SUPPORT
     evidence_source: HUMAN_CLINICAL
     snippet: At 18 months, 92.86% of restorations in the injectable resin composite group received an Alpha score (clinically excellent) for marginal discoloration, compared to 57.14% in the dual-cure resin cement group
-    explanation: Alpha scores for marginal discoloration; the frequency is their complement.
+    explanation: Alpha scores for marginal discoloration; a difference between cements.
+adverse_effects:
 - name: Crown fracture at higher loads (Shofu HC)
   effect_category: MECHANICAL_FAILURE
   description: 'In laboratory fatigue tests of implant-supported molar crowns, Shofu HC was the least reliable of four resin-matrix ceramics at 300 N and 500 N, significantly so at 500 N, and fell to 12% reliability at 800 N. Single-load fracture of molar crowns was also lower than for Cerasmart and Katana Avencia. Results conflict: in a step-stress test of cemented molar crowns, Shofu Block HC had a lower fracture probability at 120,000 cycles (14.0%) than Cerasmart (24.6%).'
@@ -647,4 +642,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review of PR #126: the class-level filler claim in the description is now attributed to OHD.'
+- timestamp: '2026-12-16T22:09:33+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of PR #126: onlay site bound to the lower secondary molar term, and marginal discoloration moved from adverse effects to the onlay trial row, since it differs by cement.'
 updated_date: '2026-12-16'

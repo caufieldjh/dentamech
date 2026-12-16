@@ -1,6 +1,6 @@
 id: OHD:0001038
 name: Multichromatic zirconia ceramic
-description: A yttria-stabilized zirconia ceramic built from layers with different pigments, which give a restoration a graded shade between its cervical and incisal portions. Within one material the layers have the same yttria content. This separates it from multilayered zirconia (OHD:0001039), whose layers differ in zirconia composition, although some companies sell both as "multilayer". In one system of three grades, strength was highest in the 3 mol% yttria grade and lowest in the 5 mol% grade; in another set of three grades the mechanical differences were not statistically significant.
+description: A yttria-stabilized zirconia ceramic built from layers with different pigments, which give a restoration a graded shade between its cervical and incisal portions. Within one material the layers have the same yttria content. This separates it from multilayered zirconia (OHD:0001039), whose layers differ in zirconia composition, although some companies sell both as "multilayer". Among the Katana grades, ML was strongest, STML weaker and UTML weakest; in another set of three grades, with 3, 4 and 5 mol% yttria, the mechanical differences were not statistically significant.
 description_evidence:
 - reference: DOI:10.3390/ma16247541
   reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
@@ -306,6 +306,18 @@ properties:
     evidence_source: IN_VITRO
     snippet: Zirconia materials showed no material loss, whereas the ELC showed the volumetric wear of 0.334 ± 0.34 mm3 and vertical wear of 0.155 ± 0.07 mm. Enamel antagonist wear ranged in the same values (p = 0.083-0.906).
     explanation: 'Result for all zirconia groups: Katana STML block and disc, and the strength-gradient IPS e.max ZirCAD Prime.'
+- name: Strength, translucency and aging by how pigment is added (Katana STML)
+  property_type: OTHER
+  test_method: Translucency parameter, biaxial strength and hydrothermal aging, with electron probe microanalysis of the pigments
+  conditions: In vitro; Katana STML A2 disks, with Lava Esthetic A2 and Bleach as comparison
+  description: Katana STML, whose pigment forms no agglomerates, had higher translucency and flexural strength but lower mechanical reliability than Lava Esthetic, where pigment sits in agglomerates containing erbium, hafnium and aluminum. In Lava Esthetic A2, aging degradation occurred only inside those agglomerates. Lava Esthetic is a comparison here; the abstract does not say whether its layers differ only in pigment.
+  evidence:
+  - reference: PMID:39364790
+    reference_title: Coloring Multilayer Zirconia May Affect Its Optical and Mechanical Properties.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: large yellow and blue fluorescent Er-, Hf-, and Al-containing agglomerates composed of small grains ... with lower Y2O3 content. Zr-AGG_A2 had the lowest aging resistance, with transformation degradation occurring exclusively within the pigment agglomerates. ... Zr-NoAGG had a significantly higher TP00, higher flexural strength, and lower mechanical reliability compared to both Zr-AGG_A2/BL zirconia.
+    explanation: Comparison of Katana STML (Zr-NoAGG) with Lava Esthetic (Zr-AGG). The abstract calls the disks multilayer 5Y-PSZ and does not state that the layers differ only in pigment.
 clinical_performance:
 - name: Survival of Katana STML crowns at 2 years
   measure_type: SURVIVAL_RATE
@@ -383,16 +395,6 @@ adverse_effects:
     evidence_source: IN_VITRO
     snippet: Katana STML, DD Cube One ML, and Katana YML ... All specimens showed significant color differences in the T3 measurements after exposure to coffee and CHX, with the highest ΔE values in the enamel layers.
     explanation: Pooled result for three multilayer materials, one of them known to be multichromatic.
-- name: Lower aging resistance from agglomerated pigments (Lava Esthetic)
-  effect_category: OTHER
-  description: How pigment is added matters. In two shades of Lava Esthetic, pigments formed agglomerates containing erbium, hafnium and aluminum, with less yttria; in shade A2, aging degradation occurred only inside them. Katana STML, without agglomerates, had higher translucency and flexural strength but lower mechanical reliability. The harm was seen in Lava Esthetic only, and the abstract does not say whether its layers differ only in pigment.
-  evidence:
-  - reference: PMID:39364790
-    reference_title: Coloring Multilayer Zirconia May Affect Its Optical and Mechanical Properties.
-    supports: PARTIAL
-    evidence_source: IN_VITRO
-    snippet: large yellow and blue fluorescent Er-, Hf-, and Al-containing agglomerates composed of small grains ... with lower Y2O3 content. Zr-AGG_A2 had the lowest aging resistance, with transformation degradation occurring exclusively within the pigment agglomerates. ... Zr-NoAGG had a significantly higher TP00, higher flexural strength, and lower mechanical reliability compared to both Zr-AGG_A2/BL zirconia.
-    explanation: Pigment agglomerates as the site of aging; comparison of Katana STML (Zr-NoAGG) with Lava Esthetic (Zr-AGG). The abstract calls the disks multilayer 5Y-PSZ and does not state that the layers differ only in pigment.
 regulatory_status:
 - agency: FDA
   status: CLEARED
@@ -570,4 +572,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review of PR #126: the scope notes now say why one veneer trial is cited and another is deferred.'
+- timestamp: '2026-12-16T22:09:33+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Second review of PR #126: the pigment agglomerate finding moved from adverse effects to properties, as a comparison for Katana STML, and the strength order in the description now names the Katana grades.'
 updated_date: '2026-12-16'
