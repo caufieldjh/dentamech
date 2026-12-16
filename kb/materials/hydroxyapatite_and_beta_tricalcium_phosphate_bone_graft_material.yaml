@@ -218,6 +218,12 @@ regulatory_status:
         evidence_source: IN_VITRO
         snippet: ReproBone discs (synthetic resorbable bone graft substitute, HA/TCP)
         explanation: One product of the class is described as synthetic, the kind product code LYC covers.
+      - reference: FDA_PRODUCT_CODE:LYC
+        reference_title: Bone Grafting Material, Synthetic
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: LYC Device name: Bone Grafting Material, Synthetic Device class: 2 Regulation number: 872.3930 Submission type: 1'
+        explanation: Device name, class and regulation of product code LYC. Submission type 1 is 510(k). A search by regulation number returns LYC, NPK, NPL, NPM, NPZ, NQA and NUN only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 products:
   - name: CeraForm
     manufacturer: Teknimed
@@ -241,7 +247,7 @@ discussions:
     rationale: A record resting on two in vitro studies of two products says little about the class as used in patients.
 notes: Built from two in vitro studies, DOI:10.1186/s12903-025-07487-w (CC BY-NC-ND 4.0) and DOI:10.1186/s12903-025-06930-2 (CC BY 4.0), quoted from their full text through signed excerpts. The same study tested Bio-Oss Collagen and Collacone, which are not curated here. For Bio-Oss Collagen the paper gives only 90% Bio-Oss granules and 10% porcine collagen, and never says what Bio-Oss is. Collacone is a porcine dermis collagen, quoted on the weight-stability property, but the study reports it only as a comparison, and whether a collagen cone is a bone grafting material was not decided here. No parent record, since no record yet covers bone grafting materials; experimental is unset because CeraForm is a commercial product.
 creation_date: '2026-11-30'
-updated_date: '2026-12-04'
+updated_date: '2026-12-16'
 curation_history:
   - timestamp: '2026-11-30T20:37:06+00:00'
     curator: claude-code
@@ -429,3 +435,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "The tooth-derived bone graft record was removed as out of scope (autologous material, PR #102). Moved the reason purpose is unset into this record's purpose discussion, which pointed at that record's, and dropped the mention of it from the OHD term discussion."
+  - timestamp: '2026-12-16T20:41:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from FDA_PRODUCT_CODE:LYC to regulatory_status[0].
