@@ -16,7 +16,7 @@ dependencies = [
     # carries the ontology's own label.
     "linkml-term-validator>=0.4.5",
     # Checks that every snippet appears verbatim in its cited source.
-    "linkml-reference-validator>=0.8.0",
+    "linkml-reference-validator>=0.10.0",
     "oaklib>=0.7.5",
     "pyyaml>=6.0",
     # Edits records in place with their layout kept (just add-evidence).

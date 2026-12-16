@@ -941,12 +941,12 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: (b) Classification. Class II.
     explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
-  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
-    reference_title: FDA Product Classification Database via openFDA, product code EIH
+  - reference: FDA_PRODUCT_CODE:EIH
+    reference_title: Powder, Porcelain
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
-    snippet: Powder, Porcelain
-    explanation: 'Device name for EIH: class 2, regulation 872.6660, submission type 1 (510(k)), medical specialty Dental. Read 2026-12-07 through openFDA, which serves the same database as the classification.cfm form; that form answered with a rate-limit page the same day. A search by regulation number returns EIH only.'
+    snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+    explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 products:
 - name: IPS e.max ZirCAD
   manufacturer: Ivoclar Vivadent
@@ -961,12 +961,12 @@ products:
     regulation_number: '872.6660'
     source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051705
     evidence:
-    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K051705
-      reference_title: FDA 510(k) database via openFDA, K051705
+    - reference: FDA_PMN:K051705
+      reference_title: IPS E.MAX CAD/IPS E.MAX ZIRCAD
       supports: SUPPORT
       evidence_source: REGULATORY_DOCUMENT
-      snippet: IPS E.MAX CAD/IPS E.MAX ZIRCAD
-      explanation: Device name of K051705; applicant Ivoclar Vivadent, Inc., decision date 2005-10-14, substantially equivalent, product code EIH, regulation 872.6660. Read 2026-12-07.
+      snippet: '510(k) number: K051705 Device name: IPS E.MAX CAD/IPS E.MAX ZIRCAD Applicant: Ivoclar Vivadent, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 2005-10-14 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
 standards:
 - identifier: ISO 6872
   title: Dentistry - Ceramic materials
@@ -1277,4 +1277,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Review fixes from #114: the monolithic molar crown site is bound to UBERON:0018578 ''lower first secondary molar tooth'' (mandibular first molars), not the broader lower jaw molar; the notes no longer say hafnium oxide lacks a ChEBI term; the flexural test_method says the survey''s geometry is unstated; low-temperature degradation quotes PMID:41967995''s sentence that water immersion raised strength above every other group.'
-updated_date: '2026-12-07'
+- timestamp: '2026-12-16T18:37:28+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code>, 1 510(k) quote as FDA_PMN:<K number> instead of web pages, so they are checked by machine (#36).
+updated_date: '2026-12-16'

@@ -2,8 +2,8 @@ id: OHD:0000137
 name: Stainless steel
 description: A metal dental restoration material in which the principal ingredient is stainless steel, a steel containing nickel, chromium or both. In dentistry it is commonly used as preformed crowns for primary molars with extensive caries, fitted either conventionally or by the Hall Technique, and also as a prefabricated cusp that gives a proper bite against a removable denture.
 description_evidence:
-  - reference: url:https://id.nlm.nih.gov/mesh/M0020409
-    reference_title: MeSH concept M0020409 Stainless Steel, scope note
+  - reference: MESH:M0020409
+    reference_title: Stainless Steel
     supports: SUPPORT
     evidence_source: OTHER
     snippet: A steel containing Ni, Cr, or both.
@@ -37,8 +37,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'broadMatch: MeSH Stainless Steel is the alloy in any use; OHD''s term is the alloy as a dental restoration material.'
     evidence:
-      - reference: url:https://id.nlm.nih.gov/mesh/M0020409
-        reference_title: MeSH concept M0020409 Stainless Steel, scope note
+      - reference: MESH:M0020409
+        reference_title: Stainless Steel
         supports: SUPPORT
         evidence_source: OTHER
         snippet: Stainless steel. A steel containing Ni, Cr, or both. It does not tarnish on exposure and is used in corrosive environments.
@@ -82,8 +82,8 @@ composition:
         evidence_source: OTHER
         snippet: Nickel and chromium existing in stainless-steel crowns (SSCs, used in pediatric dentistry) might be cytotoxic and allergenic.
         explanation: States that chromium is present in stainless steel crowns. Background sentence, so tagged OTHER.
-      - reference: url:https://id.nlm.nih.gov/mesh/M0020409
-        reference_title: MeSH concept M0020409 Stainless Steel, scope note
+      - reference: MESH:M0020409
+        reference_title: Stainless Steel
         supports: PARTIAL
         evidence_source: OTHER
         snippet: A steel containing Ni, Cr, or both.
@@ -244,12 +244,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Classification paragraph. Class I and 510(k)-exempt subject to 872.9.
-      - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22ELZ%22
-        reference_title: FDA Product Classification Database via openFDA, product code ELZ
+      - reference: FDA_PRODUCT_CODE:ELZ
+        reference_title: Crown, Preformed
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: Crown, Preformed
-        explanation: 'Device name for ELZ in the product classification database via openFDA: class 1, regulation 872.3330, submission type 4 (510(k) exempt), medical specialty Dental. A search by regulation number returns ELZ only.'
+        snippet: 'Product code: ELZ Device name: Crown, Preformed Device class: 1 Regulation number: 872.3330 Submission type: 4'
+        explanation: Device name, class and regulation of product code ELZ. Submission type 4 is 510(k) exempt. A search by regulation number returns ELZ only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: url:https://api.fda.gov/device/registrationlisting.json?search=products.product_code:ELZ+AND+proprietary_name:%22stainless+steel+crowns%22&limit=4
         reference_title: FDA Establishment Registration and Device Listing, product code ELZ
         supports: SUPPORT
@@ -279,12 +279,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Classification paragraph. Class I and 510(k)-exempt subject to 872.9.
-      - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22ELO%22
-        reference_title: FDA Product Classification Database via openFDA, product code ELO
+      - reference: FDA_PRODUCT_CODE:ELO
+        reference_title: Cusp, Gold And Stainless Steel
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: Cusp, Gold And Stainless Steel
-        explanation: 'Device name for ELO via openFDA: class 1, regulation 872.3350, submission type 4 (510(k) exempt), medical specialty Dental. A search by regulation number returns ELO only.'
+        snippet: 'Product code: ELO Device name: Cusp, Gold And Stainless Steel Device class: 1 Regulation number: 872.3350 Submission type: 4'
+        explanation: Device name, class and regulation of product code ELO. Submission type 4 is 510(k) exempt. A search by regulation number returns ELO only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 properties:
   - name: Nickel and chromium release in artificial saliva
     property_type: CORROSION_RESISTANCE
@@ -1093,4 +1093,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Answered the review of PR #64. Quoted the PMID:35086644 12-month sentence for follow_up_years on the zirconia row. Said that the TOXICITY category on ion release records a concern, not an observed effect. Kept property_type OTHER for crown retention and gave the reason in notes.'
-updated_date: '2026-11-21'
+  - timestamp: '2026-12-16T18:37:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Cited 2 product-code quotes as FDA_PRODUCT_CODE:<code>, 3 MeSH scope notes as MESH:<concept id> instead of web pages, so they are checked by machine (#36).
+updated_date: '2026-12-16'

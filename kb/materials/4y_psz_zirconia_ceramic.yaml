@@ -425,12 +425,12 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: (b) Classification. Class II.
     explanation: Classification paragraph (b), Class II with no 510(k) exemption.
-  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EIH%22
-    reference_title: FDA Product Classification Database via openFDA, product code EIH
+  - reference: FDA_PRODUCT_CODE:EIH
+    reference_title: Powder, Porcelain
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
-    snippet: Powder, Porcelain
-    explanation: Device name for EIH (only product code under 872.6660, class 2, 510(k)), verified via openFDA on 2026-12-15.
+    snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+    explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 products:
 - name: Ceramill Zolid HT+ white
   synonyms:
@@ -447,12 +447,12 @@ products:
     regulation_number: '872.6660'
     source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K171876
     evidence:
-    - reference: url:https://api.fda.gov/device/510k.json?search=k_number:K171876
-      reference_title: FDA 510(k) database via openFDA, K171876
+    - reference: FDA_PMN:K171876
+      reference_title: Ceramill Zolid HT+ white
       supports: SUPPORT
       evidence_source: REGULATORY_DOCUMENT
-      snippet: Ceramill Zolid HT+ white
-      explanation: Device name of K171876; applicant Amann Girrbach AG, decision date 2017-09-20, Substantially Equivalent, product code EIH, regulation 872.6660. Verified via openFDA on 2026-12-15.
+      snippet: '510(k) number: K171876 Device name: Ceramill Zolid HT+ white Applicant: Amann Girrbach AG Product code: EIH Regulation number: 872.6660 Decision date: 2017-09-20 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
 - name: Katana STML
   manufacturer: Kuraray Noritake
   description: Multi-layered 4Y-PSZ zirconia blank tested for cubic phase content, translucency and aging in PMID:30853208 and as milled 4Y-TZP in PMID:38212154. No grade-specific 510(k) was verified here.
@@ -538,4 +538,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'Fifth-round review fix on PR #116: added the PMID:30982619 protocol sentence quoting all three sintering temperatures (1450 °C, 1570 °C, 1590 °C) and specimen thicknesses (1.0 to 3.0 mm) to both the speed-sintering flexural strength and translucency properties.'
-updated_date: '2026-12-15'
+- timestamp: '2026-12-16T18:37:28+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code>, 1 510(k) quote as FDA_PMN:<K number> instead of web pages, so they are checked by machine (#36).
+updated_date: '2026-12-16'

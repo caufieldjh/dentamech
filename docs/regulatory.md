@@ -23,7 +23,7 @@ regulatory_status:
   regulation_number: '872.3690'      # section of 21 CFR 872
   regulation_title: Tooth shade resin material
   device_class: CLASS_II
-  product_codes: [EBF, OFW]
+  product_codes: [EBF]
   pathways: [PREMARKET_NOTIFICATION_510K]
   special_controls: []               # guidance documents named in the regulation
   identification: >-                 # paragraph (a), quoted verbatim
@@ -73,8 +73,7 @@ classification database on each curation run. The sources:
 Quotes from a `CFR:` reference are machine-checked: `src/dentamech/refsources.py` fetches the
 section from eCFR's renderer API, the validator flattens it to text, and the cache entry under
 `references_cache/CFR_872.NNNN.md` is committed. The title it records is `21 CFR 872.NNNN
-<heading>`, which is what `reference_title` should say. eCFR's XML API is not used, because the
-validator does not flatten XML (linkml/linkml-reference-validator#179).
+<heading>`, which is what `reference_title` should say.
 
 Each fetch reads title 21 as of its latest issue date, from eCFR's titles API, and the cache entry
 records that date as `source_revision`. Checks read the committed cache, so a quote stays checked
@@ -84,23 +83,50 @@ against the issue it was taken from. When FDA amends a section, refresh it on pu
 longer contains. If the titles API cannot be reached, the fetch fails rather than reading undated
 text.
 
-Quotes from the FDA databases below are cited as `url:` and are still checked by people: the
-validator skips `url:`, and openFDA cannot yet be configured to expose more than one field per
-record (also #179).
+### Citing an FDA database record
 
-Cite the `classification.cfm` URL: it is the human-readable record, and it renders device names in
-lower case, which is what a `snippet` quoting it has to match.
+| Record | Cite as | Example |
+|---|---|---|
+| Product code | `FDA_PRODUCT_CODE:<code>` | `FDA_PRODUCT_CODE:EBF` |
+| 510(k) premarket notification | `FDA_PMN:<K number>` | `FDA_PMN:K223182` |
 
-`classification.cfm` sometimes answers with a ~2 kB "Your request is being processed. Please be
-patient…" queue page, and is sometimes down with `HTTP 503`. Neither
-contains a record, so a search for a product code finds nothing. Read either as *no answer yet*,
-never as *the value is absent*: retry later, and cross-check with openFDA meanwhile.
+These quotes are machine-checked. `sources:` in `.linkml-reference-validator.yaml` says how each is
+read from openFDA, FDA's JSON API, and the cache entry is committed. Run
+`just fetch-reference FDA_PRODUCT_CODE:EBF` and quote from `references_cache/FDA_PRODUCT_CODE_EBF.md`,
+whose text is one labelled line per field:
+
+```
+Product code: EBF
+Device name: Material, Tooth Shade, Resin
+Device class: 2
+Regulation number: 872.3690
+Submission type: 1
+```
+
+Submission type `1` is 510(k) and `4` is 510(k) exempt. Keep the labels in the quote, so it says
+which fact it supports. Cite one code per evidence item. The regulation's name is not the device
+name: OFW is listed under 872.3690, Tooth shade resin material, but is a tray.
+
+The 510(k) prefix is `FDA_PMN` because the validator cannot read a prefix that holds a digit
+(linkml/linkml-reference-validator#196). Links go to FDA's own pages, not to openFDA.
+
+Other FDA pages, such as guidance documents and 510(k) summary PDFs, are cited as `url:`, and their
+quotes are still checked by people (#36).
+
+A quote is checked against the committed cache, not against FDA's database of the day. To refresh a
+record, delete its file in `references_cache/`, run `just fetch-reference` again, then
+`just validate-references` on the records citing it.
+
+Do not cite `classification.cfm` or `pmn.cfm`. They are good for reading, but they turn automated
+readers away. `classification.cfm` sometimes answers with a ~2 kB "Your request is being processed.
+Please be patient…" queue page, an "excessive requests" page, or `HTTP 503`. None of these contains
+a record, so a search for a product code finds nothing. Read them as *no answer yet*, never as *the
+value is absent*: retry later, and read openFDA meanwhile.
 
 openFDA serves the same database as JSON with `product_code`, `device_name`, `device_class`, and
 `submission_type_id`; across the eight codes in this file `submission_type_id` is `1` for the 510(k)
-codes and `4` for the `510(K) Exempt` ones. It title-cases `device_name`, so quote it only when it is
-the URL you cite. Reading both routes is the cheapest way to cross-check a product code that is new
-to the KB, and openFDA additionally reports how many codes a regulation carries in total, which is
+codes and `4` for the `510(K) Exempt` ones. It title-cases `device_name`. Reading both routes is
+the cheapest way to cross-check a product code that is new to the KB, and openFDA additionally reports how many codes a regulation carries in total, which is
 how the completeness claims in the table below were checked.
 
 Facts about the five regulations curated for `Metal` (872.3060, 872.3070, 872.3330, 872.3350 and

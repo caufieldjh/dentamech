@@ -1,0 +1,18 @@
+---
+reference_id: FDA_PMN:K110131
+extractor_version: 1
+title: "LAVA ULTIMATE CAD/CAM RESTORATIVE FOR CEREC / E4D, LAVA ULTIMATE IMPLANT CROWN RESTORATIVE"
+content_type: full_text
+---
+
+# LAVA ULTIMATE CAD/CAM RESTORATIVE FOR CEREC / E4D, LAVA ULTIMATE IMPLANT CROWN RESTORATIVE
+
+## Content
+
+510(k) number: K110131
+Device name: LAVA ULTIMATE CAD/CAM RESTORATIVE FOR CEREC / E4D, LAVA ULTIMATE IMPLANT CROWN RESTORATIVE
+Applicant: 3M Espe Dental Products
+Product code: EBF
+Regulation number: 872.3690
+Decision date: 2011-01-21
+Decision: Substantially Equivalent

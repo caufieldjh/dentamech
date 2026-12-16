@@ -25,6 +25,8 @@ def test_labels_are_readable():
     ("WIKIPEDIA:Boer_goat", "https://en.wikipedia.org/wiki/Boer_goat"),
     ("url:https://example.org/a.txt", "https://example.org/a.txt"),
     ("VBO:0000736", "https://bioregistry.io/VBO:0000736"),
+    ("CFR:872.3275", "https://www.ecfr.gov/current/title-21/section-872.3275"),
+    ("FDA_PRODUCT_CODE:EBF", "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?start_search=1&productcode=EBF"),
 ])
 def test_curie_links(ref, url):
     assert render.curie_url(ref) == url

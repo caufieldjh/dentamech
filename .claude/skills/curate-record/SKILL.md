@@ -185,8 +185,8 @@ seeded `id`, `record_term`, `category` and `parents`.
 regulatory section is a lead, not a source. Use these:
 
 - Regulation text: `just fetch-reference CFR:872.NNNN`, then read `references_cache/CFR_872.NNNN.md`. Cite it as `CFR:872.NNNN`; its quotes are machine-checked. Quote paragraph (a) into `identification`, and read paragraph (b) for class, special controls and 510(k) exemption.
-- Product codes: `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.NNNN`.
-- 510(k) records: `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=Kxxxxxx`.
+- Product codes under a regulation: `https://api.fda.gov/device/classification.json?search=regulation_number:"872.NNNN"&limit=50`. Cite each code as `FDA_PRODUCT_CODE:<code>`.
+- 510(k) records: `just fetch-reference FDA_PMN:Kxxxxxx`, and cite them the same way.
 
 Already verified regulations are in `docs/regulatory.md`. Reuse them, and add a
 row when you verify a new one.

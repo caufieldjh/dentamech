@@ -14,9 +14,13 @@ the cited source, caches it under `references_cache/`, and requires the
 snippet to appear in it verbatim.
 
 Regulation text is cited as `CFR:872.NNNN` and checked the same way, against
-the section as eCFR serves it (`src/dentamech/refsources.py`). The validator
-skips `url:` and `FDA_PRODUCT_CODE`, so quotes from FDA database pages are
-still checked by people.
+the section as eCFR serves it (`src/dentamech/refsources.py`). An FDA product
+code is `FDA_PRODUCT_CODE:EBF`, a 510(k) is `FDA_PMN:K223182`, and a MeSH
+concept's scope note is `MESH:M0005841`. Each is read from its official JSON
+API (`sources:` in `.linkml-reference-validator.yaml`) as labelled lines, such
+as `Device class: 2`; quote the lines with their labels. See
+`docs/regulatory.md`. The validator skips `url:`, so quotes from any other web
+page are still checked by people.
 
 An ISO standard is cited as `ISO.<number>:<part>_<year>_<edition>`:
 `ISO.20795:1_2013_2` is ISO 20795-1:2013, second edition, and a standard

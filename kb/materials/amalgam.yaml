@@ -47,8 +47,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: Both are the mercury alloy as a dental restorative; MeSH names the same main elements as OHD.
     evidence:
-      - reference: url:https://id.nlm.nih.gov/mesh/M0005842
-        reference_title: MeSH concept M0005842 Dental Amalgam, scope note
+      - reference: MESH:M0005842
+        reference_title: Dental Amalgam
         supports: SUPPORT
         evidence_source: OTHER
         snippet: An alloy used in restorative dentistry that contains mercury, silver, tin, copper, and possibly zinc.
@@ -1109,12 +1109,24 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Class II (special controls). The special control for this device is FDA''s ''Class II Special Controls Guidance Document: Dental Amalgam, Mercury, and Amalgam Alloy.'''
         explanation: Classification paragraph.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3070
-        reference_title: FDA Product Classification Database, regulation 872.3070
+      - reference: FDA_PRODUCT_CODE:EJJ
+        reference_title: Alloy, Amalgam
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: EJJ ... alloy, amalgam ... ELY ... mercury ... OIV ... dental amalgam
-        explanation: Product codes listed under the regulation. Read 2026-11-24.
+        snippet: 'Product code: EJJ Device name: Alloy, Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code EJJ. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:ELY
+        reference_title: Mercury
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: ELY Device name: Mercury Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code ELY. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:OIV
+        reference_title: Dental Amalgam
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: OIV Device name: Dental Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code OIV. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
         reference_title: Dental Amalgam Fillings (FDA)
         supports: SUPPORT
@@ -1209,12 +1221,12 @@ products:
         indications_for_use: Filling material as a treatment for dental caries
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223182
         evidence:
-          - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223182
-            reference_title: FDA 510(k) Premarket Notification database, K223182
+          - reference: FDA_PMN:K223182
+            reference_title: Arial Dental, Mistral Dental Amalgam, World Work Dental Amalgam, BMS Non Gamma 2 Alloy, Flexi Alloy, Hi-S Alloy, WW Dental Amalgam, Hi - Mix, Non Gamma 2 Alloy
             supports: SUPPORT
             evidence_source: REGULATORY_DOCUMENT
-            snippet: Regulation Number 872.3070 Classification Product Code OIV ... Decision Date 05/01/2023 Decision Substantially Equivalent (SESE)
-            explanation: Regulation, product code, decision and its date. Read 2026-11-24.
+            snippet: '510(k) number: K223182 Device name: Arial Dental, Mistral Dental Amalgam, World Work Dental Amalgam, BMS Non Gamma 2 Alloy, Flexi Alloy, Hi-S Alloy, WW Dental Amalgam, Hi - Mix, Non Gamma 2 Alloy Applicant: Worldwork S.R.L Product code: OIV Regulation number: 872.3070 Decision date: 2023-05-01 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
           - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
             reference_title: 510(k) Summary K223182, Worldwork S.R.L.
             supports: SUPPORT
@@ -1233,12 +1245,12 @@ products:
         regulation_number: '872.3070'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K140125
         evidence:
-          - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K140125
-            reference_title: FDA 510(k) Premarket Notification database, K140125
+          - reference: FDA_PMN:K140125
+            reference_title: NEW STETIC DENTAL AMALGAM ALLOY
             supports: SUPPORT
             evidence_source: REGULATORY_DOCUMENT
-            snippet: Regulation Number 872.3070 Classification Product Code OIV ... Decision Date 04/29/2014 Decision Substantially Equivalent (SESE)
-            explanation: Regulation, product code, decision and its date. Read 2026-11-24.
+            snippet: '510(k) number: K140125 Device name: NEW STETIC DENTAL AMALGAM ALLOY Applicant: New Stetic Product code: OIV Regulation number: 872.3070 Decision date: 2014-04-29 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
   - name: Ultracaps S
     manufacturer: SDI, Ltd.
     submissions:
@@ -1251,12 +1263,12 @@ products:
         regulation_number: '872.3070'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K081273
         evidence:
-          - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K081273
-            reference_title: FDA 510(k) Premarket Notification database, K081273
+          - reference: FDA_PMN:K081273
+            reference_title: ULTRACAPS S
             supports: SUPPORT
             evidence_source: REGULATORY_DOCUMENT
-            snippet: Regulation Number 872.3070 Classification Product Code OIV ... Decision Date 07/10/2008 Decision Substantially Equivalent (SESE)
-            explanation: Regulation, product code, decision and its date. Read 2026-11-24.
+            snippet: '510(k) number: K081273 Device name: ULTRACAPS S Applicant: Sdi , Ltd. Product code: OIV Regulation number: 872.3070 Decision date: 2008-07-10 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
 standards:
   - identifier: ISO 24234:2021
     title: Dentistry - Dental Amalgam
@@ -2014,4 +2026,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Moved the eight other names of World Work Dental Amalgam out of the product name and into the new product synonyms field (#103). No names added or removed.'
-updated_date: '2026-12-04'
+  - timestamp: '2026-12-16T18:37:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code>, 3 510(k) quotes as FDA_PMN:<K number>, 1 MeSH scope note as MESH:<concept id> instead of web pages, so they are checked by machine (#36).
+updated_date: '2026-12-16'

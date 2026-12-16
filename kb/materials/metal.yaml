@@ -14,8 +14,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'narrowMatch: MeSH limits Dental Alloys to alloys; OHD''s metal also takes in unalloyed metals.'
     evidence:
-      - reference: url:https://id.nlm.nih.gov/mesh/M0005841
-        reference_title: MeSH concept M0005841 Dental Alloys, scope note
+      - reference: MESH:M0005841
+        reference_title: Dental Alloys
         supports: SUPPORT
         evidence_source: OTHER
         snippet: A mixture of metallic elements or compounds with other metallic or metalloid elements in varying proportions for use in restorative or prosthetic dentistry.
@@ -376,18 +376,18 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: The devices are exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Class II with special controls, 510(k)-exempt subject to 872.9.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=EJS
-        reference_title: FDA Product Classification Database, product code EJS
+      - reference: FDA_PRODUCT_CODE:EJS
+        reference_title: Alloy, Other Noble Metal
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: alloy, other noble metal
-        explanation: Device name for EJS, class 2, regulation 872.3060, submission type 510(K) Exempt.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=EJT
-        reference_title: FDA Product Classification Database, product code EJT
+        snippet: 'Product code: EJS Device name: Alloy, Other Noble Metal Device class: 2 Regulation number: 872.3060 Submission type: 4'
+        explanation: Device name, class and regulation of product code EJS. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:EJT
+        reference_title: Alloy, Gold-Based Noble Metal
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: alloy, gold-based noble metal
-        explanation: Device name for EJT, class 2, regulation 872.3060, submission type 510(K) Exempt.
+        snippet: 'Product code: EJT Device name: Alloy, Gold-Based Noble Metal Device class: 2 Regulation number: 872.3060 Submission type: 4'
+        explanation: Device name, class and regulation of product code EJT. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     status: CLEARED
     regulation_number: '872.3070'
@@ -419,24 +419,24 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class II (special controls).
         explanation: Classification paragraph. The paragraph names a special controls guidance document and states no premarket notification exemption.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=EJJ
-        reference_title: FDA Product Classification Database, product code EJJ
+      - reference: FDA_PRODUCT_CODE:EJJ
+        reference_title: Alloy, Amalgam
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: alloy, amalgam
-        explanation: Device name for EJJ, class 2, regulation 872.3070, submission type 510(k).
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=ELY
-        reference_title: FDA Product Classification Database, product code ELY
+        snippet: 'Product code: EJJ Device name: Alloy, Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code EJJ. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:ELY
+        reference_title: Mercury
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: mercury
-        explanation: Device name for ELY, class 2, regulation 872.3070, submission type 510(k).
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=OIV
-        reference_title: FDA Product Classification Database, product code OIV
+        snippet: 'Product code: ELY Device name: Mercury Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code ELY. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:OIV
+        reference_title: Dental Amalgam
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: dental amalgam
-        explanation: Device name for OIV, class 2, regulation 872.3070, submission type 510(k).
+        snippet: 'Product code: OIV Device name: Dental Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
+        explanation: Device name, class and regulation of product code OIV. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     status: EXEMPT
     regulation_number: '872.3330'
@@ -462,12 +462,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Classification paragraph. Class I and 510(k)-exempt subject to 872.9.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=ELZ
-        reference_title: FDA Product Classification Database, product code ELZ
+      - reference: FDA_PRODUCT_CODE:ELZ
+        reference_title: Crown, Preformed
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: crown, preformed
-        explanation: Device name for ELZ, class 1, regulation 872.3330, submission type 510(K) Exempt.
+        snippet: 'Product code: ELZ Device name: Crown, Preformed Device class: 1 Regulation number: 872.3330 Submission type: 4'
+        explanation: Device name, class and regulation of product code ELZ. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: url:https://api.fda.gov/device/registrationlisting.json?search=products.product_code:ELZ+AND+proprietary_name:%22stainless+steel+crowns%22&limit=4
         reference_title: FDA Establishment Registration and Device Listing, product code ELZ
         supports: SUPPORT
@@ -500,12 +500,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Class II with special controls, 510(k)-exempt subject to 872.9.
-      - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&productcode=EJH
-        reference_title: FDA Product Classification Database, product code EJH
+      - reference: FDA_PRODUCT_CODE:EJH
+        reference_title: Alloy, Metal, Base
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: alloy, metal, base
-        explanation: Device name for EJH, class 2, regulation 872.3710, submission type 510(K) Exempt.
+        snippet: 'Product code: EJH Device name: Alloy, Metal, Base Device class: 2 Regulation number: 872.3710 Submission type: 4'
+        explanation: Device name, class and regulation of product code EJH. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
   - agency: FDA
     status: EXEMPT
     regulation_number: '872.3350'
@@ -529,12 +529,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Classification paragraph. Class I and 510(k)-exempt subject to 872.9.
-      - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22ELO%22
-        reference_title: FDA Product Classification Database via openFDA, product code ELO
+      - reference: FDA_PRODUCT_CODE:ELO
+        reference_title: Cusp, Gold And Stainless Steel
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: Cusp, Gold And Stainless Steel
-        explanation: Device name for ELO, class 1, regulation 872.3350, submission type 4 (510(k) exempt), medical specialty Dental. Cited through openFDA, which serves the same database as the classification.cfm form.
+        snippet: 'Product code: ELO Device name: Cusp, Gold And Stainless Steel Device class: 1 Regulation number: 872.3350 Submission type: 4'
+        explanation: Device name, class and regulation of product code ELO. Submission type 4 is 510(k) exempt. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 properties:
   - name: Corrosion in the oral environment
     property_type: CORROSION_RESISTANCE
@@ -1122,4 +1122,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Cited 20 21 CFR quotes as CFR:<section> instead of the law.cornell.edu mirror, so they are checked against the eCFR text.'
-updated_date: '2026-11-17'
+  - timestamp: '2026-12-16T18:37:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Cited 8 product-code quotes as FDA_PRODUCT_CODE:<code>, 1 MeSH scope note as MESH:<concept id> instead of web pages, so they are checked by machine (#36).
+updated_date: '2026-12-16'

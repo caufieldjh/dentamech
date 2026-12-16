@@ -320,12 +320,12 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: (b) Classification. Class II.
     explanation: Classification paragraph (b), Class II with no 510(k) exemption.
-  - reference: url:https://api.fda.gov/device/classification.json?search=product_code:%22EBF%22
-    reference_title: FDA Product Classification Database via openFDA, product code EBF
+  - reference: FDA_PRODUCT_CODE:EBF
+    reference_title: Material, Tooth Shade, Resin
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
-    snippet: Material, Tooth Shade, Resin
-    explanation: Device name for EBF (class 2, 510(k), regulation 872.3690), verified via openFDA on 2026-12-15.
+    snippet: 'Product code: EBF Device name: Material, Tooth Shade, Resin Device class: 2 Regulation number: 872.3690 Submission type: 1'
+    explanation: Device name, class and regulation of product code EBF. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 products:
 - name: Adaptic Radiopaque
   description: Commercial macrofilled composite evaluated as a negative control in posterior Class I and Class II restorations over 3 years in PMID:3464721. Manufacturer is not stated in the abstract, and no exact 510(k) for Adaptic Radiopaque was found in openFDA (checked 2026-12-15; openFDA lists related Johnson & Johnson Adaptic variants such as K832062 ADAPTIC*FAST SET and K841518 ADAPTIC II, which are not attached here).
@@ -380,4 +380,10 @@ curation_history:
   model: gemini-4-neon
   action: EDIT
   description: 'PR #117 third-review note: dropped PMID:8183974 from composition[0] evidence (keeping PMID:6958229 alone for the resin matrix attestation).'
-updated_date: '2026-12-15'
+- timestamp: '2026-12-16T18:37:28+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code> instead of a web page, so it is checked by machine (#36).
+updated_date: '2026-12-16'

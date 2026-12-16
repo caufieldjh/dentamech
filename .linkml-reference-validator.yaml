@@ -45,10 +45,47 @@ validation:
   # CFR: is checked: src/dentamech/refsources.py fetches the section from the
   # eCFR renderer API. ISO.<number>: standards are checked against a local
   # copy and signed, like closed papers; nothing is fetched (ISOSource in
-  # refsources.py). FDA database pages are still checked by people, not here:
-  # url: (pending linkml/linkml-reference-validator#179) and FDA_PRODUCT_CODE.
-  # See docs/regulatory.md.
+  # refsources.py). FDA_PRODUCT_CODE:, FDA_PMN: and MESH: are checked through
+  # the sources below. Other web pages, cited as url:, are still checked by
+  # people. See docs/regulatory.md and #36.
   skip_prefixes:
     - url
     - URL
-    - FDA_PRODUCT_CODE
+
+# Records read from official JSON APIs. Each `content` entry becomes a line of
+# the cached text, "Label: value", so a quote can carry the label. A prefix may
+# hold only letters and underscores (linkml/linkml-reference-validator#196).
+# tests/test_refsources.py checks these entries.
+sources:
+  # One product code of FDA's Product Classification Database, from openFDA.
+  FDA_PRODUCT_CODE:
+    url_template: "https://api.fda.gov/device/classification.json?search=product_code:%22{id}%22"
+    fields:
+      title: "$.results[0].device_name"
+      content:
+        Product code: "$.results[0].product_code"
+        Device name: "$.results[0].device_name"
+        Device class: "$.results[0].device_class"
+        Regulation number: "$.results[0].regulation_number"
+        # 1 is 510(k), 4 is 510(k) exempt, 7 is enforcement discretion.
+        Submission type: "$.results[0].submission_type_id"
+  # One 510(k) premarket notification (K number), from openFDA.
+  FDA_PMN:
+    url_template: "https://api.fda.gov/device/510k.json?search=k_number:%22{id}%22"
+    fields:
+      title: "$.results[0].device_name"
+      content:
+        510(k) number: "$.results[0].k_number"
+        Device name: "$.results[0].device_name"
+        Applicant: "$.results[0].applicant"
+        Product code: "$.results[0].product_code"
+        Regulation number: "$.results[0].openfda.regulation_number"
+        Decision date: "$.results[0].decision_date"
+        Decision: "$.results[0].decision_description"
+  # One MeSH concept (M number), which holds the scope note, from NLM.
+  MESH:
+    url_template: "https://id.nlm.nih.gov/mesh/{id}.json"
+    fields:
+      title: "$.label['@value']"
+      content:
+        Scope note: "$.scopeNote['@value']"
