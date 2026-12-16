@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: ceramic
+  path: kb/materials/ceramic.yaml
+session:
+  id: 2026-12-16T164729Z-claude-code-eeab31
+  timestamp: '2026-12-16T16:47:29Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/oral-health-and-disease-ontologies/dentamech/pull/120
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - notes
+  summary: 'Point the issue #35 link at the repository''s new organization'
+  details: 'Replaced github.com/caufieldjh/dentamech/issues/35 with the oral-health-and-disease-ontologies
+    address in notes, as the review of PR #120 suggested and the maintainer asked. No claim, term or quote
+    changed.'

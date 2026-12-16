@@ -20,8 +20,8 @@ events:
     links were replaced in mkdocs.yml, the schemas'' see_also, registry/dentamech.md, the OHD term-request
     template and curation/source_queue.tsv. No workflow file names the owner, so none changed. Left as
     they were: the w3id.org/caufieldjh/dentamech schema ids and prefixes, because changing them renames
-    every minted record in the exports (that address returns 404 today); links in history records; and
-    one issue link in kb/materials/ceramic.yaml, which GitHub redirects. Still open: whether to rename
+    every minted record in the exports (that address returns 404 today), and links in history records.
+    The issue link in kb/materials/ceramic.yaml was updated after review of PR #120. Still open: whether to rename
     the w3id identifiers, and the close-fork-prs workflow, which fails to start because GitHub blocks
     pull_request_target on public repositories by default and this repository has no Actions policy allowing
     it.'
