@@ -14,7 +14,7 @@ description: >-
   DisMech evidence model.
 license: CC-BY-4.0
 see_also:
-  - https://github.com/caufieldjh/dentamech
+  - https://github.com/oral-health-and-disease-ontologies/dentamech
   - https://github.com/monarch-initiative/dismech
 
 imports:

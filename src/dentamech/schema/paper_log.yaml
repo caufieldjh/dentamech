@@ -27,8 +27,8 @@ description: >-
   record.
 license: CC-BY-4.0
 see_also:
-  - https://github.com/caufieldjh/dentamech/issues/43
-  - https://github.com/caufieldjh/dentamech/issues/73
+  - https://github.com/oral-health-and-disease-ontologies/dentamech/issues/43
+  - https://github.com/oral-health-and-disease-ontologies/dentamech/issues/73
 
 prefixes:
   linkml: https://w3id.org/linkml/

@@ -40,7 +40,7 @@ just docs-serve     # browse the documentation locally
 ```
 
 The documentation is published at
-https://caufieldjh.github.io/dentamech/.
+https://oral-health-and-disease-ontologies.github.io/dentamech/.
 
 ## Validation
 

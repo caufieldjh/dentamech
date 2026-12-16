@@ -1004,7 +1004,7 @@ notes: |-
 
   Regulatory. The material-level FDA device type is 872.6660 "Porcelain powder for clinical use" (product code EIH, Class II, 510(k)), and 872.3920 "Porcelain tooth" (ELL) is the downstream prefabricated-component device type that the regulation itself defines as being made of the 872.6660 material. 872.6660 has exactly one product code. The regulation's wording predates CAD/CAM and names only kaolin, felspar and quartz, but EIH is empirically the code modern ceramic blanks carry, which is why the products below, three verified 510(k) clearances, are all EIH. Two neighbouring device types are deliberately not recorded as this material's own status: the implant abutment device type, under which ceramic abutments clear but whose identification names no material, and the CAD/CAM system device type, which classifies the system rather than the ceramic. Their regulation numbers and product codes are not recorded because they have not been verified here.
 
-  Child entry. The FDA status of kb/materials/zirconia_polycrystalline_ceramic.yaml is tracked in https://github.com/caufieldjh/dentamech/issues/35.
+  Child entry. The FDA status of kb/materials/zirconia_polycrystalline_ceramic.yaml is tracked in https://github.com/oral-health-and-disease-ontologies/dentamech/issues/35.
 
   Standards. All six were read from their own FDA recognition detail pages rather than from the per-product-code query, so no row implies that the set is complete; the EIH recognition list is longer and includes furnace, investment and die-material standards that are not properties of the ceramic. One transition is worth knowing: the 45644 page states that recognition of ISO 6872 Fourth edition 2015-06-01 [Rec# 4-251] "will be superseded by recognition of ISO 6872 Fifth edition 2024-08 [Rec# 4-329]", with declarations of conformity to 4-251 accepted until December 20, 2026. The Fifth edition is therefore the one FDA recognises going forward; the standards row names ISO 6872 without an edition, as the schema's Standard class has no edition field.
 
@@ -1110,4 +1110,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Split the combined IPS e.max CAD / IPS e.max ZirCAD product into two entries, each carrying the shared K051705 clearance, so each name links to its own records in the product dictionary (#103); reworded the regulatory note''s count of products to count clearances.'
-updated_date: '2026-12-04'
+  - timestamp: '2026-12-16T16:47:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Pointed the issue #35 link in notes at the repository''s new organization, oral-health-and-disease-ontologies (PR #120).'
+updated_date: '2026-12-16'

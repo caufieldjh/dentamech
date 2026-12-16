@@ -39,8 +39,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/caufieldjh/dentamech"
-Repository = "https://github.com/caufieldjh/dentamech"
+Homepage = "https://github.com/oral-health-and-disease-ontologies/dentamech"
+Repository = "https://github.com/oral-health-and-disease-ontologies/dentamech"
 
 [build-system]
 requires = ["hatchling", "uv-dynamic-versioning>=0.8"]
