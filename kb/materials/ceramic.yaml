@@ -48,8 +48,8 @@ mappings:
     mapping_justification: semapv:UnspecifiedMatching
     notes: 'broadMatch: NCIt''s Dental Material covers every dental substance; ceramic is one kind.'
     evidence:
-      - reference: url:https://www.ebi.ac.uk/ols4/ontologies/ncit/classes?obo_id=NCIT:C42634
-        reference_title: NCI Thesaurus C42634 Dental Material (via OLS)
+      - reference: NCIT:C42634
+        reference_title: Dental Material
         supports: SUPPORT
         evidence_source: OTHER
         snippet: Substances that are used in the clinical practice of dentistry for the production of fillings, restorations, impressions, and prostheses.
@@ -605,7 +605,7 @@ clinical_performance:
     follow_up_years: 5
     population: 9434 all-ceramic and 4663 metal-ceramic single crowns, 67 studies (search to 2013)
     comparator: Metal-ceramic single crowns, 94.7%
-    description: The range covers only the crown types this review gave figures for. Feldspathic and silica-based crowns are excluded; they were significantly lower (p<0.001) but the abstract gives no figure for them, so the range understates the spread of the class. Retained deliberately alongside the 2026 review to record that the verdict on zirconia has moved. This round advised against zirconia as a primary option on the strength of technical complications; the later round, with monolithic designs in the pool, does not. Every figure in this row is as first published. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below. It revises the lower bound of this row. Excluding one outlier study raises the 5-year zirconia survival estimate to 93.8% (95% CI 90.3-96.1) and drops the annual failure rate from 1.84% to 1.28%. The gap to metal-ceramic then falls to 1.9% and stops being significant (p=0.174), which is the statistical basis of the zirconia recommendation quoted below. value is left at the figures the review published, because this row exists to record that earlier round as it stood; the corrected lower bound is 93.8, not 92.1. Two of its figures are transposed against the 2015 abstract, with identical confidence intervals on both sides, so they are the same estimates. zirconia 91.2 in the corrigendum against 92.1 in the abstract (both 82.8-95.6), and metal-ceramic 95.7 against 94.7 (both 94.1-96.9). The snippets below quote the abstract, so they keep the abstract's figures.
+    description: The range covers only the crown types this review gave figures for. Feldspathic and silica-based crowns are excluded; they were significantly lower (p<0.001) but the abstract gives no figure for them, so the range understates the spread of the class. Retained deliberately alongside the 2026 review to record that the verdict on zirconia has moved. This round advised against zirconia as a primary option on the strength of technical complications; the later round, with monolithic designs in the pool, does not. Every figure in this row is as first published. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below. It revises the lower bound of this row. Excluding one outlier study raises the 5-year zirconia survival estimate to 93.8% (95% CI 90.3-96.1). The gap to metal-ceramic then falls from 4.5% (p=0.055) to 1.9% (p=0.174); neither is significant at 0.05. The recommendation against zirconia quoted below rests on technical problems, which the corrigendum does not revisit. value is left at the figures the review published, because this row exists to record that earlier round as it stood; the corrected lower bound is 93.8, not 92.1. Two of its figures are transposed against the 2015 abstract, with identical confidence intervals on both sides, so they are the same estimates. zirconia 91.2 in the corrigendum against 92.1 in the abstract (both 82.8-95.6), and metal-ceramic 95.7 against 94.7 (both 94.1-96.9). The snippets below quote the abstract, so they keep the abstract's figures.
     evidence:
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
@@ -642,19 +642,19 @@ clinical_performance:
         supports: PARTIAL
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Zirconia-based SCs should not be considered as primary option due to their high incidence of technical problems.
-        explanation: The superseded recommendation, recorded so the change over time is visible. The corrigendum quoted below removes its statistical basis. With the ZrSiO4 outlier excluded, the zirconia deficit against metal-ceramic is 1.9% and does not reach significance.
-      - reference: url:https://iris.landsbokasafn.is/en/publications/corrigendum-to-all-ceramic-or-metal-ceramic-tooth-supported-fixed/
-        reference_title: 'Corrigendum to "All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)" [Dental Materials 31 (6) (2015) 603-623].'
+        explanation: The superseded recommendation, recorded so the change over time is visible. It rests on technical problems, which the corrigendum quoted below does not revisit; that corrects the survival estimate.
+      - reference: DOI:10.1016/j.dental.2016.09.032
+        reference_title: 'Corrigendum to “All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)” [Dental Materials 31 (6) (2015) 603–623]'
         supports: WRONG_STATEMENT
         evidence_source: SYSTEMATIC_REVIEW
-        snippet: 'When this outlier study is excluded from the analysis the annual failure rate of densely sintered zirconia crowns decreases from 1.84% to 1.28% and the estimated 5-year survival rates increases from 91.2% (95% C.I.: 82.8–95.6%) to 93.8% (95% C.I.: 90.3–96.1%).'
-        explanation: The authors' own correction of the figure this row's lower bound rests on. Cited by url because PubMed holds no abstract for the corrigendum (PMID:27726969), so a PMID citation could not be checked; the quote is verbatim from the publisher abstract on the cited page, en dashes included. The 91.2 here and the 92.1 in the abstract carry the same confidence interval and are the same estimate.
-      - reference: url:https://iris.landsbokasafn.is/en/publications/corrigendum-to-all-ceramic-or-metal-ceramic-tooth-supported-fixed/
-        reference_title: 'Corrigendum to "All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)" [Dental Materials 31 (6) (2015) 603-623].'
+        snippet: 'When this outlier study is excluded from the analysis ... the estimated 5-year survival rates increases from 91.2% (95% C.I.: 82.8–95.6%) to 93.8% (95% C.I.: 90.3–96.1%).'
+        explanation: The authors' own correction of the figure this row's lower bound rests on. Checked against the authors' accepted manuscript, because PubMed holds no abstract for the corrigendum (PMID:27726969). The estimate is for densely sintered zirconia crowns; the excluded study tested ZrSiO4 crowns. The 91.2 here and the 92.1 in the abstract carry the same confidence interval and are the same estimate.
+      - reference: DOI:10.1016/j.dental.2016.09.032
+        reference_title: 'Corrigendum to “All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)” [Dental Materials 31 (6) (2015) 603–623]'
         supports: WRONG_STATEMENT
         evidence_source: SYSTEMATIC_REVIEW
-        snippet: 'Comparing this to the 5-year survival rate of metal-ceramic crowns of a 95.7% (95% C.I.: 94.1–96.9%) the difference decreases to 1.9%. This difference does not reach statistical significance (p = 0.174).'
-        explanation: Withdraws the significant zirconia deficit that the recommendation above rests on. Both spaces around the equals sign are U+00A0 no-break spaces and the interval uses an en dash, as on the cited page; replacing them would break the verbatim match.
+        snippet: '5-year survival rate of metal-ceramic crowns of a 95.7% (95% C.I.: 94.1–96.9%) the difference decreases to 1.9%. This difference does not reach statistical significance (p = 0.174) ... the difference was 4.5% and the p-value was 0.055'
+        explanation: The survival gap between zirconia and metal-ceramic crowns, 1.9% without the outlier and 4.5% with it. Neither is significant at 0.05.
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
         supports: SUPPORT
@@ -1122,4 +1122,16 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Cited 1 MeSH scope note as MESH:<concept id> instead of a web page, so it is checked by machine (#36).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 1 page quote checkable by machine (#36): pointed ontology definitions to their term ids.'
+  - timestamp: '2026-12-16T20:00:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Cited the corrigendum to PMID:25842099 by DOI, checked against a local copy and signed (#36). Corrected the notes on it: the zirconia survival gap was 4.5% with p=0.055 before the correction, so it was never significant, and the recommendation against zirconia rests on technical problems, not survival.'
 updated_date: '2026-12-16'

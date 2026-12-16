@@ -96,12 +96,6 @@ def test_register_is_idempotent():
     assert refsources.CFRSource.can_handle("CFR:872.3275")
 
 
-def test_cfr_is_not_skipped():
-    config = (REPO_ROOT / ".linkml-reference-validator.yaml").read_text(encoding="utf-8")
-    skipped = re.search(r"skip_prefixes:\n((?:\s+- .+\n)+)", config).group(1)
-    assert "CFR" not in [line.strip()[2:] for line in skipped.splitlines()]
-
-
 def test_every_cited_section_is_cached():
     """CI checks CFR: quotes from the committed cache, so each cited section must be in it."""
     cited = set()
@@ -124,12 +118,6 @@ def test_iso_fetches_nothing():
 ])
 def test_iso_reference_form(ref, ok):
     assert refsources.ISOSource.can_handle(ref) is ok
-
-
-def test_iso_is_not_skipped():
-    config = (REPO_ROOT / ".linkml-reference-validator.yaml").read_text(encoding="utf-8")
-    skipped = re.search(r"skip_prefixes:\n((?:\s+- .+\n)+)", config).group(1)
-    assert "ISO" not in [line.strip()[2:] for line in skipped.splitlines()]
 
 
 ISO_TEXT = ("# Made-up standard\n\n"
@@ -283,11 +271,41 @@ VALIDATOR_CONFIG = yaml.safe_load(
     (REPO_ROOT / ".linkml-reference-validator.yaml").read_text(encoding="utf-8"))
 
 
-def test_configured_sources_are_declared_readable_and_not_skipped():
+def test_no_prefix_is_skipped():
+    """Every quote is checked by machine, whatever it cites (#36)."""
+    assert VALIDATOR_CONFIG["validation"]["skip_prefixes"] == []
+
+
+def test_every_cited_page_is_cached():
+    """CI checks quotes from the committed cache: some of these sites refuse automated readers.
+
+    Signed excerpts stand in for a source nobody can fetch.
+    """
+    prefixes = ("CELEX:", "url:", *(f"{prefix}:" for prefix in VALIDATOR_CONFIG["sources"]))
+
+    def quoted(node):
+        if isinstance(node, dict):
+            if node.get("snippet") and str(node.get("reference", "")).startswith(prefixes):
+                yield node["reference"]
+            node = list(node.values())
+        for child in node if isinstance(node, list) else ():
+            yield from quoted(child)
+
+    cited = {ref for path in (REPO_ROOT / "kb" / "materials").glob("*.yaml")
+             for ref in quoted(yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader))}
+    reference_id = re.compile(r"^reference_id: (.+)$", re.M)
+    held = {reference_id.search(p.read_text(encoding="utf-8")).group(1).strip("'\"")
+            for p in (REPO_ROOT / "references_cache").glob("*.md")}
+    held |= {yaml.safe_load(p.read_text(encoding="utf-8"))["reference_id"]
+             for p in (REPO_ROOT / "reference_excerpts").glob("*.yaml")}
+    assert cited
+    assert not sorted(cited - held), "not cached; run just fetch-reference"
+
+
+def test_configured_sources_are_declared_and_readable():
     prefixes = yaml.safe_load(SCHEMA_PATH.read_text(encoding="utf-8"))["prefixes"]
     for prefix in VALIDATOR_CONFIG["sources"]:
         assert prefix in prefixes, f"{prefix} has no URI in the schema"
-        assert prefix not in VALIDATOR_CONFIG["validation"]["skip_prefixes"]
         # The validator cannot split a prefix holding anything else (linkml/linkml-reference-validator#196).
         assert re.fullmatch(r"[A-Za-z_]+", prefix), prefix
 
@@ -302,6 +320,16 @@ def test_configured_sources_are_declared_readable_and_not_skipped():
                    "product_code": "OIV", "openfda": {"regulation_number": "872.3070"},
                    "decision_date": "2008-07-10", "decision_description": "Substantially Equivalent"}]},
      "Regulation number: 872.3070 Decision date: 2008-07-10", "Decision date: 2008-07-11"),
+    ("FDA_LISTING:3006444232+AND+ELZ",
+     {"results": [{"proprietary_name": ["A Crowns", "B Crowns"],
+                   "registration": {"name": "NUSMILE, LTD", "registration_number": "3006444232",
+                                    "owner_operator": {"official_correspondent": {"last_name": "Private"}}},
+                   "products": [{"product_code": "ELZ", "openfda": {"regulation_number": "872.3330"}}]}]},
+     "Product code: ELZ Regulation number: 872.3330 Proprietary names: A Crowns B Crowns", "Private"),
+    ("NCIT:C42634",
+     {"_embedded": {"terms": [{"label": "Dental Material",
+                              "description": ["Substances used in dentistry."]}]}},
+     "Substances used in dentistry.", "Substances used in surgery."),
     ("MESH:M0005841",
      {"label": {"@value": "Dental Alloys"}, "scopeNote": {"@value": "A mixture of metallic elements."}},
      "A mixture of metallic elements.", "A compound of metallic elements."),
@@ -323,3 +351,45 @@ def test_configured_json_sources_give_labelled_text(reference, payload, good, ba
     validator = SupportingTextValidator(ReferenceValidationConfig(cache_dir=tmp_path, rate_limit_delay=0))
     assert validator.validate(good, reference).is_valid
     assert not validator.validate(bad, reference).is_valid
+
+
+ACT = ("<html><body><p>L 137/1</p>"
+       "<p>REGULATION (EU) 2017/852 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL</p>"
+       "<p>of 17 May 2017</p><p>on mercury</p><p>(Text with EEA relevance)</p>"
+       "<p>THE EUROPEAN PARLIAMENT AND THE COUNCIL,</p><p>Article 10</p></body></html>")
+
+
+def _celex_response(monkeypatch, status=200, content_type="application/xhtml+xml;charset=UTF-8"):
+    seen = {}
+
+    class Response:
+        status_code = status
+        headers = {"content-type": content_type}
+        content = ACT.encode()
+
+    def get(url, **kwargs):
+        seen.update(kwargs["headers"], url=url)
+        return Response()
+
+    monkeypatch.setattr(refsources.requests, "get", get)
+    return seen
+
+
+def test_celex_asks_for_english_xhtml_and_titles_the_act(monkeypatch):
+    seen = _celex_response(monkeypatch)
+    content = refsources.CELEXSource().fetch("32017R0852", ReferenceValidationConfig())
+    assert seen == {"Accept": "application/xhtml+xml", "Accept-Language": "eng",
+                    "url": "http://publications.europa.eu/resource/celex/32017R0852"}
+    assert content.reference_id == "CELEX:32017R0852"
+    assert content.title == ("REGULATION (EU) 2017/852 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL "
+                             "of 17 May 2017 on mercury")
+    assert "Article 10" in content.content
+
+
+def test_celex_refuses_other_answers_and_other_ids(monkeypatch):
+    _celex_response(monkeypatch, content_type="application/rdf+xml")  # its catalogue record, not the act
+    assert refsources.CELEXSource().fetch("32017R0852", ReferenceValidationConfig()) is None
+    _celex_response(monkeypatch, status=404)
+    assert refsources.CELEXSource().fetch("32017R0852", ReferenceValidationConfig()) is None
+    _celex_response(monkeypatch)
+    assert refsources.CELEXSource().fetch("../x", ReferenceValidationConfig()) is None

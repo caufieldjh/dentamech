@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: ceramic
+  path: kb/materials/ceramic.yaml
+session:
+  id: 2026-12-16T200021Z-claude-code-4f3445
+  timestamp: '2026-12-16T20:00:21Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/oral-health-and-disease-ontologies/dentamech/issues/36
+events:
+- type: EDIT
+  outcome: changed
+  summary: Check the single-crown corrigendum against the paper and correct the notes on it
+  details: 'Cited the corrigendum to PMID:25842099 as DOI:10.1016/j.dental.2016.09.032 and signed two
+    quotes from the accepted manuscript, held locally. The paper gives the survival gap between zirconia
+    and metal-ceramic crowns as 4.5% (p=0.055) with the outlier study and 1.9% (p=0.174) without it, so
+    the notes were wrong to say the correction withdrew a significant deficit. They were also wrong to
+    rest the recommendation against zirconia on it: the review gives technical problems as the reason.'

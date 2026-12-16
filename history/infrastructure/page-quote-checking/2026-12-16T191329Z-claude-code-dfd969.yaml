@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: page-quote-checking
+  path: .linkml-reference-validator.yaml
+session:
+  id: 2026-12-16T191329Z-claude-code-dfd969
+  timestamp: '2026-12-16T19:13:29Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  issues:
+  - https://github.com/oral-health-and-disease-ontologies/dentamech/issues/36
+events:
+- type: EDIT
+  outcome: changed
+  summary: Check every quote from a web page or PDF by machine; skip no prefix
+  details: 'Added CELEX (EU acts, from the Publications Office), FDA_LISTING (openFDA), NCIT and CHEBI (OLS) as
+    sources and removed url from skip_prefixes. All 60 quotes still checked by people now pass: the FDA cement guidance
+    is cited as its PDF, FDA''s recognition of ISO 20795-1 as the Federal Register notice, the rest by identifier
+    or as the page itself. The gold foil quote leaves out one word that the scanned letter spells suitible. The
+    cache entries for two 510(k) PDFs and one FDA standards page were fetched by the validator earlier the same
+    day, before accessdata.fda.gov began refusing this machine. The last two quotes are from a corrigendum (DOI
+    10.1016/j.dental.2016.09.032) whose open copies refuse automated readers; a person saved the PDF, and the quotes
+    are signed from it. From the review of #123: cached the FDA record for OFW and stated which codes openFDA lists
+    under each regulation.'

@@ -48,6 +48,10 @@ prefixes:
   # A 510(k) premarket notification, by its K number.
   FDA_PMN: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=
   CFR: https://www.ecfr.gov/current/title-21/section-
+  # An EU legal act, by its CELEX number (src/dentamech/refsources.py).
+  CELEX: http://publications.europa.eu/resource/celex/
+  # A device listing: <registration number>+AND+<product code>.
+  FDA_LISTING: https://api.fda.gov/device/registrationlisting.json?search=
   # One prefix per ISO standard (src/dentamech/refsources.py, ISOSource). The
   # address is modelled on bioregistry's for ISO 15926
   # (http://standards.iso.org/iso/15926/part14/$1), not taken from a registry.
@@ -68,8 +72,10 @@ types:
       PMID:, PMC:, DOI:, or PPR: (Europe PMC preprints). A 21 CFR section is
       CFR:872.NNNN, an FDA product code FDA_PRODUCT_CODE:EBF, a 510(k)
       FDA_PMN:K093412, an ISO standard ISO.20795:1_2013_2, and a MeSH concept
-      MESH:M0005841. Anything else on the web, such as an FDA guidance
-      document or a 510(k) summary PDF, uses url:.
+      MESH:M0005841. An EU legal act is CELEX:32017R0852, an FDA device
+      listing FDA_LISTING:3006444232+AND+ELZ, and an ontology definition the
+      term's own id, NCIT:C42634 or CHEBI:34288. Anything else on the web, such
+      as an FDA guidance document or a 510(k) summary PDF, uses url:.
     base: str
     uri: xsd:string
 

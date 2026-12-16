@@ -1001,7 +1001,7 @@ regulatory_status:
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
     snippet: 'Product code: EBF Device name: Material, Tooth Shade, Resin Device class: 2 Regulation number: 872.3690 Submission type: 1'
-    explanation: Device name, class and regulation of product code EBF. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+    explanation: Device name, class and regulation of product code EBF. Submission type 1 is 510(k). A search by regulation number returns EBF and OFW only, and FDA names OFW a tray (FDA_PRODUCT_CODE:OFW). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 standards:
 - identifier: ISO 4049
   title: Dentistry - Polymer-based restorative materials
@@ -1106,4 +1106,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Cited 1 product-code quote as FDA_PRODUCT_CODE:<code> instead of a web page, so it is checked by machine (#36). Removed product code OFW: FDA names it Restorative Instrument And Component Tray, a convenience kit, not a composite (docs/regulatory.md).'
+- timestamp: '2026-12-16T19:12:02+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
 updated_date: '2026-12-16'

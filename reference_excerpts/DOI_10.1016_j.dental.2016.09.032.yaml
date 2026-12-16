@@ -1,0 +1,16 @@
+reference_id: DOI:10.1016/j.dental.2016.09.032
+title: 'Corrigendum to “All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)” [Dental Materials 31 (6) (2015) 603–623]'
+source_char_count: 3520
+excerpts:
+- text: '5-year survival rate of metal-ceramic crowns of a 95.7% (95% C.I.: 94.1–96.9%) the difference decreases to 1.9%. This difference does not reach statistical significance (p = 0.174) ... the difference was 4.5% and the p-value was 0.055'
+  verification:
+    method: local_full_text
+    source_sha256: e05aa4b81d514e4780c6a1a7ae7e4205d52968e82fdd0d3a2d90b833cd2378ee
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: 'When this outlier study is excluded from the analysis ... the estimated 5-year survival rates increases from 91.2% (95% C.I.: 82.8–95.6%) to 93.8% (95% C.I.: 90.3–96.1%).'
+  verification:
+    method: local_full_text
+    source_sha256: e05aa4b81d514e4780c6a1a7ae7e4205d52968e82fdd0d3a2d90b833cd2378ee
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'

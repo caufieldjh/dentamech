@@ -253,7 +253,7 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EBI Device name: Resin, Denture, Relining, Repairing, Rebasing Device class: 2 Regulation number: 872.3760 Submission type: 1'
-        explanation: Device name, class and regulation of product code EBI. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code EBI. Submission type 1 is 510(k). A search by regulation number returns EBI only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 standards:
   - identifier: ISO 20795-1:2013
     title: 'Dentistry — Base polymers — Part 1: Denture base polymers'
@@ -459,6 +459,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code> instead of a web page, so it is checked by machine (#36).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 1 page quote checkable by machine (#36): pointed FDA''s recognition of ISO 20795-1 to the Federal Register notice. Stated which product codes openFDA lists under each regulation, from the review of #123.'
 updated_date: '2026-12-16'
 evidence:
   - reference: ISO.20795:1_2013_2
@@ -467,9 +473,8 @@ evidence:
     evidence_source: STANDARD
     snippet: 'Type 1: Heat-polymerizable materials — Class 1: Powder and liquid — Class 2: Plastic cake — Type 2: Autopolymerizable materials — Class 1: Powder and liquid — Class 2: Powder and liquid for pour-type resins — Type 3: Thermoplastic blank or powder — Type 4: Light-activated materials — Type 5: Microwave cured materials'
     explanation: 'Clause 4, Classification, complete: the types and classes named in notes.'
-  - reference: url:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?start_search=1&regulationnumber=872.3760
-    reference_title: FDA Product Classification Database, regulation 872.3760
+  - reference: url:https://www.federalregister.gov/documents/full_text/html/2017/08/21/2017-17603.html
     supports: SUPPORT
     evidence_source: REGULATORY_DOCUMENT
-    snippet: '4-232 ISO 20795-1 Second edition 2013-03-01 Dentistry - Base polymers - Part 1: Denture base polymers'
-    explanation: 'FDA Product Classification Database, regulation 872.3760, Recognized Consensus Standards: the edition curated here and its recognition number. Read 2026-11-19.'
+    snippet: '4-232 | Dentistry—Base polymers—Part 1: Denture base polymers | ISO 20795-1 Second edition 2013-03-01.'
+    explanation: 'Federal Register of 2017-08-21, FDA''s list of newly recognized standards: the edition curated here and its recognition number. The notice dates the recognition; FDA''s classification page for 872.3760 still listed it when read on 2026-11-19.'

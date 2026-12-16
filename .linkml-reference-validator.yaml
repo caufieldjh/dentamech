@@ -42,15 +42,11 @@ validation:
   literal_bracket_patterns:
     - "^[A-Z]{2,}$"
     - "%"
-  # CFR: is checked: src/dentamech/refsources.py fetches the section from the
-  # eCFR renderer API. ISO.<number>: standards are checked against a local
-  # copy and signed, like closed papers; nothing is fetched (ISOSource in
-  # refsources.py). FDA_PRODUCT_CODE:, FDA_PMN: and MESH: are checked through
-  # the sources below. Other web pages, cited as url:, are still checked by
-  # people. See docs/regulatory.md and #36.
-  skip_prefixes:
-    - url
-    - URL
+  # No prefix is skipped: every quote is checked. CFR: and CELEX: are fetched,
+  # and ISO.<number>: is checked against signed excerpts, by
+  # src/dentamech/refsources.py. The prefixes under `sources` below come from
+  # JSON APIs. Any other page is cited as url:. See docs/regulatory.md.
+  skip_prefixes: []
 
 # Records read from official JSON APIs. Each `content` entry becomes a line of
 # the cached text, "Label: value", so a quote can carry the label. A prefix may
@@ -89,3 +85,29 @@ sources:
       title: "$.label['@value']"
       content:
         Scope note: "$.scopeNote['@value']"
+  # One listing of FDA's Establishment Registration and Device Listing, from
+  # openFDA: `<registration number>+AND+<product code>`. The full record names
+  # company officers and their telephone numbers, so only these fields are kept.
+  FDA_LISTING:
+    url_template: "https://api.fda.gov/device/registrationlisting.json?search={id}"
+    fields:
+      title: "$.results[0].registration.name"
+      content:
+        Establishment: "$.results[0].registration.name"
+        Registration number: "$.results[0].registration.registration_number"
+        Product code: "$.results[0].products[*].product_code"
+        Regulation number: "$.results[0].products[*].openfda.regulation_number"
+        Proprietary names: "$.results[0].proprietary_name"
+  # Ontology definitions, from EBI's Ontology Lookup Service.
+  NCIT:
+    url_template: "https://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms?obo_id=NCIT:{id}"
+    fields:
+      title: "$._embedded.terms[0].label"
+      content:
+        Definition: "$._embedded.terms[0].description[0]"
+  CHEBI:
+    url_template: "https://www.ebi.ac.uk/ols4/api/ontologies/chebi/terms?obo_id=CHEBI:{id}"
+    fields:
+      title: "$._embedded.terms[0].label"
+      content:
+        Definition: "$._embedded.terms[0].description[0]"

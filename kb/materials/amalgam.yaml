@@ -73,7 +73,7 @@ composition:
         snippet: a combination of elemental mercury, supplied as a liquid in bulk, sachet, or predosed capsule form, and amalgam alloy composed primarily of silver, tin, and copper
         explanation: The FDA identification paragraph names the two components and their forms.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Approximately half (50%) of dental amalgam is elemental mercury by weight. The chemical properties of elemental mercury allow it to react with and bind together the silver/copper/tin alloy particles to form an amalgam.
@@ -89,7 +89,6 @@ composition:
     proportion: 44.5% or 70% of the alloy powder in one cleared product line (two formulations)
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: a) Ag 44,5% Sn 30% Cu 25,5% ... b) Ag70% Sn18% Cu12%
@@ -111,7 +110,6 @@ composition:
     description: A primary element of the alloy powder.
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: a) Ag 44,5% Sn 30% Cu 25,5% ... b) Ag70% Sn18% Cu12%
@@ -133,7 +131,6 @@ composition:
     proportion: 25.5% or 12% of the alloy powder in the same product line
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: a) Ag 44,5% Sn 30% Cu 25,5% ... b) Ag70% Sn18% Cu12%
@@ -202,19 +199,16 @@ properties:
     conditions: 'Worldwork product line (K223182), admixed spherical and lathe-cut powder; manufacturer data. Acceptance limit as the submission prints it from ISO 24234 (edition not stated): > 100 MPa. One value is printed for nine trade names and both formulations; which was tested is not stated.'
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Compressive strength @ 1hr > 100 171 MPa
         explanation: Reported for the subject devices, next to the ISO 24234 acceptance limit. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Particle shape & size Admix - spherical and lathe cut
         explanation: Powder form of the subject devices. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Performance testing was completed in accordance to ISO 24234
@@ -227,19 +221,16 @@ properties:
     conditions: 'Worldwork product line (K223182), admixed spherical and lathe-cut powder; manufacturer data. Acceptance limit as the submission prints it from ISO 24234 (edition not stated): > 350 MPa. One value is printed for nine trade names and both formulations; which was tested is not stated.'
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Compressive strength @ 24hr > 350 443 MPa
         explanation: Reported for the subject devices, next to the ISO 24234 acceptance limit. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Particle shape & size Admix - spherical and lathe cut
         explanation: Powder form of the subject devices. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Performance testing was completed in accordance to ISO 24234
@@ -253,19 +244,16 @@ properties:
     description: 'OTHER: PropertyTypeEnum has no value for creep.'
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Creep Max. 2% 0.5%
         explanation: Reported for the subject devices, next to the ISO 24234 acceptance limit. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Particle shape & size Admix - spherical and lathe cut
         explanation: Powder form of the subject devices. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Performance testing was completed in accordance to ISO 24234
@@ -279,19 +267,16 @@ properties:
     description: 'OTHER: PropertyTypeEnum has no value for dimensional change.'
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Dimensional change −0,10 to ... 0.1 ... +0,15
         explanation: 'Subject value 0.1; the limit, −0,10 to +0,15, wraps over two lines of its table cell. The unit is inferred: the row prints % only for the predicate device. Read 2026-11-24.'
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Particle shape & size Admix - spherical and lathe cut
         explanation: Powder form of the subject devices. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Performance testing was completed in accordance to ISO 24234
@@ -303,13 +288,11 @@ properties:
     conditions: Worldwork product line (K223182); manufacturer data. One value is printed for nine trade names and both formulations; which was tested is not stated.
     evidence:
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Working times (minutes) Condense: 2.5 - 5'
         explanation: Time to condense, reported for the subject devices. Read 2026-11-24.
       - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-        reference_title: 510(k) Summary K223182, Worldwork S.R.L.
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Particle shape & size Admix - spherical and lathe cut
@@ -463,13 +446,13 @@ clinical_uses:
         snippet: For the present, amalgam should remain the material of choice for economic direct restoration of posterior teeth.
         explanation: 'Narrative review (2010): positions amalgam as the economic direct posterior restorative. It predates the phase-down measures under regulatory_status.'
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Useful in patients that have a high risk of tooth decay, for large tooth preparations, and where moisture makes it difficult for other materials such as resins to establish a bond to tooth.
         explanation: Situations in which FDA describes amalgam as useful. Read 2026-11-24.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: If you are allergic or otherwise sensitive to any of the metals in dental amalgam, you should not get amalgam fillings.
@@ -767,7 +750,7 @@ adverse_effects:
     description: Set amalgam releases low levels of mercury vapor, and urinary mercury was higher in children with amalgam than in children with composite. Two randomized trials in children found no significant neuropsychological differences over five and seven years, though one could not rule out very small IQ effects. A renal analysis of one found no difference in average kidney markers or in high tubular markers, but more microalbuminuria with amalgam, which its authors said may be random and should be tested further. The Cochrane review found some differences on certain measures but no consistent or clinically important harms, on very low certainty evidence.
     evidence:
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Releases low levels of mercury in the form of a vapor that can be inhaled and absorbed by the lungs.
@@ -1114,33 +1097,33 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EJJ Device name: Alloy, Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
-        explanation: Device name, class and regulation of product code EJJ. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code EJJ. Submission type 1 is 510(k). A search by regulation number returns EJJ, ELY and OIV only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: FDA_PRODUCT_CODE:ELY
         reference_title: Mercury
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: ELY Device name: Mercury Device class: 2 Regulation number: 872.3070 Submission type: 1'
-        explanation: Device name, class and regulation of product code ELY. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code ELY. Submission type 1 is 510(k). A search by regulation number returns EJJ, ELY and OIV only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: FDA_PRODUCT_CODE:OIV
         reference_title: Dental Amalgam
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: OIV Device name: Dental Amalgam Device class: 2 Regulation number: 872.3070 Submission type: 1'
-        explanation: Device name, class and regulation of product code OIV. Submission type 1 is 510(k). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+        explanation: Device name, class and regulation of product code OIV. Submission type 1 is 510(k). A search by regulation number returns EJJ, ELY and OIV only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'These high-risk populations include: Pregnant women and their developing fetuses; Women who are planning to become pregnant; Nursing women and their newborns and infants; Children, especially those younger than six years of age; People with pre-existing neurological disease; People with impaired kidney function; People with known heightened sensitivity (allergy) to mercury or other components (silver, copper, tin) of dental amalgam. If you fall into any of the greater risk groups listed above, the FDA strongly encourages the use of non-amalgam restorations (fillings)'
         explanation: The high-risk groups and the recommendation. Page dated 02/18/2021. Read 2026-11-24.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: if your dentist thinks these materials are appropriate for your affected tooth's structure and location, and if you have no history of allergic reaction or hypersensitivity to these materials
         explanation: The conditions FDA puts on that advice, continuing the same sentence. Read 2026-11-24.
       - reference: url:https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
-        reference_title: Dental Amalgam Fillings (FDA)
+        reference_title: Dental Amalgam Fillings | FDA
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: Intact amalgam fillings in any individual, including the sensitive groups such as pregnant/nursing mothers and children, should not be removed for the purpose of preventing any disease or health condition, unless considered medically necessary by a health care professional.
@@ -1161,38 +1144,38 @@ regulatory_status:
     source_url: https://eur-lex.europa.eu/eli/reg/2024/1849/oj/eng
     notes: Article 10(1) and (2), and Article 10(2a) and (7) as added by Regulation (EU) 2024/1849. An environmental regulation on mercury, not device law, so agency is OTHER rather than EU_MDR, and device_class is unset. Member States meeting its conditions could allow use until 30 June 2026. effective_date is that of the general restriction in Article 10(2a).
     evidence:
-      - reference: url:http://publications.europa.eu/resource/celex/32017R0852
-        reference_title: Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32017R0852
+        reference_title: 'REGULATION (EU) 2017/852 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 17 May 2017 on mercury, and repealing Regulation (EC) No 1102/2008'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: From 1 January 2019, dental amalgam shall only be used in pre-dosed encapsulated form.
         explanation: Article 10(1). Read 2026-11-24.
-      - reference: url:http://publications.europa.eu/resource/celex/32017R0852
-        reference_title: Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32017R0852
+        reference_title: 'REGULATION (EU) 2017/852 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 17 May 2017 on mercury, and repealing Regulation (EC) No 1102/2008'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: From 1 July 2018, dental amalgam shall not be used for dental treatment of deciduous teeth, of children under 15 years and of pregnant or breastfeeding women, except when deemed strictly necessary by the dental practitioner based on the specific medical needs of the patient.
         explanation: Article 10(2). Read 2026-11-24.
-      - reference: url:http://publications.europa.eu/resource/celex/32024R1849
-        reference_title: Regulation (EU) 2024/1849 amending Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32024R1849
+        reference_title: 'REGULATION (EU) 2024/1849 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 amending Regulation (EU) 2017/852 on mercury as regards dental amalgam and other mercury-added products subject to export, import and manufacturing restrictions'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: From 1 January 2025, dental amalgam shall not be used for dental treatment in the Union, except when deemed strictly necessary by the dental practitioner based on the specific medical needs of the patient.
         explanation: Article 10(2a). Read 2026-11-24.
-      - reference: url:http://publications.europa.eu/resource/celex/32024R1849
-        reference_title: Regulation (EU) 2024/1849 amending Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32024R1849
+        reference_title: 'REGULATION (EU) 2024/1849 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 amending Regulation (EU) 2017/852 on mercury as regards dental amalgam and other mercury-added products subject to export, import and manufacturing restrictions'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: From 1 January 2025, the export of dental amalgam shall be prohibited. From 1 July 2026, the import and manufacturing of dental amalgam shall be prohibited.
         explanation: Article 10(7). Read 2026-11-24.
-      - reference: url:http://publications.europa.eu/resource/celex/32024R1849
-        reference_title: Regulation (EU) 2024/1849 amending Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32024R1849
+        reference_title: 'REGULATION (EU) 2024/1849 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 amending Regulation (EU) 2017/852 on mercury as regards dental amalgam and other mercury-added products subject to export, import and manufacturing restrictions'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: the import and manufacturing of dental amalgam shall be allowed for specific medical needs
         explanation: Article 10(7), third subparagraph. Read 2026-11-24.
-      - reference: url:http://publications.europa.eu/resource/celex/32024R1849
-        reference_title: Regulation (EU) 2024/1849 amending Regulation (EU) 2017/852 on mercury
+      - reference: CELEX:32024R1849
+        reference_title: 'REGULATION (EU) 2024/1849 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024 amending Regulation (EU) 2017/852 on mercury as regards dental amalgam and other mercury-added products subject to export, import and manufacturing restrictions'
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: dental amalgam may be used for dental treatment until 30 June 2026
@@ -1228,7 +1211,6 @@ products:
             snippet: '510(k) number: K223182 Device name: Arial Dental, Mistral Dental Amalgam, World Work Dental Amalgam, BMS Non Gamma 2 Alloy, Flexi Alloy, Hi-S Alloy, WW Dental Amalgam, Hi - Mix, Non Gamma 2 Alloy Applicant: Worldwork S.R.L Product code: OIV Regulation number: 872.3070 Decision date: 2023-05-01 Decision: Substantially Equivalent'
             explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
           - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223182.pdf
-            reference_title: 510(k) Summary K223182, Worldwork S.R.L.
             supports: SUPPORT
             evidence_source: REGULATORY_DOCUMENT
             snippet: 'Indications for Use: Filling material as a treatment for dental caries'
@@ -2032,4 +2014,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Replaced 1 regulation-listing quote with 3 product-code quotes cited as FDA_PRODUCT_CODE:<code>; cited 3 510(k) quotes as FDA_PMN:<K number>, 1 MeSH scope note as MESH:<concept id> instead of web pages, so they are checked by machine (#36).
+  - timestamp: '2026-12-16T19:12:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Made 31 page quotes checkable by machine (#36): pointed titles to the pages'' own; the 510(k) PDF quotes to the PDF itself, which carries no title; EU regulations to their CELEX numbers. Stated which product codes openFDA lists under each regulation, from the review of #123.'
 updated_date: '2026-12-16'

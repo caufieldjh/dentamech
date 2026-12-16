@@ -59,6 +59,8 @@ CURIE_BASES = {
     "CFR": "https://www.ecfr.gov/current/title-21/section-",
     "FDA_PRODUCT_CODE": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm"
                         "?start_search=1&productcode=",
+    "FDA_LISTING": "https://api.fda.gov/device/registrationlisting.json?search=",
+    "CELEX": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:",
     "FDA_PMN": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=",
     # NLM's IRIs, and so the schema's prefix, are http; the page is linked over https.
     "MESH": "https://id.nlm.nih.gov/mesh/",

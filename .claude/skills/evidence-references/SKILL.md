@@ -19,8 +19,9 @@ code is `FDA_PRODUCT_CODE:EBF`, a 510(k) is `FDA_PMN:K223182`, and a MeSH
 concept's scope note is `MESH:M0005841`. Each is read from its official JSON
 API (`sources:` in `.linkml-reference-validator.yaml`) as labelled lines, such
 as `Device class: 2`; quote the lines with their labels. See
-`docs/regulatory.md`. The validator skips `url:`, so quotes from any other web
-page are still checked by people.
+`docs/regulatory.md`, which also covers device listings (`FDA_LISTING:`), EU
+acts (`CELEX:`) and ontology definitions (`NCIT:`, `CHEBI:`). Any other web
+page or PDF is cited as `url:` and checked the same way: no prefix is skipped.
 
 An ISO standard is cited as `ISO.<number>:<part>_<year>_<edition>`:
 `ISO.20795:1_2013_2` is ISO 20795-1:2013, second edition, and a standard
