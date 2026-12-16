@@ -198,7 +198,7 @@ regulatory_status:
   regulation_number: '872.3690'
   regulation_title: Tooth shade resin material
   device_class: CLASS_II
-  product_codes: [EBF, OFW]
+  product_codes: [EBF]
   pathways: [PREMARKET_NOTIFICATION_510K]
   identification: <paragraph (a), verbatim>
   approved_uses:
