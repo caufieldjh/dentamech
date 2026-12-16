@@ -67,7 +67,6 @@ workflows:
 - sweep
 - docs
 - comment-guard
-- close-fork-prs
 - pypi-publish
 - claude
 - review
