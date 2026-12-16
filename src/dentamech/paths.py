@@ -11,7 +11,7 @@ RECORD_NOUN = "dental material"
 # A record whose id has it names the same term in `record_term`.
 IDENTITY_PREFIX = "OHD"
 HAS_RECORD_TERM = bool(IDENTITY_PREFIX)
-REPO_URL = "https://github.com/caufieldjh/dentamech"
+REPO_URL = "https://github.com/oral-health-and-disease-ontologies/dentamech"
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 # Names the checkout explicitly; wins over the working directory.

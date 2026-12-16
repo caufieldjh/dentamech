@@ -30,7 +30,7 @@ dental material, and every record follows the same rules.
 
 ## Download
 
-- Records: the [repository](https://github.com/caufieldjh/dentamech/tree/main/kb/materials), or [downloads](downloads.md) in every format DentaMech exports.
+- Records: the [repository](https://github.com/oral-health-and-disease-ontologies/dentamech/tree/main/kb/materials), or [downloads](downloads.md) in every format DentaMech exports.
 - Schema: [dentamech.yaml](schema/dentamech.yaml) with its imports merged, and [JSON Schema](schema/dentamech.schema.json).
 
 ## What the checks do not check
@@ -42,8 +42,8 @@ DentaMech as a curated draft reviewed by people, not as an authority.
 ## Contribute and cite
 
 Issues and reviews are welcome on
-[GitHub](https://github.com/caufieldjh/dentamech). See
-[CONTRIBUTING.md](https://github.com/caufieldjh/dentamech/blob/main/CONTRIBUTING.md).
+[GitHub](https://github.com/oral-health-and-disease-ontologies/dentamech). See
+[CONTRIBUTING.md](https://github.com/oral-health-and-disease-ontologies/dentamech/blob/main/CONTRIBUTING.md).
 
 Records are released under CC-BY-4.0. Code is released under
 BSD-3-Clause.

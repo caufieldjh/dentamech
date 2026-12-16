@@ -6,7 +6,7 @@ and show the result to a person before filing. See SKILL.md beside this file.
 -->
 
 We would like to propose a new term for OHD. It came up while curating
-[DentaMech](https://github.com/caufieldjh/dentamech), a knowledge base of
+[DentaMech](https://github.com/oral-health-and-disease-ontologies/dentamech), a knowledge base of
 dental materials that is keyed to OHD terms where they exist.
 
 ## Proposed term
@@ -55,7 +55,7 @@ We found no existing term. Searched <YYYY-MM-DD>:
 
 ## In DentaMech
 
-- Record: [<name>](https://github.com/caufieldjh/dentamech/blob/main/kb/materials/<stem>.yaml), under the provisional id `<dentamech:uuid>`
+- Record: [<name>](https://github.com/oral-health-and-disease-ontologies/dentamech/blob/main/kb/materials/<stem>.yaml), under the provisional id `<dentamech:uuid>`
   <!-- Not merged yet? Link the pull request instead, and update this line once it merges. -->
 - <Note any proposals here that have no DentaMech record.>
 

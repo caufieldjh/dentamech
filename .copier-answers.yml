@@ -20,7 +20,7 @@ domains:
 extra_ontologies: []
 fleet_name: ''
 full_title: Dental Materials Knowledge Base
-github_org: caufieldjh
+github_org: oral-health-and-disease-ontologies
 github_user: caufieldjh
 identity_adapter: sqlite:obo:ohd
 identity_direct_only: false
