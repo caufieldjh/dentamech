@@ -18,4 +18,5 @@ events:
   details: 'Filled every section from PubMed abstracts, the open-access review OHD draws on (DOI:10.3390/ma16247541,
     signed excerpts), 21 CFR 872.6660 and the K241557 clearance for Cercon yo ML. A source is used here
     only when the layers differ in yttria, phase or strength. Not found: any clinical study reporting
-    survival, and a ChEBI term for yttrium oxide.'
+    survival, and a ChEBI term for yttrium oxide. An independent audit before the pull request added the
+    disagreement over which yttria grades make up Katana YML.'

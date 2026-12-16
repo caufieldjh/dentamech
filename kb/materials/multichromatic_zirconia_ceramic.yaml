@@ -334,7 +334,7 @@ clinical_performance:
   follow_up_years: 1.5
   population: Randomized trial; 16 laminates per group; modified USPHS criteria
   comparator: '16 lithium disilicate laminates: 100% Alpha'
-  description: All UTML veneers scored Alpha for retention at 12 and 18 months, with Bravo scores in 6.3% at 3 months and 18.7% at 6 months; differences from lithium disilicate were not significant. Restoration integrity, color match and marginal adaptation were Alpha throughout. The abstract gives a sample-size target of 13 veneers per group but 16 laminates made per group.
+  description: All UTML veneers scored Alpha for retention at 12 and 18 months, with Bravo scores in 6.3% at 3 months and 18.7% at 6 months; differences from lithium disilicate were not significant. Restoration integrity, color match and marginal adaptation were Alpha throughout. The abstract gives a sample-size target of 13 veneers per group but 16 laminates made per group. It names no manufacturer; UTML is the name of a Katana grade.
   evidence:
   - reference: PMID:42145158
     reference_title: 'Clinical Assessment of Teeth Restored with Ultra-translucent Multilayered Zirconia vs Lithium Disilicate Laminates-18-month Follow-up: A Randomized Controlled Trial.'
@@ -483,7 +483,7 @@ evidence:
   explanation: KATANA Zirconia Block, including STML, was tested to this standard.
 parents:
 - OHD:0001034
-notes: 'Scope. A paper is cited here when a source says the layers differ in pigment or shade and not in zirconia composition. Papers on materials with a yttria, phase or strength gradient belong on the Multilayered zirconia ceramic record. The word "multilayer" alone does not decide it, so it is not a synonym on either record. Studies that name only the product are assigned by how PMID:30853208, DOI:10.3390/ma16247541 and PMID:36078912 classify that product: PMID:42624766 and PMID:32799133 (Katana STML), PMID:42145158 (UTML, which the abstract does not tie to a manufacturer) and PMID:34344529 (Katana ML).
+notes: 'Scope. A paper is cited here when a source says the layers differ in pigment or shade and not in zirconia composition. Papers on materials with a yttria, phase or strength gradient belong on the Multilayered zirconia ceramic record. The word "multilayer" alone does not decide it, so it is not a synonym on either record. Studies that name only the product are assigned by how PMID:30853208, DOI:10.3390/ma16247541 and PMID:36078912 classify that product: PMID:42624766 and PMID:32799133 (Katana STML), PMID:42145158 (its abstract uses the grade name UTML, without a manufacturer; a trial that says only "ultratranslucent", DOI:10.1016/j.prosdent.2024.04.031, is deferred) and PMID:34344529 (Katana ML).
 
 
   Overlap. Katana ML, STML and UTML also belong to the 3Y, 4Y and 5Y zirconia records by yttria content; those records cover the grade, this one the pigment layering.
@@ -558,4 +558,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Curated from the stub to PROPOSED: description with quoted evidence, synonyms, composition, five clinical uses, eight properties, three clinical performance rows, three adverse effects, 21 CFR 872.6660 status, seven products (Katana STML with K190436), ISO 6872, scope notes separating it from multilayered zirconia, and five discussions.'
+- timestamp: '2026-12-16T22:01:29+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Added to the veneer trial on PR #126 that its abstract names no manufacturer.'
+- timestamp: '2026-12-16T22:03:44+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Review of PR #126: the scope notes now say why one veneer trial is cited and another is deferred.'
 updated_date: '2026-12-16'

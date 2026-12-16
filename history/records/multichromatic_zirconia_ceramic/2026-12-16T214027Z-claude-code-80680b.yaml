@@ -20,4 +20,6 @@ events:
     only when it, or a paper classifying the product, says the layers differ in pigment and not in yttria.
     Not settled: whether Katana STML is 4Y or 5Y, and whether translucency varies between layers; both
     are open discussions. Not found: survival on natural teeth beyond two years, and a ChEBI term for
-    yttrium oxide.'
+    yttrium oxide. An independent audit before the pull request added the disagreement over phase content
+    between Katana STML layers and the evidence that yttria made no significant mechanical difference
+    in a second set of grades.'
