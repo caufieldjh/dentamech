@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: polycrystalline_ceramic
+  path: kb/materials/polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-16T204117Z-claude-code-7080ec
+  timestamp: '2026-12-16T20:41:17Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Quote FDA's record for each product code
+  details: Added the openFDA product classification record as evidence for each FDA product code this
+    record listed without one. Its class, regulation number and submission type agree with the entry.
+    No other field changed.

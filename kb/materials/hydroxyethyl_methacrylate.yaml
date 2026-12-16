@@ -294,6 +294,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Class II.
         explanation: Classification paragraph (b)(2) for dental cement other than zinc oxide-eugenol.
+      - reference: FDA_PRODUCT_CODE:EMA
+        reference_title: Cement, Dental
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: EMA Device name: Cement, Dental Device class: 2 Regulation number: 872.3275 Submission type: 1'
+        explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). A search by regulation number returns EMA, EMB, MZW and NEA only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
 properties:
   - name: Tensile bond strength to dentine, HEMA and aldehyde mixtures
     property_type: BOND_STRENGTH
@@ -1008,4 +1014,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Made 2 page quotes checkable by machine (#36): pointed ontology definitions to their term ids. Stated which product codes openFDA lists under each regulation, from the review of #123.'
+  - timestamp: '2026-12-16T20:41:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from FDA_PRODUCT_CODE:EMA to regulatory_status[1].
 updated_date: '2026-12-16'
