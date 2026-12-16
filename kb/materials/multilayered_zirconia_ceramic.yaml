@@ -33,7 +33,6 @@ category: CERAMIC
 synonyms:
 - strength-gradient multilayer zirconia
 - strength-graded zirconia
-- polychromic multilayer zirconia of hybrid composition
 setting_mechanisms:
 - SINTERING
 - MILLING
@@ -58,7 +57,7 @@ composition:
   proportion: graded; highest in the enamel layer (3Y to 5Y, or 4Y to 5Y, depending on product)
   chemical:
     preferred_term: yttria
-  description: The component whose gradient defines the class. IPS e.max ZirCAD Prime runs from a 3Y bottom zone to a 5Y top zone, and IPS e.max ZirCAD MT Multi from 4Y to 5Y. The gradient is continuous in ZirCAD Prime and stepwise in Katana YML. Left unbound because ChEBI has no yttrium oxide term.
+  description: The component whose gradient defines the class. IPS e.max ZirCAD Prime runs from a 3Y bottom zone to a 5Y top zone, and IPS e.max ZirCAD MT Multi from 4Y to 5Y. The gradient is continuous in ZirCAD Prime and stepwise in Katana YML; sources disagree on the yttria range of Katana YML (see discussions). Left unbound because ChEBI has no yttrium oxide term.
   evidence:
   - reference: PMID:38555268
     reference_title: 'Color- and strength-graded zirconia: Strength, light transmission, and composition.'
@@ -184,7 +183,7 @@ properties:
     evidence_source: IN_VITRO
     snippet: Mean flexural strength varied between 467.5 ± 97.5 MPa (top layer, IPS e.max ZirCAD Prime) and 898.0 ± 188.5 MPa (bottom layer, Cercon ht ML) with significant (p ≤ 0.055) differences between the individual layers.
     explanation: Lowest and highest layer means. The abstract prints the threshold as p ≤ 0.055.
-- name: Flexural strength by layer against ISO 6872 (4Y/5Y materials)
+- name: Flexural strength by layer against ISO 6872 (four commercial materials)
   property_type: FLEXURAL_STRENGTH
   value: about 572 (lowest incisal layer mean) to 1143 (highest dentin layer mean)
   unit: MPa
@@ -460,11 +459,31 @@ notes: 'Scope. A paper is cited here when a source says the layers differ in ytt
   Terms. OHD procedure terms are the closest ceramic ones; OHD has none specific to zirconia.
 
 
-  Interfaces. PMID:36914432 found no weak link between layers here, while PMID:31727444, on the multichromatic record, found weaker specimens across layers. The materials and tests differ.
+  Interfaces. PMID:36914432 found no weak link between layers here, while PMID:31727444, on the multichromatic record, found weaker specimens across layers. The materials and tests differ, and the authors of PMID:31727444 warn that the short beams they used across layers may carry major errors.
 
 
   Quotes from DOI:10.3390/ma16247541 are from its open-access full text (CC BY 4.0) and are signed excerpts.'
 discussions:
+- discussion_id: katana-yml-yttria-range
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: What yttria grades make up Katana YML? PMID:36907821 found 5Y enamel layers and 3Y dentin layers by X-ray diffraction in five blanks, YML among them; PMID:42346691 calls it a 4Y/5Y material; PMID:41744915 describes its three materials, YML among them, as 4Y and 3Y/4Y.
+  rationale: The grades set the strength expected of each layer.
+  evidence:
+  - reference: PMID:36907821
+    reference_title: Microstructure, composition, and flexural strength of different layers within zirconia materials with strength gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: XRD indicated 5Y-TZP for enamel-layers, 3Y-TZP for dentine-layers
+    explanation: Measured, across five blanks including Katana YML.
+  - reference: PMID:42346691
+    reference_title: Flexural Strength and Clinical Classification of Different Layers in 4/5Y-PSZ Zirconia Materials.
+    supports: REFUTE
+    evidence_source: IN_VITRO
+    snippet: Multilayer 4Y/5Y-PSZ zirconia materials have been developed ... KA (Katana YML, Kuraray Noritake)
+    explanation: Called 4Y/5Y, without a measurement in the abstract.
 - discussion_id: multilayered-zirconia-clinical-survival
   kind: KNOWLEDGE_GAP
   status: OPEN
@@ -488,10 +507,10 @@ curation_history:
   model: claude-opus-5-5
   action: CREATE
   description: Converted from dentamech at cddf481, entry Multilayered_Zirconia_Ceramic.
-- timestamp: '2026-12-16T21:38:53+00:00'
+- timestamp: '2026-12-16T21:56:16+00:00'
   curator: claude-code
   llm_assisted: true
   model: claude-opus-5-5
   action: EDIT
-  description: 'Curated from the stub to PROPOSED: description with quoted evidence, synonyms, composition, four clinical uses, eight properties, two clinical performance rows, three adverse effects, 21 CFR 872.6660 status, eight products (Cercon yo ML with K241557), ISO 6872, scope notes separating it from multichromatic zirconia, and two discussions.'
+  description: 'Curated from the stub to PROPOSED: description with quoted evidence, synonyms, composition, four clinical uses, eight properties, two clinical performance rows, three adverse effects, 21 CFR 872.6660 status, eight products (Cercon yo ML with K241557), ISO 6872, scope notes separating it from multichromatic zirconia, and three discussions.'
 updated_date: '2026-12-16'

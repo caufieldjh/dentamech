@@ -15,8 +15,10 @@ events:
 - type: EDIT
   outcome: changed
   summary: Curated the stub to PROPOSED
-  details: 'Filled every section for Paradigm MZ100 and Shofu Block HC from PubMed abstracts, three open-access
-    papers (signed excerpts), 21 CFR 872.3690 and the K130841 clearance. Compositions repeat the manufacturer
-    and are marked OTHER. Left undone: ChEBI has no term for zirconium silicate or TEGDMA; no 510(k) was
-    found under the names MZ100 or Paradigm; the overlap with resin nano ceramic is an open discussion;
-    no clinical survival study of crowns names either block.'
+  details: 'Filled every section for Paradigm MZ100 and Shofu Block HC from PubMed abstracts, four open-access
+    papers (signed excerpts), 21 CFR 872.3690 and the K130841 clearance. Composition tables repeat the
+    manufacturer and are marked OTHER; the filler of Shofu Block HC is also backed by measurements (DOI:10.3390/ma14081986).
+    An independent audit before the pull request led to fixes on wear, crown fatigue and filler content.
+    Left undone: ChEBI has no term for zirconium silicate or TEGDMA; no 510(k) was found under the names
+    MZ100 or Paradigm; the overlap with resin nano ceramic is an open discussion; no clinical survival
+    study of crowns names either block.'
