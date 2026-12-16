@@ -1,22 +1,512 @@
 id: OHD:0001038
 name: Multichromatic zirconia ceramic
-description: A zirconia polycrystalline ceramic dental restoration material that contains additions of layers of different pigments to provide a graded shade between the cervical and the incisal portion of the restoration to mimic the natural tooth appearance.
+description: A yttria-stabilized zirconia ceramic built from layers with different pigments, which give a restoration a graded shade between its cervical and incisal portions. Within one material the layers have the same yttria content. This separates it from multilayered zirconia (OHD:0001039), whose layers differ in zirconia composition, although some companies sell both as "multilayer". In one system of three grades, strength was highest in the 3 mol% yttria grade and lowest in the 5 mol% grade.
+description_evidence:
+- reference: DOI:10.3390/ma16247541
+  reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Multichromatic zirconia was introduced in dentistry through the addition of layers with different pigments to provide a graded shade between the cervical and the incisal portion of the restoration to mimic the natural tooth appearance
+  explanation: Layers of different pigments and the cervical-to-incisal shade gradient. Narrative review, so marked OTHER; the OHD definition follows its wording.
+- reference: DOI:10.3390/ma16247541
+  reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: the microstructural analysis of multichromatic systems, commercially called “multilayer” by some companies, revealed the same yttrium content and cubic fractions in the different layers of each material. Pigment compositions were the only difference among the layers
+  explanation: Same yttria in every layer, and the commercial name "multilayer".
+- reference: DOI:10.3390/ma16247541
+  reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: Materials provided with a layered structure composed of different compositions of dental zirconias
+  explanation: How the same review describes multilayered zirconia, the sibling class.
+- reference: PMID:31727444
+  reference_title: Probing the interfacial strength of novel multi-layer zirconias.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: The Enamel and Dentin layers exhibited similar flexural strength for a given material class, with ML amassing the highest strength (800-900MPa) followed by STML (560-650MPa) and UTML (470-500MPa).
+  explanation: 'Strength order of the three grades: ML (3Y), STML (4Y), UTML (5Y).'
 record_term:
   id: OHD:0001038
   label: multichromatic zirconia ceramic dental restoration material
 category: CERAMIC
+synonyms:
+- color-gradient multilayer zirconia
+- color-graded zirconia
+- polychromatic multilayer zirconia of uniform composition
 setting_mechanisms:
-  - SINTERING
-  - MILLING
+- SINTERING
+- MILLING
+composition:
+- name: Zirconium dioxide
+  role: CRYSTALLINE_PHASE
+  chemical:
+    preferred_term: zirconia
+    term:
+      id: CHEBI:747200
+      label: zirconium dioxide
+  description: The same phase fractions in every layer; across grades, the cubic share rises with yttria. In the Katana system, cubic content was below 50 wt% in ML (3Y), about 65 wt% in STML (4Y) and about 75 wt% in UTML (5Y).
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Our findings revealed no major differences amongst layers, but the 3 materials were very distinct-UTML: 5Y-PSZ (5 mol% yttria-partially-stabilized zirconia) with ˜75 wt% cubic content ... STML: 4Y-PSZ with ˜65 wt% cubic content ... ML: 3Y-PSZ with <50 wt% cubic content'
+    explanation: Cubic content by X-ray diffraction, with no major difference among layers.
+- name: Yttrium oxide
+  role: STABILIZER
+  proportion: 3, 4 or 5 mol% depending on grade, the same in every layer
+  chemical:
+    preferred_term: yttria
+  description: 'Phase stabilizer. Grades at 3, 4 and 5 mol% are reported for Dima Mill Zirconia ML, VITA YZ/ST Multicolor and VITA YZ/XT Multicolor, and for Katana ML, STML and UTML. Sources disagree on Katana STML: 4Y in some, 5Y in others (see discussions). Left unbound because ChEBI has no yttrium oxide term.'
+  evidence:
+  - reference: PMID:37864371
+    reference_title: Microstructure, physical and mechanical properties of dental polychromic multilayer zirconia of uniform composition.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'three commercially available dental polychromatic multilayer zirconia materials of uniform composition: Dima Mill Zirconia ML, VITA YZ/ST Multicolor, and VITA YZ/XT Multicolor (with 3, 4, and 5 mol% Y2 O3 , respectively)'
+    explanation: Uniform composition through the layers, at three yttria levels.
+  - reference: DOI:10.3390/ma16247541
+    reference_title: A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: '(1) ML: multi-layered zirconia composed of 3Y-TZP; (2) STML: super-translucent multi-layered zirconia composed of 4Y-PSZ; and (3) UTML: ultra-translucent multi-layered zirconia composed of 5Y-PSZ'
+    explanation: The Katana grades, classed under multichromatic zirconia by the review.
+- name: Pigments
+  role: PIGMENT
+  proportion: differ in type and content from layer to layer
+  description: The only component that differs among the layers. Katana STML blocks have four graded shade layers and are declared to FDA as ZrO2, Y2O3 and pigments. The pigment compounds are not named in either source, so no term is bound.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For each multi-layered zirconia grades, the layers are only differed in pigment types and contents, which yield remarkably natural shade gradients.
+    explanation: Pigment type and content are what differ.
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: STML consists of 4 gradated shade layers
+    explanation: FDA 510(k) summary for KATANA Zirconia Block.
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Materials ZrO2+Y2O3+Pigments
+    explanation: Declared materials, same summary.
+clinical_uses:
+- name: Monolithic CAD/CAM crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: multichromatic zirconia crown
+    term:
+      id: OHD:0000155
+      label: ceramic crown restoration procedure
+  description: Katana STML crowns have been followed for at least 24 months. OHD has no zirconia-specific crown procedure.
+  evidence:
+  - reference: PMID:42624766
+    reference_title: Clinical performance of CAD/CAM-fabricated lithium-disilicate-based glass ceramic vs. multilayer zirconia crowns after a minimum observation period of two years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Patients who received a computer-aided design/computer-aided manufacturing (CAD/CAM)-fabricated lithium-disilicate-based glass ceramic (CEREC Tessera, Dentsply Sirona) or high translucent multilayer zirconia (Katana Zirconia STML, Kuraray Noritace Inc.) crown were examined after a minimum observation time of 24 months.
+    explanation: Clinical use of Katana STML crowns.
+- name: Bonded laminate veneers
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: multichromatic zirconia laminate veneer
+    term:
+      id: OHD:0000046
+      label: porcelain laminate veneer restoration procedure
+  description: Ultra-translucent multilayered (UTML) zirconia laminates, sandblasted, primed and bonded with light-cured resin cement on enamel preparations. The OHD term is the closest; it names porcelain.
+  evidence:
+  - reference: PMID:42145158
+    reference_title: 'Clinical Assessment of Teeth Restored with Ultra-translucent Multilayered Zirconia vs Lithium Disilicate Laminates-18-month Follow-up: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: In the intervention group, 16 laminates were fabricated from ultra-translucent multilayered (UTML) zirconia. ... All preparations were confined to the enamel with chamfer finish line and butt-joint incisal margins. Zirconia veneers were sandblasted and surface-treated with zirconia primer. ... Both groups were adhesively cemented to the tooth structure with light-cured resin cement.
+    explanation: Laminate veneers in a randomized trial, with the bonding steps.
+- name: Posterior implant-supported crowns and fixed dental prostheses
+  use_context: IMPLANT
+  description: Monolithic Katana ML restorations attached to titanium bases with angulated screw channels. The study pools single crowns with multiple-unit prostheses, so no single OHD procedure is bound.
+  evidence:
+  - reference: PMID:34344529
+    reference_title: 'Clinical performance of posterior monolithic zirconia implant-supported fixed dental prostheses with angulated screw channels: A 3-year prospective cohort study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Monolithic zirconia restorations (Katana ML) were milled, stained, and mechanically attached to a titanium base (NobelProcera ASC abutment). ... prosthetic type (single crown versus multiple-unit FDP)
+    explanation: Implant-supported use of Katana ML.
+- name: Anterior three-unit fixed dental prostheses
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: anterior three-unit zirconia fixed dental prosthesis
+    term:
+      id: OHD:0000313
+      label: fixed partial denture restoration procedure
+  description: Judged suitable from laboratory fracture loads after artificial aging; no clinical study was found.
+  evidence:
+  - reference: PMID:36078912
+    reference_title: Fracture Load and Fracture Patterns of Monolithic Three-Unit Anterior Fixed Dental Prostheses after In Vitro Artificial Aging-A Comparison between Color-Gradient and Strength-Gradient Multilayer Zirconia Materials with Varying Yttria Content.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Color-gradient multilayer zirconia materials and new strength-gradient zirconia materials with similar yttria levels in the basal layers show comparable mechanical properties and are suitable for anterior FDPs.
+    explanation: The authors' conclusion, from an in vitro study.
+- name: Inlays and onlays
+  use_context: INDIRECT_RESTORATION
+  description: A cleared indication for KATANA Zirconia Block, whose STML type is multichromatic; no clinical study of this use was found. The indication names inlays and onlays together, so neither OHD procedure is bound.
+  evidence:
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (frameworks, FCZ crowns, FCZ bridges (14Z L only), inlays, onlays and veneers).
+    explanation: Indications for use in the 510(k) summary. The device also covers the single-shade ST type.
+properties:
+- name: Flexural strength by grade and across layers (Katana)
+  property_type: FLEXURAL_STRENGTH
+  value: 800-900 (ML, 3Y); 560-650 (STML, 4Y); 470-500 (UTML, 5Y)
+  unit: MPa
+  test_method: Modified 4-point bending of enamel-layer and dentin-layer beams, aided by finite element analysis
+  conditions: In vitro; beams cut from 22 mm high CAD/CAM pucks
+  description: Enamel and dentin layers of the same grade had similar strength. Beams cut across the layers failed at a stress about 30% lower than single-layer beams, which the authors attribute to weak interfaces.
+  evidence:
+  - reference: PMID:31727444
+    reference_title: Probing the interfacial strength of novel multi-layer zirconias.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Enamel and Dentin layers exhibited similar flexural strength for a given material class, with ML amassing the highest strength (800-900MPa) followed by STML (560-650MPa) and UTML (470-500MPa).
+    explanation: Strength by grade; no layer difference.
+  - reference: PMID:31727444
+    reference_title: Probing the interfacial strength of novel multi-layer zirconias.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'The failure stress of the cross-sectional multi-layer beams was, however, ∼30% lower than that of their Enamel or Dentin layer counterparts, regardless of material tested. SIGNIFICANCE: The weakness of interfaces is a drawback in these materials.'
+    explanation: Weakness across the layer interfaces.
+- name: Flexural strength by layer (Katana HTML)
+  property_type: FLEXURAL_STRENGTH
+  value: 763 ± 56 (dentin); 816 ± 85 (transition); 791 ± 106 (translucent); 793 ± 102 (across all layers)
+  unit: MPa
+  test_method: Three-point bending
+  conditions: In vitro; bar-shaped specimens, n = 10 per group, fully sintered after cutting
+  description: No significant difference among layers. Unlike the Katana ML, STML and UTML beams above, specimens spanning all layers were not weaker.
+  evidence:
+  - reference: PMID:38571767
+    reference_title: 'Flexural Strength of Translucent Zirconia Materials Produced with Different Multilayer Technologies: An In Vitro Study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexural strength of the specimens from the individual layers of HTML zirconia material was not significantly different (P > 0.05) among the Dentin HTML (763 ± 56 MPa), Translucent HTML (791 ± 106 MPa), Transition HTML (816 ± 85 MPa), and Multilayered HTML (793 ± 102 MPa) groups. ... gradient shade technology and the same yttria content for each layer
+    explanation: Equal strength by layer in a shade-gradient material with one yttria content.
+- name: Fracture load of three-unit anterior prostheses by yttria level
+  property_type: OTHER
+  test_method: Fracture load test after chewing simulation (1.2 × 10^6 cycles, 50 N) and thermocycling (2 × 3000 cycles, 5-55 °C)
+  conditions: In vitro; monolithic three-unit anterior prostheses from Katana HTML, STML and UTML, with strength-gradient Katana YML
+  description: Raising the yttria level lowered fracture resistance by 42-57%. The high-strength shade-gradient grade (HTML) matched the strength-gradient material (YML).
+  evidence:
+  - reference: PMID:36078912
+    reference_title: Fracture Load and Fracture Patterns of Monolithic Three-Unit Anterior Fixed Dental Prostheses after In Vitro Artificial Aging-A Comparison between Color-Gradient and Strength-Gradient Multilayer Zirconia Materials with Varying Yttria Content.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: three different color-gradient zirconia multilayer materials with different yttria levels corresponding to varying strength and degrees of translucency grades (Katana HTML, STML, UTML, Kuraray) and one strength-gradient zirconia multilayer material (Katana YML, Kuraray) ... Fracture loads of the high strength color-gradient material HTML and the strength-gradient material YML were comparable after 5 years of aging (p = 0.645). Increasing yttria levels resulted in a decrease in fracture resistance of 42−57% (p < 0.05).
+    explanation: Materials, their gradient type, and the fracture-load result.
+- name: Translucency across layers
+  property_type: TRANSLUCENCY
+  test_method: Translucency measurement of individual layers (PMID:30853208); average transmittance, translucency parameter and contrast ratio (PMID:36614380); absolute light transmission by spectrophotometer (PMID:38555268)
+  conditions: In vitro; Katana grades
+  description: Studies disagree. One found similar translucency among layers; two found that Katana STML let more light through toward the enamel layer, which one of them put down to the pigment gradient. Across grades, STML and UTML were more translucent than ML.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The translucency was similar among layers, and also between UTML and STML, which were superior to ML.
+    explanation: No difference among layers; STML and UTML above ML.
+  - reference: PMID:36614380
+    reference_title: Optical Properties, Microstructure, and Phase Fraction of Multi-Layered Monolithic Zirconia with and without Yttria-Gradient.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In both zirconia types, translucency increased from the dentin to enamel layer ... The higher translucency from the dentin to enamel layer in Katana STML was caused by the pigmentation gradient
+    explanation: Translucency gradient in STML, attributed to pigment.
+  - reference: PMID:38555268
+    reference_title: 'Color- and strength-graded zirconia: Strength, light transmission, and composition.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The color-graded zirconia exhibited gradients in light transmission and differences in phase content in the 3 zones measured.
+    explanation: Light-transmission gradient in Katana STML, the color-graded material of this study.
+- name: Shade gradient and shade match between grades
+  property_type: OTHER
+  test_method: Dental spectrophotometer at the incisal, middle and cervical thirds; CIEDE2000 color difference
+  conditions: In vitro; polished 18 × 1.5 mm discs in shade A2, 12 per grade, from Katana UTML, STML and HTML
+  description: Each grade showed a significant incisal-to-cervical color gradient. Matching layers of different grades differed by less than 1.0 ΔE00, below the commonly accepted perceptibility threshold.
+  evidence:
+  - reference: PMID:42041679
+    reference_title: 'Layer-Matched A2 Shade Compatibility Across 3Y/4Y/5Y Multilayer Zirconia: CIEDE2000 Color Differences Correlated with Y(2)O(3) Content (EDS), Phase Constitution (XRD), and Grain Size (FE-SEM).'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A significant incisal-to-cervical gradient was observed within each grade (p < 0.001), whereas layer-matched inter-material differences were small (all ΔE00 < 1.0), i.e., below the commonly accepted perceptibility threshold.
+    explanation: Shade gradient within, and match between, grades.
+- name: Resistance to low-temperature degradation by grade
+  property_type: OTHER
+  test_method: Water aging at 120 °C for 12 h, then monoclinic phase content
+  conditions: In vitro; Katana ML, STML and UTML
+  description: Monoclinic content rose in the 3Y grade (ML); none was detected in the 4Y (STML) or 5Y (UTML) grade.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After water aging at 120 °C for 12 h, greater monoclinic content was found in ML. UTML and STML did not show detectable monoclinic phase.
+    explanation: Only the low-yttria grade degraded.
+- name: Two-body wear against enamel (Katana STML crowns)
+  property_type: WEAR_RESISTANCE
+  test_method: Chewing simulation with human enamel antagonists (1.2 × 10^6 cycles, 50 N, 5/55 °C); 3D matching of scans
+  conditions: In vitro; monolithic molar crowns, with lithium disilicate (IPS e.max CAD) as control
+  description: The zirconia crowns, Katana STML among them, lost no material, while lithium disilicate did. Wear of the enamel antagonists did not differ among materials.
+  evidence:
+  - reference: PMID:32799133
+    reference_title: Comparison between novel strength-gradient and color-gradient multilayered zirconia using conventional and high-speed sintering.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Zirconia materials showed no material loss, whereas the ELC showed the volumetric wear of 0.334 ± 0.34 mm3 and vertical wear of 0.155 ± 0.07 mm. Enamel antagonist wear ranged in the same values (p = 0.083-0.906).
+    explanation: 'Result for all zirconia groups: Katana STML block and disc, and the strength-gradient IPS e.max ZirCAD Prime.'
+clinical_performance:
+- name: Survival of Katana STML crowns at 2 years
+  measure_type: SURVIVAL_RATE
+  value: '100'
+  unit: '%'
+  follow_up_years: 2.0
+  population: 50 multilayer zirconia crowns (Katana STML) within a study of 100 crowns in 63 participants, examined after at least 24 months
+  comparator: '50 crowns of a lithium-disilicate-based glass ceramic (CEREC Tessera): 82.0% survival'
+  description: Survival was significantly higher than for the glass ceramic (p < 0.01). The abstract also reports two failed zirconia crowns over the whole observation, one endodontic and one lost retention, without dating them; the 2-year figure is the authors' Kaplan-Meier estimate. The abstract does not say how crowns were allocated.
+  evidence:
+  - reference: PMID:42624766
+    reference_title: Clinical performance of CAD/CAM-fabricated lithium-disilicate-based glass ceramic vs. multilayer zirconia crowns after a minimum observation period of two years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'One-hundred restorations (n = 50 lithium-disilicate-based glass ceramic, n = 50 multilayer zirconia) placed in 63 participants were included. Multilayer zirconia crowns presented significantly (p < 0.01) higher survival (2-year-survival: 100%, mAFR: 0.0%) and success rates (2-year-success: 100%, mAFR: 0.0%) compared to restorations made from lithium-disilicate-based glass ceramic (2-year-survival: 82.0%, mAFR: 9.4%; 2-year-success: 82.0%, mAFR: 9.4%).'
+    explanation: Kaplan-Meier survival and success at 2 years.
+  - reference: PMID:42624766
+    reference_title: Clinical performance of CAD/CAM-fabricated lithium-disilicate-based glass ceramic vs. multilayer zirconia crowns after a minimum observation period of two years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: '2 multilayer zirconia crowns failed (endodontic complication: n = 1, loose after loss of retention: n = 1)'
+    explanation: The two failures over the whole observation period.
+- name: Retention of UTML laminate veneers at 18 months
+  measure_type: RETENTION_RATE
+  value: 100% Alpha
+  follow_up_years: 1.5
+  population: Randomized trial; 16 laminates per group; modified USPHS criteria
+  comparator: '16 lithium disilicate laminates: 100% Alpha'
+  description: All UTML veneers scored Alpha for retention at 12 and 18 months, with Bravo scores in 6.3% at 3 months and 18.7% at 6 months; differences from lithium disilicate were not significant. Restoration integrity, color match and marginal adaptation were Alpha throughout. The abstract gives a sample-size target of 13 veneers per group but 16 laminates made per group.
+  evidence:
+  - reference: PMID:42145158
+    reference_title: 'Clinical Assessment of Teeth Restored with Ultra-translucent Multilayered Zirconia vs Lithium Disilicate Laminates-18-month Follow-up: A Randomized Controlled Trial.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 3 months, the lithium disilicate group maintained consistent Alpha scores (100%), while UTML zirconia showed a slight decrease with 93.7% Alpha and 6.3% Bravo scores, with no significant difference between groups (p = 0.31). At 6 months, the lithium disilicate group maintained consistent Alpha scores (100%), while UTML zirconia declined to 81.3% Alpha and 18.7% Bravo scores with an insignificant difference between groups (p = 0.069). Finally, after 12 and 18 months, both groups had identical 100% Alpha scores. Regarding restoration integrity, color matching, and marginal adaptation, both groups recorded Alpha scores throughout the entire follow-up intervals.
+    explanation: Retention and secondary outcomes over 18 months.
+- name: Survival of posterior implant-supported Katana ML restorations at 3 years
+  measure_type: SURVIVAL_RATE
+  value: '96'
+  unit: '%'
+  follow_up_years: 3.0
+  population: Prospective cohort; 37 participants with 51 implants; single crowns and multiple-unit prostheses pooled; median follow-up 30 months
+  description: The rate is for implants and restorations together. Two single-crown implants failed within 12 months of delivery. Screw loosening in 2 participants was the only mechanical complication.
+  evidence:
+  - reference: PMID:34344529
+    reference_title: 'Clinical performance of posterior monolithic zirconia implant-supported fixed dental prostheses with angulated screw channels: A 3-year prospective cohort study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 'Thirty-seven participants received 51 implants, and the median follow-up period was 30 months (interquartile range: 22-36). Two single-crown implants failed within the first 12 months of delivery. The implant and restoration survival rate was 96% at 36 months. Screw loosening was recorded in 2 study participants.'
+    explanation: Three-year survival and complications.
+adverse_effects:
+- name: Loss of retention and screw loosening
+  effect_category: MECHANICAL_FAILURE
+  description: 'Mechanical complications in the clinical studies: one of 50 Katana STML crowns came loose, and screws loosened in 2 of 37 participants with Katana ML implant restorations. No fracture of the zirconia is reported in either abstract.'
+  evidence:
+  - reference: PMID:42624766
+    reference_title: Clinical performance of CAD/CAM-fabricated lithium-disilicate-based glass ceramic vs. multilayer zirconia crowns after a minimum observation period of two years.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: '2 multilayer zirconia crowns failed (endodontic complication: n = 1, loose after loss of retention: n = 1)'
+    explanation: One crown lost retention.
+  - reference: PMID:34344529
+    reference_title: 'Clinical performance of posterior monolithic zirconia implant-supported fixed dental prostheses with angulated screw channels: A 3-year prospective cohort study.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Screw loosening in 2 situations was the only mechanical complication during the first 3 years of service.
+    explanation: Screw loosening with implant restorations.
+- name: Discoloration in coffee and chlorhexidine
+  effect_category: ESTHETIC
+  description: In vitro, color changed significantly after 21 days in coffee or 0.2% chlorhexidine rinse, most in the enamel layers. The study pools Katana STML with DD Cube One ML, whose gradient type the abstract does not state, and strength-gradient Katana YML.
+  evidence:
+  - reference: PMID:41744915
+    reference_title: Evaluation of the Color Stability of Multilayer Zirconia After Exposure to Staining Solutions and Artificial Aging.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Katana STML, DD Cube One ML, and Katana YML ... All specimens showed significant color differences in the T3 measurements after exposure to coffee and CHX, with the highest ΔE values in the enamel layers.
+    explanation: Pooled result for three multilayer materials, one of them known to be multichromatic.
+- name: Lower aging resistance from agglomerated pigments
+  effect_category: OTHER
+  description: How pigment is added matters. In two shades of Lava Esthetic, pigments formed agglomerates with less yttria; in shade A2, aging degradation occurred only inside them. Katana STML, without agglomerates, had higher translucency and flexural strength but lower mechanical reliability.
+  evidence:
+  - reference: PMID:39364790
+    reference_title: Coloring Multilayer Zirconia May Affect Its Optical and Mechanical Properties.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: Zr-AGG_A2 had the lowest aging resistance, with transformation degradation occurring exclusively within the pigment agglomerates. ... Zr-NoAGG had a significantly higher TP00, higher flexural strength, and lower mechanical reliability compared to both Zr-AGG_A2/BL zirconia.
+    explanation: Pigment agglomerates as the site of aging; comparison of Katana STML (Zr-NoAGG) with Lava Esthetic (Zr-AGG). The abstract calls the disks multilayer 5Y-PSZ and does not state that the layers differ only in pigment.
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.6660'
+  regulation_title: Porcelain powder for clinical use
+  device_class: CLASS_II
+  product_codes:
+  - EIH
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+  approved_uses:
+  - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+  notes: Material-level device type for dental ceramics including zirconia blanks (docs/regulatory.md). No regulation names multichromatic zirconia. KATANA Zirconia Block, whose STML type has graded shade layers, was cleared under it (K190436).
+  evidence:
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Porcelain powder for clinical use is a device ... intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers.
+    explanation: Identification paragraph (a); the full paragraph is in identification.
+  - reference: CFR:872.6660
+    reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: FDA_PRODUCT_CODE:EIH
+    reference_title: Powder, Porcelain
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+    explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+products:
+- name: Katana STML
+  synonyms:
+  - KATANA Zirconia Block STML
+  manufacturer: Kuraray Noritake
+  description: 'Super Translucent Multi-Layered zirconia with four graded shade layers. K190436 covers KATANA Zirconia Block in two types: STML, and the single-shade ST.'
+  submissions:
+  - agency: FDA
+    submission_number: K190436
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2019-05-23'
+    product_code: EIH
+    regulation_number: '872.6660'
+    indications_for_use: KATANA Zirconia Block is used for the fabrication of the ceramic restorations (frameworks, FCZ crowns, FCZ bridges (14Z L only), inlays, onlays and veneers).
+    source_url: https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+    evidence:
+    - reference: FDA_PMN:K190436
+      reference_title: KATANA Zirconia Block
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: '510(k) number: K190436 Device name: KATANA Zirconia Block Applicant: Kuraray Noritake Dental, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 2019-05-23 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
+    - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: (frameworks, FCZ crowns, FCZ bridges (14Z L only), inlays, onlays and veneers). ... STML consists of 4 gradated shade layers and ST ... is mono color.
+      explanation: Indications for use, and the two types covered, from the 510(k) summary.
+- name: Katana UTML
+  manufacturer: Kuraray Noritake
+  description: Ultra Translucent Multi-Layered zirconia, 5 mol% yttria; layers differ only in pigment (PMID:30853208). No 510(k) that names UTML was found.
+- name: Katana ML
+  manufacturer: Kuraray Noritake
+  description: Multi-Layered zirconia, 3 mol% yttria; layers differ only in pigment (PMID:30853208). No 510(k) that names ML was found.
+- name: Katana HTML
+  manufacturer: Kuraray Noritake
+  description: Shade-gradient zirconia, 3Y, with the same yttria content in each layer (PMID:38571767, PMID:42041679). No 510(k) that names HTML was found.
+- name: VITA YZ/ST Multicolor
+  description: Uniform-composition polychromatic multilayer zirconia, 4 mol% yttria (PMID:37864371). No 510(k) was looked up.
+- name: VITA YZ/XT Multicolor
+  description: Uniform-composition polychromatic multilayer zirconia, 5 mol% yttria (PMID:37864371). No 510(k) was looked up.
+- name: Dima Mill Zirconia ML
+  description: Uniform-composition polychromatic multilayer zirconia, 3 mol% yttria (PMID:37864371). No 510(k) was looked up.
+standards:
+- identifier: ISO 6872
+  title: Dentistry - Ceramic materials
+  organization: ISO
+evidence:
+- reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190436.pdf
+  supports: SUPPORT
+  evidence_source: REGULATORY_DOCUMENT
+  snippet: 'Physical and mechanical properties of the subject device were evaluated according to ISO 6872: 2015.'
+  explanation: KATANA Zirconia Block, including STML, was tested to this standard.
 parents:
-  - OHD:0001034
+- OHD:0001034
+notes: 'Scope. A paper is cited here when a source says the layers differ in pigment or shade and not in zirconia composition. Papers on materials with a yttria, phase or strength gradient belong on the Multilayered zirconia ceramic record. The word "multilayer" alone does not decide it, so it is not a synonym on either record. Studies that name only the product are assigned by how PMID:30853208, DOI:10.3390/ma16247541 and PMID:36078912 classify that product: PMID:42624766 and PMID:32799133 (Katana STML), PMID:42145158 (UTML, which the abstract does not tie to a manufacturer) and PMID:34344529 (Katana ML).
+
+
+  Overlap. Katana ML, STML and UTML also belong to the 3Y, 4Y and 5Y zirconia records by yttria content; those records cover the grade, this one the pigment layering.
+
+
+  Terms. OHD procedure terms are the closest ceramic ones; OHD has none specific to zirconia. No ChEBI term is bound for the pigments, which the sources do not name.
+
+
+  Quotes from DOI:10.3390/ma16247541 are from its open-access full text (CC BY 4.0) and are signed excerpts.'
+discussions:
+- discussion_id: katana-stml-yttria-content
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: Is Katana STML a 4Y or a 5Y zirconia? PMID:30853208, PMID:31727444 and PMID:42041679 call it 4Y; PMID:38555268 finds it consistent with a 5Y material throughout, and PMID:36614380 and PMID:39364790 call it 5 mol% yttria.
+  rationale: The grade sets the expected strength and translucency, and the product is listed on the 4Y-PSZ record.
+  evidence:
+  - reference: PMID:30853208
+    reference_title: 'New multi-layered zirconias: Composition, microstructure and translucency.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'STML: 4Y-PSZ with ˜65 wt% cubic content'
+    explanation: 4Y by X-ray fluorescence and diffraction.
+  - reference: PMID:38555268
+    reference_title: 'Color- and strength-graded zirconia: Strength, light transmission, and composition.'
+    supports: REFUTE
+    evidence_source: IN_VITRO
+    snippet: The performance and composition of the color graded material was consistent with it being a 5Y material throughout.
+    explanation: 5Y by X-ray fluorescence and diffraction.
+- discussion_id: translucency-between-shade-layers
+  kind: CONTROVERSY
+  status: OPEN
+  attaches_to:
+  - properties
+  prompt: Do pigment layers change translucency? PMID:30853208 found similar translucency among layers; PMID:36614380 and PMID:38555268 found a gradient in Katana STML.
+  rationale: The abstracts use different measures, which may explain the difference; the full methods would settle it.
+- discussion_id: multichromatic-long-term-survival
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: What is the survival of multichromatic zirconia restorations on teeth beyond about two years?
+  rationale: The tooth-supported studies found here report 18 months (veneers) and 2 years (crowns); the 3-year study is of implant restorations.
+- discussion_id: chebi-term-yttrium-oxide-multichromatic
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: ChEBI has no term for yttrium oxide (searched "yttrium oxide" and "yttria"); bind the stabilizer when one exists.
+  rationale: The same gap is open on the 3Y, 4Y and 5Y zirconia records.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Multichromatic_Zirconia_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Multichromatic_Zirconia_Ceramic.
+- timestamp: '2026-12-16T21:38:53+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: description with quoted evidence, synonyms, composition, five clinical uses, seven properties, three clinical performance rows, three adverse effects, 21 CFR 872.6660 status, seven products (Katana STML with K190436), ISO 6872, scope notes separating it from multilayered zirconia, and four discussions.'
+updated_date: '2026-12-16'

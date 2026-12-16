@@ -1,0 +1,16 @@
+reference_id: DOI:10.4317/jced.53014
+title: Mechanical properties and DIC analyses of CAD/CAM materials
+source_char_count: 14830
+excerpts:
+- text: It has a highly polymeric matrix reinforced with 85 wt% of ultrafine (0.6μm) zirconia-silica ceramic particles
+  verification:
+    method: local_full_text
+    source_sha256: ba83eca677066b962199777a06dfc2022183214b8d82d386c62fdc6c394ae8d6
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'
+- text: the composite resin CAD/CAM block has ultrafine zirconia-silica ceramics particles combined with the polymeric matrix bisGMA and TEGDMA as disclosed by the manufacturer
+  verification:
+    method: local_full_text
+    source_sha256: ba83eca677066b962199777a06dfc2022183214b8d82d386c62fdc6c394ae8d6
+    validator_version: 0.10.0
+    verified_at: '2026-12-16'

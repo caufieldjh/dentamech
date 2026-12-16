@@ -1,19 +1,604 @@
 id: OHD:0001050
 name: Resin matrix zirconia silica ceramic
-description: A resin matrix ceramic dental restoration material that contains zirconia or silica based ceramic filler, typically to improve esthetics, strength, and wear resistance.
+description: 'A resin matrix ceramic: an organic polymer matrix highly filled with ceramic particles, in this class zirconia-silica or silica-based ones. It is supplied as blocks that are milled by CAD/CAM into inlays, onlays and crowns. Paradigm MZ100 is described as 85 wt% ultrafine zirconia-silica particles in a bisGMA and TEGDMA matrix; Shofu Block HC as silica powder, fumed silica and zirconium silicate with UDMA and TEGDMA. Clinical evidence is small: one trial followed 40 Paradigm inlays for three years, and another followed Shofu Block HC onlays in 28 patients for 18 months.'
+description_evidence:
+- reference: PMID:25965634
+  reference_title: A new classification system for all-ceramic and ceramic-like restorative materials.
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)
+  explanation: What makes a resin-matrix ceramic, in the classification the OHD terms resemble. The abstract names no product or filler.
+- reference: DOI:10.4317/jced.53014
+  reference_title: Mechanical properties and DIC analyses of CAD/CAM materials
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: It has a highly polymeric matrix reinforced with 85 wt% of ultrafine (0.6μm) zirconia-silica ceramic particles
+  explanation: Filler fraction and kind for Paradigm MZ100, as stated in the methods; not measured there, so marked OTHER.
+- reference: DOI:10.4317/jced.53014
+  reference_title: Mechanical properties and DIC analyses of CAD/CAM materials
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: the composite resin CAD/CAM block has ultrafine zirconia-silica ceramics particles combined with the polymeric matrix bisGMA and TEGDMA as disclosed by the manufacturer
+  explanation: Matrix monomers of Paradigm MZ100, from the manufacturer.
+- reference: DOI:10.1186/s12903-025-06903-5
+  reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+  supports: SUPPORT
+  evidence_source: OTHER
+  snippet: SHOFU BLOCK HC ... Silica powder, Zirconium silicate, UDMA, TEGDMA, Micro fumed silica, Pigments and others
+  explanation: Composition of Shofu Block HC from the trial's materials table; not measured there.
+- reference: PMID:16383055
+  reference_title: The clinical performance of CAD/CAM-generated composite inlays.
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: 40 resin-based composite (Paradigm, 3M ESPE) inlays. ... at six months, one year, two years and three years
+  explanation: Forty Paradigm inlays, followed to three years.
+- reference: DOI:10.1186/s12903-025-06903-5
+  reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+  supports: SUPPORT
+  evidence_source: HUMAN_CLINICAL
+  snippet: A total of 28 participants were randomly assigned to two groups (n = 14) based on the cementation protocol. ... onlay fabrication (SHOFU Block HC, Shofu Dental Corporation), and cementation. Restorations were evaluated at baseline, 6, 12, and 18 months
+  explanation: Onlays in 28 patients, followed for 18 months.
+- reference: PMID:16473085
+  reference_title: Fracture load of composite resin and feldspathic all-ceramic CAD/CAM crowns.
+  supports: SUPPORT
+  evidence_source: IN_VITRO
+  snippet: 48 millable composite resin crowns (MZ100 Block) were fabricated using a CAD/CAM system (Cerec 3)
+  explanation: CAD/CAM milling of MZ100 blocks into crowns.
 record_term:
   id: OHD:0001050
   label: resin matrix zirconia silica ceramic dental restoration material
 category: CERAMIC
+setting_mechanisms:
+- MILLING
+composition:
+- name: Zirconia-silica particles (Paradigm MZ100)
+  role: FILLER
+  proportion: 85 wt% (Paradigm MZ100)
+  description: 'Ultrafine (0.6 µm) ceramic particles. Left unbound: ChEBI terms exist for zirconium dioxide and for silicon dioxide, but not for the combined particle.'
+  evidence:
+  - reference: DOI:10.4317/jced.53014
+    reference_title: Mechanical properties and DIC analyses of CAD/CAM materials
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: It has a highly polymeric matrix reinforced with 85 wt% of ultrafine (0.6μm) zirconia-silica ceramic particles
+    explanation: Filler kind, size and weight fraction; a description in the methods, not a measurement.
+- name: Silica (Shofu Block HC)
+  role: FILLER
+  proportion: 61 wt% (Shofu Block HC; see description)
+  chemical:
+    preferred_term: silica powder and micro fumed silica
+    term:
+      id: CHEBI:30563
+      label: silicon dioxide
+  description: Listed as silica powder and micro fumed silica. The source prints "61 wt%" before the list of fillers, so it may be the total filler and not silica alone. The fillers are X-ray amorphous.
+  evidence:
+  - reference: DOI:10.1155/2021/8828954
+    reference_title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Shofu block HC ... UDMA, TEGMA, 61 wt% silica powder, micro fumed silica, zirconium silicate
+    explanation: Composition table, compiled by the paper from earlier literature.
+  - reference: PMID:33921076
+    reference_title: Characterisation of the Filler Fraction in CAD/CAM Resin-Based Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The fillers in Shofu Block HC featured a sphericity of ≈0.8, while it was <0.7 in all other RBCs. All RBCs featured only X-ray amorphous phases.
+    explanation: Measured shape and amorphous state of the filler; the paper makes an exception for zircon crystals in Lava Ultimate.
+- name: Zirconium silicate (Shofu Block HC)
+  role: FILLER
+  description: Listed with the silica fillers; no separate proportion is given. ChEBI has no zirconium silicate term (searched "zirconium silicate" and "zircon"), so it is unbound.
+  evidence:
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: SHOFU BLOCK HC ... Silica powder, Zirconium silicate, UDMA, TEGDMA, Micro fumed silica, Pigments and others
+    explanation: Materials table of the trial.
+- name: Bis-GMA (Paradigm MZ100)
+  role: MATRIX
+  chemical:
+    preferred_term: bisGMA
+    term:
+      id: CHEBI:34580
+      label: Bisphenol A glycidylmethacrylate
+  description: One of the two monomers of the Paradigm MZ100 polymer matrix.
+  evidence:
+  - reference: DOI:10.4317/jced.53014
+    reference_title: Mechanical properties and DIC analyses of CAD/CAM materials
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: the composite resin CAD/CAM block has ultrafine zirconia-silica ceramics particles combined with the polymeric matrix bisGMA and TEGDMA as disclosed by the manufacturer
+    explanation: Manufacturer information reported by the paper.
+- name: Urethane dimethacrylate (Shofu Block HC)
+  role: MATRIX
+  chemical:
+    preferred_term: UDMA
+    term:
+      id: CHEBI:79946
+      label: Urethane dimethacrylate
+  description: One of the two monomers listed for Shofu Block HC.
+  evidence:
+  - reference: DOI:10.1155/2021/8828954
+    reference_title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Shofu block HC ... UDMA, TEGMA, 61 wt% silica powder, micro fumed silica, zirconium silicate
+    explanation: Composition table.
+- name: Triethylene glycol dimethacrylate
+  role: MATRIX
+  chemical:
+    preferred_term: TEGDMA
+  description: Matrix monomer of both blocks. Among five blocks extracted for three months, only Shofu Block HC released it. ChEBI has no term for it (searched by name), so it is unbound.
+  evidence:
+  - reference: DOI:10.4317/jced.53014
+    reference_title: Mechanical properties and DIC analyses of CAD/CAM materials
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: the composite resin CAD/CAM block has ultrafine zirconia-silica ceramics particles combined with the polymeric matrix bisGMA and TEGDMA as disclosed by the manufacturer
+    explanation: Paradigm MZ100 matrix.
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: TEGDMA after 3-m of immersion was only released from the SB group
+    explanation: Release from the Shofu block (SB) confirms the monomer is present.
+clinical_uses:
+- name: CAD/CAM inlays
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin-matrix ceramic inlay
+    term:
+      id: OHD:0000096
+      label: resin inlay restoration procedure
+  description: Paradigm inlays milled with CEREC 2 and bonded with a total-etch adhesive and a dual-cured resin cement. The resin term is bound, as on the resin nano ceramic record, because FDA clears these blocks as resin material.
+  evidence:
+  - reference: PMID:16383055
+    reference_title: The clinical performance of CAD/CAM-generated composite inlays.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: 40 resin-based composite (Paradigm, 3M ESPE) inlays. Both restorative materials were cemented with a total-etch technique using Single Bond dental adhesive (3M ESPE) and a dual-cured resin cement (RelyX ARC Adhesive Resin Cement, 3M ESPE).
+    explanation: Use and bonding in a three-year clinical study.
+- name: CAD/CAM onlays on lower molars
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin-matrix ceramic onlay
+    term:
+      id: OHD:0000169
+      label: resin onlay restoration procedure
+  anatomical_site:
+    preferred_term: lower molar
+    term:
+      id: UBERON:0003655
+      label: molar tooth
+  description: Shofu Block HC onlays on vital, broken-down lower molars.
+  evidence:
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: The onlays were fabricated using a milling machine (inLab MC X5, CEREC 3D, Dentsply Sirona) from hybrid ceramic blocks (SHOFU Block HC, Shofu Dental Corporation)
+    explanation: Milled onlays in a randomized trial.
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: participants aged 22–40 years with a vital, asymptomatic, broken-down lower molar
+    explanation: Tooth type.
+- name: Full crowns
+  use_context: INDIRECT_RESTORATION
+  procedure:
+    preferred_term: resin-matrix ceramic crown
+    term:
+      id: OHD:0000154
+      label: resin crown restoration procedure
+  description: A cleared indication for Shofu Block HC, for anterior and posterior teeth. Crowns of Paradigm MZ100 and Shofu Block HC have been tested in vitro; no clinical study was found.
+  evidence:
+  - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130841.pdf
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: For fabrication of inlays / onlays, laminate veneers, anterior and posterior full crown
+    explanation: Indications for use of Shofu Block HC, K130841. The scan breaks the sentence after "crown".
+  - reference: PMID:16473085
+    reference_title: Fracture load of composite resin and feldspathic all-ceramic CAD/CAM crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 48 millable composite resin crowns (MZ100 Block) were fabricated using a CAD/CAM system (Cerec 3)
+    explanation: Laboratory crowns of MZ100.
+- name: Posterior occlusal veneers
+  use_context: INDIRECT_RESTORATION
+  description: Thin bonded veneers (0.3-1.0 mm) tested in vitro on molars. OHD has no term for occlusal veneers.
+  evidence:
+  - reference: PMID:24636368
+    reference_title: Fracture strength of CAD/CAM composite and composite-ceramic occlusal veneers.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: CAD/CAM occlusal veneer restorations fabricated from either Paradigm MZ100 or Lava Ultimate blocks at minimal occlusal thicknesses of 0.3, 0.6, and 1.0mm
+    explanation: Laboratory use; no clinical study.
+properties:
+- name: Flexural strength (Paradigm)
+  property_type: FLEXURAL_STRENGTH
+  value: 145 ± 17
+  unit: MPa
+  test_method: Flexure test on bars, with fractography
+  conditions: In vitro; Paradigm (3M ESPE) resin composite
+  description: Fracture began at flaws of 35 to 100 µm with a different filler concentration from their surroundings.
+  evidence:
+  - reference: PMID:20304478
+    reference_title: Material properties and fractography of an indirect dental resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The flexure test mean strength+/-standard deviation was 145+/-17 MPa
+    explanation: Mean strength.
+  - reference: PMID:20304478
+    reference_title: Material properties and fractography of an indirect dental resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Fracture in the bar specimens initiated at equiaxed material flaws that had different filler concentrations that sometimes were accompanied by partial microcracks. Using the measured flaw sizes, which ranged from 35 to 100 microm in size
+    explanation: Origin of fracture.
+- name: Flexural strength (Shofu Block HC)
+  property_type: FLEXURAL_STRENGTH
+  value: 120.38 ± 6.54
+  unit: MPa
+  test_method: Three-point bending in accordance with ISO 6872:2015
+  conditions: In vitro; six CAD/CAM resin composite blocks compared
+  description: The lowest of the six blocks tested; the highest, Grandio Blocs, reached 186.02 MPa.
+  evidence:
+  - reference: DOI:10.1155/2021/8828954
+    reference_title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: HC | 120.38 (6.54) D | 8.26 (0.55) D
+    explanation: Mean (SD) strength, then modulus, of Shofu Block HC in the results table; shared letters mark groups that do not differ.
+  - reference: DOI:10.1155/2021/8828954
+    reference_title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The materials showed flexural strength ranging from 120.38 (HC) to 186.02 MPa (GR), flexural modulus from 8.26 (HC) to 16.95 GPa (GR)
+    explanation: Strength of Shofu Block HC (HC), the lowest.
+- name: Flexural modulus (Shofu Block HC)
+  property_type: ELASTIC_MODULUS
+  value: 8.26 ± 0.55
+  unit: GPa
+  test_method: Three-point bending in accordance with ISO 6872:2015
+  conditions: In vitro; six CAD/CAM resin composite blocks compared
+  description: The lowest of the six blocks tested.
+  evidence:
+  - reference: DOI:10.1155/2021/8828954
+    reference_title: 'Resin Composite Materials for Chairside CAD/CAM Restorations: A Comparison of Selected Mechanical Properties'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: flexural modulus from 8.26 (HC) to 16.95 GPa (GR)
+    explanation: Modulus of Shofu Block HC (HC).
+- name: Fracture toughness (Paradigm)
+  property_type: FRACTURE_TOUGHNESS
+  value: 1.1 ± 0.2
+  unit: MPa·m^0.5
+  test_method: Estimated from measured flaw sizes and stress intensity shape factors
+  conditions: In vitro; Paradigm (3M ESPE) resin composite
+  description: An estimate from fractography, not a direct toughness test.
+  evidence:
+  - reference: PMID:20304478
+    reference_title: Material properties and fractography of an indirect dental resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: fracture toughness was estimated to be 1.1+/-0.2 MPa m(1/2)
+    explanation: Estimated fracture toughness.
+- name: Knoop hardness (Paradigm)
+  property_type: HARDNESS
+  value: 0.99 ± 0.02
+  unit: GPa
+  test_method: Knoop indentation at increasing load; plateau value
+  conditions: In vitro; Paradigm (3M ESPE) resin composite
+  description: Hardness depended on the load and leveled off at this value.
+  evidence:
+  - reference: PMID:20304478
+    reference_title: Material properties and fractography of an indirect dental resin composite.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Knoop hardness was load dependent, with a plateau at 0.99+/-0.02 GPa.
+    explanation: Plateau hardness.
+- name: Wear and wear of opposing enamel (MZ100)
+  property_type: WEAR_RESISTANCE
+  test_method: Artificial wear simulator; 50,000 cycles at 50 N in distilled water against human enamel
+  conditions: In vitro; MZ100 against IPS Empress and other CAD/CAM ceramics
+  description: MZ100 lost more height than all the ceramics but wore the opposing enamel less than Empress and Vita Mark II.
+  evidence:
+  - reference: PMID:11862884
+    reference_title: Wear evaluation of MZ100 compared to ceramic CAD/CAM materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Regarding height loss, MZ100 exhibited a significantly higher wear than all ceramic materials. ... With MZ100, however, a significantly smaller amount of enamel wear was found when compared with Empress and Vita Mark II.
+    explanation: Material wear and enamel wear.
+- name: Machinability and marginal chipping (Paradigm MZ100)
+  property_type: OTHER
+  test_method: Brittleness index by Vickers hardness tester; percentage of marginal chipping of milled crowns
+  conditions: In vitro; CEREC-milled Paradigm MZ100, Vita Mark II, ProCAD and IPS e.max CAD
+  description: Paradigm MZ100 had the lowest brittleness index and the least marginal chipping of the four.
+  evidence:
+  - reference: PMID:17977638
+    reference_title: Brittleness index of machinable dental materials and its relation to the marginal chipping factor.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Paradigm MZ100 had the lowest BI and CF, while IPS e.max CAD demonstrated the highest BI and CF
+    explanation: Brittleness index (BI) and chipping factor (CF).
+- name: Fracture load of premolar crowns before and after fatigue (MZ100)
+  property_type: OTHER
+  value: 955.9 to 724.4 (RelyX ARC); 914.7 to 706.2 (GC Fuji CEM); 827.1 to 552.5 (zinc phosphate)
+  unit: N
+  test_method: Compressive load to fracture, without and with 600,000 masticatory and 3500 thermal cycles
+  conditions: In vitro; crowns on human maxillary premolars, n = 8 per subgroup
+  description: Cyclic loading lowered fracture load with every cement. The result did not depend on whether the crown was MZ100 or ceramic (Vita Mark II).
+  evidence:
+  - reference: PMID:16473085
+    reference_title: Fracture load of composite resin and feldspathic all-ceramic CAD/CAM crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'the crown material had no significant influence. Cyclic loading fatigue significantly decreased the mean fracture load of test groups independent of the 3 luting agents used: MZ100/ZP, 827.1 to 552.5 N; MZ100/FC, 914.7 to 706.2 N; MZ100/RX, 955.9 to 724.4 N'
+    explanation: Fracture loads by cement, before and after fatigue.
+- name: Fracture load of occlusal veneers (Paradigm MZ100)
+  property_type: OTHER
+  value: 1620 ± 433 (0.3 mm); 1830 ± 501 (0.6 mm); 2027 ± 704 (1.0 mm)
+  unit: N
+  test_method: Vertical compressive load to fracture
+  conditions: In vitro; bonded to maxillary molars
+  description: Thickness made no significant difference. Averaged over thicknesses, Lava Ultimate broke at a higher load (2111 ± 500 N against 1826 ± 564 N).
+  evidence:
+  - reference: PMID:24636368
+    reference_title: Fracture strength of CAD/CAM composite and composite-ceramic occlusal veneers.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The average maximum loads (N) at fracture for the Paradigm MZ100 groups were 1620 ± 433, 1830 ± 501, and 2027 ± 704 for the material thicknesses of 0.3, 0.6, and 1.0mm, respectively. ... no significant difference existed among the various restoration thicknesses in terms of fracture strength (P>0.05) ... The maximum load at fracture (N) for Lava Ultimate averaged over all thicknesses (2111 ± 500) was significantly higher than that of the Paradigm MZ100 (1826 ± 564).
+    explanation: Fracture load by thickness and against Lava Ultimate.
+- name: Monomer elution in ethanol/water (Shofu block)
+  property_type: BIOCOMPATIBILITY
+  value: '16.7'
+  unit: µg/mL
+  test_method: HPLC after 3 months in 75%/25% ethanol/water
+  conditions: In vitro; 5 × 5 × 4 mm specimens, n = 5
+  description: Total monomer release from the block the paper calls "Shofu Block". The authors place the amounts they detected below the estimated daily limit.
+  evidence:
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A total of 16.7 μg/ml of monomers from SB, 13.4 μg/ml of monomers from GR, 13.2 μg/ml of monomers from CS, and 6.7 μg/ml of monomers from LU were found after 3-m immersion.
+    explanation: Release from the Shofu block (SB) and the others.
+  - reference: PMID:32488490
+    reference_title: Do resin-based composite CAD/CAM blocks release monomers?
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the detected amount of monomer release is below the estimated daily limit
+    explanation: The authors' reading of the amounts.
+- name: Acid resistance (Paradigm MZ100)
+  property_type: OTHER
+  test_method: Vickers microhardness and surface roughness before and after 6 and 24 h in simulated gastric juice (pH 1.2)
+  conditions: In vitro; 14 specimens
+  description: Microhardness was unchanged by the acid. Roughness fell after 6 h and then held steady to 24 h.
+  evidence:
+  - reference: PMID:26682954
+    reference_title: Effects of Simulated Gastric Juice on CAD/CAM Resin Composites-Morphological and Mechanical Evaluations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: microhardness was not affected by the acidic challenge (p = 0.58). After 6 hours of acid exposure, a significant decrease in Ra and Rq was seen for Paradigm MZ100 when compared to the baseline (Ra p = 0.032; Rq p = 0.013) ... After 24 hours of acid exposure, while Paradigm MZ100 exhibited no additional changes in surface roughness (p ≥ 0.75)
+    explanation: Hardness and roughness after acid.
+clinical_performance:
+- name: Paradigm inlays over 3 years
+  measure_type: OTHER
+  value: 91.4% Alfa for color match
+  follow_up_years: 3.0
+  population: 40 Paradigm and 40 porcelain (Vita Mark II) CEREC 2 inlays; modified US Public Health Service criteria
+  comparator: 'Vita Mark II porcelain inlays: 58.8% Alfa for color match'
+  description: Color match was significantly better than for porcelain at three years. Margin adaptation did not differ, and no sensitivity was reported. The authors conclude that the two performed equally well; the abstract gives no survival rate.
+  evidence:
+  - reference: PMID:16383055
+    reference_title: The clinical performance of CAD/CAM-generated composite inlays.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: No sensitivity was reported for either material at any recall period. There was no significant difference between the two materials relative to margin adaptation at three years. ... with 91.4 percent of the resin-based composite inlays and 58.8 percent of the porcelain inlays rated Alfa.
+    explanation: Three-year outcomes.
+  - reference: PMID:16383055
+    reference_title: The clinical performance of CAD/CAM-generated composite inlays.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Resin-based composite CAD/CAM inlays performed as well as porcelain CAD/CAM inlays after three years of clinical service.
+    explanation: The authors' conclusion.
+- name: Shofu Block HC onlays at 18 months
+  measure_type: OTHER
+  value: no failed restorations
+  follow_up_years: 1.5
+  population: Randomized trial of two cements; 28 participants, 14 per group, all followed to 18 months; modified USPHS criteria
+  comparator: Injectable resin composite against dual-cure resin cement, both under Shofu Block HC onlays
+  description: No restoration failed (Charlie score) with either cement. The trial compares cements, not onlay materials, so it has no comparator for Shofu Block HC itself. Its Kaplan-Meier analysis counts any drop below Alpha as an event, so its significant group difference (P = 0.029) is not a difference in failures.
+  evidence:
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: All 28 participants completed the 18-month follow-up
+    explanation: Complete follow-up.
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: no restorations failed (Charlie score) in either group over the 18-month follow-up period
+    explanation: No failures.
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: with downgrades in USPHS scores (from Alpha to Bravo or Charlie) defined as events
+    explanation: How the survival analysis defines an event.
+adverse_effects:
+- name: Marginal discoloration of onlays
+  effect_category: ESTHETIC
+  frequency: At 18 months, 42.86% below Alpha with dual-cure resin cement and 7.14% with injectable resin composite (from 57.14% and 92.86% Alpha)
+  description: In the Shofu Block HC onlay trial, margins discolored more with the dual-cure resin cement. The effect belongs to the cement margin, not shown to come from the block.
+  evidence:
+  - reference: DOI:10.1186/s12903-025-06903-5
+    reference_title: 'Clinical performance of indirect hybrid ceramic onlay restorations cemented with injectable resin composite versus dual-cure resin cement: an 18-month randomized clinical trial'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: At 18 months, 92.86% of restorations in the injectable resin composite group received an Alpha score (clinically excellent) for marginal discoloration, compared to 57.14% in the dual-cure resin cement group
+    explanation: Alpha scores for marginal discoloration; the frequency is their complement.
+- name: Crown fracture at higher loads (Shofu HC)
+  effect_category: MECHANICAL_FAILURE
+  description: In laboratory fatigue tests of implant-supported molar crowns, Shofu HC was the least reliable of four resin-matrix ceramics at 300 N and 500 N, significantly so at 500 N, and fell to 12% reliability at 800 N. Single-load fracture of molar crowns was also lower than for Cerasmart and Katana Avencia.
+  evidence:
+  - reference: PMID:33483102
+    reference_title: 'Survival of implant-supported resin-matrix ceramic crowns: In silico and fatigue analyses.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Shofu HC presented lower reliability at 300 N (79%) and 500 N (59%) than other systems (>90%), statistically different at 500 N. Enamic (57%) exhibited a significant reduction in the probability of survival at 800 N, significantly lower than Shofu Hard and Cerasmart; however, higher than Shofu HC (12%).
+    explanation: Reliability at three loads.
+  - reference: PMID:30049596
+    reference_title: Fatigue behavior and crack initiation of CAD/CAM resin composite molar crowns.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Fracture loads of CS and KA (3784±144N and 3915±313N) were significantly greater than that of HC (2767±227N) (p<0.05).
+    explanation: Single-load fracture, Shofu Block HC (HC).
+- name: Staining by coffee, tea and red wine (Paradigm MZ100)
+  effect_category: ESTHETIC
+  description: In vitro, all four composites tested discolored significantly over four weeks. The two CAD/CAM blocks, Paradigm MZ100 and Lava Ultimate, were less color-stable than two laboratory-processed composites.
+  evidence:
+  - reference: PMID:24746713
+    reference_title: Colour stainability of indirect CAD-CAM processed composites vs. conventionally laboratory processed composites after immersion in staining solutions.
+    supports: PARTIAL
+    evidence_source: IN_VITRO
+    snippet: All materials showed significant discoloration (p<0.01) when compared to control group. ... Indirect laboratory-processed resin composites showed the highest colour stability compared with CAD/CAM resin blocks.
+    explanation: Result pooled over Paradigm MZ100 and Lava Ultimate.
+- name: Softening after toothbrushing and water storage (Paradigm MZ100)
+  effect_category: OTHER
+  description: In vitro, six months of water storage with periodic toothbrushing generally lowered hardness and indentation modulus. The abstract reports it for Paradigm MZ100 together with Lava Ultimate and Ambarino High-Class.
+  evidence:
+  - reference: PMID:27836147
+    reference_title: Effect of artificial toothbrushing and water storage on the surface roughness and micromechanical properties of tooth-colored CAD-CAM materials.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Artificial toothbrushing and storage generally resulted in a decrease in VHN and EIT for Paradigm MZ100, Lava Ultimate, and Ambarino High-Class but not for Vita Enamic and Vitablocs Mark II.
+    explanation: Loss of Vickers hardness (VHN) and indentation modulus (EIT).
+regulatory_status:
+- agency: FDA
+  status: CLEARED
+  regulation_number: '872.3690'
+  regulation_title: Tooth shade resin material
+  device_class: CLASS_II
+  product_codes:
+  - EBF
+  pathways:
+  - PREMARKET_NOTIFICATION_510K
+  identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+  approved_uses:
+  - name: Restoration of carious lesions or structural defects in teeth
+    use_context: INDIRECT_RESTORATION
+  source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+  notes: OHD places this material in the ceramic branch, but FDA cleared Shofu Block HC (K130841) as a tooth shade resin material, product code EBF. The K130841 clearance letter lists a second code, EBG, which openFDA does not show for that record; it is not recorded here as a code for the material. The other code under 872.3690, OFW, is a tray (docs/regulatory.md).
+  evidence:
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    explanation: Identification paragraph (a), verbatim from cached eCFR text.
+  - reference: CFR:872.3690
+    reference_title: 21 CFR 872.3690 Tooth shade resin material
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: (b) Classification. Class II.
+    explanation: Classification paragraph (b), Class II with no 510(k) exemption.
+  - reference: FDA_PRODUCT_CODE:EBF
+    reference_title: Material, Tooth Shade, Resin
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Product code: EBF Device name: Material, Tooth Shade, Resin Device class: 2 Regulation number: 872.3690 Submission type: 1'
+    explanation: Device name, class and regulation of product code EBF. Submission type 1 is 510(k). A search by regulation number returns EBF and OFW only, and FDA names OFW a tray (FDA_PRODUCT_CODE:OFW). Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+products:
+- name: Paradigm MZ100
+  synonyms:
+  - MZ100
+  - MZ100 Block
+  manufacturer: 3M ESPE
+  description: CAD/CAM block described as having 85 wt% zirconia-silica filler (DOI:10.4317/jced.53014). openFDA returned no 510(k) under the names MZ100 or Paradigm.
+- name: Shofu Block HC
+  synonyms:
+  - SHOFU BLOCK HC
+  - Shofu HC
+  manufacturer: Shofu Dental Corporation
+  description: CAD/CAM block with silica, fumed silica and zirconium silicate in a UDMA and TEGDMA matrix. Shofu Block HC Hard (K200470) is a different product and is not covered here.
+  submissions:
+  - agency: FDA
+    submission_number: K130841
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2013-09-11'
+    product_code: EBF
+    regulation_number: '872.3690'
+    indications_for_use: For fabrication of inlays / onlays, laminate veneers, anterior and posterior full crown restorations, and implant crowns and bridges by dental labs and manufacturers using a dental CAD/CAM system.
+    source_url: https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130841.pdf
+    evidence:
+    - reference: FDA_PMN:K130841
+      reference_title: SHOFU BLOCK HC
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: '510(k) number: K130841 Device name: SHOFU BLOCK HC Applicant: Shofu Dental Corporation Product code: EBF Regulation number: 872.3690 Decision date: 2013-09-11 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
+    - reference: url:https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130841.pdf
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: 'Product Code: EBF, EBG ... For fabrication of inlays / onlays, laminate veneers, anterior and posterior full crown ... restorations, and implant crowns and bridges by dental labs and manufacturers ... using a dental CAD/CAM system.'
+      explanation: 'The clearance letter: two product codes, where openFDA shows EBF only, and the indications for use.'
 parents:
-  - OHD:0001047
+- OHD:0001047
+notes: 'Membership. OHD defines this class by a zirconia or silica based ceramic filler. Paradigm MZ100 is placed here for its zirconia-silica filler and Shofu Block HC for its silica and zirconium silicate fillers. The papers state these compositions from the manufacturer or earlier literature; none of them measured them.
+
+
+  Overlap with Resin nano ceramic (OHD:0001048). Lava Ultimate and Cerasmart are recorded there, although Lava Ultimate also contains zirconia and silica; OHD separates the classes by nano-sized filler. Results that pool MZ100 with Lava Ultimate are marked PARTIAL.
+
+
+  Names. PMID:16383055 and PMID:20304478 say only "Paradigm" from 3M ESPE and call it a resin composite. They are read as the MZ100 block; neither abstract gives the full product name. Many papers call these materials resin composites, not ceramics.
+
+
+  Not used. DOI:10.4317/jced.53014 prints its fracture toughness for Paradigm MZ100 (1.87) in "Pa√m", an evident unit error, so the value is not recorded.
+
+
+  Terms. OHD:0000096, OHD:0000169 and OHD:0000154 are the resin inlay, onlay and crown procedures, bound as on the resin nano ceramic record.
+
+
+  Quotes cited as DOI: are from open-access full text (CC BY) and are signed excerpts.'
+discussions:
+- discussion_id: zirconia-silica-filler-measured
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - composition
+  prompt: Has the filler of Paradigm MZ100 or Shofu Block HC been measured, with weight fraction and oxide composition? The sources here repeat the manufacturer, and the 61 wt% for Shofu Block HC may be total filler or silica alone.
+  rationale: Membership in this OHD class rests on the filler.
+- discussion_id: boundary-with-resin-nano-ceramic
+  kind: CURATION_TODO
+  status: OPEN
+  attaches_to:
+  - description
+  prompt: Ask OHD how to separate resin matrix zirconia silica ceramic from resin nano ceramic. Lava Ultimate has zirconia and silica filler too. Also check the definition's claim that the filler is there "typically to improve esthetics, strength, and wear resistance", which no source read here supports, so it was left out of the description.
+  rationale: The two sibling definitions overlap as written.
+- discussion_id: resin-zirconia-silica-crown-survival
+  kind: KNOWLEDGE_GAP
+  status: OPEN
+  attaches_to:
+  - clinical_performance
+  prompt: What is the clinical survival of crowns milled from Paradigm MZ100 or Shofu Block HC? Only laboratory studies of crowns were found, though crowns are a cleared indication.
+  rationale: The 3-year crown trial found (PMID:20552087) does not name its composite block in the abstract.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
-  - timestamp: '2026-11-07T19:51:25+00:00'
-    curator: claude-code
-    llm_assisted: true
-    model: claude-opus-5-5
-    action: CREATE
-    description: Converted from dentamech at cddf481, entry Resin_Matrix_Zirconia_Silica_Ceramic.
-updated_date: '2026-11-07'
+- timestamp: '2026-11-07T19:51:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: CREATE
+  description: Converted from dentamech at cddf481, entry Resin_Matrix_Zirconia_Silica_Ceramic.
+- timestamp: '2026-12-16T21:39:11+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: 'Curated from the stub to PROPOSED: description with quoted evidence, milling, six composition rows, four clinical uses, eleven properties, two clinical performance rows, four adverse effects, 21 CFR 872.3690 status, two products (Shofu Block HC with K130841), and three discussions, including the overlap with resin nano ceramic.'
+updated_date: '2026-12-16'
