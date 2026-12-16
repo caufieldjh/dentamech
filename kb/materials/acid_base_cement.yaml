@@ -174,7 +174,7 @@ properties:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: '· Zinc phosphate: ≥50 MPa · Zinc polycarboxylate: ≥50 MPa ... · Glass polyalkenoate: ≥50 MPa for luting and base/lining applications'
-        explanation: Compressive strength performance criteria, applicable to powder/liquid acid-base cements only. All three compositional families carry the same ≥50 MPa minimum; for glass polyalkenoate it is stated for the luting and base/lining applications. The three bullets are one list under one "Performance Criteria" heading, but a page break falls between the second and the third, so the quote joins text from pages 7 and 8 and omits the running header and page number between them. It is therefore verbatim in reading order rather than contiguous in a raw text extraction, and a byte-for-byte search of extracted PDF text will not find it as one string. Zinc oxide-eugenol is absent from this list, as it is from the guidance as a whole.
+        explanation: Compressive strength performance criteria, applicable to powder/liquid acid-base cements only. All three compositional families carry the same ≥50 MPa minimum; for glass polyalkenoate it is stated for the luting and base/lining applications. The three bullets are one list under one "Performance Criteria" heading; the ellipsis covers the page break between pages 7 and 8. Zinc oxide-eugenol is absent from this list, as it is from the guidance as a whole.
       - reference: PMID:11641841
         reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
         supports: PARTIAL
