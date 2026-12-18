@@ -1,0 +1,112 @@
+reference_id: DOI:10.1016/j.ajodo.2026.01.029
+title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+source_char_count: 41119
+excerpts:
+- text: 'Frictional resistance of polished IPZ brackets (eg, phase 3: 0.507 ± 0.153 N) was comparable to steel self-ligating brackets (0.573 ± 0.153 N; P > 0.05) from phase 1 onward'
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Further validation of clinically relevant parameters is required to advance their clinical translation.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Hardness and fracture toughness of the IPZ specimens were 1374.34 ± 34.12 Vickers hardness (VHN) and 9.01 ± 0.68 MPa·m1/2, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: IPZ was used to fabricate customized brackets, followed by a 3-phase vibratory polishing.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Sintering adopted a gradient temperature profile from room temperature to 1450°C
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Vickers hardness and fracture toughness of 3D-printed zirconia were measured using an HVS-1000Z instrument (Suliang Instrument Technology Co Ltd, Suzhou, China) with the HV1 (Vickers Hardness with a 1 kilogram-force load) test parameter.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The hardness and fracture toughness of IPZ brackets were comparable to those of commercial ceramic brackets.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The linear shrinkage rate of sintered ink-jet-printed zirconia (IPZ) cubic samples was equal in all 3 dimensions, averaging 17.8%
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The prepolished IPZ brackets exhibited higher FR (1.220 ± 0.291 N) than ceramic (0.947 ± 0.245 N), SS (1.020 ± 0.218 N), and SSS (0.573 ± 0.153 N) brackets
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The printing ink was composed of zirconia slurry
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study demonstrated the potential clinical applicability of customized zirconia brackets fabricated via IJP.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vibratory polishing effectively reduced the Ra of IPZ to a clinically acceptable level.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all finished planes achieved a mean Ra < 0.2 μm
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 80 IPZ brackets of 0.022 × 0.028-in slot for maxillary central incisors were printed.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A diamond indenter was pressed into the surface of each sample under the specified load for 10 seconds.
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ra was measured using a contact roughness meter
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The polishing followed 3 sequential 72-hour phases
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study performed tests with parallel wire-slot alignment to avoid binding and notching artifacts ... and only reported static friction
+  verification:
+    method: local_full_text
+    source_sha256: 50b66ba9ab8802b04820a97d4867e0b1eeb55d0c9747348c4dafcd52f6a2d42a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
