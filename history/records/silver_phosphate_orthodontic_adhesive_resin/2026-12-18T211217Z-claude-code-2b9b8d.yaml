@@ -1,0 +1,34 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_phosphate_orthodontic_adhesive_resin
+  path: kb/materials/silver_phosphate_orthodontic_adhesive_resin.yaml
+session:
+  id: 2026-12-18T211217Z-claude-code-2b9b8d
+  timestamp: '2026-12-18T21:12:17Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - composition
+  - clinical_uses
+  - properties
+  - discussions
+  summary: 'New experimental record: silver phosphate orthodontic adhesive resin, from one AJODO in vitro
+    study.'
+  details: Curated from DOI:10.1016/j.ajodo.2026.01.021 (local full text from an AJODO zip batch of 29
+    papers, 2026-12-18). Minted id (OHD has no adhesive or orthodontic adhesive term; searched l~orthodont,
+    l~adhesive); parent Antibacterial resin-based composite by curator's choice; experimental, purpose
+    AUXILIARY, category RESIN_COMPOSITE. Composition (Bis-GMA, TEGDMA, CQ, EDAB, silanized quartz, colloidal
+    silica, Ag3PO4 at 0.5-2 wt%), light curing, bracket-bonding use, seven properties, a CURATION_TODO
+    proposing an orthodontic adhesive term and a KNOWLEDGE_GAP (in vitro only). 44 evidence items (39
+    distinct quotes), signed into reference_excerpts/. The math markup of the quoted paragraphs in the
+    local .md was normalised to the PDF text, and every quote was checked against pdftotext; pdftotext
+    misses are two line-break hyphens (ethyl-4-dimethylamino; 44.33%-60.39%) and a degree glyph (37°C).
+    Silver phosphate and TEGDMA are unbound (no ChEBI term found); EDAB is bound to CHEBI:52073 parbenate,
+    whose ChEBI synonym is ethyl 4-(dimethylamino)benzoate. Status PROPOSED.

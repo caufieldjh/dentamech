@@ -1,0 +1,693 @@
+id: dentamech:913f68de-ea34-41c6-9307-90b9922dfd9c
+name: Silver phosphate orthodontic adhesive resin
+description: An experimental light-cured orthodontic bonding resin, a Bis-GMA and TEGDMA resin composite filled with silanized quartz and colloidal silica, to which silver phosphate (Ag3PO4) nanoparticles are added at 0.5 to 2 wt% as an antibacterial and remineralizing agent. In vitro it reduced Streptococcus mutans biofilm and deposited phosphate without cytotoxicity; the authors favour 1 wt%, which kept the resin's physical properties and bond strength.
+description_evidence:
+  - reference: DOI:10.1016/j.ajodo.2026.01.021
+    reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: this study aimed to develop an orthodontic resin with the addition of Ag3PO4 and evaluate its physicochemical and biological properties.
+    explanation: 'Introduction, last paragraph: the material and that the authors made it.'
+  - reference: DOI:10.1016/j.ajodo.2026.01.021
+    reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: with the 1 wt% concentration maintaining the resin's physical properties and bonding ability without cytotoxic effect.
+    explanation: 'Conclusions: the loading the authors favour.'
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: AUXILIARY
+parents:
+  - dentamech:96685d61-4656-43b6-ad89-c622451301b9
+synonyms:
+  - Ag3PO4-containing orthodontic resin
+  - silver phosphate orthodontic resin
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Bis-GMA
+    role: MATRIX
+    description: Base monomer, 75 wt% of the resin matrix, in the formulation curated.
+    proportion: 75 wt% of the resin matrix
+    chemical:
+      preferred_term: bisphenol A-glycidyl methacrylate
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: An experimental methacrylate-based resin composite was formulated ... with 75 wt% bisphenol-A-glycidyl-methacrylate (BisGMA), 25 wt% triethylene glycol dimethacrylate (TEGDMA), and 1 mol% camphorquinone (CQ), and 1 mol% ethyl-4-dimethylamino benzoate (EDAB) was used as a photoinitiator.
+        explanation: 'Methods: the resin matrix and initiators.'
+  - name: TEGDMA
+    role: MATRIX
+    description: Diluent monomer, 25 wt% of the resin matrix, in the formulation curated. Unbound; no ChEBI term was found for triethylene glycol dimethacrylate.
+    proportion: 25 wt% of the resin matrix
+    chemical:
+      preferred_term: triethylene glycol dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: An experimental methacrylate-based resin composite was formulated ... with 75 wt% bisphenol-A-glycidyl-methacrylate (BisGMA), 25 wt% triethylene glycol dimethacrylate (TEGDMA), and 1 mol% camphorquinone (CQ), and 1 mol% ethyl-4-dimethylamino benzoate (EDAB) was used as a photoinitiator.
+        explanation: 'Methods: the resin matrix and initiators.'
+  - name: Camphorquinone
+    role: INITIATOR
+    description: Photoinitiator, 1 mol% of the resin matrix, with EDAB.
+    proportion: 1 mol% of the resin matrix
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: An experimental methacrylate-based resin composite was formulated ... with 75 wt% bisphenol-A-glycidyl-methacrylate (BisGMA), 25 wt% triethylene glycol dimethacrylate (TEGDMA), and 1 mol% camphorquinone (CQ), and 1 mol% ethyl-4-dimethylamino benzoate (EDAB) was used as a photoinitiator.
+        explanation: 'Methods: the resin matrix and initiators.'
+  - name: EDAB
+    role: ACTIVATOR
+    description: Ethyl 4-dimethylaminobenzoate, the amine co-initiator, 1 mol% of the resin matrix. ChEBI's label for it is parbenate.
+    proportion: 1 mol% of the resin matrix
+    chemical:
+      preferred_term: ethyl 4-dimethylaminobenzoate
+      term:
+        id: CHEBI:52073
+        label: parbenate
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: An experimental methacrylate-based resin composite was formulated ... with 75 wt% bisphenol-A-glycidyl-methacrylate (BisGMA), 25 wt% triethylene glycol dimethacrylate (TEGDMA), and 1 mol% camphorquinone (CQ), and 1 mol% ethyl-4-dimethylamino benzoate (EDAB) was used as a photoinitiator.
+        explanation: 'Methods: the resin matrix and initiators. The PDF breaks the line after ethyl-4-.'
+  - name: Silanized quartz
+    role: FILLER
+    description: Main filler, 80 wt% of the composite, silanized with 3-(trimethoxysilyl)propyl methacrylate. With the colloidal silica, the inorganic phase is 85 wt%, chosen to mimic a commercial orthodontic resin.
+    proportion: 80 wt% of the composite
+    chemical:
+      preferred_term: quartz
+      term:
+        id: CHEBI:46727
+        label: quartz
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The inorganic phase constituted 85 wt% of the final composite. Quartz (80 wt%) and colloidal silica (5 wt%) were used after silanization with 3-(trimethoxysilyl)propyl methacrylate
+        explanation: 'Methods: the fillers, their proportions and the silane.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A high quartz and silica filler content was used to ensure adequate mechanical properties and bracket bond strength, mimicking a commercially available orthodontic resin.
+        explanation: 'Discussion: why the filler content is high.'
+  - name: Colloidal silica
+    role: FILLER
+    description: Second filler, 5 wt% of the composite, silanized as the quartz.
+    proportion: 5 wt% of the composite
+    chemical:
+      preferred_term: silicon dioxide
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The inorganic phase constituted 85 wt% of the final composite. Quartz (80 wt%) and colloidal silica (5 wt%) were used after silanization with 3-(trimethoxysilyl)propyl methacrylate
+        explanation: 'Methods: the fillers, their proportions and the silane.'
+  - name: Silver phosphate nanoparticles
+    role: OTHER
+    description: 'The antibacterial and remineralizing agent, Ag3PO4 made by chemical precipitation, added at 0.5, 1 or 2 wt% of the composite. OTHER: ComponentRoleEnum has no role for an antimicrobial agent. Unbound; no ChEBI term was found for silver phosphate (searched "silver phosphate", "trisilver phosphate", "silver(1+) phosphate", 2026-12-18).'
+    proportion: 0.5, 1 or 2 wt% of the composite
+    chemical:
+      preferred_term: silver phosphate
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ag3PO4 was incorporated at 0.5, 1, or 2 wt%, relative to the total composite mass.
+        explanation: 'Methods: the loadings of the agent.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ag3PO4 particles were synthesized by chemical precipitation (CP).
+        explanation: 'Methods: how the particles were made.'
+clinical_uses:
+  - name: Bonding orthodontic brackets
+    use_context: ORTHODONTIC
+    description: Formulated as an orthodontic bonding resin, to curb biofilm and white spot lesions around brackets. Tested in vitro only, bonding metal maxillary central incisor brackets to etched bovine incisors. Because the resin darkens on curing, the authors limit it to non-esthetic areas or under opaque appliances such as metal brackets.
+    anatomical_site:
+      preferred_term: tooth enamel
+      term:
+        id: UBERON:0001752
+        label: enamel
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The high incidence of white spot lesions among orthodontic patients highlights the need for strategies to prevent mineral loss in high-risk areas.
+        explanation: "Abstract, background: the problem the resin addresses. OTHER: background, not the study's result."
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were bonded to the teeth under a 300 g force load and then light-cured for 10 seconds on each side of the bracket.
+        explanation: 'Methods: brackets bonded and light-cured with the resin; also the source for LIGHT_CURED.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A shift from yellow to dark brown in the resin's color was observed after polymerization, which indicates the reduction of silver ion (Ag+) to elemental silver, and this may compromise the material's esthetics, limiting its application to nonesthetic areas or bonding underneath opaque appliances, such as metallic brackets.
+        explanation: 'Discussion: the limit on where it can be used.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Optimizing Ag3PO4 concentration allowed the formulation of materials with stable physicochemical properties for orthodontic bonding.
+        explanation: 'Discussion: the intended use.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Forty-eight bovine incisors were selected for shear bond strength (SBS) testing.
+        explanation: 'Methods: the teeth used.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Maxillary central incisor metal brackets
+        explanation: 'Methods: the brackets bonded.'
+properties:
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 51.09 ± 2.21 (no Ag3PO4); lower with Ag3PO4
+    unit: '%'
+    test_method: FTIR during light curing
+    conditions: In vitro, cured at 1000 mW/cm2 for 20 s.
+    description: Silver phosphate lowered the degree of conversion; the control was highest.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Gctrl showed the highest DC (51.09% ± 2.21%), whereas resins with Ag3PO4 presented lower values
+        explanation: "Results: the control's value and the direction with silver phosphate."
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ag3PO4 addition decreased the DC and
+        explanation: 'Results: the effect on conversion (and on the polymerization rate, cut here).'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: was used to evaluate resins during their polymerization at 1000 mW/cm2 for 20 seconds
+        explanation: 'Methods: FTIR during curing, and the curing light settings.'
+  - name: Softening in solvent
+    property_type: HARDNESS
+    value: 44.33 to 60.39 (ΔKNH%, all groups)
+    unit: '%'
+    test_method: Knoop microhardness before and after 2 h in 70% ethanol
+    conditions: In vitro.
+    description: Knoop hardness fell in every group after ethanol immersion. The abstract reports microhardness as stable with silver phosphate added.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Microhardness values remained stable, although a higher concentration slightly decreased bond strength.
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: all groups showed a reduction from KNH1 to KNH2 after ethanol immersion, with ΔKNH% ranging 44.33%-60.39%
+        explanation: 'Results: softening in ethanol. The PDF breaks the line after 44.33%-.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 5 Knoop indentations each in a microhardness tester
+        explanation: 'Methods: Knoop test.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were immersed in 70% ethanol for 2 hours, and the measurement was repeated
+        explanation: 'Methods: softening in solvent.'
+  - name: Shear bond strength to enamel
+    property_type: BOND_STRENGTH
+    test_method: Shear with a knife-edged chisel at 1 mm/min, after 24 h in water
+    conditions: In vitro, metal brackets on bovine incisors etched with 37% phosphoric acid.
+    description: The control and the 1 wt% group bonded more strongly than the 0.5 and 2 wt% groups. The values are given only in a figure, which the authors say is in line with the 6 to 8 MPa reported for such materials.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SBS values were higher for Gctrl and G1% when compared with G0.5% and G2%
+        explanation: 'Results: bond strength by group.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Reported bond strengths for such materials range 6-8 MPa, with enamel fractures occurring above 14 MPa,
+        explanation: 'Discussion: the range the authors compare with, cited from other work, so OTHER.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the SBS test was performed using a knife-edged chisel with a crosshead speed of 1 mm/min.
+        explanation: 'Methods: shear test.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were stored in distilled water for 24 hours
+        explanation: 'Methods: storage before testing.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: etched with 37% phosphoric acid
+        explanation: 'Methods: enamel etching.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: which are in line with the findings in Figure 4.
+        explanation: "Discussion, continuing the quote above: the study's own values fall in that range."
+  - name: Cytotoxicity to gingival fibroblasts
+    property_type: BIOCOMPATIBILITY
+    test_method: MTT and SRB assays on 24 h extracts, 72 h culture
+    conditions: In vitro, primary human gingival fibroblasts.
+    description: No cytotoxicity at any silver phosphate concentration.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No cytotoxicity was observed at any concentration
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were immersed in culture media for 24 hours, and this extract was used to treat cells for 72 hours.
+        explanation: 'Methods: extract and exposure.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Primary gingival fibroblasts were obtained from a healthy patient
+        explanation: 'Methods: the cells.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the MTT assay
+        explanation: 'Methods: MTT assay.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the Sulforhodamine B (SRB) assay
+        explanation: 'Methods: SRB assay.'
+  - name: Antibacterial activity against Streptococcus mutans
+    property_type: ANTIBACTERIAL_ACTIVITY
+    test_method: Biofilm and planktonic CFU counts, at baseline and after 6 months in water
+    conditions: In vitro, S. mutans NCTC 10449.
+    description: All loadings reduced S. mutans in biofilm at baseline; after 6 months of storage, the 2 wt% group still did.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The G1% showed significant antibacterial activity immediately after application, whereas the G2% maintained effectiveness after 6 months.
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: S mutans viability was reduced in biofilm for all groups with Ag3PO4
+        explanation: 'Results: biofilm at baseline.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: S mutans (NCTC 10449) was used to assess the antibacterial activity immediately (baseline) and after 6 months of storage in distilled water at 37°C
+        explanation: 'Methods: strain and ageing.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Colony-forming units (CFUs) were counted
+        explanation: 'Methods: CFU counts.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cells in a free-floating state were considered planktonic bacteria
+        explanation: 'Methods: planktonic counts.'
+  - name: Color change on curing
+    property_type: COLOR_STABILITY
+    description: The resin turns from yellow to dark brown on polymerization, as silver ions are reduced to silver, which limits its esthetic use.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A shift from yellow to dark brown in the resin's color was observed after polymerization, which indicates the reduction of silver ion (Ag+) to elemental silver, and this may compromise the material's esthetics, limiting its application to nonesthetic areas or bonding underneath opaque appliances, such as metallic brackets.
+        explanation: 'Discussion: the color change and its cause.'
+  - name: Phosphate deposition
+    property_type: OTHER
+    test_method: Raman mapping after 7 and 14 days in artificial saliva
+    description: 'Phosphate deposited on the surface, more with higher loadings. OTHER: PropertyTypeEnum has no value for mineral deposition.'
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: phosphate deposition was detected with higher intensity on the surface of specimens that were loaded with higher concentrations of Ag3PO4
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: samples were immersed in artificial saliva
+        explanation: 'Methods: storage medium.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.021
+        reference_title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Raman measurements were repeated at 7 and 14 days after immersion.
+        explanation: 'Methods: time points.'
+discussions:
+  - discussion_id: ohd-term-orthodontic-adhesive
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: OHD has no term for an orthodontic adhesive (bracket bonding resin), nor for adhesives generally (searched l~orthodont and l~adhesive, 2026-12-18). Propose one to OHD; this record would then sit under it, as an experimental antibacterial variant.
+    rationale: docs/DOMAIN.md, Identity, asks a minted record to carry a CURATION_TODO proposing its term. The grain proposed is the orthodontic adhesive class, not this one formulation.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+  - discussion_id: in-vitro-only-silver-phosphate-orthodontic-resin
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study (DOI:10.1016/j.ajodo.2026.01.021). Whether the resin prevents white spot lesions in patients, and how long silver and phosphate are released, is unknown.
+    rationale: The authors say the antibacterial and remineralizing effects were tested only in vitro.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One formulation from one study, DOI:10.1016/j.ajodo.2026.01.021, at three loadings; the authors favour 1 wt%. Purpose is AUXILIARY because the material bonds orthodontic appliances rather than restoring teeth. Category is RESIN_COMPOSITE because the paper describes a filled methacrylate resin composite, not an unfilled adhesive. Parent is Antibacterial resin-based composite, the curator''s choice, not an OHD is_a link. No regulatory status is recorded: the material is experimental and not marketed. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:04:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T21:08:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[0].
+  - timestamp: '2026-12-18T21:08:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[1].
+  - timestamp: '2026-12-18T21:08:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[2].
+  - timestamp: '2026-12-18T21:08:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[3].
+  - timestamp: '2026-12-18T21:08:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[4].
+  - timestamp: '2026-12-18T21:08:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[4].
+  - timestamp: '2026-12-18T21:08:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[5].
+  - timestamp: '2026-12-18T21:08:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:08:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:08:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:08:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[1].
+  - timestamp: '2026-12-18T21:08:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:08:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:08:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[3].
+  - timestamp: '2026-12-18T21:08:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[4].
+  - timestamp: '2026-12-18T21:08:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[5].
+  - timestamp: '2026-12-18T21:08:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[6].
+  - timestamp: '2026-12-18T21:09:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to description.
+  - timestamp: '2026-12-18T21:09:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to description.
+  - timestamp: '2026-12-18T21:09:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[6].
+  - timestamp: '2026-12-18T21:09:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:09:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[0].
+  - timestamp: '2026-12-18T21:09:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[0].
+  - timestamp: '2026-12-18T21:09:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[4].
+  - timestamp: '2026-12-18T21:09:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to composition[6].
+  - timestamp: '2026-12-18T21:09:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[1].
+  - timestamp: '2026-12-18T21:11:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Wrote description, parents, synonyms, setting, composition, one clinical use, seven properties, two discussions and notes from DOI:10.1016/j.ajodo.2026.01.021 (local full text, signed excerpts); set status PROPOSED.
+  - timestamp: '2026-12-18T21:22:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:22:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T21:22:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[0].
+  - timestamp: '2026-12-18T21:22:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[1].
+  - timestamp: '2026-12-18T21:22:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[1].
+  - timestamp: '2026-12-18T21:22:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:22:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:22:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:22:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[2].
+  - timestamp: '2026-12-18T21:22:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[3].
+  - timestamp: '2026-12-18T21:22:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[3].
+  - timestamp: '2026-12-18T21:22:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[4].
+  - timestamp: '2026-12-18T21:22:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[6].
+  - timestamp: '2026-12-18T21:22:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[6].
+  - timestamp: '2026-12-18T21:22:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[3].
+  - timestamp: '2026-12-18T21:22:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[3].
+  - timestamp: '2026-12-18T21:22:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[4].
+  - timestamp: '2026-12-18T21:22:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.021 to properties[4].

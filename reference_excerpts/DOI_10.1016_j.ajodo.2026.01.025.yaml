@@ -1,0 +1,22 @@
+reference_id: DOI:10.1016/j.ajodo.2026.01.025
+title: Posttreatment orthodontic care for retention and stability
+source_char_count: 40316
+excerpts:
+- text: Fixed retainers are typically bonded using composite resin, with chemically-cured and light-cured composite resins being equally effective.
+  verification:
+    method: local_full_text
+    source_sha256: 621316490fcefef87d8d9ce32605db1edeec3284bf5a523f4a957fe76b4c858a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Macrofilled, microfilled, and hybrid composites have been proposed as fixed retainer adhesives. The flowable hybrid composite resins with decreased filler particles are smoother to the patient and easier to handle.
+  verification:
+    method: local_full_text
+    source_sha256: 621316490fcefef87d8d9ce32605db1edeec3284bf5a523f4a957fe76b4c858a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The commonest failure is between the composite and enamel, which usually relates to operator technique.
+  verification:
+    method: local_full_text
+    source_sha256: 621316490fcefef87d8d9ce32605db1edeec3284bf5a523f4a957fe76b4c858a
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

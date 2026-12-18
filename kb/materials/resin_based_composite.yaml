@@ -112,6 +112,33 @@ clinical_uses:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Short-term clinical evidence (6-24 months) demonstrated encouraging performance for inlays, onlays, overlays, crowns, and veneers, but remains insufficient to support conclusions about true long-term behavior.
         explanation: Lists the indirect restorations with clinical evidence, crowns among them.
+  - name: Bonding fixed orthodontic retainers
+    use_context: ORTHODONTIC
+    description: Bonded (fixed) orthodontic retainers are usually attached with composite resin; chemically cured and light-cured composites work equally well. Macrofilled, microfilled, hybrid and flowable hybrid composites have all been proposed. Bond failures occur most often between the composite and the enamel. Source is a narrative review.
+    anatomical_site:
+      preferred_term: tooth enamel
+      term:
+        id: UBERON:0001752
+        label: enamel
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.025
+        reference_title: Posttreatment orthodontic care for retention and stability
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Fixed retainers are typically bonded using composite resin, with chemically-cured and light-cured composite resins being equally effective.
+        explanation: 'Narrative review, Adhesives for fixed retainers: the use and the curing modes. OTHER: a narrative review restating cited work.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.025
+        reference_title: Posttreatment orthodontic care for retention and stability
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Macrofilled, microfilled, and hybrid composites have been proposed as fixed retainer adhesives. The flowable hybrid composite resins with decreased filler particles are smoother to the patient and easier to handle.
+        explanation: 'Narrative review: the composite types proposed.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.025
+        reference_title: Posttreatment orthodontic care for retention and stability
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The commonest failure is between the composite and enamel, which usually relates to operator technique.
+        explanation: 'Narrative review, Bonded retainer failure: where bonds fail.'
 properties:
   - name: Polymerization shrinkage and shrinkage stress
     property_type: POLYMERIZATION_SHRINKAGE
@@ -746,4 +773,28 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-18T21:11:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.025 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:11:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.025 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:11:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.025 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:11:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added the clinical use Bonding fixed orthodontic retainers from a narrative review, DOI:10.1016/j.ajodo.2026.01.025 (local full text, signed excerpts).
+updated_date: '2026-12-18'

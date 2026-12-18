@@ -1,0 +1,238 @@
+reference_id: DOI:10.1016/j.ajodo.2026.01.021
+title: Silver phosphate as an antimicrobial and remineralizing agent in orthodontic resins
+source_char_count: 33098
+excerpts:
+- text: A high quartz and silica filler content was used to ensure adequate mechanical properties and bracket bond strength, mimicking a commercially available orthodontic resin.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A shift from yellow to dark brown in the resin's color was observed after polymerization, which indicates the reduction of silver ion (Ag+) to elemental silver, and this may compromise the material's esthetics, limiting its application to nonesthetic areas or bonding underneath opaque appliances, such as metallic brackets.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ag3PO4 addition decreased the DC and
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ag3PO4 particles were synthesized by chemical precipitation (CP).
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ag3PO4 was incorporated at 0.5, 1, or 2 wt%, relative to the total composite mass.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: An experimental methacrylate-based resin composite was formulated ... with 75 wt% bisphenol-A-glycidyl-methacrylate (BisGMA), 25 wt% triethylene glycol dimethacrylate (TEGDMA), and 1 mol% camphorquinone (CQ), and 1 mol% ethyl-4-dimethylamino benzoate (EDAB) was used as a photoinitiator.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Microhardness values remained stable, although a higher concentration slightly decreased bond strength.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No cytotoxicity was observed at any concentration
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Optimizing Ag3PO4 concentration allowed the formulation of materials with stable physicochemical properties for orthodontic bonding.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Reported bond strengths for such materials range 6-8 MPa, with enamel fractures occurring above 14 MPa,
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: S mutans viability was reduced in biofilm for all groups with Ag3PO4
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: SBS values were higher for Gctrl and G1% when compared with G0.5% and G2%
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The G1% showed significant antibacterial activity immediately after application, whereas the G2% maintained effectiveness after 6 months.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Gctrl showed the highest DC (51.09% ± 2.21%), whereas resins with Ag3PO4 presented lower values
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The high incidence of white spot lesions among orthodontic patients highlights the need for strategies to prevent mineral loss in high-risk areas.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The inorganic phase constituted 85 wt% of the final composite. Quartz (80 wt%) and colloidal silica (5 wt%) were used after silanization with 3-(trimethoxysilyl)propyl methacrylate
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all groups showed a reduction from KNH1 to KNH2 after ethanol immersion, with ΔKNH% ranging 44.33%-60.39%
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: phosphate deposition was detected with higher intensity on the surface of specimens that were loaded with higher concentrations of Ag3PO4
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: this study aimed to develop an orthodontic resin with the addition of Ag3PO4 and evaluate its physicochemical and biological properties.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were bonded to the teeth under a 300 g force load and then light-cured for 10 seconds on each side of the bracket.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: with the 1 wt% concentration maintaining the resin's physical properties and bonding ability without cytotoxic effect.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 5 Knoop indentations each in a microhardness tester
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cells in a free-floating state were considered planktonic bacteria
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Colony-forming units (CFUs) were counted
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the MTT assay
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the Sulforhodamine B (SRB) assay
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Forty-eight bovine incisors were selected for shear bond strength (SBS) testing.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Maxillary central incisor metal brackets
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Primary gingival fibroblasts were obtained from a healthy patient
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: S mutans (NCTC 10449) was used to assess the antibacterial activity immediately (baseline) and after 6 months of storage in distilled water at 37°C
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Raman measurements were repeated at 7 and 14 days after immersion.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were immersed in 70% ethanol for 2 hours, and the measurement was repeated
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were stored in distilled water for 24 hours
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: etched with 37% phosphoric acid
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: samples were immersed in artificial saliva
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the SBS test was performed using a knife-edged chisel with a crosshead speed of 1 mm/min.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: was used to evaluate resins during their polymerization at 1000 mW/cm2 for 20 seconds
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were immersed in culture media for 24 hours, and this extract was used to treat cells for 72 hours.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: which are in line with the findings in Figure 4.
+  verification:
+    method: local_full_text
+    source_sha256: 088e6c447018bf2ea4e0b386107350ffd56cd18351cdefe24ab925e7066085e8
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

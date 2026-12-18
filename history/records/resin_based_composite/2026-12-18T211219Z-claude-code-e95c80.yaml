@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_composite
+  path: kb/materials/resin_based_composite.yaml
+session:
+  id: 2026-12-18T211219Z-claude-code-e95c80
+  timestamp: '2026-12-18T21:12:19Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - clinical_uses
+  summary: Added the fixed orthodontic retainer bonding use.
+  details: 'From the narrative review DOI:10.1016/j.ajodo.2026.01.025 (local full text, AJODO batch 2026-12-18):
+    composite resin bonds fixed retainers, chemically and light-cured equally effective, composite types
+    proposed, commonest failure at the composite-enamel interface. Three quotes, tagged OTHER as review
+    restatements, signed. The review''s thermoplastic retainer materials and bisphenol A remark were not
+    recorded. Record stays DRAFT.'

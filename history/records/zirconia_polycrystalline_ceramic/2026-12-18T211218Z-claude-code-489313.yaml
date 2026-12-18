@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_polycrystalline_ceramic
+  path: kb/materials/zirconia_polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-18T211218Z-claude-code-489313
+  timestamp: '2026-12-18T21:12:18Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - setting_mechanisms
+  - clinical_uses
+  - properties
+  summary: Added ink-jet printed zirconia orthodontic bracket use and five properties.
+  details: 'From DOI:10.1016/j.ajodo.2026.01.029 (local full text, AJODO batch 2026-12-18): orthodontic
+    bracket use, ADDITIVE_MANUFACTURING, Vickers hardness, fracture toughness, surface roughness after
+    vibratory polishing, frictional resistance and sintering shrinkage; notes explain why it sits on the
+    class record (no stabilizer named) and that the orthodontic use is outside the OHD term''s restorative
+    scope, as alumina brackets are kept on polycrystalline_ceramic. 24 evidence items (18 distinct quotes),
+    signed. Quoted paragraphs normalised from math markup to the PDF text; pdftotext misses were a line-break
+    hyphen (3D-printed) and the degree sign. Record stays DRAFT; its older entries without evidence were
+    not touched.'

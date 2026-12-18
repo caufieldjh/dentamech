@@ -12,6 +12,7 @@ synonyms:
 setting_mechanisms:
   - MILLING
   - SINTERING
+  - ADDITIVE_MANUFACTURING
 composition:
   - name: Zirconium dioxide
     role: CRYSTALLINE_PHASE
@@ -54,6 +55,34 @@ clinical_uses:
         label: fixed partial denture restoration procedure
   - name: Implant abutments
     use_context: IMPLANT
+  - name: Orthodontic brackets, ink-jet printed
+    use_context: ORTHODONTIC
+    description: Customized orthodontic brackets have been ink-jet printed from a zirconia slurry, sintered and vibratory polished, in one in vitro study. This use falls outside the restorative scope of the bound OHD term, which names a dental restoration material; it is kept because the material is the same, as the polycrystalline ceramic record keeps alumina brackets. The study does not name the stabilizer, so the entry sits on this class record.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: IPZ was used to fabricate customized brackets, followed by a 3-phase vibratory polishing.
+        explanation: 'Abstract, methods: the bracket and its finishing.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The printing ink was composed of zirconia slurry
+        explanation: 'Methods: the printed material is zirconia; also the source for ADDITIVE_MANUFACTURING.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This study demonstrated the potential clinical applicability of customized zirconia brackets fabricated via IJP.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Further validation of clinically relevant parameters is required to advance their clinical translation.
+        explanation: 'Conclusions: not yet tested clinically.'
 properties:
   - name: Processing route (soft vs hard machining)
     property_type: OTHER
@@ -65,6 +94,153 @@ properties:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: The two main processing techniques, soft and hard machining, are assessed in the light of their possible clinical implications and consequences on the long-term performance of zirconia.
         explanation: Names the two processing routes and ties them to performance.
+  - name: Vickers hardness, ink-jet printed
+    property_type: HARDNESS
+    value: 1374.34 ± 34.12
+    unit: HV1
+    test_method: Vickers indentation, 1 kgf for 10 s
+    conditions: In vitro, ink-jet printed and sintered zirconia cubes.
+    description: Comparable to commercial ceramic brackets, the authors conclude.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Hardness and fracture toughness of the IPZ specimens were 1374.34 ± 34.12 Vickers hardness (VHN) and 9.01 ± 0.68 MPa·m1/2, respectively.
+        explanation: 'Results: the hardness value.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Vickers hardness and fracture toughness of 3D-printed zirconia were measured using an HVS-1000Z instrument (Suliang Instrument Technology Co Ltd, Suzhou, China) with the HV1 (Vickers Hardness with a 1 kilogram-force load) test parameter.
+        explanation: 'Methods: test and load. The PDF breaks the line after 3D-.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hardness and fracture toughness of IPZ brackets were comparable to those of commercial ceramic brackets.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A diamond indenter was pressed into the surface of each sample under the specified load for 10 seconds.
+        explanation: 'Methods: dwell time.'
+  - name: Fracture toughness, ink-jet printed
+    property_type: FRACTURE_TOUGHNESS
+    value: 9.01 ± 0.68
+    unit: MPa·m1/2
+    test_method: Vickers indentation, 1 kgf for 10 s
+    conditions: In vitro, ink-jet printed and sintered zirconia cubes.
+    description: Comparable to commercial ceramic brackets, the authors conclude.
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Hardness and fracture toughness of the IPZ specimens were 1374.34 ± 34.12 Vickers hardness (VHN) and 9.01 ± 0.68 MPa·m1/2, respectively.
+        explanation: 'Results: the fracture toughness value.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Vickers hardness and fracture toughness of 3D-printed zirconia were measured using an HVS-1000Z instrument (Suliang Instrument Technology Co Ltd, Suzhou, China) with the HV1 (Vickers Hardness with a 1 kilogram-force load) test parameter.
+        explanation: 'Methods: test and load. The PDF breaks the line after 3D-.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hardness and fracture toughness of IPZ brackets were comparable to those of commercial ceramic brackets.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A diamond indenter was pressed into the surface of each sample under the specified load for 10 seconds.
+        explanation: 'Methods: dwell time.'
+  - name: Surface roughness after vibratory polishing, ink-jet printed
+    property_type: OTHER
+    value: < 0.2 (mean Ra, all planes)
+    unit: μm
+    test_method: Contact profilometry
+    conditions: In vitro, after three 72-hour vibratory polishing phases.
+    description: 'Polishing brought every printed plane below a mean Ra of 0.2 μm, which the authors treat as clinically acceptable. OTHER: PropertyTypeEnum has no value for surface roughness.'
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: all finished planes achieved a mean Ra < 0.2 μm
+        explanation: Results.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vibratory polishing effectively reduced the Ra of IPZ to a clinically acceptable level.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ra was measured using a contact roughness meter
+        explanation: 'Methods: roughness instrument.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The polishing followed 3 sequential 72-hour phases
+        explanation: 'Methods: polishing schedule.'
+  - name: Frictional resistance of ink-jet printed brackets
+    property_type: OTHER
+    value: 0.507 ± 0.153 (polished, phase 3); 1.220 ± 0.291 (unpolished)
+    unit: N
+    test_method: Static friction with parallel wire-slot alignment
+    conditions: In vitro, 0.022 x 0.028-in slot brackets for maxillary central incisors.
+    description: 'Unpolished printed brackets had more friction than ceramic, stainless steel and self-ligating steel brackets; once polished, their friction matched the self-ligating steel brackets. OTHER: PropertyTypeEnum has no value for friction.'
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The prepolished IPZ brackets exhibited higher FR (1.220 ± 0.291 N) than ceramic (0.947 ± 0.245 N), SS (1.020 ± 0.218 N), and SSS (0.573 ± 0.153 N) brackets
+        explanation: 'Discussion: unpolished brackets against the commercial controls.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Frictional resistance of polished IPZ brackets (eg, phase 3: 0.507 ± 0.153 N) was comparable to steel self-ligating brackets (0.573 ± 0.153 N; P > 0.05) from phase 1 onward'
+        explanation: 'Abstract, results: polished brackets.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This study performed tests with parallel wire-slot alignment to avoid binding and notching artifacts ... and only reported static friction
+        explanation: 'Discussion: friction test set-up.'
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 80 IPZ brackets of 0.022 × 0.028-in slot for maxillary central incisors were printed.
+        explanation: 'Methods: the brackets tested.'
+  - name: Sintering shrinkage, ink-jet printed
+    property_type: OTHER
+    value: '17.8'
+    unit: '% linear'
+    conditions: Sintered on a gradient profile to 1450 °C.
+    description: 'Shrinkage was the same in all three dimensions. OTHER: PropertyTypeEnum has no value for sintering shrinkage.'
+    evidence:
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The linear shrinkage rate of sintered ink-jet-printed zirconia (IPZ) cubic samples was equal in all 3 dimensions, averaging 17.8%
+        explanation: Methods.
+      - reference: DOI:10.1016/j.ajodo.2026.01.029
+        reference_title: 'Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sintering adopted a gradient temperature profile from room temperature to 1450°C
+        explanation: 'Methods: the sintering profile.'
 regulatory_status:
   - agency: FDA
     status: UNKNOWN
@@ -76,6 +252,7 @@ standards:
   - identifier: ISO 13356
     title: Implants for surgery - Ceramic materials based on yttria-stabilized tetragonal zirconia (Y-TZP)
     organization: ISO
+notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record.'
 parents:
   - OHD:0001033
 creation_date: '2026-09-04'
@@ -87,4 +264,142 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Zirconia_Polycrystalline_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-18T21:10:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:10:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:10:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:10:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to clinical_uses[3].
+  - timestamp: '2026-12-18T21:10:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[1].
+  - timestamp: '2026-12-18T21:10:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[1].
+  - timestamp: '2026-12-18T21:10:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[1].
+  - timestamp: '2026-12-18T21:10:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[2].
+  - timestamp: '2026-12-18T21:10:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[2].
+  - timestamp: '2026-12-18T21:10:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[2].
+  - timestamp: '2026-12-18T21:10:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[3].
+  - timestamp: '2026-12-18T21:10:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[3].
+  - timestamp: '2026-12-18T21:10:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[4].
+  - timestamp: '2026-12-18T21:10:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[4].
+  - timestamp: '2026-12-18T21:10:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[5].
+  - timestamp: '2026-12-18T21:10:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[5].
+  - timestamp: '2026-12-18T21:11:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added an orthodontic bracket use, ADDITIVE_MANUFACTURING, five properties of ink-jet printed zirconia (hardness, fracture toughness, roughness, friction, sintering shrinkage) and a notes field, from DOI:10.1016/j.ajodo.2026.01.029 (local full text, signed excerpts).
+  - timestamp: '2026-12-18T21:22:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[1].
+  - timestamp: '2026-12-18T21:22:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[2].
+  - timestamp: '2026-12-18T21:22:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[3].
+  - timestamp: '2026-12-18T21:22:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[3].
+  - timestamp: '2026-12-18T21:22:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[4].
+  - timestamp: '2026-12-18T21:22:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[4].
+updated_date: '2026-12-18'
