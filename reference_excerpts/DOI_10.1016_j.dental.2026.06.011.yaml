@@ -1,0 +1,262 @@
+reference_id: DOI:10.1016/j.dental.2026.06.011
+title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+source_char_count: 61008
+excerpts:
+- text: 12 wt% isobornyl acrylate was introduced as a reactive diluent to enhance mechanical rigidity, while 5 wt% methyl methacrylate was added to further adjust the rheological properties
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 3D printing was performed using a 385 nm DLP printer (Asiga Max, Asiga, Alexandria, NSW, Australia) with a layer thickness of 50 µm and an exposure time of 3.7 s per layer.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A surface roughness exceeding 200 nm is clinically regarded as a threshold for bacterial retention
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AFM images confirmed that silanization converted CNCs from bundled agglomerates into a homogeneous dispersion.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 24 h of exposure, cell viability was quantified using a WST− 8 assay
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At higher filler loadings, viability rates exceeded 110% for both CNC and Si-CNC groups.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CNCs (CelluRods, CelluForce, Montreal, Quebec, Canada)
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: DLP-printed resins have already gained broad clinical acceptance for surgical guides, orthodontic aligners, occlusal splints, and temporary restorations
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide (TPO) (3 wt%) served as the photoinitiator.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Disc specimens (Ø 10 mm × 2 mm) were prepared (n = 15), polished, and conditioned in distilled water at 37 °C for 24 h.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Dumbbell-shaped specimens (n = 15) were prepared, polished, and conditioned in distilled water at 37 °C for 24 h.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural analysis demonstrated that while both fillers enhance the flexural modulus, Si-CNCs do not significantly improve flexural strength.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Hardness values for this group remained consistently below the UA control (21.84 ± 0.50 HV) at every concentration (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In contrast, the Si-CNC series maintained flexural strength at low concentrations comparable to the control (108.80 ± 7.79 MPa, p > 0.05) and simultaneously enhanced the modulus (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Material extracts were prepared according to ISO 10993–12
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Nanocomposite resins were formulated by incorporating CNCs or Si-CNCs (0.1–2 wt%) into a UA matrix.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Primary human gingival fibroblasts (HGF)
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Si-CNCs reconcile high printing accuracy with robust mechanical performance in DLP dental resins.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Si-CNCs were synthesized by grafting 3-methacryloxypropyltrimethoxysilane onto CNC surfaces
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tensile properties were assessed strictly following the ISO 527–2 Type 1BA standard.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The 0.5 wt% Si-CNC group achieved the lowest RMS for the crown (35.48 ± 1.32 µm, p < 0.05 vs. UA) and bridge (57.25 ± 4.49 µm, p < 0.05 vs. UA).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The 0.5 wt% Si-CNC group demonstrated the best balance of properties. It achieved the highest tensile strength and modulus (47.93 ± 4.77 MPa, 3.09 ± 0.24 GPa). These values represent a substantial improvement over the UA resin (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The DC was calculated using the peak height method.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The DC was determined using FTIR spectroscopy in ATR mode.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Si-CNC group at 0.5 wt% exhibited the highest DC (82.51 ± 2.39%), significantly outperforming both the UA control and the CNC group (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The UA control group exhibited the highest RMS values for both geometries, with 50.85 ± 4.14 µm for the crown and 83.49 ± 4.49 µm for the bridge
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The arithmetic mean surface roughness (Ra) of the nanocomposite resin was quantified using a profilometer
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The discrepancy between the printed objects and the reference design was quantified by calculating the root mean square (RMS) value.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The resin matrix was composed of a blend of 40 wt% aliphatic urethane hexa-acrylate and 40 wt% ethoxylated pentaerythritol tetraacrylate, balanced to optimize viscosity
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The scanned experimental meshes were superimposed onto the original CAD reference data using a global best-fit alignment algorithm.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Their translation to permanent applications such as crowns and fixed dental prostheses nevertheless remains constrained by the intrinsic limitations of acrylate-based photopolymers
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study aimed to synthesize silanized cellulose nanocrystals (Si-CNCs) and evaluate their efficacy as reinforcing nanofillers for enhancing the printing accuracy, mechanical properties, and surface quality of dental restorations fabricated via DLP.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This system offers a viable strategy for high-precision dental restorations.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Three-point bending tests were performed in accordance with ISO 4049. Rectangular bar specimens (n = 15) were prepared, polished, and conditioned in distilled water at 37 °C for 24 h.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a maxillary central incisor and a 3-unit bridge were selected as reference models
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: groups produced surfaces with a mean Ra of 39.17 ± 9.53 nm at 0.5 wt%, significantly lower than both the UA control (p < 0.05) and the corresponding CNC group (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: hardness increased with nanofiller loading and reached a maximum of 25.83 ± 0.69 HV at 0.5 wt%.
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: printed using the experimental resins (n = 15)
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the CNCs and Si-CNCs were incorporated into the UA resin at concentrations of 0.1, 0.5, 1, and 2
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the external geometries of the fabricated specimens were digitized using a high-precision optical scanner
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the samples were post-cured for 20 min in a LC 3D Print Box (NextDent, 3D Systems, Rock Hill, SC, USA)
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: three indentations were performed per specimen with a 200 gf load and a 15 s dwell time
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: with a support span of 20 mm at a crosshead speed of 1 mm/min
+  verification:
+    method: local_full_text
+    source_sha256: 86521215a6127f024df5a56bf4caeac240d992a13289a1eab1f9fb4f85ba3b56
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

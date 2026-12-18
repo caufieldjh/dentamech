@@ -1,0 +1,232 @@
+reference_id: DOI:10.1016/j.dental.2026.06.016
+title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+source_char_count: 54203
+excerpts:
+- text: (PE) tubes (n = 6) to simulate in vivo obturation. The tubes were immersed in 5 mL of water at 37°C. The solution was examined on day 1, 3, 7, 14 and 28.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A moderate connective tissue capsule permeated by moderate to weak inflammatory infiltrate was found in the CH-I and CH-PP-I group on day 30 and 60
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A pulpectomy is the last attempt to preserve impaired primary teeth, which includes removing all necrotic or infected tissue and filling the root canal system with a resorbable material
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 10% dilution, the CH-PP-I extract did not seem to have toxicity (CV > 90%) to RAW 264.7 or hPDLCs, with slight toxicity in Vitapex and CH-I groups. At higher concentrations (50% or 100%), the material exhibited dose-dependent cytotoxicity
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 6 months, CH-PP-I showed lower solubility than Vitapex in teeth (p = 0.241) and PE tubes (p = 0.0237)
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 6 months, Vitapex had a greater solubility distance than CH-I and CH-PP-I (Fig. 2A).
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH is a potent root canal disinfectant for inhibiting bacterial growth and initiating the remineralization process
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-I and CH-PP-I induced moderate...inflammatory infiltrate, while Vitapex triggered a more extensive response, primarily neutrophils.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-I in PE tubes showed the highest loss (61.3 ± 7.0%) at 4 months
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I also promoted osteogenic differentiation of DFSCs and inhibited osteoclast differentiation of BMMs.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I had a higher pH than Vitapex overall
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I paste and Vitapex paste were nearly the same consistency for clinical application
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I released calcium more slowly and consistently than CH-I.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I showed superior bacteriostatic properties than Vitapex, similar to CH-I.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CH-PP-I shows strong potential as a promising filling material for primary teeth
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Calcium Hydroxide/Iodoform pastes (CH-I) are used for pulpectomy in primary teeth.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In DCT, CH-PP-I showed significantly stronger inhibition on E. faecalis compared to Vitapex at all time points
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the Vitapex group, bacterial death increased steadily over 30 days.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Iodoform (triiodomethane) is radiopaque, relatively water-insoluble and releases iodine, which has good antiseptic properties
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: It is thereby confirmed that the failure of Vitapex pulpectomy was related to material resorption
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: On day 1, nearly half of the bacteria were killed by CH-PP-I (52.79 ± 2.9%) and CH-I (46.21 ± 7%), significantly outperforming Vitapex (21.6 ± 6.1%) (p < 0.0001). On day 30, the CH-PP-I group (55.97 ± 0.9%) also had a significantly higher percentage of dead cells than the Vitapex group (43.5 ± 2.4%)
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Pastes were prepared by mixing 0.3 g of CH or CH-PP with 0.4 g iodoform and silicone oil
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Researchers found that the resorption of the material is faster than that of the primary tooth roots
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The rapid degradation of CH/iodoform pastes, which causes leakage, loss of antimicrobial properties, and reinfection, may account for the low success rate of pulpectomy
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Then, Na-polyP solution was slowly added to the CH suspension and reacted for 2 h. The precipitate was freeze-dried to obtain the modified CH particles (CH-PP).
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Therefore, 250 μL 500 cSt silicone oil was selected to prepare CH-PP-I and CH-I pastes.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vitapex (47.5 ± 1.9) and CH-I (48.8 ± 3.9) groups exhibited considerably higher osteoclast counts than the CH-PP-I group (36.0 ± 4.6)
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vitapex in teeth degraded the most (52.1 ± 4.3%), followed by CH-I (43.0 ± 0.4%) and CH-PP-I (33.0 ± 3.2%) at 90 days post-implantation. In PE tubes, CH-PP-I (34.5 ± 6.6%) degraded lower than Vitapex (48.2 ± 6.9%)
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vitapex®, mainly formulated of calcium hydroxide (CH) and iodoform, is one of the most commonly used filling materials for primary teeth in clinical practice.
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: scanned with the Quantum GX2 Micro-computed Tomographic scanner
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the 10% ratio was selected for its superior coating efficiency (6.76 wt% P)
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the 24-month clinical success rates with Vitapex are as low as 55.3%- 78.4%
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the differentiated osteoclasts were stained by the TRAP Staining Kit
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the viscosity of CH-PP-I paste increased compared to CH-I paste
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: this study developed a modified CH-I filling paste (CH-PP-I) for pulpectomy to address rapid degradation
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: to ameliorate the rapid degradation rate of Vitapex, a homemade CH/iodoform paste (CH-I) was modified by incorporating a Ca-polyP cladding structure, which was designated as CH-PP-I
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: to enhance the injectability and stability of dental paste, investigations were conducted on the viscosity of silicone oil
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: whereas Vitapex maintained moderate inflammation for 60 days
+  verification:
+    method: local_full_text
+    source_sha256: 762c38aec335892651a690339a802a4fd980d1aa55919a8e3d24f6e894363184
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

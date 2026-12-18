@@ -320,6 +320,389 @@ properties:
         evidence_source: IN_VITRO
         snippet: via a noncontact profilometer
         explanation: The test method.
+  - name: Flexural strength after solvent storage, 3D-printed definitive crown resins and a milled composite
+    property_type: FLEXURAL_STRENGTH
+    value: 135.6 (Permanent Crown Resin), 120.3 (VarseoSmile Crown plus), 132.3 (Crowntec), 231.0 (milled Grandio), dry at baseline
+    unit: MPa
+    test_method: Three-point bending, ISO 4049:2019, 20 mm span, 1 mm/min
+    conditions: In vitro; three 3D-printed resin composites for definitive crowns (Permanent Crown Resin, printed by stereolithography; VarseoSmile Crown plus and Crowntec, printed by digital light processing) and one milled resin composite (Grandio Blocs/Disc); printed vertically at 50 µm layers; bars 2 × 2 × 25 mm, n = 10 per group; tested dry, and after 1 and 7 days at 37 °C in distilled water or 75% ethanol/water
+    description: After 7 days in 75% ethanol/water, flexural strength fell by about 20% in all four materials. The authors conclude that solvent exposure, especially 75% ethanol/water, adversely affects both the printed and the milled resin composites.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Three 3D-printed definitive crown resin composites: Permanent Crown (Formlab; PCR), VarseoSmile Crown plus (BEGO; VCP) and Crowntec (Saremco print; CT) and one milled resin composites: Grandio Blocs/Disc (VOCO; Gr) were tested.'
+        explanation: 'The four materials, as the paper classes them: three printed and one milled resin composite.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At dry condition, mechanical properties for PCR, VCP, CT and Gr were; for FS 135.6, 120.3, 132.3 and 231.0 MPa, respectively
+        explanation: 'Abstract, results: baseline flexural strength values.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For 75% E/W D7, there was a significant reduction (≈ 20%) in the FS of all materials (p < 0.001).
+        explanation: About 20% loss after 7 days in 75% ethanol/water.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the mechanical properties of both 3D-printed and milled resin composites for definitive crowns are adversely affected by solvent exposure, particularly in 75% ethanol/water
+        explanation: The authors' conclusion.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A three-point bending test was conducted with specimens positioned in a universal testing machine on 20 mm separated supports.
+        explanation: Test method and span.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: at a crosshead speed of 1 mm/min until the specimen failed
+        explanation: Crosshead speed.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength (σ) and modulus (Ef) calculations were based on the following formulas as in ISO 4049:2019
+        explanation: Standard followed.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: bar-shaped specimens of the investigated materials with dimensions of (2 × 2 × 25 mm)
+        explanation: Bar dimensions.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Specimens of each material were divided randomly into five groups (n = 10) according to the storage media and storage time: dry at room temperature, 1 day at 37 °C in DW, 7 days at 37 °C in DW, 1 day at 37 °C in 75% E/W and 7 days at 37 °C in 75% E/W.'
+        explanation: n and storage conditions (DW, distilled water; E/W, ethanol/water).
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Form 3B (Formlabs) / stereolithography (SLA)
+        explanation: 'Table 2: Permanent Crown Resin was printed by stereolithography.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Asiga MAX / Digital light processing (DLP)
+        explanation: 'Table 2: VarseoSmile Crown plus (and Crowntec, listed under the same printer) were printed by digital light processing.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were oriented vertically for printing
+        explanation: Build orientation.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Printing was performed at a 50 µm layer thickness
+        explanation: Layer thickness.
+  - name: Flexural modulus after solvent storage, 3D-printed definitive crown resins and a milled composite
+    property_type: ELASTIC_MODULUS
+    value: 4318 (Permanent Crown Resin), 3963 (VarseoSmile Crown plus), 4109 (Crowntec), 13500 (milled Grandio), dry at baseline
+    unit: MPa
+    test_method: Three-point bending, ISO 4049:2019, 20 mm span, 1 mm/min
+    conditions: In vitro; the same three 3D-printed definitive crown resin composites and milled composite, bars and storage conditions as for flexural strength (n = 10 per group)
+    description: Flexural modulus fell less than flexural strength and Martens hardness after 7 days in 75% ethanol/water.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for Ef 4318, 3963, 4109 and 13500 MPa, respectively
+        explanation: 'Abstract, results: baseline flexural modulus, in the order Permanent Crown Resin, VarseoSmile Crown plus, Crowntec, Grandio.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ef and EIT had a lower reduction.
+        explanation: Modulus fell less than strength and hardness after 7 days in 75% ethanol/water.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength (σ) and modulus (Ef) calculations were based on the following formulas as in ISO 4049:2019
+        explanation: Same three-point bending test as flexural strength.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Three 3D-printed definitive crown resin composites: Permanent Crown (Formlab; PCR), VarseoSmile Crown plus (BEGO; VCP) and Crowntec (Saremco print; CT) and one milled resin composites: Grandio Blocs/Disc (VOCO; Gr) were tested.'
+        explanation: The four materials.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Specimens of each material were divided randomly into five groups (n = 10) according to the storage media and storage time: dry at room temperature, 1 day at 37 °C in DW, 7 days at 37 °C in DW, 1 day at 37 °C in 75% E/W and 7 days at 37 °C in 75% E/W.'
+        explanation: n and storage conditions.
+  - name: Martens hardness after solvent storage, 3D-printed definitive crown resins and a milled composite
+    property_type: HARDNESS
+    value: 218.6 (Permanent Crown Resin), 213.6 (VarseoSmile Crown plus), 219.7 (Crowntec), 858.5 (milled Grandio), dry at baseline; 157.1, 178.4, 183.6 and 699.3 after 7 days in 75% ethanol/water
+    unit: N/mm2
+    test_method: Martens hardness, ISO 14577-4:2016, 10 N force
+    conditions: In vitro; the same three 3D-printed definitive crown resin composites and milled composite; polished specimens, 6 indentations on each of 3 specimens (n = 18 per group); tested dry, and after 1 and 7 days at 37 °C in distilled water or 75% ethanol/water
+    description: Storage time in 75% ethanol/water significantly lowered Martens hardness in all four materials. Dry indentation modulus was 6.0, 5.7, 5.8 and 22.7 kN/mm² in the same order, and fell less than hardness.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for HM 218.6, 213.6, 219.7 and 858.5 N/mm2, respectively; and for EIT 6.0, 5.7, 5.8 and 22.7 kN/mm², respectively
+        explanation: 'Abstract, results: baseline Martens hardness and indentation modulus, in the order Permanent Crown Resin, VarseoSmile Crown plus, Crowntec, Grandio.'
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At 75% E/W D7, HM for PCR, VCP, CT and Gr was 157.1, 178.4, 183.6 and 699.3 N/mm2, respectively; Ef and EIT had a lower reduction.
+        explanation: Hardness after 7 days in 75% ethanol/water.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Storage time in 75% E/W significantly affected the HM of all tested materials
+        explanation: Significant effect of storage time in ethanol/water.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Following the guidelines of ISO 14577-4:2016
+        explanation: Standard followed.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 10 N force was applied
+        explanation: Indentation force.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: six indentations were performed on the surface of each specimen, resulting in 18 measurements per experimental group
+        explanation: n = 18 per group (3 specimens).
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Three 3D-printed definitive crown resin composites: Permanent Crown (Formlab; PCR), VarseoSmile Crown plus (BEGO; VCP) and Crowntec (Saremco print; CT) and one milled resin composites: Grandio Blocs/Disc (VOCO; Gr) were tested.'
+        explanation: The four materials.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three specimens were analysed per experimental group
+        explanation: 3 specimens per group.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimen surfaces were finished and polished using silicon carbide paper
+        explanation: Polished.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: then after 1 and 7 days of storage in either distilled water (DW D1/D7) or 75% ethanol/water (75% E/W D1/D7)
+        explanation: Storage media and times.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: stored in an incubator at 37 °C in a dark environment for 7 days
+        explanation: Storage temperature.
+      - reference: DOI:10.1016/j.dental.2026.07.019
+        reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Measurements were performed before immersion and repeated after 1 and 7 days of immersion.
+        explanation: Measurement schedule.
+  - name: Flexural strength and modulus in water, a 3D-printed composite (OnX Tough 2) and a milled CAD-CAM composite (Grandio blocs)
+    property_type: FLEXURAL_STRENGTH
+    value: 219.3 (Grandio blocs, milled)
+    unit: MPa
+    test_method: Three-point bending (ISO 6872), 15 mm span, 1 mm/min, in a 36 °C water bath; strength calculated to at most 5% strain
+    conditions: In vitro; OnX Tough 2 printed by digital light processing as vertical plates, then sectioned and polished into bars 1.5 × 4.0 × 20 mm; Grandio blocs sectioned into bars 1.5 × 4.0 × 18 mm; all stored 24 h in water at 36 °C; n = 30 per material
+    description: None of the OnX Tough 2 bars fractured within 5% strain, so its flexural strength is only the stress at 5% strain and is not recorded here. Median flexural modulus was 14.1 GPa for Grandio blocs and 2.3 GPa for OnX Tough 2. The Weibull modulus of Grandio blocs' strength was 12.7.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (1) OnX Tough 2 (SprintRay), a 3D-printed composite and (2) Grandio blocs (VOCO), a latest-generation milled CAD-CAM composite
+        explanation: What the paper says the two products are.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: yielded similar flexural strengths for the Magnus and Grandio blocs (209.7 MPa and 219.3 MPa, respectively, with CVs of 11.2% and 9%
+        explanation: Grandio blocs value (Magnus is an experimental material with its own record).
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: flexural strength calculations were limited to a maximum strain of 5%
+        explanation: Strength calculated to 5% strain.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: none of the OnX Tough 2 specimens fractured within this strain range, and their reported flexural strength values correspond to the stress reached at 5% strain rather than to their ultimate fracture strength
+        explanation: Why no OnX Tough 2 strength is recorded.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The flexural modulus of Magnus was 3.2 times higher than that of OnX Tough2...and 1.9 times lower than that of Grandio blocs...with median values of 7.4 GPa, 2.3 GPa and 14.1 GPa respectively
+        explanation: 'Moduli: 2.3 GPa OnX Tough 2, 14.1 GPa Grandio blocs.'
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'with an 11.6 (95% CI: 8.7–16.1) for Magnus and 12.7 (95% CI: 9.5–16.7) for Grandio blocs'
+        explanation: Weibull modulus of Grandio blocs.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength testing (ISO 6872)
+        explanation: Standard.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: tested in a 3-point bending device (15 mm span width)
+        explanation: Span.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The cross-head speed was 1 mm/min. The experiment was conducted in a water bath at 36 °C.
+        explanation: Speed and wet test.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 30 per material.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: OnX Tough 2 was 3D-printed using the SprintRay Pro 2 (DLP system)...Magnus was fabricated by MSLA-based VPP
+        explanation: OnX Tough 2 printed by DLP.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All plates were printed vertically relative to the build platform
+        explanation: Build orientation.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 1.5 × 4.0 × 20 ± 0.1 mm for the 3D-printed materials...1.5 × 4.0 × 18 ± 0.1 mm for the CAD-CAM material
+        explanation: Bar dimensions.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+        explanation: Water storage.
+  - name: Vickers microhardness, a 3D-printed composite (OnX Tough 2) and a milled CAD-CAM composite (Grandio blocs)
+    property_type: HARDNESS
+    value: 136.1 (Grandio blocs, milled); 17.7 (OnX Tough 2, 3D-printed); medians
+    unit: HV
+    test_method: Vickers, 9.8 N, 10 s
+    conditions: In vitro; 10 bars per material after flexural testing, 12 indentations per bar; stored 24 h in water at 36 °C before testing
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (1) OnX Tough 2 (SprintRay), a 3D-printed composite and (2) Grandio blocs (VOCO), a latest-generation milled CAD-CAM composite
+        explanation: What the paper says the two products are.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Median microhardness of the materials was 72.3 HV, 136.1 HV and 17.7 HV for Magnus, Grandio blocs and OnX Tough2, respectively.
+        explanation: Values.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three vertical indentations (10 s and 9.8 N) were performed on the periphery
+        explanation: Load and dwell.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Following the flexural strength test, 10 random samples of each of the tested materials
+        explanation: 10 bars per material.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 12 indentations/bar)
+        explanation: Indentations per bar.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+        explanation: Water storage.
+  - name: Flexural cyclic fatigue at 150 MPa in water, a 3D-printed composite (OnX Tough 2) and a milled CAD-CAM composite (Grandio blocs)
+    property_type: OTHER
+    value: 9290 (Grandio blocs, milled); 18 (OnX Tough 2, 3D-printed); N0, the Weibull characteristic number of cycles to failure
+    unit: cycles
+    test_method: Cyclic flexural fatigue at 150 MPa, square waveform, 1 Hz, in a 36 °C water bath; 2-parameter Weibull analysis
+    conditions: In vitro; bars stored 24 h in water at 36 °C; n = 20 per material
+    description: 'OnX Tough 2 did not sustain 150 MPa, and the authors judge it unsuitable for patients with parafunctional habits. OTHER: PropertyTypeEnum has no type for fatigue resistance.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (1) OnX Tough 2 (SprintRay), a 3D-printed composite and (2) Grandio blocs (VOCO), a latest-generation milled CAD-CAM composite
+        explanation: What the paper says the two products are.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: was determined to be 37,813 with m= 2.4 (95% CI 1.7–3.3) for Magnus, 9290 with m= 1.3 (95% CI 0.9–1.8) for Grandio blocks and 18 with m= 1.7 (95% CI 1.2–2.3) for OnX Tough2
+        explanation: N0 values.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: OnX Tough2 failed to maintain this stress level, rendering it unsuitable for patients with parafunctional habits.
+        explanation: The authors' judgement of the printed composite.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were exposed to cyclic fatigue at 150 MPa, via a square waveform at a frequency of 1 Hz (similar to chewing) while submerged in a water bath maintained at 36 °C
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 20 per material.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+        explanation: Water storage.
 clinical_performance:
   - name: Main reasons for failure, posterior restorations
     measure_type: COMPLICATION_RATE
@@ -797,4 +1180,364 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added the clinical use Bonding fixed orthodontic retainers from a narrative review, DOI:10.1016/j.ajodo.2026.01.025 (local full text, signed excerpts).
+  - timestamp: '2026-12-18T21:59:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T21:59:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T22:00:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T22:00:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[8].
+  - timestamp: '2026-12-18T22:00:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[9].
+  - timestamp: '2026-12-18T22:00:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[9].
+  - timestamp: '2026-12-18T22:00:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[9].
+  - timestamp: '2026-12-18T22:00:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[9].
+  - timestamp: '2026-12-18T22:00:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:00:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:06:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:06:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:07:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:07:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[11].
+  - timestamp: '2026-12-18T22:07:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[12].
+  - timestamp: '2026-12-18T22:07:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:07:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[13].
+  - timestamp: '2026-12-18T22:27:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added six 3D-printed and milled property entries from two Dental Materials papers: flexural strength, flexural modulus and Martens hardness after solvent storage of three 3D-printed definitive crown resin composites and a milled composite (DOI:10.1016/j.dental.2026.07.019), and wet flexural properties, microhardness and flexural fatigue of a 3D-printed composite and a milled CAD-CAM composite (DOI:10.1016/j.dental.2026.06.014). Names and conditions say 3D-printed or milled, following the record's existing convention."
+  - timestamp: '2026-12-18T22:35:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:35:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:35:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:35:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:35:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[10].
+  - timestamp: '2026-12-18T22:35:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.019 to properties[9].
+  - timestamp: '2026-12-18T22:57:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Trimmed quotes from DOI:10.1016/j.dental.2026.06.014 to stay within the 10% fair-use cap for signed excerpts: removed the background quote on Grandio blocs' earlier fatigue results and the Weibull software quote (properties[13]) and the matching sentence of its description; shortened the product, printing-technology and bar-dimension quotes (properties[11] to properties[13])."
 updated_date: '2026-12-18'

@@ -1,0 +1,711 @@
+id: dentamech:37095456-68b0-4079-b745-e731e48d2b4f
+name: Two-step self-etch adhesive
+status: PROPOSED
+category: ADHESIVE
+description: A resin bonding agent applied to dentin in two steps, a self-etch primer and then a bonding resin that is air-thinned and light-cured. In the one product curated, Clearfil SE Bond II, the primer holds the functional monomer 10-MDP, HEMA and a hydrophilic dimethacrylate in water, and the bond holds 10-MDP, HEMA, Bis-GMA, a hydrophobic dimethacrylate and silanated colloidal silica. In vitro its bond strength and interfacial fracture toughness to dentin held up over one year of water storage.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.05.019
+    reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Two adhesive systems were evaluated: a two-step self-etch adhesive (Clearfil SE Bond II, CSE; Kuraray Noritake Dental Inc., Tokyo, Japan) and a universal adhesive used in etch-and-rinse mode (Tetric N-Bond Universal, TNB; Ivoclar Vivadent AG, Schaan, Liechtenstein).'
+    explanation: "Methods: the study's name for the class and the product that represents it."
+  - reference: DOI:10.1016/j.dental.2026.05.019
+    reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For μTBS, no significant differences were observed between TNB and CSE at 24 h or 1 year, and aging did not affect either adhesive (p > 0.05). For ME-SBS, aging significantly reduced bond strength for TNB (p < 0.05).
+    explanation: 'Abstract, results: bond strength over 1 year of storage (CSE is Clearfil SE Bond II).'
+parents:
+  - OHD:0000000
+synonyms:
+  - two-step self-etch primer
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: 10-MDP
+    role: MATRIX
+    description: 10-methacryloyloxydecyl dihydrogen phosphate, the functional monomer, in both the primer and the bond of Clearfil SE Bond II. Unbound; ChEBI searches for 10-MDP and its full name found no term (2026-12-18).
+    chemical:
+      preferred_term: 10-methacryloyloxydecyl dihydrogen phosphate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: primer and bond ingredients, from the manufacturer.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Abbreviations: 10-MDP (10-methacryloyloxydecyl dihydrogen phosphate); HEMA (2-hydroxyethyl methacrylate); Bis-GMA (bisphenol A diglycidyl methacrylate);'
+        explanation: 'Table 1 footnote: what the abbreviations stand for.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare)
+        explanation: 'Methods of another study (experimental self-adhesive flowable composites): 10-MDP named as a functional monomer. OTHER: not a study of this adhesive.'
+  - name: HEMA
+    role: MATRIX
+    description: 2-hydroxyethyl methacrylate, in both the primer and the bond of Clearfil SE Bond II.
+    chemical:
+      preferred_term: 2-hydroxyethyl methacrylate
+      term:
+        id: CHEBI:34288
+        label: 2-hydroxyethyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: HEMA in primer and bond.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Abbreviations: 10-MDP (10-methacryloyloxydecyl dihydrogen phosphate); HEMA (2-hydroxyethyl methacrylate); Bis-GMA (bisphenol A diglycidyl methacrylate);'
+        explanation: 'Table 1 footnote: HEMA is 2-hydroxyethyl methacrylate.'
+  - name: Bis-GMA
+    role: MATRIX
+    description: In the bond of Clearfil SE Bond II.
+    chemical:
+      preferred_term: bisphenol A diglycidyl methacrylate
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: Bis-GMA in the bond.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Abbreviations: 10-MDP (10-methacryloyloxydecyl dihydrogen phosphate); HEMA (2-hydroxyethyl methacrylate); Bis-GMA (bisphenol A diglycidyl methacrylate);'
+        explanation: 'Table 1 footnote: what Bis-GMA stands for.'
+  - name: Aliphatic dimethacrylates
+    role: MATRIX
+    description: A hydrophilic aliphatic dimethacrylate in the primer and a hydrophobic one in the bond of Clearfil SE Bond II; the source does not name them.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: hydrophilic dimethacrylate in the primer, hydrophobic in the bond.'
+  - name: Camphorquinone
+    role: INITIATOR
+    description: dl-camphorquinone, in both the primer and the bond of Clearfil SE Bond II.
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: camphorquinone in primer and bond.'
+  - name: Water
+    role: SOLVENT
+    description: In the primer of Clearfil SE Bond II.
+    chemical:
+      preferred_term: water
+      term:
+        id: CHEBI:15377
+        label: water
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: water in the primer.'
+  - name: Silanated colloidal silica
+    role: FILLER
+    description: In the bond of Clearfil SE Bond II.
+    chemical:
+      preferred_term: silicon dioxide
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+        explanation: 'Table 1, Clearfil SE Bond II row: silanated colloidal silica in the bond.'
+clinical_uses:
+  - name: Bonding resin composite to dentin
+    use_context: ADHESIVE
+    description: The primer is applied to dentin, left 20 s and air-dried, then the bonding resin is applied, air-thinned and light-cured, before a resin-based composite is placed. In the source curated this was done in vitro only, on mid-coronal dentin of human third molars, with Tetric N-Ceram as the composite.
+    anatomical_site:
+      preferred_term: dentin
+      term:
+        id: UBERON:0001751
+        label: dentine
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For CSE, the self-etch primer was applied to dentin with a microbrush and after 20 s, air-dried for 5 s. The adhesive was then applied and air-thinned until a homogeneous, immobile film was obtained, followed by light-curing for 10 s using the same LCU.
+        explanation: 'Methods, adhesive procedures: the two steps and light curing; also the source for LIGHT_CURED.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the resin adherend, the resin-based composite Tetric N-Ceram (Ivoclar Vivadent AG; Schaan, Liechtenstein) was used.
+        explanation: 'Methods: the composite bonded.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A total of 240 human third molars were collected
+        explanation: 'Methods: the teeth.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the mid-coronal dentin was exposed by a second transverse cut approximately 1 mm below the central fossa
+        explanation: 'Methods: the dentin bonded to.'
+properties:
+  - name: Microtensile bond strength to dentin
+    property_type: BOND_STRENGTH
+    value: 44.94 ± 8.2 (24 h); 41.1 ± 11.5 (1 year)
+    unit: MPa
+    test_method: Microtensile, beams of about 1 mm2 loaded in tension at 1 mm/min
+    conditions: In vitro, Clearfil SE Bond II with Tetric N-Ceram on human third molar dentin, 15 teeth per group, stored in distilled water at 37 °C for 24 h or 1 year.
+    description: Did not change significantly after 1 year of storage and did not differ from an etch-and-rinse universal adhesive (Tetric N-Bond Universal) at either time. Failures were mostly adhesive.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 44.94 ... ± 8.2 Aa ... 41.1 ... ± 11.5 Aa
+        explanation: 'Table 2, CSE rows, μTBS column: 24 h then 1 year, mean then SD (the PDF splits each value over two lines; same letters, no significant difference).'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Table 2 Mean values (± standard deviation) of bond strength (MPa) and fracture toughness (MPa·m1/2) obtained by different tests according to adhesive system and storage period.
+        explanation: 'Table 2 caption: units.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For μTBS, no significant differences were observed between TNB and CSE at 24 h or 1 year, and aging did not affect either adhesive (p > 0.05). For ME-SBS, aging significantly reduced bond strength for TNB (p < 0.05).
+        explanation: 'Abstract, results: no difference from the universal adhesive and no ageing effect.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: sixty adhesive-treated dentin slices prepared as described previously were selected (n = 15)
+        explanation: 'Methods, μTBS: specimens per group.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: to obtain beams with a cross-sectional area of approximately 1 mm2
+        explanation: 'Methods, μTBS: beam size.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: loaded in tension at 1 mm/min on a universal testing machine (EZ-test; Shimadzu, Tokyo, Japan) until failure.
+        explanation: 'Methods, μTBS: loading.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: they were stored in distilled water at 37°C, with half of the specimens tested after 24 h and the other half after 1 year.
+        explanation: 'Methods: storage and test times.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For μTBS, the predominant failure mode for CSE in both storage periods was adhesive.
+        explanation: Results, failure patterns.
+  - name: Mold-enclosed shear bond strength to dentin
+    property_type: BOND_STRENGTH
+    value: 16.2 ± 4.4 (24 h); 13.0 ± 4.0 (1 year)
+    unit: MPa
+    test_method: Mold-enclosed shear, composite in nickel-coated copper tubes (bonded area 2.01 mm2) loaded through a wire loop at 1 mm/min
+    conditions: In vitro, Clearfil SE Bond II with Tetric N-Ceram on human third molar dentin, 15 teeth per group, stored in distilled water at 37 °C for 24 h or 1 year.
+    description: Stable over 1 year of storage, whereas the universal adhesive tested alongside lost strength. After 1 year adhesive failures predominated.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 16.2 ... ± 4.4 Aa ... 13.0 ... ± 4.0 Aa
+        explanation: 'Table 2, CSE rows, ME-SBS column: 24 h then 1 year, mean then SD.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For ME-SBS, TNB values decreased significantly after 1 year (p = 0.04), whereas CSE remained statistically stable over time (p > 0.05).
+        explanation: 'Results: stable over storage, unlike the universal adhesive.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: with an internal diameter of 1.6 mm (bonded area 2.01 mm2)
+        explanation: 'Methods, ME-SBS: the tubes and bonded area.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: two nickel-coated copper tubes
+        explanation: 'Methods, ME-SBS: the mold.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The load was applied through a 0.2 mm diameter orthodontic wire loop in contact with the metal tube at a crosshead speed of 1 mm/min until failure.
+        explanation: 'Methods, ME-SBS: loading.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 1 year of storage, a clear predominance of adhesive failures was observed for both adhesives.
+        explanation: Results, failure patterns.
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: they were stored in distilled water at 37°C, with half of the specimens tested after 24 h and the other half after 1 year.
+        explanation: 'Methods: storage and test times.'
+  - name: Interfacial fracture toughness to dentin, notchless triangular prism
+    property_type: FRACTURE_TOUGHNESS
+    value: 0.81 ± 0.20 (24 h); 0.66 ± 0.12 (1 year)
+    unit: MPa·m1/2
+    test_method: Notchless triangular prism (KIc), after ASTM E1304
+    conditions: In vitro, Clearfil SE Bond II with Tetric N-Ceram on human third molar dentin, 15 specimens per group, stored in distilled water at 37 °C for 24 h or 1 year.
+    description: Storage had no significant effect, and the value did not differ from the universal adhesive tested alongside.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 0.81 ± 0.20 ... 0.66 ± 0.12
+        explanation: 'Table 2, CSE rows, NTP column: 24 h then 1 year.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Table 2 Mean values (± standard deviation) of bond strength (MPa) and fracture toughness (MPa·m1/2) obtained by different tests according to adhesive system and storage period.
+        explanation: 'Table 2 caption: units.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Regarding KIc values for both NTP and SCNB tests, no significant differences were observed between adhesives at either storage time (p > 0.05). However, within the adhesive, TNB 1-year storage significantly decreased KIc for NTP (p = 0.01) and SCNB (p < 0.001), whereas storage period had no significant effect on CSE (p > 0.05).
+        explanation: 'Results: no difference between adhesives; storage did not affect CSE.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fracture toughness measured using the NTP method followed the configuration designed by Ruse et al. ... and the requirements of ASTM E1304.
+        explanation: Methods, NTP.
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens (n = 15) were mounted in a measuring device
+        explanation: 'Methods, NTP: specimens per group.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: they were stored in distilled water at 37°C, with half of the specimens tested after 24 h and the other half after 1 year.
+        explanation: 'Methods: storage and test times.'
+  - name: Interfacial fracture toughness to dentin, split chevron notched beam
+    property_type: FRACTURE_TOUGHNESS
+    value: 0.89 ± 0.27 (24 h); 0.77 ± 0.10 (1 year)
+    unit: MPa·m1/2
+    test_method: Split chevron notched beam (KIc) in four-point bending
+    conditions: In vitro, Clearfil SE Bond II with Tetric N-Ceram on human third molar dentin, stored in distilled water at 37 °C for 24 h or 1 year.
+    description: Storage had no significant effect, and the value did not differ from the universal adhesive tested alongside.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 0.89 ± 0.27 ... 0.77 ± 0.10
+        explanation: 'Table 2, CSE rows, SCNB column: 24 h then 1 year.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Table 2 Mean values (± standard deviation) of bond strength (MPa) and fracture toughness (MPa·m1/2) obtained by different tests according to adhesive system and storage period.
+        explanation: 'Table 2 caption: units.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Regarding KIc values for both NTP and SCNB tests, no significant differences were observed between adhesives at either storage time (p > 0.05). However, within the adhesive, TNB 1-year storage significantly decreased KIc for NTP (p = 0.01) and SCNB (p < 0.001), whereas storage period had no significant effect on CSE (p > 0.05).
+        explanation: 'Results: no difference between adhesives; storage did not affect CSE.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fig. 4. a) Specimens were positioned in the four-point bending configuration; b) schematic of the Chevron-notched geometry according to ASTM C1421-10 [46].
+        explanation: 'Fig. 4 caption: SCNB loading.'
+      - reference: DOI:10.1016/j.dental.2026.05.019
+        reference_title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: they were stored in distilled water at 37°C, with half of the specimens tested after 24 h and the other half after 1 year.
+        explanation: 'Methods: storage and test times.'
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3200'
+    regulation_title: Resin tooth bonding agent
+    device_class: CLASS_II
+    product_codes:
+      - KLE
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: A resin tooth bonding agent is a device material, such as methylmethacrylate, intended to be painted on the interior of a prepared cavity of a tooth to improve retention of a restoration, such as a filling.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3200
+    evidence:
+      - reference: CFR:872.3200
+        reference_title: 21 CFR 872.3200 Resin tooth bonding agent
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II.
+        explanation: Classification paragraph (b).
+      - reference: CFR:872.3200
+        reference_title: 21 CFR 872.3200 Resin tooth bonding agent
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A resin tooth bonding agent is a device material, such as methylmethacrylate, intended to be painted on the interior of a prepared cavity of a tooth to improve retention of a restoration, such as a filling.
+        explanation: Identification paragraph (a).
+      - reference: FDA_PRODUCT_CODE:KLE
+        reference_title: Agent, Tooth Bonding, Resin
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: KLE Device name: Agent, Tooth Bonding, Resin Device class: 2 Regulation number: 872.3200 Submission type: 1'
+        explanation: Device name, class and regulation of product code KLE. Submission type 1 is 510(k).
+products:
+  - name: Clearfil SE Bond II
+    manufacturer: Kuraray Noritake Dental Inc.
+    description: The two-step self-etch adhesive tested in DOI:10.1016/j.dental.2026.05.019. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-two-step-self-etch-adhesive
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: OHD has no term for a dental adhesive or bonding agent (see the CURATION_TODO on Universal adhesive). Propose dental adhesive (resin tooth bonding agent) to OHD, with two-step self-etch adhesive as a child defined by a self-etch primer and a bonding resin applied as separate steps, beside universal adhesive. Its parent here is dental restoration material (OHD:0000000), the curator's choice, as for Universal adhesive.
+    rationale: docs/DOMAIN.md, Identity, asks a minted record to carry a CURATION_TODO proposing its term.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+  - discussion_id: evidence-two-step-self-etch-adhesive
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study comparing test methods (DOI:10.1016/j.dental.2026.05.019), with one product, Clearfil SE Bond II. A source that defines the class, its composition across products and its clinical retention should be curated before the record goes beyond PROPOSED. The definition above rests on that study's naming and procedure, not on a class definition.
+    rationale: One product cannot speak for the class; the study was designed to compare test methods, not adhesives.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'Created from one in vitro study of four bond tests (DOI:10.1016/j.dental.2026.05.019), which used Clearfil SE Bond II as its two-step self-etch adhesive; the composition is that product''s, as the authors tabulate it from the manufacturer. Parent is dental restoration material (OHD:0000000), the curator''s choice, matching Universal adhesive, until OHD has an adhesive term. Classification by purpose is left unset, as on Universal adhesive (issue #50). The regulatory entry is FDA''s resin tooth bonding agent regulation, which covers resin bonding agents as a device type; no 510(k) for the product was looked up. The table values are quoted as joined cell spans. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:56:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:01:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to description.
+  - timestamp: '2026-12-18T22:01:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to description.
+  - timestamp: '2026-12-18T22:01:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[0].
+  - timestamp: '2026-12-18T22:01:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[0].
+  - timestamp: '2026-12-18T22:02:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[0].
+  - timestamp: '2026-12-18T22:02:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[1].
+  - timestamp: '2026-12-18T22:02:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[1].
+  - timestamp: '2026-12-18T22:02:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[2].
+  - timestamp: '2026-12-18T22:02:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[2].
+  - timestamp: '2026-12-18T22:02:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[3].
+  - timestamp: '2026-12-18T22:02:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[4].
+  - timestamp: '2026-12-18T22:02:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[5].
+  - timestamp: '2026-12-18T22:02:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to composition[6].
+  - timestamp: '2026-12-18T22:02:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:02:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:02:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:02:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:02:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[0].
+  - timestamp: '2026-12-18T22:02:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[1].
+  - timestamp: '2026-12-18T22:02:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[2].
+  - timestamp: '2026-12-18T22:02:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[3].
+  - timestamp: '2026-12-18T22:02:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[3].
+  - timestamp: '2026-12-18T22:02:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[3].
+  - timestamp: '2026-12-18T22:02:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[3].
+  - timestamp: '2026-12-18T22:02:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.019 to properties[3].
+  - timestamp: '2026-12-18T22:02:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3200 to regulatory_status[0].
+  - timestamp: '2026-12-18T22:02:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from CFR:872.3200 to regulatory_status[0].
+  - timestamp: '2026-12-18T22:02:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from FDA_PRODUCT_CODE:KLE to regulatory_status[0].
+  - timestamp: '2026-12-18T22:03:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the record from DOI:10.1016/j.dental.2026.05.019 (four bond tests on Clearfil SE Bond II and an etch-and-rinse universal adhesive): description, composition of the product''s primer and bond, use, bond strength and interfacial fracture toughness at 24 h and 1 year, FDA''s resin tooth bonding agent regulation, the product, a CURATION_TODO proposing the term and a KNOWLEDGE_GAP; set PROPOSED.'

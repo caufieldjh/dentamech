@@ -1,0 +1,160 @@
+reference_id: DOI:10.1016/j.dental.2026.07.002
+title: PEEK containing titanium dioxide fillers promotes biofilm formation
+source_char_count: 56322
+excerpts:
+- text: After an incubation time of 24, 48, 72 h, cell viability was determined using the Cell Counting Kit
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All the tested materials, including the references titanium, zirconium dioxide and PMMA, showed comparable levels of mean
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: As TiO2 (20.1 wt%) exceeds the minor Al2O3 and SiO2 by approximately two orders of magnitude, it is the most plausible principal driver of the increased biofilm formation
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Biofilm visualization was first achieved by staining with Hoechst 33342.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Both filled and unfilled PEEK exhibited the same relative composition of bacteria and fungi.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Both unfilled and filled PEEK showed lower cell viability compared to titanium
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Common fillers used to enhance mechanical stability and color include carbon and glass fibers, as well as ceramic and titanium dioxide additives
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Custom-made intraoral splints with mounted material specimens were worn by 20 participants for 24 h.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Filled PEEK showed increased biofilm formation compared with unfilled PEEK in vitro and in vivo (p < 0.0001), while biofilm composition remained unchanged.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Five PAEKs (unfilled PEEK, filled PEEK, pressed PEEK, PEKK, and AKP) and reference materials (titanium, zirconium dioxide, PMMA)
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For biocompatibility assessment, in vitro assays with human gingival fibroblasts were conducted.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, no difference was observed between the two PEEK variants.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Polyetheretherketone, ceramic fillers
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Quantification by crystal violet staining demonstrated that biofilm formation on filled PEEK was 1.8- to 5.1-fold higher than on unfilled PEEK
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Streptococcus sanguinis (strain 20068, Leibniz Institute DSMZ
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tecno Med Mineral, Zirkonzahn, Gais, Italy
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tecno Med, Zirkonzahn, Gais, Italy
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The dominant oxide detected was titanium oxide (TiO2), with a concentration of 20.1 ± 0.3 wt%.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This material showed a significant higher (p-value ≤ 0,0001) level of colonization with nearly 15% in mean.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TiO2 in PEEK increased biofilm formation without enhancing fibroblast viability
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Unfilled PEEK contained only trace amounts of inorganic oxides
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all specimens were polished to a surface roughness of Ra < 0.2 μm
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: allowing the determination of the percentage of surface area covered by biofilm
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: as these are two almost identical materials that only differ due to the presence or absence of filler materials, according to the manufacturer's specifications
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bacterial colonization, averaging between 3.5% and 7.3%, except for the filled PEEK.
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the materials exhibited comparable SFE values
+  verification:
+    method: local_full_text
+    source_sha256: 4785729d5b206b12eeeafb8e13d6a388c0000fd9bb82b32ff9114b282cb4fc09
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

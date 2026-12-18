@@ -1,0 +1,422 @@
+id: dentamech:c9af8d86-8bc9-4dcf-b79c-b93b2f422c3d
+name: Thiourethane-modified resin-based cement
+description: An experimental light-cured resin luting cement whose BisGMA, UDMA and TEGDMA matrix carries 20 wt% of a thiourethane oligomer with pendant thiols, which act as chain-transfer agents. In the one study curated, cured through 0 to 1.5 mm of lithium disilicate glass-ceramic, the oligomer raised degree of conversion by 5 to 12% with every photoinitiator tested, without reducing light transmission. The authors see it as a way to partly offset poorer curing under thick or less translucent ceramic, and read their results as mechanistic rather than clinical.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.017
+    reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Six experimental luting agents were formulated with two monomeric matrix systems and three photoinitiators systems.
+    explanation: 'Methods 2.2: the materials are experimental.'
+  - reference: DOI:10.1016/j.dental.2026.06.017
+    reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: These findings suggest that thiourethane incorporation is a viable strategy to partially compensate for the reduced cure efficiency encountered clinically when light-curable resin cements are polymerized beneath thicker or less translucent ceramic
+    explanation: Conclusion.
+  - reference: DOI:10.1016/j.dental.2026.06.017
+    reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the present findings are best interpreted as mechanistic evidence regarding photoinitiator and matrix behavior under controlled light attenuation conditions, rather than as direct clinical curing recommendations for indirect restorations
+    explanation: Discussion.
+status: PROPOSED
+category: CEMENT
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0001005
+synonyms:
+  - thiourethane-modified resin cement
+  - BUT+TU resin cement
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: BisGMA
+    role: MATRIX
+    description: Base monomer, 50 wt% of the monomer blend.
+    proportion: 50:30:20 BisGMA to UDMA to TEGDMA by mass
+    chemical:
+      preferred_term: bisphenol A-glycidyl methacrylate
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA (Bis-phenol A diglycidyl dimethacrylate), UDMA (urethane dimethacrylate), and TEGDMA (tri-ethylene glycol dimethacrylate), all from Esstech (Essington, PA, USA) were mixed at 50:30:20 wt% ratio to produce the first monomeric matrix formulation (BUT).
+        explanation: Methods 2.2.
+  - name: UDMA
+    role: MATRIX
+    description: Urethane dimethacrylate, 30 wt% of the monomer blend.
+    proportion: 50:30:20 BisGMA to UDMA to TEGDMA by mass
+    chemical:
+      preferred_term: urethane dimethacrylate
+      term:
+        id: CHEBI:79946
+        label: Urethane dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA (Bis-phenol A diglycidyl dimethacrylate), UDMA (urethane dimethacrylate), and TEGDMA (tri-ethylene glycol dimethacrylate), all from Esstech (Essington, PA, USA) were mixed at 50:30:20 wt% ratio
+        explanation: Methods 2.2.
+  - name: TEGDMA
+    role: MATRIX
+    description: Diluent monomer, 20 wt% of the monomer blend. Unbound; no ChEBI term was found for triethylene glycol dimethacrylate.
+    proportion: 50:30:20 BisGMA to UDMA to TEGDMA by mass
+    chemical:
+      preferred_term: triethylene glycol dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA (Bis-phenol A diglycidyl dimethacrylate), UDMA (urethane dimethacrylate), and TEGDMA (tri-ethylene glycol dimethacrylate), all from Esstech (Essington, PA, USA) were mixed at 50:30:20 wt% ratio
+        explanation: Methods 2.2.
+  - name: Thiourethane oligomer
+    role: OTHER
+    description: 'Oligomer with a thiocarbamate backbone and pendant thiols, made in the laboratory from 1,3-bis(1-isocyanato-1-methylethyl)benzene and trimethylol-tris-3-mercaptopropionate at a 1:2 isocyanate to thiol ratio, added at 20 wt% to the monomer blend. The thiols take part in chain transfer, delaying vitrification. OTHER: ComponentRoleEnum has no role for a chain-transfer additive. Unbound; no ChEBI term was found.'
+    proportion: 20 wt% of the monomer blend
+    chemical:
+      preferred_term: thiourethane oligomer
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thiourethane oligomer was synthesized in a methylene chloride solution by combining 1,3-bis (1-isocyanato- 1-methylethyl)benzene with trimethylol-tris- 3-mercap topropionate, at 1:2 isocyanate:thiol molar ratio, resulting in pendant thiols.
+        explanation: Methods 2.2.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: When blended into a dimethacrylate monomer matrix, these thiol groups participate in chain-transfer reactions during free-radical polymerization, which cause network vitrification to start at higher conversion values, ultimately increasing conversion while decreasing network heterogeneity and polymerization stress
+        explanation: 'Introduction: how the additive works, from earlier work.'
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resulting oligomer presents a thiocarbamate backbone with multiple pendant thiol groups
+        explanation: Methods 2.2.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thiourethane oligomer...was added to the BUT mixture at a concentration of 20 wt% to produce the second monomeric matrix (BUT+TU).
+        explanation: Methods 2.2.
+  - name: Photoinitiator system
+    role: INITIATOR
+    description: 'One of three systems: BAPO 0.2 wt%; camphorquinone 0.2 wt% with EDMAB 0.8 wt%; or Ivocerin 0.2 wt%.'
+    proportion: 0.2 wt% (BAPO or Ivocerin); 0.2 wt% camphorquinone + 0.8 wt% EDMAB
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'For each monomeric matrix, three different photoinitiators were used: BAPO (Phenylbis(2,4,6-trimethylbenzoyl)-phosphine oxide) 0.2 wt%, Camphorquinone 0.2 wt% + EDMAB (Ethyl 4-(dimethylamino)benzoate) 0.8 wt%, and Ivocerin (bis (4-methoxybenzoyl)diethylgermanium) 0.2 wt%.'
+        explanation: Methods 2.2.
+  - name: BHT
+    role: INHIBITOR
+    description: Polymerization inhibitor, 0.1 wt%.
+    proportion: 0.1 wt%
+    chemical:
+      preferred_term: butylated hydroxytoluene
+      term:
+        id: CHEBI:34247
+        label: 2,6-di-tert-butyl-4-methylphenol
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All materials contained BHT (2,6-di-tert-butyl- 4-methylphenol) 0.1 wt% as inhibitor.
+        explanation: Methods 2.2.
+  - name: Silane-treated barium glass
+    role: FILLER
+    description: 0.7 µm particles, 85 wt% of the filler, which is 25 wt% of the cement. Unbound; ChEBI has no term for dental barium glass.
+    proportion: 85 wt% of a 25 wt% filler
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The inorganic content was composed from 25 wt% of filler, being 85 wt% of 0.7 μm silane-treated barium glass (Esstech) + 15 wt% of 0.04 μm average colloidal silica (OX50).
+        explanation: Methods 2.2.
+  - name: Colloidal silica
+    role: FILLER
+    description: 0.04 µm average particles (OX50), 15 wt% of the filler.
+    proportion: 15 wt% of a 25 wt% filler
+    chemical:
+      preferred_term: silicon dioxide
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The inorganic content was composed from 25 wt% of filler, being 85 wt% of 0.7 μm silane-treated barium glass (Esstech) + 15 wt% of 0.04 μm average colloidal silica (OX50).
+        explanation: Methods 2.2.
+properties:
+  - name: Degree of conversion under ceramic
+    property_type: DEGREE_OF_CONVERSION
+    value: 5-12 higher with thiourethane than without
+    unit: '% conversion'
+    test_method: Real-time near-IR spectroscopy during photoactivation (320–500 nm, 1580 mW/cm², 300 s)
+    conditions: In vitro, specimens 7 mm in diameter and 0.8 mm thick cured through 0, 0.5 or 1.5 mm of IPS Empress 2 lithium disilicate glass-ceramic, n = 3.
+    description: Thiourethane raised conversion with every photoinitiator and ceramic thickness, without reducing light transmission; the one exception was camphorquinone under 1.5 mm ceramic at 40 s. Conversion fell as ceramic thickness rose. Ivocerin gave the highest conversion at 40 s and camphorquinone the highest final conversion at 300 s.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The incorporation of thiourethane increased the degree of conversion of all resin cements by 5–12%, regardless of the photoinitiator system or the thickness of the interposed ceramic, and did so without reducing light transmission through the ceramic.
+        explanation: Conclusion.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At polymerization time of 40 s, the only exception was the group containing camphorquinone with 1.5-ceramic thickness, which did not present an improvement when TU was used in the matrix (p = 0.412).
+        explanation: Results.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ivocerin achieved the highest conversion at the clinically relevant 40-s exposure, while CQ produced the highest final DC at 300 s.
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Conversion increased with TU under most conditions (p < 0.001), but decreased as a function of ceramic thickness (p < 0.001), due to reduced irradiance.
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Polymerization kinetics and light transmission were monitored by near-IR spectroscopy during photoactivation (320–500 nm, 1580 mW/cm², 300 s, n = 3) through 0, 0.5, and 1.5 mm ceramic.
+        explanation: Abstract, methods.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Unpolymerized materials (n = 3) were inserted in silicone rubber molds (7 mm diameter, 0.8 mm thickness)
+        explanation: Methods 2.3.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: IPS Empress 2 (Ivoclar Vivadent, Schaan, Liechtenstein), a lithium disilicate glass-ceramic
+        explanation: 'Methods 2.3: the ceramic.'
+  - name: Maximum rate of polymerization
+    property_type: OTHER
+    test_method: Near-IR spectroscopy
+    conditions: In vitro.
+    description: 'Thiourethane lowered the maximum polymerization rate only with camphorquinone; with BAPO it raised it at every ceramic thickness. OTHER: PropertyTypeEnum has no type for polymerization rate.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TU only reduced Rpmax when combined with CQ (p < 0.05).
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For BAPO, the Rpmax was greater in TU groups for all thickness.
+        explanation: Results.
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: monitored by near-IR spectroscopy
+        explanation: Abstract, methods.
+clinical_uses:
+  - name: Proposed luting of ceramic restorations
+    use_context: LUTING
+    description: Studied as a light-cured cement for ceramic restorations such as veneers, where cements that are not dual-cured are typical; no clinical use is reported.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.017
+        reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Those thicknesses were chosen as a representation of ceramic veneers, where typically non-dual cure cements are used
+        explanation: Methods 2.3.
+discussions:
+  - discussion_id: evidence-threshold-thiourethane-modified-resin-based-cement
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'This record rests on one in vitro study of six formulations, which its authors read as mechanistic evidence rather than clinical guidance. Whether that is enough evidence for an experimental record is question 3 for the project''s dental materials expert on #50.'
+notes: 'Formulations from DOI:10.1016/j.dental.2026.06.017: the thiourethane-modified matrix with each of three photoinitiator systems. The same matrix without thiourethane is the study''s comparator, not this material. Degree of conversion values by group are in a table the converted text scrambles, so the record gives the 5-12% gain from the conclusion rather than group values. Purpose is RESTORATIVE and class COMPOSITE because a filled resin luting cement holds a restoration in place, as DOMAIN.md allows for a resin cement. Parent is Resin-based cement, the curator''s choice, not an OHD is_a link. No OHD term is proposed at this grain. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:23:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:23:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to description.
+  - timestamp: '2026-12-18T22:23:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to description.
+  - timestamp: '2026-12-18T22:23:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to description.
+  - timestamp: '2026-12-18T22:23:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[0].
+  - timestamp: '2026-12-18T22:23:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[1].
+  - timestamp: '2026-12-18T22:23:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[2].
+  - timestamp: '2026-12-18T22:23:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[3].
+  - timestamp: '2026-12-18T22:24:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[3].
+  - timestamp: '2026-12-18T22:24:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[4].
+  - timestamp: '2026-12-18T22:24:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[5].
+  - timestamp: '2026-12-18T22:24:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[0].
+  - timestamp: '2026-12-18T22:24:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[1].
+  - timestamp: '2026-12-18T22:24:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[1].
+  - timestamp: '2026-12-18T22:24:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:24:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[3].
+  - timestamp: '2026-12-18T22:24:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to properties[1].
+  - timestamp: '2026-12-18T22:24:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[3].
+  - timestamp: '2026-12-18T22:25:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[6].
+  - timestamp: '2026-12-18T22:25:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.017 to composition[7].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the experimental record by hand from DOI:10.1016/j.dental.2026.06.017: description, composition, degree of conversion and polymerization rate under ceramic, proposed luting use, an evidence-threshold question and notes. Parent is Resin-based cement. Set status PROPOSED.'

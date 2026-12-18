@@ -1,0 +1,348 @@
+id: dentamech:097ea783-c94a-4db1-b139-a6e32acfc6fa
+name: Epoxy resin-based root canal sealer
+description: A two-paste root canal sealer of epoxy resins and amines, filled with radiopacifiers, that sets into a dense cross-linked polymer. AH Plus is the common example, used for its handling, dimensional stability and clinical record. It barely dissolves, but its antibacterial effect is short-lived, limited to the period of setting.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.005
+    reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Conventional epoxy resin sealers, such as AH Plus, are widely used due to their favourable handling properties, dimensional stability, and established clinical performance
+    explanation: Introduction.
+  - reference: DOI:10.1016/j.dental.2026.07.005
+    reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: the antimicrobial effect of epoxy resin sealers is mainly related to the short-term release of reactive components during polymerisation, which decreases once the material has fully set
+    explanation: Discussion, citing earlier work.
+status: PROPOSED
+category: CEMENT
+synonyms:
+  - epoxy resin sealer
+  - resin-based root canal sealer
+setting_mechanisms:
+  - SELF_CURED
+composition:
+  - name: Epoxy resins
+    role: MATRIX
+    description: Bisphenol-A and bisphenol-F epoxy resins in paste A of AH Plus Jet.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'AH Plus Jet...Paste A: bisphenol-A epoxy resin, bisphenol-F epoxy resin, calcium tungstate, zirconium oxide'
+        explanation: Table 1, AH Plus Jet row.
+  - name: Amines
+    role: OTHER
+    description: 'Dibenzyldiamine, aminoadamantane and tricyclodecane-diamine in paste B of AH Plus Jet, which react with the epoxy resin. OTHER: ComponentRoleEnum has no role for a curing agent.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Paste B: dibenzyldiamine, aminoadamantane, calcium tungstate, tricyclodecane-diamine, zirconium oxide'
+        explanation: Table 1, AH Plus Jet row.
+  - name: Calcium tungstate
+    role: RADIOPACIFIER
+    description: In both pastes of AH Plus Jet; its tungsten was found by EDS and XRD.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus was characterized by large, bright radiopacifier particles, with energy-dispersive spectroscopy (EDS) confirming the presence of tungsten and zirconium
+        explanation: Results 3.2.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Paste B: dibenzyldiamine, aminoadamantane, calcium tungstate'
+        explanation: Table 1, AH Plus Jet row; paste A also lists calcium tungstate.
+  - name: Zirconium oxide
+    role: RADIOPACIFIER
+    description: In both pastes of AH Plus Jet.
+    chemical:
+      preferred_term: zirconium dioxide
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus Jet...zirconium oxide
+        explanation: 'Table 1, AH Plus Jet row: zirconium oxide is listed in both pastes.'
+properties:
+  - name: Physical properties against ISO 6876:2012
+    property_type: OTHER
+    test_method: ISO 6876:2012
+    conditions: In vitro, AH Plus Jet, n = 3 for flow, film thickness and radiopacity.
+    description: 'AH Plus met the ISO requirements for flow, film thickness and radiopacity. Of four sealers it had the lowest flow and the highest radiopacity. OTHER: one entry for several properties the paper reports only in a figure.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All investigated sealers complied with the ISO 6876:2012 requirements for flow, film thickness, and radiopacity
+        explanation: Discussion.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: whereas AH Plus showed the lowest flow
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus showed the highest radiopacity
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three specimens per material for flow, film thickness, and radiopacity
+        explanation: Methods 2.2.
+  - name: Solubility
+    property_type: SOLUBILITY
+    test_method: ISO 6876:2012
+    conditions: In vitro, AH Plus Jet.
+    description: Negligible, which the authors attribute to the dense crosslinked network of epoxy resin sealers resisting hydrolysis.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Resin-based AH Plus demonstrated minimal solubility due to epoxy resin sealers forming a dense, cross-linked polymer networks that resist hydrolytic degradation
+        explanation: Discussion.
+  - name: Antibacterial activity against planktonic bacteria
+    property_type: ANTIBACTERIAL_ACTIVITY
+    value: 'E. faecalis: 0.1 (day 0), 0.6 (28 days), -1.1 (90 days)'
+    unit: log reduction in CFU/mL
+    test_method: Direct contact test against Enterococcus faecalis and Fusobacterium nucleatum
+    conditions: In vitro, AH Plus Jet discs aged 0, 28 or 90 days.
+    description: AH Plus showed limited inhibition throughout, with counts close to the untreated control, and a negative log reduction for E. faecalis at 90 days, meaning bacteria grew.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: followed by AH Plus Bioceramic (5.6), BioRoot Flow (3.7), and AH Plus (0.1)
+        explanation: Results 3.4.1, E. faecalis, day 0.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus continued to demonstrate minimal activity (0.6)
+        explanation: Results 3.4.1, 28 days.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus demonstrated negative log reduction (− 1.1), indicating
+        explanation: Results 3.4.1, 90 days.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: whereas AH Plus consistently showed weak inhibition, with CFU levels close to those of the untreated control
+        explanation: Results 3.4.1.
+  - name: Antibacterial activity against a multispecies biofilm
+    property_type: ANTIBACTERIAL_ACTIVITY
+    value: 0.6 (day 0), 2.5 (28 days), 1.6 (90 days)
+    unit: log reduction in CFU/mL
+    test_method: Four-species biofilm grown 72 h on the sealer
+    conditions: In vitro, AH Plus Jet discs aged 0, 28 or 90 days.
+    description: Against the biofilm, AH Plus did as well as the tricalcium silicate sealers, with the highest reduction at 28 and at 90 days.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus Bioceramic exhibited a log reduction of 1.1, followed by AH Plus (0.6)
+        explanation: Results 3.4.2, day 0.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus demonstrated the highest log reduction at 28 days (2.5)
+        explanation: Results 3.4.2.
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: AH Plus maintained slightly higher activity (1.6) compared to the other groups
+        explanation: Results 3.4.2, 90 days.
+clinical_uses:
+  - name: Root canal obturation
+    use_context: ENDODONTIC
+    description: Fills the root canal with the obturation and seals it.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Endodontic sealers play a fundamental role in this process by filling the canal space
+        explanation: Introduction.
+adverse_effects:
+  - name: Cytotoxicity
+    effect_category: TOXICITY
+    description: Epoxy resin sealers are limited by cytotoxicity, as background the study cites.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.005
+        reference_title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: these sealers are limited by their cytotoxicity and lack of sustained antimicrobial activity
+        explanation: Introduction, citing earlier work.
+standards:
+  - identifier: ISO 6876:2012
+    organization: ISO
+discussions:
+  - discussion_id: ohd-term-epoxy-resin-based-root-canal-sealer
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for a root canal sealer of any kind (l~sealer, l~root canal and l~endodontic find no material term, searched 2026-12-18). Propose a root canal sealer class and, under it, an epoxy resin-based root canal sealer: a sealer that sets by reaction of epoxy resins with amines.'
+notes: 'A class record for commercial epoxy resin-based root canal sealers. The one product curated is the one DOI:10.1016/j.dental.2026.07.005 calls an epoxy resin-based sealer: AH Plus Jet in its methods, called AH Plus in its results. The composition is the manufacturer''s declaration as the paper reports it. The paper reports physical properties in a figure only, so rankings and ISO limits are recorded, not values. No parent is set: no record exists for root canal sealers as a class, and the proposed OHD term would supply one; Resin-based cement is a luting cement, not a parent. Quotes are from the local full text.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:59:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:15:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to description.
+  - timestamp: '2026-12-18T22:15:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to description.
+  - timestamp: '2026-12-18T22:15:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to composition[0].
+  - timestamp: '2026-12-18T22:15:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to composition[1].
+  - timestamp: '2026-12-18T22:15:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to composition[2].
+  - timestamp: '2026-12-18T22:15:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to composition[2].
+  - timestamp: '2026-12-18T22:15:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to composition[3].
+  - timestamp: '2026-12-18T22:15:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[0].
+  - timestamp: '2026-12-18T22:15:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[0].
+  - timestamp: '2026-12-18T22:15:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[0].
+  - timestamp: '2026-12-18T22:15:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[0].
+  - timestamp: '2026-12-18T22:15:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[1].
+  - timestamp: '2026-12-18T22:15:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[2].
+  - timestamp: '2026-12-18T22:15:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[2].
+  - timestamp: '2026-12-18T22:16:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[2].
+  - timestamp: '2026-12-18T22:16:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[2].
+  - timestamp: '2026-12-18T22:16:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[3].
+  - timestamp: '2026-12-18T22:16:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[3].
+  - timestamp: '2026-12-18T22:16:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to properties[3].
+  - timestamp: '2026-12-18T22:16:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:16:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the class record by hand from DOI:10.1016/j.dental.2026.07.005 (AH Plus Jet): description, composition, ISO 6876:2012 properties, solubility, planktonic and biofilm antibacterial activity, obturation use, cytotoxicity as cited background, an OHD term CURATION_TODO and notes. Category changed from POLYMER to CEMENT after scaffolding. Set status PROPOSED.'

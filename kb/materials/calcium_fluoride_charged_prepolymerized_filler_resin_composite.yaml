@@ -1,0 +1,1076 @@
+id: dentamech:8fe96f5a-8e35-474d-9737-6f9de2b5a1b3
+name: Calcium fluoride-charged prepolymerized filler resin composite
+description: An experimental remineralizing light-cured resin composite in which part of the glass filler is replaced by prepolymerized particles of TMPTMA and HEMA charged with calcium fluoride (THCaF₂). In the one study curated, a Bis-GMA and TEGDMA composite with 20 wt% of these particles released fluoride for at least 77 days, and with 10 or 15 wt% calcium fluoride in the particles it remineralized enamel lesions made by Streptococcus mutans biofilm. Flexural strength and modulus were lower than in the same composite without the particles, but flexural strength stayed above the ISO 4049 minimum.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To develop remineralizing dental composites incorporating prepolymerized TMPTMA-HEMA particles charged with CaF₂ (THCaF₂).
+    explanation: What the material is.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In the composites CaF5, CaF10, and CaF15, the BaBSi fillers were partially replaced by 20 wt% of THCaF₂ particles containing 5, 10, and 15 wt% CaF₂, respectively.
+    explanation: Particles replace part of the glass filler.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: All composites containing THCaF₂ particles exhibited sustained fluoride release throughout the 77-day evaluation period, reaching cumulative values of 2.17 mmol/L (CaF5), 3.33 mmol/L (CaF10), and 5.12 mmol/L (CaF15).
+    explanation: Fluoride release for 77 days.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In contrast, the positive values presented by CaF10 (1.8 ± 0.6%), and CaF15 (6.1 ± 0.9%), exhibited positive remineralization values, demonstrating their ability to remineralize enamel (p < 0.05).
+    explanation: Remineralization at 10% and 15%.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: caries-like enamel lesions were induced by S. mutans biofilm
+    explanation: Lesions made by S. mutans biofilm.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: flexural strength ranged from 86.2 MPa to 100.4 MPa, values higher than 80 MPa, the minimum threshold established by ISO 4049 standard for a resin composite being suitable for restoring areas under masticatory stress
+    explanation: Strength above the ISO 4049 minimum.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The control composite (C) exhibited the highest flexural strength (FS) and flexural modulus (FM) (p < 0.05), whereas no significant differences were observed among CaF5, CaF10, and CaF15 (p > 0.05).
+    explanation: Lower strength and modulus than the control.
+  - reference: DOI:10.1016/j.dental.2026.07.024
+    reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the specimens were light-cured using an LED light-curing unit
+    explanation: Light-cured.
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0000036
+synonyms:
+  - THCaF₂-filled dental composite
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Bis-GMA
+    role: MATRIX
+    description: Base monomer, 70 wt% of the organic matrix, which is 30 wt% of the composite.
+    proportion: 70 wt% of the organic matrix
+    chemical:
+      preferred_term: bisphenol A-glycidyl methacrylate
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) consisted of an organic matrix (30 wt%) of BisGMA/...(70:30 wt%), 70 wt% barium borosilicate (BaBSi) fillers with an average particle size of 0.7 µm
+        explanation: Organic matrix composition (the experimental composites share it).
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Four dental composites were produced using the same organic matrix (30 wt%) of Bis-GMA/TEGDMA (70/30 wt%).
+        explanation: 'Abstract: shared Bis-GMA/TEGDMA matrix.'
+  - name: TEGDMA
+    role: MATRIX
+    description: Diluent monomer, 30 wt% of the organic matrix. Unbound; no ChEBI term was found for it.
+    proportion: 30 wt% of the organic matrix
+    chemical:
+      preferred_term: triethylene glycol dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) consisted of an organic matrix (30 wt%) of BisGMA/...(70:30 wt%), 70 wt% barium borosilicate (BaBSi) fillers with an average particle size of 0.7 µm
+        explanation: Organic matrix composition.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Four dental composites were produced using the same organic matrix (30 wt%) of Bis-GMA/TEGDMA (70/30 wt%).
+        explanation: 'Abstract: shared Bis-GMA/TEGDMA matrix.'
+  - name: Camphorquinone
+    role: INITIATOR
+    description: Photoinitiator.
+    proportion: 0.5 wt%
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a photoinitiator system consisting of camphorquinone (0.5 wt%) and ethyl N,N-dimethyl− 4-aminobenzoate (EDMAB, 1.0 wt%)
+        explanation: Photoinitiator.
+  - name: EDMAB
+    role: ACTIVATOR
+    description: Ethyl N,N-dimethyl-4-aminobenzoate, the amine with camphorquinone. Unbound; a ChEBI search (l~dimethylamino)benzoate) found no term for it.
+    proportion: 1.0 wt%
+    chemical:
+      preferred_term: ethyl 4-(dimethylamino)benzoate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a photoinitiator system consisting of camphorquinone (0.5 wt%) and ethyl N,N-dimethyl− 4-aminobenzoate (EDMAB, 1.0 wt%)
+        explanation: Amine co-initiator.
+  - name: Barium borosilicate glass
+    role: FILLER
+    description: Glass filler with an average particle size of 0.7 µm; 50 wt% of the composite, against 70 wt% in the control without THCaF₂ particles. Unbound.
+    proportion: 50 wt%
+    chemical:
+      preferred_term: barium borosilicate glass
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) consisted of an organic matrix (30 wt%) of BisGMA/...(70:30 wt%), 70 wt% barium borosilicate (BaBSi) fillers with an average particle size of 0.7 µm
+        explanation: Glass filler and size in the control.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the composites CaF5, CaF10, and CaF15, the BaBSi fillers were partially replaced by 20 wt% of THCaF₂ particles containing 5, 10, and 15 wt% CaF₂, respectively.
+        explanation: Reduced to 50 wt% in the particle groups.
+  - name: THCaF₂ prepolymerized particles
+    role: FILLER
+    description: A 50:50 by weight blend of TMPTMA and HEMA with benzoyl peroxide, charged with 5, 10 or 15 wt% calcium fluoride, heat-polymerized and crushed to particles mostly about 7 µm. They replace 20 wt% of the glass filler and are not silanized. The methods give 2 h of heat polymerization, the discussion 18 h.
+    proportion: 20 wt%
+    chemical:
+      preferred_term: poly(trimethylolpropane trimethacrylate-co-2-hydroxyethyl methacrylate) particles
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three monomeric blends of trimethylolpropane trimethacrylate (TMPTMA) and 2-hydroxyethyl methacrylate (HEMA) (50:50 wt%), with 0.5 wt% of benzoyl peroxide
+        explanation: Particle monomers and initiator.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were charged with 5, 10, and 15 wt% CaF₂.
+        explanation: Calcium fluoride loadings.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each mixture was heat-polymerized at 120 °C for 2 h
+        explanation: 'Methods: 2 h.'
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: since THCaF2 fillers were heat polymerized at 120 °C for 18 h
+        explanation: 'Discussion: 18 h, inconsistent with the methods.'
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Blends of TMPTMA-HEMA (50/50 wt%), charged with CaF₂ (5, 10, and 15 wt%), were heat-polymerized and crushed to a micrometric scale (THCaF₂).
+        explanation: Crushed after polymerization.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The THCaF2 particles presented a wide size distribution, with more than 50% presenting an average size of 7 µm.
+        explanation: Particle size.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the composites CaF5, CaF10, and CaF15, the BaBSi fillers were partially replaced by 20 wt% of THCaF₂ particles containing 5, 10, and 15 wt% CaF₂, respectively.
+        explanation: 20 wt% of the composite.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the absence of silanization of THCaF2 fillers in the present study
+        explanation: Not silanized.
+  - name: Calcium fluoride
+    role: FLUORIDE_SOURCE
+    description: Carried inside the prepolymerized particles, at 5, 10 or 15 wt% of the particles; only the 10% and 15% loadings remineralized enamel.
+    proportion: 5, 10 or 15 wt% of the prepolymerized particles
+    chemical:
+      preferred_term: calcium fluoride
+      term:
+        id: CHEBI:35437
+        label: calcium difluoride
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were charged with 5, 10, and 15 wt% CaF₂.
+        explanation: Loadings in the particles.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the positive values presented by CaF10 (1.8 ± 0.6%), and CaF15 (6.1 ± 0.9%), exhibited positive remineralization values, demonstrating their ability to remineralize enamel (p < 0.05).
+        explanation: Only 10% and 15% remineralized.
+clinical_uses:
+  - name: Direct restorations that resist recurrent caries (proposed)
+    use_context: DIRECT_RESTORATION
+    description: Proposed as a bioactive restorative material that promotes enamel remineralization and may reduce the risk of recurrent caries. In the study, cavities in enamel were bonded with a commercial adhesive and bulk-filled with it. Not tested clinically.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a promising strategy for developing bioactive restorative materials capable of promoting enamel remineralization and potentially reducing the risk of recurrent caries
+        explanation: Proposed use.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: into four groups (n = 5), bonded with Adper Single Bond 2 (3 M ESPE, St. Paul, MN, USA), and bulk-filled with the respective experimental dental composites.
+        explanation: How it was placed in the study.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: long-term investigations under simulated oral conditions, including mechanical fatigue and aging protocols, are required
+        explanation: Clinical performance not yet known.
+properties:
+  - name: Fluoride release
+    property_type: FLUORIDE_RELEASE
+    value: 5.12 ± 0.34 (15% CaF₂ in the particles); 3.20 ± 0.52 (10%); 2.18 ± 0.14 (5%); 0.10 ± 0.01 (control without particles); cumulative
+    unit: mmol/L
+    test_method: Fluoride ion-selective electrode, 1 to 77 days
+    conditions: In vitro; three 2 × 2 × 12 mm specimens per composite in NaCl solution buffered with HEPES, pH 7.4, 37 °C
+    description: Release was sustained over the 77 days. The results also give cumulative values of 2.17 and 3.33 mmol/L for the 5% and 10% groups, and say the control released no measurable fluoride.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CaF5 (2.18 ± 0.14 mmol/L) and CaF10 (3.20 ± 0.52 mmol/L) exhibited similar F- release, whereas CaF15 (5.12 ± 0.34 mmol/L) showed the highest fluoride release (p < 0.05).
+        explanation: Cumulative release by group.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) (0.10 ± 0.01 mmol/L) released only traces amounts of F-.
+        explanation: Control.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All composites containing THCaF₂ particles exhibited sustained fluoride release throughout the 77-day evaluation period, reaching cumulative values of 2.17 mmol/L (CaF5), 3.33 mmol/L (CaF10), and 5.12 mmol/L (CaF15).
+        explanation: Sustained release; differing cumulative values for 5% and 10%.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: REFUTE
+        evidence_source: IN_VITRO
+        snippet: In contrast, no measurable fluoride release was observed for the control composite (C), which contained no THCaF₂ particles.
+        explanation: Contradicts the trace value for the control.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three specimens (2 × 2 × 12 mm) of each composite
+        explanation: Specimens.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: immersed in 50 mL of a NaCl solution
+        explanation: Medium.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: buffered with 50 mmol/L HEPES (pH 7.4, 37 °C)
+        explanation: Buffer, pH and temperature.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: using a fluoride ion-selective electrode
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fluoride ion release was measured after 1, 2, 4, 7, 14, 28, 35, 42, 49, 56, 63, 70, and 77 days
+        explanation: Time points.
+  - name: Enamel remineralization
+    property_type: OTHER
+    value: 6.1 ± 0.9 (15% CaF₂); 1.8 ± 0.6 (10%); −1.4 ± 0.3 (5%); −2.2 ± 0.6 (control)
+    unit: '% enamel remineralization (ER%)'
+    test_method: Micro-CT mineral loss (ΔZ) of restored against varnish-covered enamel, after 15 days of pH cycling
+    conditions: In vitro; caries-like enamel lesions made around cavities in human molars by a 7-day Streptococcus mutans biofilm; cavities bonded with Adper Single Bond 2 and bulk-filled; n = 5 per group
+    description: 'Only the 10% and 15% calcium fluoride groups remineralized enamel; the 5% group and the control did not. OTHER: PropertyTypeEnum has no type for remineralization.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the positive values presented by CaF10 (1.8 ± 0.6%), and CaF15 (6.1 ± 0.9%), exhibited positive remineralization values, demonstrating their ability to remineralize enamel (p < 0.05).
+        explanation: 10% and 15% groups.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: C (− 2.2 ± 0.6%) and CaF5 (− 1.4 ± 0.3%)...which characterize no enamel remineralization potential (p > 0.05).
+        explanation: Control and 5% group.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: caries-like enamel lesions were induced by S. mutans biofilm
+        explanation: Lesion model.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ten human molars
+        explanation: Tooth source.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: into four groups (n = 5), bonded with Adper Single Bond 2 (3 M ESPE, St. Paul, MN, USA), and bulk-filled with the respective experimental dental composites.
+        explanation: Restoration and n.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were then subjected to 15 days of pH cycling
+        explanation: pH cycling.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the specimens were scanned using a high-resolution micro-computed tomography
+        explanation: Micro-CT.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mineral loss parameter (ΔZ) was calculated as the area under the curve for each mineral density profile
+        explanation: Mineral loss measure.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Half of each restoration and the adjacent enamel were coated with acid-resistant varnish to create a reference area.
+        explanation: Covered reference area.
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 65.2 (3.1) (15% CaF₂); 65.6 (1.5) (control); mean (SD)
+    unit: '%'
+    test_method: ATR-FTIR, aliphatic against aromatic C=C
+    conditions: In vitro; n = 5
+    description: No difference among the composites.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 65.2 (3.1)a
+        explanation: Table 2, CaF15 column DC%.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 65.6 (1.5)
+        explanation: Table 2, control DC%.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No significant differences in DC% were observed among the composites (p > 0.05).
+        explanation: No difference.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: positioned on the ATR crystal of an FT-IR spectrometer
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The DC% was calculated from the ratio of the integrated absorbance area of the aliphatic
+        explanation: Aliphatic against aromatic C=C.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Increments of each dental composite (n = 5)
+        explanation: n = 5.
+  - name: Flexural strength
+    property_type: FLEXURAL_STRENGTH
+    value: 100.4 (12.2) (15% CaF₂); 86.2 to 100.4 (all particle groups); 122.5 (19.5) (control); mean (SD)
+    unit: MPa
+    test_method: Three-point bending, 8 mm span, 1 mm/min
+    conditions: In vitro; bars 10 × 2 × 1 mm, n = 10 per composite
+    description: Lower than the control, with no difference among the particle groups, but above the 80 MPa ISO 4049 minimum for restoring areas under masticatory stress.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 100.4 (12.2)b
+        explanation: Table 2, CaF15 flexural strength.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 122.5 (19.5)
+        explanation: Table 2, control flexural strength.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: flexural strength ranged from 86.2 MPa to 100.4 MPa, values higher than 80 MPa, the minimum threshold established by ISO 4049 standard for a resin composite being suitable for restoring areas under masticatory stress
+        explanation: Range and ISO 4049 threshold.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) exhibited the highest flexural strength (FS) and flexural modulus (FM) (p < 0.05), whereas no significant differences were observed among CaF5, CaF10, and CaF15 (p > 0.05).
+        explanation: Comparison.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar-shaped specimens (10 × 2 × 1 mm; n = 10 per composite)
+        explanation: Specimens and n.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three-point bending test...with an 8-mm span and at a crosshead speed of 1 mm/min
+        explanation: Method.
+  - name: Flexural modulus
+    property_type: ELASTIC_MODULUS
+    value: 5.6 (0.9) (15% CaF₂); 6.4 (0.5) (control); mean (SD)
+    unit: GPa
+    test_method: Three-point bending, 8 mm span, 1 mm/min
+    conditions: In vitro; bars 10 × 2 × 1 mm, n = 10 per composite
+    description: Lower than the control, with no difference among the particle groups.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 5.6 (0.9)b
+        explanation: Table 2, CaF15 flexural modulus.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 6.4 (0.5)
+        explanation: Table 2, control flexural modulus.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The control composite (C) exhibited the highest flexural strength (FS) and flexural modulus (FM) (p < 0.05), whereas no significant differences were observed among CaF5, CaF10, and CaF15 (p > 0.05).
+        explanation: Comparison.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar-shaped specimens (10 × 2 × 1 mm; n = 10 per composite)
+        explanation: Specimens and n.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three-point bending test...with an 8-mm span and at a crosshead speed of 1 mm/min
+        explanation: Method.
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    value: 51.2 (3.1) (15% CaF₂); 28.6 (2.4) (control); mean (SD)
+    unit: µg/mm3
+    conditions: In vitro; discs 6 mm × 1 mm, n = 5 per composite
+    description: Higher than the control, with no difference among the particle groups.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 51.2 (3.1)b
+        explanation: Table 2, CaF15 water sorption.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 28.6 (2.4)
+        explanation: Table 2, control water sorption.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: water sorption (Wsp – µg/mm3) and water solubility (Wsl – µg/mm3)
+        explanation: Units, from the Table 2 caption.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The lowest water sorption (Wsp) was observed for C (p < 0.05), whereas CaF5, CaF10, and CaF15 exhibited similar Wsp values (p > 0.05).
+        explanation: Comparison.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped specimens (6 mm in diameter × 1 mm thick; n = 5 per composite)
+        explanation: Specimens and n.
+  - name: Water solubility
+    property_type: SOLUBILITY
+    value: − 4.7 (1.4) (15% CaF₂); 4.4 (0.6) (control); mean (SD)
+    unit: µg/mm3
+    conditions: In vitro; discs 6 mm × 1 mm, n = 5 per composite
+    description: Negative for the particle groups, which the authors read as limited degradation of the particles. The results say the control had the highest solubility, while the abstract says solubility did not differ.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: − 4.7 (1.4)b
+        explanation: Table 2, CaF15 water solubility.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 4.4 (0.6)a
+        explanation: Table 2, control water solubility.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: water sorption (Wsp – µg/mm3) and water solubility (Wsl – µg/mm3)
+        explanation: Units, from the Table 2 caption.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A noteworthy finding was the negative water solubility exhibited by the THCaF₂-containing composites, suggesting limited degradation of the prepolymerized fillers while maintaining sustained ion release.
+        explanation: Authors' reading.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Likewise, C showed the highest water solubility (Wsl) (p < 0.05), while no significant differences were detected among the remaining composites.
+        explanation: Results.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: REFUTE
+        evidence_source: IN_VITRO
+        snippet: No statistical difference in Wsl was found among the dental composites (p > 0.05).
+        explanation: Abstract, contradicting the results.
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped specimens (6 mm in diameter × 1 mm thick; n = 5 per composite)
+        explanation: Specimens and n.
+discussions:
+  - discussion_id: in-vitro-only-calcium-fluoride-prepolymerized-filler-resin-composite
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study (DOI:10.1016/j.dental.2026.07.024). Fluoride recharge, calcium release, fatigue and ageing, and clinical performance are untested.
+    rationale: The authors list fluoride rechargeability, calcium release and long-term fatigue and ageing as future work.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One formulation from one study, DOI:10.1016/j.dental.2026.07.024, at three calcium fluoride loadings of the particles; values recorded are mainly the 15% group, which remineralized most, against the authors'' particle-free control made the same way. No commercial composite was tested. The paper is inconsistent in places: heat polymerization of the particles is 2 h in the methods and 18 h in the discussion; cumulative fluoride for the 5% and 10% groups differs between two results paragraphs; the control is said both to release traces of fluoride and none; and water solubility is said both to differ and not to differ. Purpose is RESTORATIVE because the composite fills cavities; its remineralizing effect is preventive in aim. No CURATION_TODO is opened: this is a single formulation, though fluoride-releasing resin composite may be a plausible class if more papers appear. Parent is Resin-based composite, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:13:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:15:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to description.
+  - timestamp: '2026-12-18T22:15:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[0].
+  - timestamp: '2026-12-18T22:15:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[1].
+  - timestamp: '2026-12-18T22:15:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[2].
+  - timestamp: '2026-12-18T22:15:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[3].
+  - timestamp: '2026-12-18T22:15:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[4].
+  - timestamp: '2026-12-18T22:15:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[4].
+  - timestamp: '2026-12-18T22:15:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[5].
+  - timestamp: '2026-12-18T22:15:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[6].
+  - timestamp: '2026-12-18T22:15:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[6].
+  - timestamp: '2026-12-18T22:15:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:15:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:15:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:16:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[0].
+  - timestamp: '2026-12-18T22:16:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[1].
+  - timestamp: '2026-12-18T22:16:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[2].
+  - timestamp: '2026-12-18T22:16:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[3].
+  - timestamp: '2026-12-18T22:16:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[4].
+  - timestamp: '2026-12-18T22:16:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[4].
+  - timestamp: '2026-12-18T22:16:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[4].
+  - timestamp: '2026-12-18T22:16:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[4].
+  - timestamp: '2026-12-18T22:16:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[4].
+  - timestamp: '2026-12-18T22:16:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[5].
+  - timestamp: '2026-12-18T22:16:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[5].
+  - timestamp: '2026-12-18T22:17:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[5].
+  - timestamp: '2026-12-18T22:17:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[5].
+  - timestamp: '2026-12-18T22:17:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[5].
+  - timestamp: '2026-12-18T22:17:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:17:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to properties[6].
+  - timestamp: '2026-12-18T22:27:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, clinical use, seven properties, a KNOWLEDGE_GAP discussion and notes from DOI:10.1016/j.dental.2026.07.024, all quoted from the local full text; set status PROPOSED."
+  - timestamp: '2026-12-18T22:35:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[0].
+  - timestamp: '2026-12-18T22:35:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.024 to composition[1].
+  - timestamp: '2026-12-18T22:57:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Trimmed quotes from DOI:10.1016/j.dental.2026.07.024 to stay within the 10% fair-use cap for signed excerpts: shortened the lesion-model, three-point-bending method, proposed-use and future-work quotes."

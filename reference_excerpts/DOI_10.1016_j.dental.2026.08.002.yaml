@@ -1,0 +1,424 @@
+reference_id: DOI:10.1016/j.dental.2026.08.002
+title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+source_char_count: 60829
+excerpts:
+- text: (ATR-FTIR, ALPHA II, Bruker Optik GmbH, Ettlingen, Germany) (n = 5)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: '(diameter: 15.0 mm, thickness: 1.0 mm)'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: (n = 5). Cement discs were immersed individually in 10 mL of deionized water and incubated at 37...refreshed on days 1, 7, 14, 21 and 28...(ICP-OES
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 1100 mW/cm2 (Bluephase Style, Ivoclar Vivadent, Schaan, Lichtenstein) for 20 s
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All Rm-CSCs exhibited an alkaline profile throughout the test period.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'BaZrO3(1-5%)...BaZrO₃: barium zirconate'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioCal-CAP (Harvard Dental International)...MTA, SiO2
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioCal-CAP consistently released the highest amount of Ca2+ (85.81 ± 39.71-275.11 ± 107.69 mg/L)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BisGMA (5-10%)...Hydrophilic methacrylates
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BisGMA-based experimental Rm-CSC demonstrated a significantly lower DC (57.48± 0.80%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BisGMA-based formulations and BioCal-CAP, all of which supported cell viability above 82.0%.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: By day 7, BioCal-CAP demonstrated a significant increase in the pH value as compared to day 1
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CQ (0.06%), EDB (0.24%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cell Counting Kit-8 (CCK-8) assay. Human dental pulp cells
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cell Counting Kit-8 (CCK-8) assay. Human dental pulp cells...After 24-hour exposure
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Each was premixed with a low-viscosity diluent monomer TEGDMA under magnetic stirring overnight.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: FUDMA (20.79%), TEGDMA (8.91%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: FUDMA was synthesized in-house via a two-step process
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: FUDMA-based (Experimental)...FUDMA (20.79%), TEGDMA (8.91%)...TCS (49%)...ZrO2(21%)...CQ (0.06%), EDB (0.24%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'FUDMA: fluorinated urethane dimethacrylate'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'For Wsl, the order was: TheraCal LC = BioCal-CAP < FUDMA-based = UDMA-based < BisGMA-based'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the FUDMA- and UDMA-based Rm-CSCs, Ca2+ release at day 7 was significantly higher than at day 28
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant differences were observed among the experimental FUDMA-, UDMA-, BisGMA-based formulations and BioCal-CAP, all of which supported cell viability above 82.0%.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, a mixed phase of apatite and vaterite was observed only in the FUDMA-based Rm-CSC after 28 days of SBF immersion.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, both commercial Rm-CSCs exhibited negative solubility values.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Pulps capped with all Rm-CSCs maintained a well-organized morphology with no necrosis after 2 weeks.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Rm-CSCs are applied in a moist environment, in indirect or direct contact with pulp tissue.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TCS (49%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TCS functional fillers were added in three increments, followed by the addition of ZrO2 radiopacifier.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The experimental FUDMA-based (65.86± 0.47%) and UDMA-based (67.68± 2.90%) formulations exhibited DC values comparable to those of the commercial controls
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC (69.22± 10.32%) and BioCal-CAP (73.20± 5.62%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC (Bisco)...Portland cement (30-50%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC (Bisco; reported by the manufacturer to be BisGMA-based), and BioCal-CAP (Harvard Dental International; the resin matrix composition is undisclosed)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC exhibited a relatively flat and low release profile (49.16 ± 15.47-94.66 ± 38.12 mg/L).
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC exhibited highest cytotoxicity compared with other materials tested (p < 0.05), with cell viability reduced to 42.60% of the untreated control
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC reduced cell viability to 42.60%
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This may interfere with polymerization reaction, resulting in the leaching of unpolymerized monomers and contributing to material cytotoxicity
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study demonstrated that non-BPA-derivative monomers, particularly FUDMA, can serve as a promising alternative to BisGMA in the resin matrix of Rm-CSCs.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Tricalcium silicate powder (TCS, particle diameter: 10 µm) and zirconium dioxide (ZrO2, particle diameter: 200 nm)'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: UDMA-based (Experimental)...UDMA (20.79%), TEGDMA (8.91%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Water sorption of FUDMA- (36.22 μg/mm³) and UDMA-based cements (40.80 μg/mm³) were significantly lower than that of BisGMA-based counterpart (91.59 μg/mm³) (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Wsp followed the trend: FUDMA-based = UDMA-based < BisGMA-based < TheraCal LC < BioCal-CAP, with all differences reaching statistical significance'
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: X-ray diffraction (XRD) and scanning electron microscopy (SEM)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: XRD patterns of all culture medium groups corresponded to the calcite phase
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: ZrO2 (21%)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: after 28 days of immersion in SBF and culture medium
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: camphorquinone (CQ), and 4-(dimethylamino)-benzoic acid ethyl ester (EDB)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: clinically relevant for assessing pulp capping agents
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: compared to the BisGMA-based group (57.48%), although the difference was not statistically significant
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: determined following ISO 4049:2019
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: determined following ISO 4049:2019. Disc specimens (n = 5)...10 mL deionized water at 37...After 1 week
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: do not indicate the absence of component release
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: evidence for short-term pulp tolerance
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: evidence for short-term pulp tolerance rather than clear evidence of long-term biocompatibility
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: experimental resin-modified calcium silicate cements (Rm-CSCs) formulated with BPA-free monomers (FUDMA and UDMA), in comparison with a BisGMA-based counterpart
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: further optimization of this promising FUDMA-based system is required
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: immature third molars...(n = 3 per material)...sealed with Rm-CSC at a thickness of 2 mm
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: immersed individually in 10 mL of deionized water...(ICP-OES
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: including the UDMA- and BisGMA-based experimental cements as well as the commercial materials, calcite was the predominant crystalline phase
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: light-curable resin-modified CSCs (Rm-CSCs), such as TheraCal LC (Bisco, Schaumburg, IL, USA) and BioCal-CAP (Harvard Dental International, Hoppegarten, Germany), have been developed.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: limited moisture diffusion from dentine-pulp complex to Rm-CSCs, resulting in an incomplete hydration of calcium silicate
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: no mineral foci were formed underneath the exposed pulps in any group
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: no mineral foci were formed underneath the exposed pulps in any group.
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: other materials formed calcium carbonate as the main crystalline phase
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: our previous studies have shown that the commercial Rm-CSCs generate less favorable biological responses as compared with Rf-hCSCs
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: permanent restoration is placed on top of Rm-CSCs in the same visit
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the FUDMA-based cement exhibited significant higher pH values than the UDMA-based formulation across all time points except on day 14
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the ISO 4049:2019 standard to Rm-CSCs, as it was originally established for relatively inert, polymer-based restorative materials
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the overall release profiles of the FUDMA-and BisGMA-based cements were comparable (65.39 ± 36.18 - 150.18 ± 14.86 mg/L vs. 88.03 ± 42.22 - 205.26 ± 62.02 mg/L, respectively), with both exceeding that of the UDMA-based formulation (41.18 ± 7.23 - 67.63 ± 30.90 mg/L)
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: their hydration reaction of TCS upon contact with moist environment, which produces calcium hydroxide and C-S-H gel
+  verification:
+    method: local_full_text
+    source_sha256: 8d13316773b4686fbc8650623731309fa25a60de694dd11653b06f2a08338409
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

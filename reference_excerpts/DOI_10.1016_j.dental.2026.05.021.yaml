@@ -1,0 +1,106 @@
+reference_id: DOI:10.1016/j.dental.2026.05.021
+title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+source_char_count: 52223
+excerpts:
+- text: 3 g is required for each Zirconia crown, and 2 g for each LS2 crown.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Digital: Lithium Disilicate block ... Digital: Zirconia block ... Digital: Zirconia disc (460 g) ... Digital: Zirconia disc (300 g) ... Conventional'
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the 'conventional' scenario the investment powder used in the manufacturing accounted for 75% of the total 0.8 kgCO2e. Zirconia discs carry the highest impacts compared to other materials, irrespective of the waste management scenario.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: It is assumed that 20 restorations can be milled from either disc.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Lithium disilicate is used both in the conventional workflow in form of ingots of lithium disilicate
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Local transport ... 10.89 ... 10.90 ... 10.87 ... 10.79 ... 13.18 ... 13.19 ... 12.39 ... 12.41 ... 9.27
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Objectives: The aim of this study is to undertake an environmental life cycle analysis to compare in detail the conventional and digital workflows for the fabrication of a ceramic dental crown (zirconia and lithium disilicate).'
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The highest impacts for both scenarios are directly attributed to patient transport
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The larger zirconia disc weighs 460 g and creates a total waste from milling twenty crowns of 400 g, that is disposed of in landfill.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The scope of this LCA is cradle-to-grave, and the functional unit is one dental crown manufactured and ready to cement in a private dental practice in the UK.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This 'digital multiple appts' scenario creates 3.9 kgCO2e total GWP impact. The 'conventional' scenario creates 0.8 kgCO2e total impact. The highest impacts are directly attributed to the zirconia discs (460 g) accounting for 61% of the total 3.9 kgCO2e produced in this 'digital multiple appts' scenario.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This 'digital one-time appt' scenario creates 0.6 kgCO2e total impact. The highest impacts are directly attributed to the CAD/CAM milling machine accounting for 50% of the total 0.6 kgCO2e produced in these scenarios. The actual fabrication materials (lithium disilicate or zirconia) and the intraoral scanner, each accounted for approximately 21% of the total 0.6 kgCO2e produced in these scenarios.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This may be attributed to the ratio of the total disc weight and the amount of waste generated from milling an optimised quantity of dental crowns
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Waste treatment ... Mixed (MT) ... Landfill (LF)
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Zirconia was included in the digital workflow only as it requires milling a 'green state' zirconia dioxide softer blank (block or disc) that is subsequently sintered to achieve final dimension and physical properties.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the detailed results presented subsequently consider Global warming potential (GWP) as the only impact category.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: through a combination of lost-wax and molten pressing techniques and in the digital workflow by milling a (pre-) crystallized block finally resulting in a lithium disilicate (LS2) restoration
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

@@ -218,6 +218,224 @@ properties:
         evidence_source: IN_VITRO
         snippet: fabricated from one heat-polymerized resin (HT) and two 3D-printed resins
         explanation: 'Abstract, methods: the materials the finding covers.'
+  - name: Martens hardness after simulated gastric acid, by fabrication technique
+    property_type: HARDNESS
+    value: 24 (heat-polymerised); 11 (milled)
+    unit: '% decrease in Martens hardness after simulated long-term exposure'
+    test_method: Martens (instrumented) indentation with a Vickers indenter, ISO 14577-1:2015, loaded at 5 N/s to 10 N, held 30 s
+    conditions: 'In vitro: three commercial resins, heat-polymerised (Lucitone 199), CAD/CAM milled (G-CAM, PMMA doped with graphene) and 3D-printed (Denturetec, BisEMA, urethane methacrylate, TEGDMA and pyrogenic silica), stored in simulated gastric acid (pH 1.2) or artificial saliva (pH 5.5) for 24 and 96 h; n = 5 per group.'
+    description: The milled resin was hardest and the printed resin softest, whatever the solvent or time. Gastric acid lowered hardness more than saliva for the heat-polymerised resin at 96 h and the milled resin at 24 and 96 h; the printed resin did not differ between solvents. The authors equate 24 and 96 h with about 2.5 and 10 years of exposure, an approximation, and read continuous immersion as a worst case.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Three denture base resins were investigated: heat-polymerised (Lucitone 199), CAD/CAM milled (G-CAM), and 3D-printed (Denturetec).'
+        explanation: 'Abstract, methods: the three commercial resins and how each is made.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: PMMA doped with graphene
+        explanation: 'Table 1: the composition of the milled resin (G-CAM).'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisEMA, urethanmethacrylate, TEGDMA, pyrogenic silica
+        explanation: 'Table 1: the composition of the 3D-printed resin (Denturetec), which is not PMMA although the abstract groups all three as PMMA.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens (n = 5 per group) were aged in artificial saliva (pH 5.5) or simulated gastric acid (pH 1.2) ... for 24 and 96 h, corresponding to approximately 2.5 and 10 years of clinical exposure
+        explanation: 'Abstract, methods: the solvents, times and group size; the temperature (37 °C) is cut because its degree sign differs between the PDF and the local copy.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Martens hardness was evaluated using a Zwick hardness testing instrument ... equipped with a Vickers diamond indenter in accordance with ISO 14577-1:2015
+        explanation: 'Methods 2.3: the test and its standard.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A load was applied at a rate of 5 N/s up to a maximum of 10 N, held for 30 s, and then unloaded at 5 N/s.
+        explanation: 'Methods 2.3: the load cycle.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Milled resin showed significantly higher HM than heat-polymerised and 3D-printed resins (p < 0.001), irrespective of solvent or time point.
+        explanation: 'Results: the milled resin was hardest.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3D-printed resins exhibited significantly lower HM and higher ID, irrespective of ageing solvent or time point.
+        explanation: 'Discussion: the printed resin was softest.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Significant differences in HM between ageing solvents were observed for heat-polymerised resins at T96 (p = 0.002) and for milled resins at T24 (p = 0.006) and T96 (p = 0.002).
+        explanation: 'Results: where gastric acid and saliva differed.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No significant differences in HM were found between ageing solvents for 3D-printed resins at any time point
+        explanation: 'Results: the printed resin was unaffected by the solvent.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The degradation observed in heat-polymerised PMMA after simulated long-term exposure (24% decrease in HM)
+        explanation: 'Discussion: the value for the heat-polymerised resin.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: milled PMMA demonstrated greater resistance to acid-induced degradation (11% decrease in HM)
+        explanation: 'Discussion: the value for the milled resin.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The immersion-to-clinical time equivalence represents an approximation based on previously published accelerated ageing models
+        explanation: 'Abstract, significance: the time equivalence is approximate.'
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Continuous immersion may therefore overestimate material degradation and should be interpreted as representing a worst-case scenario rather than a direct clinical prediction.
+        explanation: Discussion, limitations.
+      - reference: DOI:10.1016/j.dental.2026.06.020
+        reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This study investigated three commercial denture base resins
+        explanation: 'Methods 2.1: the three resins are commercial products.'
+  - name: Flexural strength of 3D-printed denture base resins after thermomechanical aging
+    property_type: FLEXURAL_STRENGTH
+    test_method: Three-point bending, ISO 20795-1:2013, crosshead speed 5 mm/min
+    conditions: 'In vitro: four commercial 3D-printed resins, labelled conventional (Tera Harz Denture Base, Denturetec) or high-impact (Freeprint Denture Impact, Printodent GR-14.2 Denture HI | MSI) by their manufacturers, tested at baseline and after 10,000 load cycles at 5 Hz then 10,000 thermocycles between 5 and 55 °C; n = 10 per material per condition.'
+    description: Denturetec and Printodent were stronger than Tera Harz and Freeprint Impact in both conditions. Aging lowered flexural strength in Tera Harz and Freeprint Impact, and flexural modulus in all four. The authors report that all four still met the ISO flexural strength and modulus requirements after aging.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Four 3D-printed DBRs were evaluated in conventional (Tera Harz Denture Base [TH] and Denturetec [DT]) and high-impact (Freeprint Denture Impact [FI] and Printodent GR-14.2 Denture HI | MSI [PT]) formulations (n = 80).
+        explanation: 'Abstract, methods: the four commercial resins.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The aforementioned classification was based on manufacturers' technical documentation rather than independent chemical analysis.
+        explanation: "Methods 2.1: conventional and high-impact are the manufacturers' labels."
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 10 per material per aging condition)
+        explanation: 'Methods 2.1: group size.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen underwent 10,000 vertical loading cycles at 5 Hz
+        explanation: 'Methods 2.2: mechanical aging.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were subsequently subjected to 10,000 thermocycles between 5°C and 55°C
+        explanation: 'Methods 2.2: thermal aging after the load cycles.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength testing was conducted in accordance with ISO 20795-1:2013 standards ... using a 3-point bending apparatus
+        explanation: 'Methods 2.3: the test.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: at a crosshead speed of 5 mm/min
+        explanation: 'Methods 2.3: crosshead speed.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Under both aging conditions, significantly higher FS values were observed for DT and PT compared with TH and FI (p ≤ 0.007).
+        explanation: 'Results: the ranking.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Following thermomechanical aging, FS values significantly decreased in TH and FI materials (p ≤ 0.011).
+        explanation: 'Results: the effect of aging on strength.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thermomechanical aging resulted in a significant reduction in FM values in for all tested DBRs
+        explanation: "Results: the effect of aging on modulus (the paper's wording, with its stray \"in\")."
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All tested 3D-printed DBRs met ISO requirements for flexural strength and modulus after thermomechanical aging.
+        explanation: "Abstract, significance: the authors' statement of ISO conformity."
+  - name: Vickers microhardness of 3D-printed denture base resins after thermomechanical aging
+    property_type: HARDNESS
+    test_method: Vickers microhardness, 25 g for 30 s
+    conditions: 'In vitro: the same four commercial 3D-printed resins (Tera Harz Denture Base, Denturetec, Freeprint Denture Impact, Printodent GR-14.2 Denture HI | MSI), at baseline and after 10,000 load cycles at 5 Hz then 10,000 thermocycles between 5 and 55 °C; n = 10 per material per condition.'
+    description: Printodent was hardest in both conditions, and aging lowered hardness in all four.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Four 3D-printed DBRs were evaluated in conventional (Tera Harz Denture Base [TH] and Denturetec [DT]) and high-impact (Freeprint Denture Impact [FI] and Printodent GR-14.2 Denture HI | MSI [PT]) formulations (n = 80).
+        explanation: 'Abstract, methods: the four commercial resins.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 10 per material per aging condition)
+        explanation: 'Methods 2.1: group size.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen underwent 10,000 vertical loading cycles at 5 Hz
+        explanation: 'Methods 2.2: mechanical aging.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were subsequently subjected to 10,000 thermocycles between 5°C and 55°C
+        explanation: 'Methods 2.2: thermal aging after the load cycles.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A load of 25 g was applied to each specimen for 30 s
+        explanation: 'Methods 2.4: Vickers load and dwell.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: PT materials demonstrated the highest VHN values among all tested materials under both aging conditions (p < 0.001).
+        explanation: 'Results: the ranking.'
+      - reference: DOI:10.1016/j.dental.2026.07.016
+        reference_title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All tested DBRs showed a significant reduction in VHN values following thermomechanical aging (p < 0.001).
+        explanation: 'Results: the effect of aging.'
 clinical_uses:
   - name: Denture base
     use_context: PROSTHODONTIC
@@ -276,7 +494,7 @@ discussions:
     kind: CURATION_TODO
     status: OPEN
     prompt: 'setting_mechanisms is unset. ISO 20795-1 types are heat-polymerizable, autopolymerizable, thermoplastic, light-activated and microwave cured, and SettingMechanismEnum has values for only some of these (SELF_CURED, LIGHT_CURED; ADDITIVE_MANUFACTURING for printed resins). Listing only those would misdescribe the class; the enum needs values for heat and microwave polymerization and thermoplastic moulding first. Tracked in #59.'
-notes: Every requirement here is from ISO 20795-1:2013, the second edition, which FDA recognizes as consensus standard 4-232. The ISO catalogue link the project's expert gave (iso.org/standard/91143) is a different catalogue entry from the copy curated here (62277); which edition it names has not been checked. ISO 20795-1:2013 sorts denture base polymers into Type 1 heat-polymerizable (Class 1 powder and liquid, Class 2 plastic cake), Type 2 autopolymerizable (Class 1 powder and liquid, Class 2 powder and liquid for pour-type resins), Type 3 thermoplastic blank or powder, Type 4 light-activated and Type 5 microwave cured. 3D-printed denture base resins fall in none of these, so the 2013 limits are not applied to them here. FDA's guidance Denture Base Resins - Performance Criteria for Safety and Performance Based Pathway is a lead not yet read.
+notes: Every requirement here is from ISO 20795-1:2013, the second edition, which FDA recognizes as consensus standard 4-232. The ISO catalogue link the project's expert gave (iso.org/standard/91143) is a different catalogue entry from the copy curated here (62277); which edition it names has not been checked. ISO 20795-1:2013 sorts denture base polymers into Type 1 heat-polymerizable (Class 1 powder and liquid, Class 2 plastic cake), Type 2 autopolymerizable (Class 1 powder and liquid, Class 2 powder and liquid for pour-type resins), Type 3 thermoplastic blank or powder, Type 4 light-activated and Type 5 microwave cured. 3D-printed denture base resins fall in none of these, so the 2013 limits are not applied to them here. Where a study of printed resins reports that they met ISO 20795-1 flexural requirements, that is recorded as the authors' claim, not as conformity. FDA's guidance Denture Base Resins - Performance Criteria for Safety and Performance Based Pathway is a lead not yet read.
 creation_date: '2026-11-19'
 curation_history:
   - timestamp: '2026-11-19T20:28:12+00:00'
@@ -465,7 +683,211 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Made 1 page quote checkable by machine (#36): pointed FDA''s recognition of ISO 20795-1 to the Federal Register notice. Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-18T21:59:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T21:59:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T21:59:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-18T22:00:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[12].
+  - timestamp: '2026-12-18T22:00:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:00:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:00:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:00:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:00:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:00:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:01:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.016 to properties[13].
+  - timestamp: '2026-12-18T22:01:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated two Dental Materials papers: added properties[11] (Martens hardness of heat-polymerised, milled and 3D-printed resins after simulated gastric acid, DOI:10.1016/j.dental.2026.06.020) and properties[12] and [13] (flexural strength and Vickers microhardness of conventional and high-impact 3D-printed resins after thermomechanical aging, DOI:10.1016/j.dental.2026.07.016), with values, methods and conditions quoted; noted in notes that a printed resin meeting ISO 20795-1 is recorded as the authors' claim."
+  - timestamp: '2026-12-18T22:20:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+updated_date: '2026-12-18'
 evidence:
   - reference: ISO.20795:1_2013_2
     reference_title: 'Dentistry — Base polymers — Part 1: Denture base polymers'

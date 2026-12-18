@@ -1,0 +1,226 @@
+reference_id: DOI:10.1016/j.dental.2026.07.003
+title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+source_char_count: 73425
+excerpts:
+- text: 50 mg of TMC (Mw ≈ 100 kDa, 87% deacetylated and 92% quaternized; Honghai Biotechnology, Qingdao, China) was dissolved in 10 mL of deionized water ... 5 mg of PEP-QP5 and 50 mg of SACP nanoparticles were added to the TMC solution
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: ACP nanoparticles were synthesized via a modified solution precipitation method adapted from previously reported procedures
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 3 months, histological examination of major organs (Fig. S2) showed no pathological changes, and hematological and serum biochemical analyses (Table S1) showed no obvious abnormalities.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 5 d, collagen fibrils were extensively mineralized, with strong and homogeneous Ca and P distribution
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After light-curing, the adhesive-cured film showed continuous release of Ca, P and PEP-QP5 over the 84-day observation period, without an evident burst release after polymerization (Fig. 2F). By Day 84, the cumulative Ca and P concentrations reached approximately 0.4 mmol/L and 0.25 mmol/L, respectively. The cumulative release of PEP-QP5 gradually increased and ultimately reached approximately 70%.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At Day 3, fibrils showed increased electron density, and SAED confirmed apatite formation with characteristic (002), (211), and (004) reflections (Fig. 4 c1-c7).
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CCK-8 assays showed that cell viability remained above 80% in most groups, while the 0.2 mg/mL group exhibited a significant decrease at Day 3 (p < 0.05) and fell below 80% at Day 7 (Fig. 2G).
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cross-sectional SEM image (Fig. 1E-d) showed a dense and continuous internal architecture with a thickness of approximately 4-5 μm, and no apparent interfacial gaps were observed.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fig. 4. Biomimetic mineralization of recombinant type I collagen.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the etch-and-rinse mode, specimens in the control group were processed following the conventional adhesive procedure without application of any film
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the self-etch mode, the dentin specimens without phosphoric acid etching were directly subjected to the same protocol described above, where the corresponding film was first placed on the dentin surface followed by application of the universal adhesive.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Furthermore, ACP was silanized using γ-methacryloxypropyltrimethoxysilane (MPS), a coupling agent commonly used for silicate filler modification or incorporation into adhesives to enhance bonding strength, resulting in silanized amorphous calcium phosphate (SACP)
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In both etch-and-rinse and self-etch modes, the SACP-PEP/TMC group showed significantly higher DC than the Control and TMC groups (p < 0.05), while there was no significant difference between the Control and TMC groups (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In this system, SACP was employed to provide controlled release of mineral ions and improve interfacial bonding, while PEP-QP5 was incorporated to biomimetically regulate mineralization and promote intrafibrillar remineralization of dentin collagen. TMC served as a bio-based carrier, providing excellent film-forming ability, anti-MMP activity, and bacterial inhibition properties.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Male Sprague-Dawley rats (3-4 weeks old) were randomly assigned to three groups (n = 6)
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Nevertheless, the SACP-PEP/TMC group maintained a lower proportion of adhesive failure (46.7%) than the Control and TMC groups (60.0-66.7%) under both bonding modes.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant differences were observed between etch-and-rinse and self-etch bonding modes (p > 0.05)
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Quantitative analysis (Figs. 7C, 7D) demonstrated that the fluorescence intensity in the SACP-PEP/TMC group was significantly lower than that in the Control group at both time points (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Quantitative analysis (Figs. 7E, 7F) showed that the SACP-PEP/TMC group presented significantly lower integrated fluorescence intensity compared with the Control group at both time points (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Representative TEM images, SAED patterns, and elemental mapping of collagen fibrils mineralized in the Control group for 5 days
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Resin-dentin bonded specimens were stored in deionized water at 37°C for 24 h or 3 months prior to interfacial microleakage evaluation and in-situ zymography.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: SEM images revealed dense S. mutans accumulation on the dentin surface in the Control group, while S. mutans adhesion was reduced in the TMC group and further decreased in the SACP-PEP/TMC group.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Standardized Class I cavities were prepared on the maxillary first molars under anesthesia, and cavity restoration was performed following the same
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TGA and DTG curves (Fig. 2A) revealed the composition of SACP-PEP/TMC film as approximately 30 wt% mineral, 55 wt% organics and 15 wt% water.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The SACP-PEP/TMC group exhibited significantly higher immediate μSBS than the other two groups under etch-and-rinse mode (p < 0.001), while no significant inter-group difference in immediate μSBS was found in self-etch mode. μSBS decreased significantly after aging in all groups, and the SACP-PEP/TMC group maintained the highest bond strength after aging (p < 0.001) under both bonding modes.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The bifunctional structure of MPS enables its silane moiety to chemically bond with ACP, forming a stable hydrophobic layer, while its methacrylate group copolymerizes with resin monomers during light curing.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The etch-and-rinse mode was selected as a representative approach, providing a standardized and reproducible demineralized dentin surface for consistent evaluation of interfacial microleakage and in-situ zymography.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The live/dead bacterial ratio was significantly reduced in these two groups (p < 0.001)
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The obtained films were subsequently cut into specimens with dimensions of 5 mm × 5 mm
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Thermocycling was performed between 5°C and 55°C for 10,000 cycles, with a dwell time of 15 s in each bath and a transfer time of 7 s
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: an amelogenin-derived peptide, PEP-QP5, comprising five glutamine-proline-X repeat sequences (QPY-QPV-QPH-QPM-QPQ) and the C-terminal sequence of amelogenin (TKREEVD)
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: followed by light-curing for 20 s. Resin composite (Filtek Z350 XT; 3 M, USA) was incrementally built up on the bonded surface in 1-2 mm layers, with each layer light-cured for 20 s.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the corresponding films were placed onto demineralized dentin surfaces. Single Bond Universal adhesive was applied to the film surface. ... The adhesive-film mixture was then continuously brushed for 10 s ... the samples were gently air-thinned for 5 s
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the load was applied parallel to the bonding interface at a crosshead speed of 0.5 mm/min until failure occurred.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: this study aimed to develop a multifunctional SACP-PEP/TMC film made up of silanized amorphous calcium phosphate (SACP), amelogenin-derived peptide PEP-QP5, and trimethyl chitosan (TMC) integrating biomimetic remineralization, collagenase suppression, and bacterial inhibition effect, and explore the film-based application under both etch-and-rinse and self-etch strategies.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: to obtain beams with a cross-sectional area of approximately 1.0 mm × 1.0 mm
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: yielding 15 beams per group, with each beam obtained from a different tooth.
+  verification:
+    method: local_full_text
+    source_sha256: 71dd03ae8dec229d8ba8b9a6ffdfb1c47fc08e60a83034a9589b37bf2fdafdc3
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

@@ -1,0 +1,172 @@
+reference_id: DOI:10.1016/j.dental.2026.07.012
+title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+source_char_count: 58022
+excerpts:
+- text: A conventional SBS configuration was selected because the very low adhesion expected for these self-adhesive formulations made smaller microshear cylinders particularly vulnerable to pre-test debonding
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A one-step restorative material may be advantageous in minimally invasive procedures, difficult isolation scenarios and pediatric dentistry
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Across the full dataset, SBS ranged from 0.26 to 7.18 MPa, DC20 from 16.63% to 87.10%, and DC40 from 54.43% to 89.93%. Water sorption ranged from 5.86 to 16.25 μg/mm3, whereas water solubility ranged from -9.36 to 1.38 μg/mm3.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: An initial 0.2 mm layer of each experimental SAFRC was placed directly onto dentin, covered with a polyester strip and light-cured for 20 s; a subsequent final layer was then placed and light-cured for 40 s.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Apparent viscosity was recorded as a function of shear rate over a range commonly used for dental resin composites (0.1-1000 s-1) to characterize flow behavior and shear-thinning response
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Because rheological geometry was linked to formulation consistency, lower-viscosity cone-plate (CP) and higher-viscosity parallel-plate (PP) subsets were analyzed separately.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bond strength was primarily controlled by monomer chemistry and mol%, with both main effects significant and a significant monomer × mol% interaction; the highest fitted SBS values were obtained in the 10-MDP/high-mol% region, whereas P/L did not significantly influence the response.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Camphorquinone was incorporated at 1 wt% of the liquid phase. UDMA was kept constant at 3.0 g in all formulations, whereas the relative amounts of functional monomer and PPGDMA were adjusted according to the experimental design matrix. No separate amine coinitiator was included.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Commercial SAFRC formulations rely on incorporated acidic functional monomers to promote substrate interaction ... with products using distinct chemistries, including GPDM, 4-META and 10-MDP or
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Eighty extracted sound human molars were used
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the CP subset, multi-response optimization identified a predicted optimum at 10-MDP, 25 mol%, and P/L 2.72, with a composite desirability of 0.509. At this setting, the model predicted high SBS (5.48 MPa), lower apparent viscosity than the high-P/L corner (135,328 mPa⋅s), and lower calculated Wsl (-7.91 μg/mm3), while the overall desirability remained limited mainly by sorption (13.11 μg/mm3) and, to a lesser extent, DC40 (71.38%).
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the geometry-specific CP rheology model, P/L and monomer were the dominant terms, and rheological magnitude increased markedly toward the 10-MDP/high-mol%/high-P/L corner of the design space.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No formulation simultaneously optimized all responses.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Occlusal enamel was removed to expose superficial dentin, which was standardized under water cooling with 600-grit SiC paper to obtain a uniform smear-covered surface.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Overall, HEMA-containing formulations tended to show higher conversion values, whereas 10-MDP-containing formulations generally displayed higher bond strength and lower calculated Wsl.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Polymerization kinetics were evaluated by ATR-FTIR with continuous spectral acquisition before, during and after light exposure
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Sixteen SAFRC formulations were prepared from a two-level formulation matrix varying monomer type (HEMA or 10-MDP), acidic monomer concentration (5 or 25 mol%), powder/liquid ratio (2.5 or 3.2) and filler condition.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens were stored in distilled water for 24 h before testing. SBS was measured in a universal testing machine at 1 mm/min (Shimadzu AGS-X, Tokyo, Japan)
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The liquid phase was standardized to 6 g and consisted of urethane dimethacrylate (UDMA; Sigma-Aldrich), poly(propylene glycol) dimethacrylate (PPGDMA; Sigma-Aldrich), the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare), or 2-hydroxyethyl methacrylate (HEMA; Tokyo Chemical Industry, Tokyo, Japan), and camphorquinone (CQ; PCM Industries) as photoinitiator.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The low filler proportion corresponded to a Ba glass/0.7 μm Ba glass/SiO2 mass ratio of 70:29:1, whereas the high filler proportion corresponded to a mass ratio of 60:30:10.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The powder phase was adjusted according to the selected powder-to-liquid ratio and consisted of barium glass fillers with mean particle sizes of 7 μm and 0.7 μm (SCHOTT DentalGlass, SCHOTT AG, Landshut, Germany), together with silica (SiO2).
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The three cylinder measurements were averaged at the tooth level before statistical analysis, and the tooth was treated as the experimental unit (thus n = 5).
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: They were then immersed individually in distilled water at 37 ± 2°C for 7 days
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Three composite cylinders (Ø2 × 2 mm) were bonded per tooth
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Three specimens were light-cured for 20 s and three for 40 s.
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: To this end, self-adhesive flowable resin composites (SAFRC) formulations emerged in the late 2000s as a means to integrate adhesive and restorative functions within a single material
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Water sorption (Wsp) and water solubility (Wsl) were evaluated according to an ISO 4049-based protocol for polymer-based restorative materials
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare)
+  verification:
+    method: local_full_text
+    source_sha256: 349a9b71604561506e559269af30777b0a74ee1b2ec5e7c37890718d50c0ec57
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

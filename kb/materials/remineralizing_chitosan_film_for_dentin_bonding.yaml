@@ -1,0 +1,605 @@
+id: dentamech:c6fa6cbb-023a-4c5f-a9c2-8c8268fda617
+name: Remineralizing chitosan film for dentin bonding
+status: PROPOSED
+category: ADHESIVE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+description: An experimental film, 4-5 μm thick, cast from trimethyl chitosan (TMC) carrying silanized amorphous calcium phosphate (SACP) nanoparticles and the amelogenin-derived peptide PEP-QP5. Placed on dentin before a universal adhesive, it swells and blends into the adhesive, and after light curing releases calcium, phosphate and the peptide over 84 days. In vitro it promoted biomimetic mineralization of collagen, suppressed collagenase activity and Streptococcus mutans, and improved resin-dentin bond strength and its durability in etch-and-rinse and self-etch modes; in rats it caused no pathological changes in major organs at 3 months.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.003
+    reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: this study aimed to develop a multifunctional SACP-PEP/TMC film made up of silanized amorphous calcium phosphate (SACP), amelogenin-derived peptide PEP-QP5, and trimethyl chitosan (TMC) integrating biomimetic remineralization, collagenase suppression, and bacterial inhibition effect, and explore the film-based application under both etch-and-rinse and self-etch strategies.
+    explanation: 'Abstract, objective: the film, its components and the two bonding modes.'
+  - reference: DOI:10.1016/j.dental.2026.07.003
+    reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Cross-sectional SEM image (Fig. 1E-d) showed a dense and continuous internal architecture with a thickness of approximately 4-5 μm, and no apparent interfacial gaps were observed.
+    explanation: 'Results: film thickness.'
+parents:
+  - OHD:0000000
+synonyms:
+  - SACP-PEP/TMC film
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Trimethyl chitosan
+    role: MATRIX
+    description: The film-forming carrier, 50 mg in 10 mL of water per batch (Mw about 100 kDa, 87% deacetylated, 92% quaternized); also anti-MMP and antibacterial. Unbound; ChEBI has chitosan (CHEBI:16261) but no term for its trimethylated derivative, and chitosan itself would be inaccurate.
+    proportion: 50 mg per 10 mL casting solution
+    chemical:
+      preferred_term: N,N,N-trimethyl chitosan
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 50 mg of TMC (Mw ≈ 100 kDa, 87% deacetylated and 92% quaternized; Honghai Biotechnology, Qingdao, China) was dissolved in 10 mL of deionized water ... 5 mg of PEP-QP5 and 50 mg of SACP nanoparticles were added to the TMC solution
+        explanation: 'Methods: how the film is cast, and the amounts of each component.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In this system, SACP was employed to provide controlled release of mineral ions and improve interfacial bonding, while PEP-QP5 was incorporated to biomimetically regulate mineralization and promote intrafibrillar remineralization of dentin collagen. TMC served as a bio-based carrier, providing excellent film-forming ability, anti-MMP activity, and bacterial inhibition properties.
+        explanation: 'Introduction, aim: the role of each component.'
+  - name: Silanized amorphous calcium phosphate nanoparticles
+    role: OTHER
+    description: 'ACP made by precipitation and silanized with γ-methacryloxypropyltrimethoxysilane (MPS), whose methacrylate group copolymerizes with the adhesive; 50 mg per batch. Supplies calcium and phosphate for remineralization. Bound to the broad ChEBI term calcium phosphate; ChEBI has no term for the amorphous phase. OTHER: ComponentRoleEnum has no role for a mineral ion source.'
+    proportion: 50 mg per 10 mL casting solution
+    chemical:
+      preferred_term: amorphous calcium phosphate
+      term:
+        id: CHEBI:77635
+        label: calcium phosphate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 50 mg of TMC (Mw ≈ 100 kDa, 87% deacetylated and 92% quaternized; Honghai Biotechnology, Qingdao, China) was dissolved in 10 mL of deionized water ... 5 mg of PEP-QP5 and 50 mg of SACP nanoparticles were added to the TMC solution
+        explanation: 'Methods: amount of SACP.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Furthermore, ACP was silanized using γ-methacryloxypropyltrimethoxysilane (MPS), a coupling agent commonly used for silicate filler modification or incorporation into adhesives to enhance bonding strength, resulting in silanized amorphous calcium phosphate (SACP)
+        explanation: 'Introduction: silanization with MPS.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The bifunctional structure of MPS enables its silane moiety to chemically bond with ACP, forming a stable hydrophobic layer, while its methacrylate group copolymerizes with resin monomers during light curing.
+        explanation: 'Introduction: why silanize.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ACP nanoparticles were synthesized via a modified solution precipitation method adapted from previously reported procedures
+        explanation: 'Methods: ACP made by precipitation.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In this system, SACP was employed to provide controlled release of mineral ions and improve interfacial bonding, while PEP-QP5 was incorporated to biomimetically regulate mineralization and promote intrafibrillar remineralization of dentin collagen. TMC served as a bio-based carrier, providing excellent film-forming ability, anti-MMP activity, and bacterial inhibition properties.
+        explanation: "Introduction, aim: SACP's role."
+  - name: PEP-QP5
+    role: OTHER
+    description: 'An amelogenin-derived peptide that regulates mineralization, 5 mg per batch. OTHER: a mineralization-regulating peptide has no role in ComponentRoleEnum. Unbound.'
+    proportion: 5 mg per 10 mL casting solution
+    chemical:
+      preferred_term: amelogenin-derived peptide PEP-QP5
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 50 mg of TMC (Mw ≈ 100 kDa, 87% deacetylated and 92% quaternized; Honghai Biotechnology, Qingdao, China) was dissolved in 10 mL of deionized water ... 5 mg of PEP-QP5 and 50 mg of SACP nanoparticles were added to the TMC solution
+        explanation: 'Methods: amount of PEP-QP5.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: an amelogenin-derived peptide, PEP-QP5, comprising five glutamine-proline-X repeat sequences (QPY-QPV-QPH-QPM-QPQ) and the C-terminal sequence of amelogenin (TKREEVD)
+        explanation: "Introduction: what PEP-QP5 is, from the group's earlier work. OTHER: background."
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In this system, SACP was employed to provide controlled release of mineral ions and improve interfacial bonding, while PEP-QP5 was incorporated to biomimetically regulate mineralization and promote intrafibrillar remineralization of dentin collagen. TMC served as a bio-based carrier, providing excellent film-forming ability, anti-MMP activity, and bacterial inhibition properties.
+        explanation: "Introduction, aim: PEP-QP5's role."
+clinical_uses:
+  - name: Film placed on dentin in the adhesive bonding procedure
+    use_context: ADHESIVE
+    description: A 5 mm square of film is placed on the dentin, a universal adhesive (Single Bond Universal) is applied over it and brushed in as the film swells and blends with it, then air-thinned and light-cured before the composite. Used after phosphoric acid etching (etch-and-rinse) or without it (self-etch). Tested in vitro and in Class I cavities in rat molars.
+    anatomical_site:
+      preferred_term: dentin
+      term:
+        id: UBERON:0001751
+        label: dentine
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The obtained films were subsequently cut into specimens with dimensions of 5 mm × 5 mm
+        explanation: 'Methods: film specimen size.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the corresponding films were placed onto demineralized dentin surfaces. Single Bond Universal adhesive was applied to the film surface. ... The adhesive-film mixture was then continuously brushed for 10 s ... the samples were gently air-thinned for 5 s
+        explanation: 'Methods: film placed, adhesive applied, brushed and air-thinned.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: followed by light-curing for 20 s. Resin composite (Filtek Z350 XT; 3 M, USA) was incrementally built up on the bonded surface in 1-2 mm layers, with each layer light-cured for 20 s.
+        explanation: 'Methods: light curing and the composite; also the source for LIGHT_CURED.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the self-etch mode, the dentin specimens without phosphoric acid etching were directly subjected to the same protocol described above, where the corresponding film was first placed on the dentin surface followed by application of the universal adhesive.
+        explanation: 'Methods: self-etch mode, without phosphoric acid.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Standardized Class I cavities were prepared on the maxillary first molars under anesthesia, and cavity restoration was performed following the same
+        explanation: 'Methods, animal study: Class I cavities in rat molars.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Male Sprague-Dawley rats (3-4 weeks old) were randomly assigned to three groups (n = 6)
+        explanation: 'Methods, animal study: the rats. IN_VITRO is the closest evidence source; this is an animal study.'
+properties:
+  - name: Composition of the film by weight
+    property_type: OTHER
+    value: about 30 mineral, 55 organics, 15 water
+    unit: wt%
+    test_method: Thermogravimetric analysis
+    description: 'OTHER: a composition measurement, recorded as a property because it is measured, not formulated.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TGA and DTG curves (Fig. 2A) revealed the composition of SACP-PEP/TMC film as approximately 30 wt% mineral, 55 wt% organics and 15 wt% water.
+        explanation: 'Results: composition by TGA.'
+  - name: Release of calcium, phosphate and PEP-QP5 after light curing
+    property_type: OTHER
+    value: about 0.4 (Ca) and 0.25 (P) mmol/L cumulative; about 70% of the peptide
+    test_method: Release from the adhesive-cured film over 84 days
+    description: 'Continuous release without a burst after polymerization. OTHER: PropertyTypeEnum has no value for ion release other than fluoride.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After light-curing, the adhesive-cured film showed continuous release of Ca, P and PEP-QP5 over the 84-day observation period, without an evident burst release after polymerization (Fig. 2F). By Day 84, the cumulative Ca and P concentrations reached approximately 0.4 mmol/L and 0.25 mmol/L, respectively. The cumulative release of PEP-QP5 gradually increased and ultimately reached approximately 70%.
+        explanation: 'Results: release after light curing.'
+  - name: Degree of conversion of the adhesive
+    property_type: DEGREE_OF_CONVERSION
+    description: Higher with the film than with the adhesive alone or with a TMC-only film, in both etch-and-rinse and self-etch modes.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In both etch-and-rinse and self-etch modes, the SACP-PEP/TMC group showed significantly higher DC than the Control and TMC groups (p < 0.05), while there was no significant difference between the Control and TMC groups (p > 0.05).
+        explanation: 'Results: degree of conversion.'
+  - name: Micro-shear bond strength to dentin
+    property_type: BOND_STRENGTH
+    test_method: Micro-shear, beams of about 1.0 mm by 1.0 mm loaded at 0.5 mm/min; 15 beams per group, each from a different tooth
+    conditions: In vitro, Single Bond Universal with Filtek Z350 XT, etch-and-rinse or self-etch, at 24 h and after 10,000 thermocycles (5-55 °C).
+    description: Immediate bond strength was higher than the controls in etch-and-rinse mode and similar in self-etch mode; after thermocycling it fell in every group but stayed highest with the film in both modes. Adhesive failures were fewer with the film. Values are given only in a figure.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The SACP-PEP/TMC group exhibited significantly higher immediate μSBS than the other two groups under etch-and-rinse mode (p < 0.001), while no significant inter-group difference in immediate μSBS was found in self-etch mode. μSBS decreased significantly after aging in all groups, and the SACP-PEP/TMC group maintained the highest bond strength after aging (p < 0.001) under both bonding modes.
+        explanation: 'Results: micro-shear bond strength, immediate and aged; values only in Fig. 6E.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: to obtain beams with a cross-sectional area of approximately 1.0 mm × 1.0 mm
+        explanation: 'Methods: beam size.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: yielding 15 beams per group, with each beam obtained from a different tooth.
+        explanation: 'Methods: beams per group.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the load was applied parallel to the bonding interface at a crosshead speed of 0.5 mm/min until failure occurred.
+        explanation: 'Methods: loading.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thermocycling was performed between 5°C and 55°C for 10,000 cycles, with a dwell time of 15 s in each bath and a transfer time of 7 s
+        explanation: 'Methods: thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: followed by light-curing for 20 s. Resin composite (Filtek Z350 XT; 3 M, USA) was incrementally built up on the bonded surface in 1-2 mm layers, with each layer light-cured for 20 s.
+        explanation: 'Methods: the composite.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Nevertheless, the SACP-PEP/TMC group maintained a lower proportion of adhesive failure (46.7%) than the Control and TMC groups (60.0-66.7%) under both bonding modes.
+        explanation: 'Results: fewer adhesive failures with the film.'
+  - name: Interfacial microleakage and MMP activity
+    property_type: OTHER
+    test_method: Rhodamine B dye penetration and in situ zymography, at 24 h and 3 months, etch-and-rinse mode
+    description: 'Both significantly lower than the adhesive-alone control at both times. OTHER: PropertyTypeEnum has no value for microleakage or enzyme activity.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Quantitative analysis (Figs. 7C, 7D) demonstrated that the fluorescence intensity in the SACP-PEP/TMC group was significantly lower than that in the Control group at both time points (p < 0.001).
+        explanation: 'Results: microleakage.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Quantitative analysis (Figs. 7E, 7F) showed that the SACP-PEP/TMC group presented significantly lower integrated fluorescence intensity compared with the Control group at both time points (p < 0.001).
+        explanation: 'Results: zymography.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The etch-and-rinse mode was selected as a representative approach, providing a standardized and reproducible demineralized dentin surface for consistent evaluation of interfacial microleakage and in-situ zymography.
+        explanation: 'Methods: etch-and-rinse mode for these tests.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Resin-dentin bonded specimens were stored in deionized water at 37°C for 24 h or 3 months prior to interfacial microleakage evaluation and in-situ zymography.
+        explanation: 'Methods: 24 h and 3 months.'
+  - name: Antibacterial activity against Streptococcus mutans
+    property_type: ANTIBACTERIAL_ACTIVITY
+    test_method: Live/dead staining and SEM of S. mutans on dentin
+    description: Less S. mutans adhesion than the control and the TMC-only film, and a significantly lower live/dead ratio.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SEM images revealed dense S. mutans accumulation on the dentin surface in the Control group, while S. mutans adhesion was reduced in the TMC group and further decreased in the SACP-PEP/TMC group.
+        explanation: 'Results: S. mutans adhesion.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The live/dead bacterial ratio was significantly reduced in these two groups (p < 0.001)
+        explanation: 'Results: live/dead ratio.'
+  - name: Biomimetic mineralization of collagen
+    property_type: OTHER
+    test_method: TEM, SAED and elemental mapping of recombinant type I collagen
+    description: 'Apatite formed along collagen fibrils by day 3, and fibrils were extensively mineralized by day 5. OTHER: PropertyTypeEnum has no value for remineralization.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At Day 3, fibrils showed increased electron density, and SAED confirmed apatite formation with characteristic (002), (211), and (004) reflections (Fig. 4 c1-c7).
+        explanation: 'Results: apatite at day 3.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 5 d, collagen fibrils were extensively mineralized, with strong and homogeneous Ca and P distribution
+        explanation: 'Results: day 5.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fig. 4. Biomimetic mineralization of recombinant type I collagen.
+        explanation: 'Fig. 4 caption: recombinant type I collagen.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Representative TEM images, SAED patterns, and elemental mapping of collagen fibrils mineralized in the Control group for 5 days
+        explanation: 'Fig. 4 caption: TEM, SAED and elemental mapping.'
+  - name: Cytotoxicity
+    property_type: BIOCOMPATIBILITY
+    test_method: CCK-8 assay to day 7, groups up to 0.2 mg/mL
+    description: Cell viability stayed above 80% in most groups; at 0.2 mg/mL it fell significantly by day 3 and below 80% by day 7. In rats, no pathological changes in major organs and no abnormal blood results at 3 months.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CCK-8 assays showed that cell viability remained above 80% in most groups, while the 0.2 mg/mL group exhibited a significant decrease at Day 3 (p < 0.05) and fell below 80% at Day 7 (Fig. 2G).
+        explanation: 'Results: CCK-8.'
+      - reference: DOI:10.1016/j.dental.2026.07.003
+        reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 3 months, histological examination of major organs (Fig. S2) showed no pathological changes, and hematological and serum biochemical analyses (Table S1) showed no obvious abnormalities.
+        explanation: 'Results, animal study: systemic safety at 3 months.'
+discussions:
+  - discussion_id: ohd-term-dentin-bonding-pretreatment
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: OHD has no term for a dental adhesive, nor for an agent applied as a step of adhesive bonding (see the CURATION_TODO on Universal adhesive). When a dental adhesive term is proposed, consider a child for dentin bonding pretreatment agents, under which this record would sit. Its parent here is dental restoration material (OHD:0000000), the curator's choice.
+    rationale: docs/DOMAIN.md, Identity, asks a minted record to carry a CURATION_TODO proposing its term. The grain proposed is the pretreatment class, not this formulation.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+  - discussion_id: preclinical-only-sacp-pep-tmc-film
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one study (DOI:10.1016/j.dental.2026.07.003), in vitro and in rats. The bond strength values are in figures only, and there are no human data.
+    rationale: One preclinical study.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One study, DOI:10.1016/j.dental.2026.07.003. In scope as a bonding agent: the film is applied as a step of the adhesive bonding procedure and becomes part of the adhesive layer. Category is ADHESIVE. Purpose is RESTORATIVE because the film stays in the bonded interface of a resin composite restoration (AUXILIARY is for materials that do not become part of the restoration); restorative_class COMPOSITE names that restoration, since none of the four classes names a bonding pretreatment (issue #56). Parent is dental restoration material (OHD:0000000), the curator''s choice, as for Universal adhesive. LIGHT_CURED because the film is cured with the adhesive it blends into. No regulatory status: experimental. The untreated Single Bond Universal control is also recorded on Universal adhesive. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:56:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:17:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to description.
+  - timestamp: '2026-12-18T22:17:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to description.
+  - timestamp: '2026-12-18T22:17:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[0].
+  - timestamp: '2026-12-18T22:17:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[0].
+  - timestamp: '2026-12-18T22:17:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[1].
+  - timestamp: '2026-12-18T22:17:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[1].
+  - timestamp: '2026-12-18T22:17:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[1].
+  - timestamp: '2026-12-18T22:17:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[1].
+  - timestamp: '2026-12-18T22:17:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[1].
+  - timestamp: '2026-12-18T22:17:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[2].
+  - timestamp: '2026-12-18T22:17:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[2].
+  - timestamp: '2026-12-18T22:17:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to composition[2].
+  - timestamp: '2026-12-18T22:17:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:17:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[0].
+  - timestamp: '2026-12-18T22:17:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[1].
+  - timestamp: '2026-12-18T22:17:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[2].
+  - timestamp: '2026-12-18T22:18:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[3].
+  - timestamp: '2026-12-18T22:18:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[4].
+  - timestamp: '2026-12-18T22:18:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[4].
+  - timestamp: '2026-12-18T22:18:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[4].
+  - timestamp: '2026-12-18T22:18:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[4].
+  - timestamp: '2026-12-18T22:18:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[5].
+  - timestamp: '2026-12-18T22:18:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[5].
+  - timestamp: '2026-12-18T22:18:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[6].
+  - timestamp: '2026-12-18T22:18:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[6].
+  - timestamp: '2026-12-18T22:18:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[6].
+  - timestamp: '2026-12-18T22:18:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[6].
+  - timestamp: '2026-12-18T22:18:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[7].
+  - timestamp: '2026-12-18T22:18:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.003 to properties[7].
+  - timestamp: '2026-12-18T22:18:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote description, parent, synonym, setting, composition (TMC, SACP, PEP-QP5), one clinical use, eight properties (composition by weight, ion and peptide release, conversion, micro-shear bond strength, microleakage and MMP activity, antibacterial activity, collagen mineralization, cytotoxicity), two discussions and notes from DOI:10.1016/j.dental.2026.07.003 (local full text); set status PROPOSED. Long quotes were then trimmed with ellipses, and two redundant description quotes dropped, to stay within the fair-use cap for the source.'

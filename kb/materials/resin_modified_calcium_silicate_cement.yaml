@@ -1,0 +1,737 @@
+id: dentamech:ef73fcba-0806-47da-b487-75d51811e536
+name: Resin-modified calcium silicate cement
+description: A light-curable cement in which calcium silicate filler is held in a methacrylate resin matrix, used as a pulp-capping material and liner. Light curing hardens it in seconds, so the restoration can be placed in the same visit, and hydration of the calcium silicate releases calcium and raises pH. TheraCal LC and BioCal-CAP are commercial examples. Compared with resin-free calcium silicate cements, limited water access to the filler restricts hydration, and unreacted monomer can leach towards the pulp.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: light-curable resin-modified CSCs (Rm-CSCs), such as TheraCal LC (Bisco, Schaumburg, IL, USA) and BioCal-CAP (Harvard Dental International, Hoppegarten, Germany), have been developed.
+    explanation: 'Introduction: the class, that it is light curable, and two commercial examples.'
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: permanent restoration is placed on top of Rm-CSCs in the same visit
+    explanation: 'Introduction: why the class was developed.'
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: their hydration reaction of TCS upon contact with moist environment, which produces calcium hydroxide and C-S-H gel
+    explanation: 'Discussion: hydration of the calcium silicate filler.'
+status: PROPOSED
+category: CEMENT
+synonyms:
+  - Rm-CSC
+  - light-curable resin-modified calcium silicate cement
+  - resin-modified calcium silicate-based cement
+setting_mechanisms:
+  - LIGHT_CURED
+  - HYDRATION
+composition:
+  - name: Calcium silicate filler
+    role: FILLER
+    description: The hydraulic, ion-releasing filler. Portland cement, 30-50 wt%, in TheraCal LC; mineral trioxide aggregate in BioCal-CAP, by the manufacturers' declarations as reported.
+    proportion: 30-50 wt% Portland cement (TheraCal LC)
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: TheraCal LC (Bisco)...Portland cement (30-50%)
+        explanation: 'Table 1, TheraCal LC row: functional filler, as declared.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: BioCal-CAP (Harvard Dental International)...MTA, SiO2
+        explanation: 'Table 1, BioCal-CAP row: functional fillers, as declared.'
+  - name: Methacrylate resin matrix
+    role: MATRIX
+    description: Light-curable resin. TheraCal LC is BisGMA-based (5-10 wt%) by its manufacturer's report; BioCal-CAP declares hydrophilic methacrylates without disclosing them.
+    proportion: 5-10 wt% BisGMA (TheraCal LC)
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: TheraCal LC (Bisco; reported by the manufacturer to be BisGMA-based), and BioCal-CAP (Harvard Dental International; the resin matrix composition is undisclosed)
+        explanation: 'Introduction: the resin matrices of the two commercial cements.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: BisGMA (5-10%)...Hydrophilic methacrylates
+        explanation: Table 1, resin matrix column, TheraCal LC and BioCal-CAP rows.
+  - name: Barium zirconate
+    role: RADIOPACIFIER
+    description: Radiopacifier, 1-5 wt%, in TheraCal LC.
+    proportion: 1-5 wt% (TheraCal LC)
+    chemical:
+      preferred_term: barium zirconate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'BaZrO3(1-5%)...BaZrO₃: barium zirconate'
+        explanation: Table 1, TheraCal LC row, radiopacifier, and the footnote expanding it.
+properties:
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 69.22 ± 10.32 (TheraCal LC); 73.20 ± 5.62 (BioCal-CAP)
+    unit: '%'
+    test_method: ATR-FTIR, before and after 20 s light curing at 1100 mW/cm2
+    conditions: In vitro, n = 5.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC (69.22± 10.32%) and BioCal-CAP (73.20± 5.62%)
+        explanation: 'Results 3.1: degree of conversion of the two commercial cements.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (ATR-FTIR, ALPHA II, Bruker Optik GmbH, Ettlingen, Germany) (n = 5)
+        explanation: 'Methods 2.3: method and n.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 1100 mW/cm2 (Bluephase Style, Ivoclar Vivadent, Schaan, Lichtenstein) for 20 s
+        explanation: 'Methods 2.3: curing before the second spectrum.'
+  - name: Calcium ion release
+    property_type: OTHER
+    value: 49.16 ± 15.47 to 94.66 ± 38.12 (TheraCal LC); 85.81 ± 39.71 to 275.11 ± 107.69 (BioCal-CAP)
+    unit: mg/L
+    test_method: ICP-OES of deionized water eluates
+    conditions: In vitro, discs in 10 mL deionized water at 37 °C, medium refreshed and measured at days 1, 7, 14, 21 and 28, n = 5. Range over the time points.
+    description: 'BioCal-CAP released the most calcium of all five cements tested throughout; TheraCal LC had a flat, low release profile. OTHER: PropertyTypeEnum has no type for ion release.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BioCal-CAP consistently released the highest amount of Ca2+ (85.81 ± 39.71-275.11 ± 107.69 mg/L)
+        explanation: 'Discussion: BioCal-CAP calcium release range.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC exhibited a relatively flat and low release profile (49.16 ± 15.47-94.66 ± 38.12 mg/L).
+        explanation: 'Discussion: TheraCal LC calcium release range.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 5). Cement discs were immersed individually in 10 mL of deionized water and incubated at 37...refreshed on days 1, 7, 14, 21 and 28...(ICP-OES
+        explanation: 'Methods 2.5: immersion, time points, n and analysis.'
+  - name: Alkalinizing activity
+    property_type: OTHER
+    test_method: pH of deionized water eluates
+    conditions: In vitro, the same eluates as the calcium release test, over 28 days.
+    description: 'Both commercial cements kept the immersion water alkaline throughout; BioCal-CAP peaked in pH at day 7. OTHER: PropertyTypeEnum has no type for pH change.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All Rm-CSCs exhibited an alkaline profile throughout the test period.
+        explanation: Results 3.3.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By day 7, BioCal-CAP demonstrated a significant increase in the pH value as compared to day 1
+        explanation: Results 3.3.
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    test_method: ISO 4049:2019
+    conditions: In vitro, discs 15 mm in diameter and 1 mm thick, one week in deionized water at 37 °C, n = 5.
+    description: Water sorption was higher in TheraCal LC, and higher still in BioCal-CAP, than in the three experimental cements of the same study, all differences significant.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Wsp followed the trend: FUDMA-based = UDMA-based < BisGMA-based < TheraCal LC < BioCal-CAP, with all differences reaching statistical significance'
+        explanation: 'Results 3.4: water sorption order.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: determined following ISO 4049:2019. Disc specimens (n = 5)...10 mL deionized water at 37...After 1 week
+        explanation: 'Methods 2.6: standard, n and immersion.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: '(diameter: 15.0 mm, thickness: 1.0 mm)'
+        explanation: 'Methods 2.4: specimen size.'
+  - name: Water solubility
+    property_type: SOLUBILITY
+    test_method: ISO 4049:2019
+    conditions: In vitro, the same discs as water sorption.
+    description: Both TheraCal LC and BioCal-CAP gave negative solubility values. The authors caution that this does not mean nothing is released, and that ISO 4049 was set for relatively inert polymer materials.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Notably, both commercial Rm-CSCs exhibited negative solubility values.
+        explanation: Results 3.4.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: do not indicate the absence of component release
+        explanation: 'Discussion: how to read the negative values.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the ISO 4049:2019 standard to Rm-CSCs, as it was originally established for relatively inert, polymer-based restorative materials
+        explanation: 'Discussion: limit of the method.'
+  - name: Mineral formation in simulated body fluid
+    property_type: OTHER
+    test_method: XRD and SEM-EDX after 28 days in simulated body fluid or culture medium
+    conditions: In vitro, n = 3.
+    description: 'TheraCal LC and BioCal-CAP formed calcium carbonate, not apatite, as the main crystalline surface phase after 28 days in simulated body fluid. OTHER: PropertyTypeEnum has no type for apatite-forming ability.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: other materials formed calcium carbonate as the main crystalline phase
+        explanation: 'Abstract, results: every cement but the FUDMA-based one, so both commercial ones.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: after 28 days of immersion in SBF and culture medium
+        explanation: 'Results 3.5: duration.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: X-ray diffraction (XRD) and scanning electron microscopy (SEM)
+        explanation: 'Methods 2.7: methods.'
+  - name: Cytotoxicity to human dental pulp cells
+    property_type: BIOCOMPATIBILITY
+    value: 42.60 (TheraCal LC, undiluted extract)
+    unit: '% cell viability of untreated control'
+    test_method: CCK-8 assay, 24 h exposure to extracts
+    conditions: In vitro, extracts of light-cured cement, undiluted and diluted, on human dental pulp cells.
+    description: Undiluted TheraCal LC extract was the most cytotoxic of the cements tested; BioCal-CAP extract was not significantly different from the experimental cements, all above 82% viability.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC exhibited highest cytotoxicity compared with other materials tested (p < 0.05), with cell viability reduced to 42.60% of the untreated control
+        explanation: Results 3.6, undiluted extract.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA-based formulations and BioCal-CAP, all of which supported cell viability above 82.0%.
+        explanation: 'Results 3.6: BioCal-CAP.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell Counting Kit-8 (CCK-8) assay. Human dental pulp cells...After 24-hour exposure
+        explanation: 'Methods 2.8: assay, cells and exposure time.'
+  - name: Initial pulp response in an ex vivo human tooth model
+    property_type: BIOCOMPATIBILITY
+    test_method: H&E histology after pulp capping of cultured extracted teeth
+    conditions: Ex vivo, immature third molars, the pulp exposure sealed with 2 mm of cement, 2 weeks, n = 3 per material.
+    description: Pulps capped with TheraCal LC or BioCal-CAP stayed well organized without necrosis, and no mineral foci formed in 2 weeks. The authors read this as short-term pulp tolerance only.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Pulps capped with all Rm-CSCs maintained a well-organized morphology with no necrosis after 2 weeks.
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: immature third molars...(n = 3 per material)...sealed with Rm-CSC at a thickness of 2 mm
+        explanation: 'Methods 2.9: the ex vivo model.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: no mineral foci were formed underneath the exposed pulps in any group.
+        explanation: Results 3.7.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: evidence for short-term pulp tolerance rather than clear evidence of long-term biocompatibility
+        explanation: 'Discussion: how far the finding goes.'
+  - name: Organic substances released into methanol
+    property_type: OTHER
+    value: TEGDMA 0.0002 ± 0.0001; CQ 0.0267 ± 0.0037; BHT 0.0093 ± 0.0007; DMABEE 0.1026 ± 0.0051; TPP 0.0003 ± 0.0001; TPSB 0.0115 ± 0.0009 (TheraCal LC)
+    unit: mg/mL
+    test_method: GC/MS
+    conditions: In vitro, TheraCal LC discs 6 mm in diameter and 1 mm thick, light cured 20 s, each in 1 mL methanol or deionized water at 37 °C in the dark for 3 days, n = 4. Methanol is a worst-case extraction, not a clinical exposure.
+    description: 'TheraCal LC released the most BHT and DMABEE of six liners tested, and was the only one to release TEGDMA and TPP. No organic substance was detected in water. OTHER: PropertyTypeEnum has no type for leachables.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC® (TC)...Resin-modified Calcium Silicate- based cement...Portland cement type III and resin containing Bis-GMA, PEGDMA
+        explanation: 'Table 1, TheraCal LC row: the class the paper gives it, and part of its declared composition.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TEGDMA was detected only in TC (0.0002 ± 0.0001 mg/ mL)
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BHT was detected in all materials except DY and MC, with TC releasing the highest amount (0.0093 ± 0.0007 mg/mL)
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: DMABEE was released in high concentrations from TC (0.1026 ± 0.0051 mg/mL)
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TPP was detected solely in TC samples (0.0003 ± 0.0001 mg/mL)
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: whereas TC showed a substantially higher TPSB concentration (0.0115 ± 0.0009 mg/mL)
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CQ...0.0245 ± 0.0039...0.0267 ± 0.0037
+        explanation: 'Table 3, CQ row: the second value is the TheraCal LC (TC) column.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No organic substances were detected in the water extracts of EXP, TC, DY, LL, FL, or MC.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: zirconia molds (6 mm diameter, 1 mm thickness)...samples were polymerized for 20 s...Four samples were prepared per material and per elution medium (n = 4).
+        explanation: 'Methods 2.1.2: specimens.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen (1 disc per vial) was incubated in 1 mL of either methanol...Incubation was carried out at 37°C in the dark for 3 d.
+        explanation: 'Methods 2.1.2: extraction.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: concentrations determined in methanol eluates should not be interpreted as representing actual clinical exposure levels
+        explanation: 'Methods: what the methanol values mean.'
+clinical_uses:
+  - name: Pulp capping
+    use_context: PULP_THERAPY
+    description: Applied over the pulp, directly on an exposure or indirectly, as part of vital pulp therapy, with the permanent restoration placed on top in the same visit.
+    procedure:
+      preferred_term: pulp capping
+      term:
+        id: OHD:0000286
+        label: pulp capping procedure
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Rm-CSCs are applied in a moist environment, in indirect or direct contact with pulp tissue.
+        explanation: 'Introduction: direct and indirect use over the pulp.'
+  - name: Cavity liner
+    use_context: LINER_OR_BASE
+    description: Placed as a liner close to the pulp in deep cavities.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: To reflect the diversity of materials currently used for liner applications and vital pulp therapy, the present study included representative products from different material classes
+        explanation: 'Introduction: TheraCal LC was included as a liner material.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: they all represent liner-related materials that may be placed in close proximity to the pulp in deep cavity situations
+        explanation: Introduction.
+adverse_effects:
+  - name: Cytotoxicity to pulp cells
+    effect_category: TOXICITY
+    description: Undiluted TheraCal LC extract reduced the viability of human dental pulp cells to under half of control in vitro. Applied in a moist field next to the pulp, a resin-modified cement may polymerize less fully and leach unreacted monomer.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC reduced cell viability to 42.60%
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: This may interfere with polymerization reaction, resulting in the leaching of unpolymerized monomers and contributing to material cytotoxicity
+        explanation: 'Introduction: the proposed mechanism, from earlier work.'
+  - name: Less favourable pulp response than resin-free calcium silicate cements
+    effect_category: PULPAL_RESPONSE
+    description: Earlier studies by the same group found that commercial resin-modified calcium silicate cements gave less favourable biological responses than resin-free hydraulic calcium silicate cements, which the authors attribute to incomplete hydration of the filler inside the resin.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: our previous studies have shown that the commercial Rm-CSCs generate less favorable biological responses as compared with Rf-hCSCs
+        explanation: Introduction, citing the group's earlier studies.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: limited moisture diffusion from dentine-pulp complex to Rm-CSCs, resulting in an incomplete hydration of calcium silicate
+        explanation: 'Introduction: the attributed cause.'
+discussions:
+  - discussion_id: ohd-term-resin-modified-calcium-silicate-cement
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for a resin-modified calcium silicate cement (l~calcium silicate, l~resin-modified and l~cement find only the resin-modified glass ionomer, calcium hydroxide and zinc polycarboxylate cements, searched 2026-12-18). Propose one: a light-curable cement of calcium silicate filler in a methacrylate resin matrix, used for pulp capping and lining, as a sibling of mineral trioxide aggregate cement.'
+notes: 'A class record for commercial resin-modified calcium silicate cements. Evidence so far is from DOI:10.1016/j.dental.2026.08.002 (TheraCal LC and BioCal-CAP as reference materials) and DOI:10.1016/j.dental.2026.07.021 (TheraCal LC, which that paper classes as a resin-modified calcium silicate-based cement). Products are named in conditions, not under products. The compositions are the manufacturers'' declarations as the papers report them; BioCal-CAP''s resin is undisclosed. No parent is set: no record is a class this material belongs to; mineral trioxide aggregate cement is a resin-free sibling. Category is CEMENT; the record could equally be HYBRID. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:59:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:03:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:03:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:03:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:03:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[0].
+  - timestamp: '2026-12-18T22:03:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[0].
+  - timestamp: '2026-12-18T22:03:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[2].
+  - timestamp: '2026-12-18T22:03:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:03:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:03:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:03:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[1].
+  - timestamp: '2026-12-18T22:04:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[1].
+  - timestamp: '2026-12-18T22:04:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[1].
+  - timestamp: '2026-12-18T22:04:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[2].
+  - timestamp: '2026-12-18T22:04:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[2].
+  - timestamp: '2026-12-18T22:04:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[4].
+  - timestamp: '2026-12-18T22:04:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[4].
+  - timestamp: '2026-12-18T22:04:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[4].
+  - timestamp: '2026-12-18T22:04:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:04:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:04:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:04:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[6].
+  - timestamp: '2026-12-18T22:04:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[6].
+  - timestamp: '2026-12-18T22:04:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[6].
+  - timestamp: '2026-12-18T22:04:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:04:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:04:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:04:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:04:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:04:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:04:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:04:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:05:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[8].
+  - timestamp: '2026-12-18T22:05:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to clinical_uses[1].
+  - timestamp: '2026-12-18T22:05:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to clinical_uses[1].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the class record by hand from DOI:10.1016/j.dental.2026.08.002 (TheraCal LC and BioCal-CAP as reference materials) and DOI:10.1016/j.dental.2026.07.021 (TheraCal LC leachables): description, synonyms, setting, composition, nine properties, pulp-capping and liner uses, two adverse effects, an OHD term CURATION_TODO and notes. Set status PROPOSED.'

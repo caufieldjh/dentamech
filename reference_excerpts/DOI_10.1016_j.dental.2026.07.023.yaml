@@ -1,0 +1,340 @@
+reference_id: DOI:10.1016/j.dental.2026.07.023
+title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+source_char_count: 47212
+excerpts:
+- text: 0.23 ± 0.02 ... 0.38 ± 0.12
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 33.96 ± 0.75 ... 38.02 ± 1.73*
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 61.2 ± 0.6 ... 46.1 ± 0.3 *
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 2, 4, 7, and 14 days of culture, the Ti-35Nb-4Ag discs consistently supported higher cell densities compared to cp-Ti, with a significant difference observed at day 14
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All specimens were mechanically polished to remove surface irregularities
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Although no statistically significant differences were found between the materials, a trend toward higher ALP activity was observed for the sintered Ti-35Nb-4Ag alloy compared to cp Ti at all evaluated time points.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cell viability was determined by lactate dehydrogenase (LDH) assay
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cytotoxicity was assessed according to UNE-EN ISO 10993–5:2009
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Finally, in vivo studies are required to evaluate osseointegration outcomes
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Five samples were analysed, and twenty measurements were obtained per surface.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In addition, the Ti-35Nb-4Ag alloy exhibited significantly lower CFU counts and bacterial metabolic activity than commercially pure titanium.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: It is noteworthy that despite the lower concentration of silver in the solid metal solution, the release of silver is higher than that of the other two elements.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No statistically significant differences were observed between commercially pure titanium and the Ti-35Nb-4Ag alloy at any time point.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Surface free energy (SFE) was calculated using the Owens-Wendt method based on contact angle measurements.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Surface wettability was assessed using the sessile drop method with a contact angle goniometer
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Ti-35Nb-4Ag alloy exhibited a significantly higher total surface free energy than cp-Ti grade 4 (59.44 ± 2.44 vs. 47.65 ± 0.80 mJ/m², p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The alloy exhibited a mean elastic modulus of 67.9 ± 1.1 GPa, an ultimate compressive strength of 220 ± 49.7 MPa, and a strain at fracture of 4.0 ± 0.8% (n = 5).
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The elastic modulus was determined according to ASTM E111–97
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The final density was 5.274 ± 0.042 g/cm³, corresponding to a relative density of 94.93 ± 0.76%.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The increase in the polar component of the alloy (29 mJ/m2) compared to pure titanium (16 mJ/m2) was noteworthy.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The resulting alloy exhibits a BCC phase structure (βTi 95.2%) with a small amount of HCP (αTi 4.8%), as shown in the X-ray diffraction pattern in Fig. 1.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The results showed that in all cases, the Ti-35Nb-4Ag alloy had fewer CFU values than grade 4 titanium.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The selected silver content (4 wt%) ensures that no intermetallic compounds are formed, allowing silver to remain in solid solution within the β-Ti matrix.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Wenzel’s model was applied to obtain roughness-corrected contact angles prior to SFE calculations.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: White regions in the EBSD mapping are attributed to porosity and/or no solution zones.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: heating to 1300°C with a dwell time of 180 min, followed by furnace cooling.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: in accordance with ASTM E9–89a at a crosshead speed of 0.2 mm/min
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: inductively coupled plasma mass spectrometry
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: results were expressed as CFU/mm² to allow comparison between materials (n = 20 per strain).
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the Ti-35Nb-4Ag alloy does not present cytotoxicity in the two types of cells studied for all the dilutions tested.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the Ti-35Nb-4Ag alloy had a lower contact angle (46°) than titanium (62°), and the surface energy was higher for the alloy (58 mJ/m²) than for titanium (41 mJ/m²).
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were tested under uniaxial compression using a universal testing machine
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: where a continuous increase in ion release over time can be observed.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: white light interferometry equipment
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: (n = 10) ... Archimedes method in accordance with ASTM B962–17
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A beta titanium alloy with 35% niobium and 4% silver has been ... obtained using a powder metallurgy method, achieving a lower elastic modulus than commercially pure titanium
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Gram-positive strains: Streptococcus gordonii ... Staphylococcus aureus ... and Enterococcus faecalis'
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: HFFs were seeded ... evaluated after 2, 4, 7, and 21 days.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Material extracts were prepared ... for 72 h at 37 ± 2°C.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Metabolic activity was assessed by Resazurin reduction
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ten tests were performed for each surface at a temperature of 37°C and 100% relative humidity
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Ti-35Nb-4Ag alloy produced by powder metallurgy exhibited greater hydrophilicity and higher total surface energy, particularly in its polar component, than commercially pure grade 4 titanium
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The reported contact angles (CA') correspond to apparent values
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ti-35Nb-4Ag, with commercially pure titanium grade 4 (cp-Ti) used as control.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a trend toward a reduction in colony-forming units (CFUs)
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: cell survival of more than 70% is considered a cytocompatible material
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: evaluating the fatigue performance of the alloy
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: for all bacterial strains, metabolic activity was lower when growing on the Ti-35Nb-4Ag alloy
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: human foreskin fibroblasts (HFFs ... and SaOS−2 osteoblast-like cells
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: immersing samples in 100 mL of Hank’s Balanced Salt Solution (HBSS) at 37°C for 1, 7, 14, 30, 60, and 120 days.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: pressureless sintering of elemental powder mixtures
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: significantly higher polar component (21.43 ± 0.97 vs. 13.70 ± 0.46 mJ/m²), while the dispersive component also showed a moderate but significant increase.
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the low modulus alloy increased the wettability of the surface
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the roughness values did not present statistically significant differences
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'three probe liquids: ultrapure water, diiodomethane, and formamide'
+  verification:
+    method: local_full_text
+    source_sha256: d600dc21b1ea2e225cb4869fc4d5f88658c67ff7c8c82a60d9e8a51b3d61c960
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

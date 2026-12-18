@@ -1,0 +1,220 @@
+reference_id: DOI:10.1016/j.dental.2026.07.020
+title: Development and characterization of photo-responsive antimicrobial resins
+source_char_count: 67395
+excerpts:
+- text: Additionally, the 0.1Cur + 0.1B2 group showed significantly lower cell viability (64%) compared to the EDR control with PDT (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Aiming to create a multipurpose dental resin for controlling cariogenic biofilms when combined with blue light PDT
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Antimicrobial efficacy against dual-species biofilms (S. mutans/C. albicans) was tested immediately and after 6 months, with or without PDT (40.5 J/cm²).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Applying one coat of the Adper Single Bond Plus, followed by active agitation using an applicator.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Applying one coat of the respective EDR formulation.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cytotoxicity was assessed using gingival epithelial cells (extract test) and odontoblast-like cells (transdentinal test), with or without PDT (40.5 J/cm²).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Dentin etching with 37% phosphoric acid for 15 s.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Future in situ and in vivo studies are required to confirm its effectiveness in controlling cariogenic biofilms.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Healthy human third molars
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, the EDR control and 0.1B2 groups showed no significant differences compared to the negative control under light condition (40.5 J/cm2) (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, with blue light PDT (40.5 J/cm²), the 0.1Cur, 0.1B2, 0.05Cur + 0.05B2, and 0.1Cur + 0.1B2 groups showed a significant CFU reduction for both species, even after aging, compared to the EDR control (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Incorporating curcumin and/or riboflavin into EDR formulations did not significantly impact S. mutans or C. albicans CFU counts under dark conditions, both immediately and after 6 months (p > 0.05; Fig. 3).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Loading curcumin (Cur) and/or riboflavin (B2) at various concentrations into the EDR formulation did not affect its DC, WS, or SL (p > 0.05; Fig. 1).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant differences in FS were observed among formulations at 24-hour aging (p > 0.05; Fig. 2-A).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant differences in SBS were detected between 24-hour and 6-month aging for any group (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, 0.1% B2-loaded EDR combined with PDT showed optimal antimicrobial efficacy, biocompatibility, and physicochemical performance.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Only the 0.05B2 and 0.1B2 groups exhibited a significant increase in FS at 6 months (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens (n = 12/group/aging time) were light-cured for 40 s
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens were then randomly assigned to storage in ultrapure water at 37℃ for either 24 h or 6 months
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The 0.1Cur group had significantly lower SBS than the commercial adhesive system (positive control), control (EDR only), 0.05B2, and 0.1B2 groups at 24 h
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The EDR’s antimicrobial potential requires the use of a PDT protocol under blue light irradiation at 40.5 J/cm².
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were light-cured for 30 s using an LED curing unit (~850 mW/cm²; Valo™) with the light applied from the top surface of the polyester film.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: These findings demonstrate the feasibility of photo-responsive dental resins for sustained, on-demand antimicrobial activity.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study investigated natural photosensitizers as candidates for developing photo-responsive antimicrobial dental resins.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Thus, an EDR was produced (BisEMA, TEEGDMA, HEMA, ethanol, photoinitiators)
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Under dark conditions, there was no significant differences in cell viability observed among the EDR formulations and the negative control (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Under light irradiation (40.5 J/cm2), only the 0.1B2 group did not differ significantly from the negative control (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: at a 1 mm/min crosshead speed
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bisphenol A dimethacrylate (50 wt%), tetraethylene-glycol-dimethacrylate (30 wt%), 2-hydroxyethyl methacrylate (14 wt%), ethanol (4 wt%), ethyl 4(dimethylamino) benzoate (1.34 wt%), and camphorquinone (0.66 wt%).
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: blue light (440–460 nm, 22.55 mW/cm²)
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: curcumin (Cur) and/or riboflavin (B2) were incorporated into an experimental dental resin (EDR) at 0.00, 0.05, or 0.1 wt%.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: resin bars (n = 12/group/aging time) were produced (1 ×4 x 14 mm, with 10 mm span)
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: resin disks (n = 6/group) were produced (1 ×6 mm)
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: since these EDRs present the potential for utilization in various clinical contexts, from infiltrants and pit-and-fissure sealants to dental adhesives and coating materials.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the disks were stored in 1 mL of Milli-Q water at 37℃.
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were analyzed on a Fourier Transform Infrared spectrometer
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

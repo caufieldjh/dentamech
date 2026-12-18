@@ -1,0 +1,845 @@
+id: dentamech:3f95bccc-61d9-4693-8345-6f1e2254e79a
+name: Calcium-stabilized nano-grain zirconia ceramic
+status: PROPOSED
+category: CERAMIC
+experimental: true
+purpose: RESTORATIVE
+restorative_class: CERAMIC
+description: An experimental calcium oxide-stabilized tetragonal zirconia polycrystal (Ca-TZP) with grains of about 120 nm, proposed for chairside restorations. In the one study curated it was dry-pressed from a supplied 4.4 mol% CaO zirconia powder and fast-sintered at 1200 °C, heating at 500 °C/min with a 10 min hold, under 20 min in total. Compared with a 3Y-TZP made in the same laboratory, it had higher biaxial flexural strength and fracture toughness, lower hardness, faster grinding and polishing, almost no monoclinic phase after accelerated ageing, comparable cell responses and less Streptococcus mutans adhesion. Slow heating left it opaque. Its translucency is lower than that of high-translucency zirconias.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: this study aims to develop a calcium-stabilized nano-grain zirconia optimized for rapid chairside processing.
+    explanation: 'Abstract, objectives: the material and that it is new, made in the laboratory.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Calcium-stabilized zirconia ceramics were fabricated and subjected to fast sintering with a total sintering time of less than 20 min, and compared with conventionally slow-sintered specimens.
+    explanation: Abstract, methods.
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ca-TZP powders (4.4 mol% CaO, HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO CO., Ltd., Osaka, Japan)
+    explanation: 'Methods 2.1: the starting powder.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Disc-shape specimens (Φ14.5 × 1.2 mm3) were prepared by dry pressing at 167 MPa for 5 min.
+    explanation: 'Methods 2.1: shaping.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ca-TZP with heating rate of 500 °C/min and a holding time of 10 min exhibited satisfied mechanical and optical properties.
+    explanation: 'Conclusions: the chosen fast-sintering schedule.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ca-TZP exhibited a fine-grained and highly uniform microstructure with an average grain size around 120 nm, in stark contrast to the significantly larger, ~500 nm grains observed in the 3Y-TZP
+    explanation: 'Results 3.1: grain size.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Compared with reference 3Y-TZP, Ca-TZP exhibited higher fracture toughness, improved machinability, and superior resistance to LTD, although its translucency remained lower than that of highly translucent zirconia systems.
+    explanation: 'Discussion: summary against the 3Y-TZP comparator.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Optical density (OD) values of Ca-TZP and 3Y-TZP specimens ... both increased over the culture period, and no significant difference in cell proliferation rates was observed.
+    explanation: 'Results 3.3: cell responses comparable.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After 4 h of incubation, Ca-TZP showed significantly fewer adherent bacteria than 3Y-TZP.
+    explanation: 'Results 3.3: bacterial adhesion.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: specimens sintered at 10–30 °C/min appeared opaque, and the TP value was below 10, which is unacceptable for dental applications. The translucency was improved to > 17.8 when the heating rate exceeded 200 °C/min.
+    explanation: 'Results 3.1: slow heating left it opaque.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ca-TZP specimens were sintered at 1200 °C for certain times, with the heating rate ranging from 10 °C/min to 500 °C/min
+    explanation: 'Methods 2.1: sintering.'
+  - reference: DOI:10.1016/j.dental.2026.07.022
+    reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Sintering efficiency was markedly higher in Ca-TZP within 20 min ... compared to ~300 min for 3Y-TZP, highlighting its potential for chairside applications.
+    explanation: 'Discussion: sintering time against 3Y-TZP.'
+synonyms:
+  - Ca-TZP
+  - nano Ca-TZP
+  - calcium-stabilized zirconia
+parents:
+  - OHD:0001034
+setting_mechanisms:
+  - SINTERING
+composition:
+  - name: Zirconia
+    role: CRYSTALLINE_PHASE
+    description: Mainly tetragonal with a minor cubic fraction after sintering, and no detectable monoclinic phase.
+    chemical:
+      preferred_term: zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Before aging, Rietveld refinement of the XRD patterns showed that both Ca-TZP and 3Y-TZP were primarily composed of tetragonal ZrO₂ with a minor fraction of cubic ZrO₂.
+        explanation: 'Results 3.2: phases as sintered.'
+  - name: Calcium oxide
+    role: STABILIZER
+    description: The stabilizer, 4.4 mol% in the starting powder (HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO).
+    proportion: 4.4 mol%
+    chemical:
+      preferred_term: calcium oxide
+      term:
+        id: CHEBI:31344
+        label: calcium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ca-TZP powders (4.4 mol% CaO, HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO CO., Ltd., Osaka, Japan)
+        explanation: 'Methods 2.1: CaO content of the powder.'
+properties:
+  - name: Biaxial flexural strength, fast-sintered
+    property_type: FLEXURAL_STRENGTH
+    value: 971.11 (Weibull modulus 11.60); laboratory 3Y-TZP 773.07 (Weibull modulus 9.21)
+    unit: MPa
+    test_method: Biaxial flexural test, universal testing machine
+    conditions: In vitro; discs 14 mm in diameter and 1.2 ± 0.2 mm thick, n = 15; Ca-TZP heated at 500 °C/min with a 10 min hold; 3Y-TZP sintered at 1450 °C for 2 h at 10 °C/min.
+    description: Significantly higher than the 3Y-TZP comparator. Strength was nearly the same at other heating rates.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the biaxial flexural strength of Ca-TZP (971.11 MPa) was also significantly higher than that of 3Y-TZP (773.07 MPa).
+        explanation: 'Results 3.1: the values.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: fast-sintered Ca-TZP exhibited a higher Weibull modulus (m = 11.60) than 3Y-TZP (m = 9.21)
+        explanation: 'Results 3.1: Weibull moduli.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Biaxial flexural strength was measured using zirconia specimens (14 mm in diameter, 1.2 ± 0.2 mm in thickness, n = 15) using a universal testing machine
+        explanation: 'Methods 2.3: specimens and test.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ca-TZP sintered at 500 °C/min with a 10 min holding time was subjected to this test.
+        explanation: 'Results 3.2: the schedule of the specimens compared (the same 500 °C/min schedule as Fig. 1h).'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3Y-TZP specimens was also prepared, with the sintering temperature set at 1450 °C for 2 h and a heating rate of 10 °C/min.
+        explanation: "Methods 2.1: the comparator's sintering."
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Grain size remained stable with increasing heating rate (~120 nm) and mechanical properties ... were nearly unaffected by heating rate
+        explanation: 'Results 3.1: other heating rates.'
+  - name: Fracture toughness (SEVNB), fast-sintered
+    property_type: FRACTURE_TOUGHNESS
+    value: '13'
+    unit: MPa·m1/2
+    test_method: Single-edge V-notched beam (SEVNB), three-point bending, support span 16 mm
+    conditions: In vitro; as-sintered bars 20 mm × 4 mm × 3 mm, n = 6 per group; Ca-TZP heated at 500 °C/min with a 10 min hold.
+    description: Significantly higher than the 3Y-TZP comparator, whose value is given only in a figure. After 100 h of accelerated ageing an indentation-derived toughness estimate fell modestly; the paper treats that estimate as semi-quantitative only.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SEVNB fracture toughness of the Ca-TZP was significantly superior and performed values of 13 MPa⋅m¹/² compared with 3Y-TZP
+        explanation: 'Results 3.1: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The fracture toughness of the as-sintered specimens (n = 6 per ... group) was determined using the SEVNB method
+        explanation: 'Methods 2.3: method and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: bar specimens with dimensions of 20 mm × 4 mm × 3 mm (length × width × thickness) were prepared and tested under three-point bending with a support span of 16 mm.
+        explanation: 'Methods 2.3: specimens.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A modest decrease was observed for Ca-TZP after aging.
+        explanation: 'Results 3.2: indentation toughness estimate after ageing.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: These estimates are semi-quantitative and should not be interpreted as absolute KIC values or directly compared with the SEVNB results.
+        explanation: 'Results 3.2: the caveat.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Ca-TZP with heating rate of 500 °C/min and a holding time of 10 min exhibited satisfied mechanical and optical properties.
+        explanation: 'Conclusions: the schedule.'
+  - name: Vickers hardness, fast-sintered
+    property_type: HARDNESS
+    test_method: Vickers indentation, 49.03 N (HV5), 15 s hold
+    conditions: In vitro; mirror-polished specimens, n = 6; Ca-TZP heated at 500 °C/min.
+    description: Significantly lower than the 3Y-TZP comparator. No value is recorded, because the text gives the values only in a figure.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At the optimized condition of 500 °C/min, Ca-TZP exhibited significantly lower Vickers hardness than 3Y-TZP
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Hardness of the sintered specimens (n = 6) was measured by the Vickers indentation method. A load of 49.03 N (HV5) was subjected to the mirror-polished specimens with a holding time of 15 s
+        explanation: Methods 2.3.
+  - name: Translucency parameter
+    property_type: TRANSLUCENCY
+    value: about 19.9 (fast-sintered); below 10 when heated at 10-30 °C/min; above 17.8 when heated faster than 200 °C/min
+    test_method: Translucency parameter from a spectrophotometer (VITA Easyshade Advance 4.0) over black and white backgrounds
+    conditions: In vitro; discs 14 mm in diameter and 1 mm thick, n = 3.
+    description: Translucency depended strongly on heating rate; slow-heated specimens were opaque, which the authors call unacceptable for dental use. The fast-sintered value is lower than that of many commercial high-translucency zirconias, and the authors consider it enough for posterior monolithic restorations; anterior use may still need veneering. After ageing it was nearly unchanged.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The translucency of fast-sintered Ca-TZP (TP ≈ 19.9) was lower ... than that of many commercially available high translucency zirconias, but may be considered sufficient for posterior monolithic restorations where mechanical reliability and rapid chairside processing are prioritized.
+        explanation: "Conclusions: value and the authors' reading of it."
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For anterior applications with high esthetic demands, veneering may still be required.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: specimens sintered at 10–30 °C/min appeared opaque, and the TP value was below 10, which is unacceptable for dental applications. The translucency was improved to > 17.8 when the heating rate exceeded 200 °C/min.
+        explanation: 'Results 3.1: dependence on heating rate.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The translucency parameter (TP) of zirconia disc specimens (14 mm in diameter and 1 mm in thickness, n = 3) was measured with a spectrophotometer (VITA Easyshade Advance 4.0; VITA Zahnfabrik)
+        explanation: Methods 2.5.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After LTD, TP of the 3Y-TZP decreased slightly, while it was nearly unchanged for Ca-TZP
+        explanation: 'Results 3.2: after ageing.'
+  - name: Low-temperature degradation (monoclinic content after ageing)
+    property_type: OTHER
+    value: about 3% (Ca-TZP); 69.63% (laboratory 3Y-TZP)
+    unit: percent monoclinic phase
+    test_method: Accelerated ageing in an autoclave at 134 °C and 2 bar for 100 h, then XRD
+    conditions: In vitro, n = 3; Ca-TZP heated at 500 °C/min with a 10 min hold.
+    description: 'OTHER: PropertyTypeEnum has no value for hydrothermal ageing resistance. Ca-TZP showed no transformed surface layer in cross-section, while the 3Y-TZP had a continuous layer about 10 μm thick. Fast-sintered Ca-TZP resisted ageing better than slow-sintered Ca-TZP.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Finally, LTD resistance was outstanding in Ca-TZP, with only ~3% monoclinic content detected after 100 h aging, in contrast to ~70% in 3Y-TZP.
+        explanation: 'Discussion: monoclinic content after ageing.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: reached 69.63% after 100 h.
+        explanation: 'Results 3.2: the 3Y-TZP monoclinic content.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Accelerated aging of the specimens was conducted under autoclave conditions at 134 °C and 2 bar water vapor pressure for 100 h (n = 3).
+        explanation: Methods 2.2.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ca-TZP sintered at 500 °C/min with a 10 min holding time was subjected to this test.
+        explanation: 'Results 3.2: the schedule of the aged Ca-TZP.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ca-TZP maintained a uniform microstructure without a detectable m-phase formation layer, while 3Y-TZP developed a continuous transformed layer approximately 10 μm thick
+        explanation: 'Results 3.2: cross-sections.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Interestingly, the fast-sintered Ca-TZP exhibited even higher resistance to low-temperature degradation (LTD) compared with the slow-sintered counterpart (Figure S11).
+        explanation: 'Discussion: fast against slow sintering.'
+  - name: Grinding efficiency
+    property_type: OTHER
+    value: 16.8 ± 1.3 (Ca-TZP); 14.0 ± 1.2 (laboratory 3Y-TZP)
+    unit: mg/min
+    test_method: Weight loss after 5 min of grinding with a coarse diamond bur
+    conditions: In vitro, n = 5, dry, by hand.
+    description: 'OTHER: PropertyTypeEnum has no value for machinability. Higher grinding efficiency means faster material removal, for chairside adjustment.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a grinding efficiency value of 16.8 ± 1.3 mg/min for Ca-TZP, which was higher than the 3Y- ... TZP of 14.0 ± 1.2 mg/min.
+        explanation: 'Results 3.2: values.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The grinding efficiency was quantified by measuring the weight loss of the specimens before and after grinding.
+        explanation: Methods 2.4.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen was first ground for 5 min with a coarse diamond bur and then polished with a rubber bur for the specified durations under dry conditions.
+        explanation: Methods 2.4.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Grinding and polishing were performed for machinability tests by a trained operator using coarse diamond burs
+        explanation: 'Methods 2.4: by hand.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the specimens (n = 5) were fixed to a rigid and flat base
+        explanation: 'Methods 2.4: n.'
+  - name: Surface roughness after grinding and polishing
+    property_type: OTHER
+    value: Sa 0.94 after grinding, 0.63 after 30 s and 0.45 after 60 s of polishing (Ca-TZP); 1.14 after grinding and 0.82 after 60 s (laboratory 3Y-TZP)
+    unit: μm
+    test_method: Grinding with a coarse diamond bur, then polishing with a rubber bur
+    conditions: In vitro, n = 5, dry, by hand.
+    description: 'OTHER: PropertyTypeEnum has no value for surface roughness. Ca-TZP reached a smoother surface in less polishing time.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sa for Ca-TZP (0.94 μm) was lower than that of 3Y-TZP (1.14 μm).
+        explanation: 'Results 3.2: after grinding.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sa decreased to 0.63 μm after 30 s and to 0.45 μm after 60 s
+        explanation: 'Results 3.2: Ca-TZP after polishing.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: However, scratches remained apparent after 60 s, and Sa changed only slightly to 0.82 μm.
+        explanation: 'Results 3.2: 3Y-TZP after polishing.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen was first ground for 5 min with a coarse diamond bur and then polished with a rubber bur for the specified durations under dry conditions.
+        explanation: Methods 2.4.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the specimens (n = 5) were fixed to a rigid and flat base
+        explanation: 'Methods 2.4: n.'
+  - name: Cell proliferation and osteogenic differentiation
+    property_type: BIOCOMPATIBILITY
+    test_method: CCK-8 proliferation of human bone marrow mesenchymal stem cells and human gingival fibroblasts; ALP and Alizarin Red S staining
+    conditions: In vitro; specimens polished for 60 s; laboratory 3Y-TZP as comparator.
+    description: Proliferation rose over the culture period on both materials with no significant difference, and osteogenic staining was comparable.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Optical density (OD) values of Ca-TZP and 3Y-TZP specimens ... both increased over the culture period, and no significant difference in cell proliferation rates was observed.
+        explanation: Results 3.3.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The biocompatibility was evaluated by hBMSCs and HGFs proliferation, and quantitative results by CCK8 assay were shown in Fig. 4a.
+        explanation: 'Results 3.3: cells and assay.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: which showed close intensities and reflected a comparable osteogenic induction property.
+        explanation: 'Results 3.3: ALP and Alizarin Red S staining.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The biological performance of nanograined Ca-TZP and 3Y-TZP polished for 60 s was evaluated in terms of biocompatibility and bacterial adhesion.
+        explanation: 'Results 3.3: specimens.'
+  - name: Streptococcus mutans adhesion
+    property_type: OTHER
+    value: 1.15 × 10⁶ (Ca-TZP); 3.25 × 10⁶ (laboratory 3Y-TZP)
+    unit: CFU
+    test_method: Colony counts of adherent Streptococcus mutans
+    conditions: In vitro; specimens polished for 60 s.
+    description: 'OTHER: this measures bacterial adhesion to the surface, not antibacterial activity. Significantly fewer bacteria adhered to Ca-TZP.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The colony-forming unit (CFU) count for Ca-TZP was 1.15 × 10⁶ CFU, which was less than half of the 3Y-TZP (3.25 × 10⁶ CFU)
+        explanation: 'Results 3.3: values.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 4 h of incubation, Ca-TZP showed significantly fewer adherent bacteria than 3Y-TZP.
+        explanation: Results 3.3.
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bacterial adhesion was tested by Streptococcus mutans
+        explanation: 'Methods 2.7.2: the organism.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The biological performance of nanograined Ca-TZP and 3Y-TZP polished for 60 s was evaluated in terms of biocompatibility and bacterial adhesion.
+        explanation: 'Results 3.3: specimens.'
+clinical_uses:
+  - name: Monolithic restorations made chairside (proposed)
+    use_context: INDIRECT_RESTORATION
+    description: Proposed by the authors, not tested clinically; coloring and glazing still need study before it can replace 3Y-TZP.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: making it a promising candidate for monolithic dental restorations requiring rapid chairside processing.
+        explanation: 'Discussion: the proposed use.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: additional studies on clinically relevant post-processing procedures, such as coloring and glazing, are still required before its practical applicability as an alternative to conventional 3Y-TZP.
+        explanation: 'Discussion: what remains to be shown.'
+notes: 'One study, DOI:10.1016/j.dental.2026.07.022. The comparator is a 3Y-TZP the authors pressed and sintered from a supplied powder (HSY-3FSD-J), not a commercial dental product, so its values are recorded here only as comparisons and not on the 3Y-TZP record. Values shown only in figures (hardness, 3Y-TZP toughness) and in the supplement are not recorded. The parent is zirconia polycrystalline ceramic (OHD:0001034), the curator''s choice: OHD''s zirconia children are all yttria-stabilized.'
+discussions:
+  - discussion_id: ohd-term-calcia-stabilized-zirconia
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has zirconia terms only for yttria-stabilized grades (3Y-TZP, 4Y-PSZ, 5Y-PSZ). Calcia-stabilized tetragonal zirconia polycrystal (Ca-TZP) is a stabilizer class, like those grades, so it is a plausible OHD term under zirconia polycrystalline ceramic (OHD:0001034). Decide whether to propose it; this record would then be re-grounded or become a child of it, since its nano-grain, fast-sintered form is one formulation of the class.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:59:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:05:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to description.
+  - timestamp: '2026-12-18T22:05:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to composition[0].
+  - timestamp: '2026-12-18T22:06:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to composition[1].
+  - timestamp: '2026-12-18T22:06:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[0].
+  - timestamp: '2026-12-18T22:06:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[1].
+  - timestamp: '2026-12-18T22:06:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[2].
+  - timestamp: '2026-12-18T22:06:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[2].
+  - timestamp: '2026-12-18T22:06:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[3].
+  - timestamp: '2026-12-18T22:06:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[3].
+  - timestamp: '2026-12-18T22:06:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[3].
+  - timestamp: '2026-12-18T22:06:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[3].
+  - timestamp: '2026-12-18T22:06:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[3].
+  - timestamp: '2026-12-18T22:06:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[4].
+  - timestamp: '2026-12-18T22:06:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[5].
+  - timestamp: '2026-12-18T22:06:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[5].
+  - timestamp: '2026-12-18T22:06:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[5].
+  - timestamp: '2026-12-18T22:06:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[5].
+  - timestamp: '2026-12-18T22:06:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[5].
+  - timestamp: '2026-12-18T22:06:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[6].
+  - timestamp: '2026-12-18T22:06:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[6].
+  - timestamp: '2026-12-18T22:06:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[6].
+  - timestamp: '2026-12-18T22:06:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[6].
+  - timestamp: '2026-12-18T22:06:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[6].
+  - timestamp: '2026-12-18T22:06:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[7].
+  - timestamp: '2026-12-18T22:06:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[7].
+  - timestamp: '2026-12-18T22:06:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[7].
+  - timestamp: '2026-12-18T22:06:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[7].
+  - timestamp: '2026-12-18T22:06:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[8].
+  - timestamp: '2026-12-18T22:06:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[8].
+  - timestamp: '2026-12-18T22:06:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[8].
+  - timestamp: '2026-12-18T22:06:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to properties[8].
+  - timestamp: '2026-12-18T22:06:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:06:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.022 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:20:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Curated from DOI:10.1016/j.dental.2026.07.022: wrote description, synonyms, parent (OHD:0001034, curator''s choice), sintering, composition (zirconia, 4.4 mol% CaO), nine properties (biaxial flexural strength, SEVNB toughness, Vickers hardness, translucency, monoclinic content after ageing, grinding efficiency, roughness after polishing, cell responses, S. mutans adhesion), a proposed clinical use, notes and a CURATION_TODO proposing calcia-stabilized zirconia to OHD; evidence added with add-evidence. Status set to PROPOSED.'
+  - timestamp: '2026-12-18T22:56:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.07.022 to stay within the 10% fair-use cap for signed excerpts: the description''s opacity quote now reuses the translucency property''s quote, and the heating-rate (properties[0]) and cross-section (properties[4]) quotes were shortened.'

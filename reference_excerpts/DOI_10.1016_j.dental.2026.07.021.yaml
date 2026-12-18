@@ -1,0 +1,160 @@
+reference_id: DOI:10.1016/j.dental.2026.07.021
+title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+source_char_count: 64631
+excerpts:
+- text: BHT was detected in all materials except DY and MC
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BHT was detected in all materials except DY and MC, with TC releasing the highest amount (0.0093 ± 0.0007 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CQ...0.0245 ± 0.0039...0.0267 ± 0.0037
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: DMABEE was released in high concentrations from TC (0.1026 ± 0.0051 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Dycal® (DY)...Calcium hydroxide...Base paste: 1,3-butylene glycol disalicylate...Catalyst paste: calcium hydroxide'
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Each specimen (1 disc per vial) was incubated in 1 mL of either methanol...Incubation was carried out at 37°C in the dark for 3 d.
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For DY, equal amounts of base paste and catalyst paste were dispensed and mixed manually
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For MC, samples were stored at 37°C and 100% humidity for 4 h prior to incubation
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Fuji Lining LC Paste Pak (FL)...Resin-modified Glass ionomer cement...Paste A: Fluoro-Alumino-silicate glass, HEMA'
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: HEMA was detected at high concentrations in FL (0.3029 ± 0.0567 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Medcem MTA® (MC)...Hydraulic silicate cement...Portland cement: tricalcium aluminateand silicate, dicalcium silicate,tetracalcium aluminoferrite, calciumoxide + zirconium oxide'
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No organic substances were detected in the water extracts of EXP, TC, DY, LL, FL, or MC.
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Overall, DY exhibited minimal organic component release, with TPSB detected as the only substance at a low concentration (0.0005 ± 0.0003 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TEGDMA was detected only in TC (0.0002 ± 0.0001 mg/ mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TPP was detected solely in TC samples (0.0003 ± 0.0001 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The photoinitiator CQ was identified in all materials except DY and MC
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The photoinitiator CQ was identified in all materials except DY and MC, with concentrations ranging from 0.0042 ± 0.0006 mg/mL (LL) to 0.0476 ± 0.0076 mg/mL (FL).
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TheraCal LC® (TC)...Resin-modified Calcium Silicate- based cement...Portland cement type III and resin containing Bis-GMA, PEGDMA
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: To reflect the diversity of materials currently used for liner applications and vital pulp therapy, the present study included representative products from different material classes
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: allowed to set according to the manufacturer’s recommended setting time before incubation
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: concentrations determined in methanol eluates should not be interpreted as representing actual clinical exposure levels
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: they all represent liner-related materials that may be placed in close proximity to the pulp in deep cavity situations
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: whereas TC showed a substantially higher TPSB concentration (0.0115 ± 0.0009 mg/mL)
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: whereas no HEMA was detected in EXP, TC, DY, or MC
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: zirconia molds (6 mm diameter, 1 mm thickness)...Four samples were prepared per material and per elution medium (n = 4).
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: zirconia molds (6 mm diameter, 1 mm thickness)...samples were polymerized for 20 s...Four samples were prepared per material and per elution medium (n = 4).
+  verification:
+    method: local_full_text
+    source_sha256: ee1222301d11f7b194dc57b368bcc752db70d89fda83efd1c685c6390dcf646f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

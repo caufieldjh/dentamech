@@ -1,0 +1,29 @@
+history_version: 1
+target:
+  kind: record
+  slug: thiourethane_modified_resin_based_cement
+  path: kb/materials/thiourethane_modified_resin_based_cement.yaml
+session:
+  id: 2026-12-18T224730Z-claude-code-41b205
+  timestamp: '2026-12-18T22:47:30Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - description_evidence
+  - composition
+  - properties
+  - clinical_uses
+  summary: New record from the Dental Materials batch of 2026-12-18.
+  details: 'Curated from DOI:10.1016/j.dental.2026.06.017 (local full text from a zip batch of 41 Dental
+    Materials papers; quotes signed into reference_excerpts/). Sections touched: description_evidence,
+    composition, properties, clinical_uses. Drafted by a curation sub-agent working on one group of papers;
+    the coordinator re-checked every quote against pdftotext of the PDF (misses only line-break hyphens,
+    soft hyphens, degree glyphs and page or footnote breaks), re-validated the record and signed the excerpts.
+    The math markup of quoted paragraphs in the local .md copies was normalised to the PDF text. Status
+    PROPOSED.'

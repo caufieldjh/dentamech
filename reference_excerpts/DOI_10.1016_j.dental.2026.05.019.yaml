@@ -1,0 +1,214 @@
+reference_id: DOI:10.1016/j.dental.2026.05.019
+title: Comparison of methods for evaluating interfacial fracture toughness and bond strength of adhesives to dentin
+source_char_count: 52599
+excerpts:
+- text: 0.74 ± 0.10 ... 0.59 ± 0.09
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 0.81 ± 0.20 ... 0.66 ± 0.12
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 0.89 ± 0.27 ... 0.77 ± 0.10
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 0.95 ± 0.15 ... 0.65 ± 0.23
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 10-MDP, ethanol, water, highly dispersed silicon dioxide, initiators, stabilizers.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 15.4 ... ± 6.2 Aa ... 12.2 ... ± 2.9 Ab
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 16.2 ... ± 4.4 Aa ... 13.0 ... ± 4.0 Aa
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 40.79 ... ± 6.4 Aa ... 34.5 ... ± 10.5 Aa
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 44.94 ... ± 8.2 Aa ... 41.1 ... ± 11.5 Aa
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A total of 240 human third molars were collected
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Abbreviations: 10-MDP (10-methacryloyloxydecyl dihydrogen phosphate);'
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Abbreviations: 10-MDP (10-methacryloyloxydecyl dihydrogen phosphate); HEMA (2-hydroxyethyl methacrylate); Bis-GMA (bisphenol A diglycidyl methacrylate);'
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 1 year of storage, a clear predominance of adhesive failures was observed for both adhesives.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fig. 4. a) Specimens were positioned in the four-point bending configuration; b) schematic of the Chevron-notched geometry according to ASTM C1421-10 [46].
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For CSE, the self-etch primer was applied to dentin with a microbrush and after 20 s, air-dried for 5 s. The adhesive was then applied and air-thinned until a homogeneous, immobile film was obtained, followed by light-curing for 10 s using the same LCU.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For ME-SBS, TNB values decreased significantly after 1 year (p = 0.04), whereas CSE remained statistically stable over time (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For TNB, dentin was etched with 37% phosphoric acid for 10 s, rinsed with water for approximately 5 s, and air-dried for 5 s at 10 cm. The adhesive TNB was rubbed for 20 s, then air-dried until an immobile film formed. The adhesive was light-cured for 10 s
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the resin adherend, the resin-based composite Tetric N-Ceram (Ivoclar Vivadent AG; Schaan, Liechtenstein) was used.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For μTBS, no significant differences were observed between TNB and CSE at 24 h or 1 year, and aging did not affect either adhesive (p > 0.05). For ME-SBS, aging significantly reduced bond strength for TNB (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For μTBS, the predominant failure mode for CSE in both storage periods was adhesive.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For μTBS, the predominant failure mode for CSE in both storage periods was adhesive. In contrast, for TNB at both storage periods, a higher number of cohesive failures within the adhesive layer was observed, while the incidence of adhesive failures remained stable over time.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fracture toughness measured using the NTP method followed the configuration designed by Ruse et al. ... and the requirements of ASTM E1304.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Primer: 10-MDP, HEMA, hydrophilic aliphatic dimethacrylate, dl-camphorquinone, water. Bond: 10-MDP, HEMA, Bis-GMA, hydrophobic aliphatic dimethacrylate, dl-camphorquinone, initiators, accelerators, silanated colloidal silica.'
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Regarding KIc values for both NTP and SCNB tests, no significant differences were observed between adhesives at either storage time (p > 0.05). However, within the adhesive, TNB 1-year storage significantly decreased KIc for NTP (p = 0.01) and SCNB (p < 0.001), whereas storage period had no significant effect on CSE (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Table 2 Mean values (± standard deviation) of bond strength (MPa) and fracture toughness (MPa·m1/2) obtained by different tests according to adhesive system and storage period.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The load was applied through a 0.2 mm diameter orthodontic wire loop in contact with the metal tube at a crosshead speed of 1 mm/min until failure.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens (n = 15) were mounted in a measuring device
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Two adhesive systems were evaluated: a two-step self-etch adhesive (Clearfil SE Bond II, CSE; Kuraray Noritake Dental Inc., Tokyo, Japan) and a universal adhesive used in etch-and-rinse mode (Tetric N-Bond Universal, TNB; Ivoclar Vivadent AG, Schaan, Liechtenstein).'
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: loaded in tension at 1 mm/min on a universal testing machine (EZ-test; Shimadzu, Tokyo, Japan) until failure.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: sixty adhesive-treated dentin slices prepared as described previously were selected (n = 15)
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the mid-coronal dentin was exposed by a second transverse cut approximately 1 mm below the central fossa
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: they were stored in distilled water at 37°C, with half of the specimens tested after 24 h and the other half after 1 year.
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: to obtain beams with a cross-sectional area of approximately 1 mm2
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: two nickel-coated copper tubes
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: with an internal diameter of 1.6 mm (bonded area 2.01 mm2)
+  verification:
+    method: local_full_text
+    source_sha256: 0f3c6d651fb613f49faf02fb1e8222629ee9277f8db0fc02a9195ef3f218b13f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

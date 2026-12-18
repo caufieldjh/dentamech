@@ -1,0 +1,94 @@
+reference_id: DOI:10.1016/j.dental.2026.06.020
+title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
+source_char_count: 45035
+excerpts:
+- text: 3D-printed resins exhibited significantly lower HM and higher ID, irrespective of ageing solvent or time point.
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A load was applied at a rate of 5 N/s up to a maximum of 10 N, held for 30 s, and then unloaded at 5 N/s.
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BisEMA, urethanmethacrylate, TEGDMA, pyrogenic silica
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Continuous immersion may therefore overestimate material degradation and should be interpreted as representing a worst-case scenario rather than a direct clinical prediction.
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Martens hardness was evaluated using a Zwick hardness testing instrument ... equipped with a Vickers diamond indenter in accordance with ISO 14577-1:2015
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Milled resin showed significantly higher HM than heat-polymerised and 3D-printed resins (p < 0.001), irrespective of solvent or time point.
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant differences in HM were found between ageing solvents for 3D-printed resins at any time point
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: PMMA doped with graphene
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Significant differences in HM between ageing solvents were observed for heat-polymerised resins at T96 (p = 0.002) and for milled resins at T24 (p = 0.006) and T96 (p = 0.002).
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens (n = 5 per group) were aged in artificial saliva (pH 5.5) or simulated gastric acid (pH 1.2) ... for 24 and 96 h, corresponding to approximately 2.5 and 10 years of clinical exposure
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The degradation observed in heat-polymerised PMMA after simulated long-term exposure (24% decrease in HM)
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The immersion-to-clinical time equivalence represents an approximation based on previously published accelerated ageing models
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study investigated three commercial denture base resins
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Three denture base resins were investigated: heat-polymerised (Lucitone 199), CAD/CAM milled (G-CAM), and 3D-printed (Denturetec).'
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: milled PMMA demonstrated greater resistance to acid-induced degradation (11% decrease in HM)
+  verification:
+    method: local_full_text
+    source_sha256: a7edf11f2e7acefbd26708a11f6c8c6550f8d80f377ea07784ef2d87c650f294
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

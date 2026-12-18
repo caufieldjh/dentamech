@@ -241,6 +241,159 @@ properties:
         evidence_source: IN_VITRO
         snippet: Sintering adopted a gradient temperature profile from room temperature to 1450°C
         explanation: 'Methods: the sintering profile.'
+adverse_effects:
+  - name: Fracture origins in clinically failed zirconia-based prostheses
+    effect_category: MECHANICAL_FAILURE
+    description: From a scoping review of 44 fractographic studies of clinically failed all-ceramic prostheses, 26 of them of adequate fractographic quality; zirconia-based restorations, mostly bilayered, were the subject of 59% of the studies. In tooth-supported bilayered zirconia fixed dental prostheses fractures originated mainly at the gingival side of the connectors, then by veneer chipping. In implant-supported veneered zirconia single crowns they originated at the screw access holes or at internal angles of the abutment, and in bilayered zirconia implant-supported fixed dental prostheses veneer chipping was the most frequent fracture type. Veneer chipping was seen particularly in early 3Y-TZP restorations. The authors relate connector fractures more to manufacturing and design than to material properties.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This study aimed to map and critically appraise the available evidence on fractographic analyses of clinically failed all-ceramic prostheses, focusing on fracture origins and reporting quality.
+        explanation: "Abstract: the scoping review's aim."
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Consequently, 52 studies were selected for full-text evaluation. After reviewing the manuscripts, 44 studies were included
+        explanation: 'Results 3.1: studies included.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Of the 44 studies included in the descriptive analysis, only 26 (59%) were eligible for the fractographic assessment after evaluation of the quality of the fractographic analysis.
+        explanation: 'Results 3.1: studies of adequate fractographic quality.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The restorative materials and commercial brands evaluated in these studies are described in Table 2, with zirconia-based restorations, mainly bilayered, representing 59% of studies.
+        explanation: 'Results 3.1: share of zirconia studies.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: In tooth-supported bilayered zirconia FDPs, fractures originated mainly at the gingival side of connectors, followed by veneer chipping. In implant-supported zirconia veneered single crowns, fracture origins were identified at screw access holes or at internal angles of the abutment. In bilayered zirconia implant-supported FDPs, veneer chipping was the most frequent fracture type.
+        explanation: 'Abstract, results: fracture origins by design and support.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: For implant-supported crowns, full fractures originated from the occlusal rim of the ZrO2- screw channel access or inner abutment angles, followed by veneer chipping fractures
+        explanation: 'Results 3.2: implant-supported crowns.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Veneer chipping frequently observed, particularly in early 3Y-TZP zirconia-based restorations.
+        explanation: Conclusion.
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This suggests that the primary reason behind is not inherent with ... material properties but is more strongly related to manufacturing and design issues.
+        explanation: "Discussion 4.3: the authors' reading of connector fractures."
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Significant variability was identified in the quality of published fractographic analyses.
+        explanation: 'Abstract: quality of the evidence.'
+  - name: Environmental impact of milled zirconia crowns (life cycle assessment)
+    effect_category: ENVIRONMENTAL
+    description: 'A cradle-to-grave life cycle assessment of one crown made in the UK, reporting global warming potential only. Zirconia was modelled only in digital workflows, milled from a green-state block or disc and then sintered; a crown takes 3 g. With patient and laboratory transport (local), a crown milled in the laboratory came to 10.87 or 10.79 kgCO2e from a block, 12.39 or 12.41 from a 300 g disc and 13.18 or 13.19 from a 460 g disc (mixed waste treatment or landfill); patient travel was the largest share. Excluding transport, the 460 g disc accounted for 61% of the laboratory workflow''s 3.9 kgCO2e, the largest of any material, which the authors attribute to the disc''s weight and the waste from milling: twenty 3 g crowns from it leave 400 g to landfill. In a chairside one-appointment workflow, excluding patient travel, the ceramic block (lithium disilicate or zirconia) accounted for about 21% of 0.6 kgCO2e.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 'Objectives: The aim of this study is to undertake an environmental life cycle analysis to compare in detail the conventional and digital workflows for the fabrication of a ceramic dental crown (zirconia and lithium disilicate).'
+        explanation: 'Abstract: the aim; a modelled life cycle assessment, so IN_SILICO.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: The scope of this LCA is cradle-to-grave, and the functional unit is one dental crown manufactured and ready to cement in a private dental practice in the UK.
+        explanation: 'Abstract: scope and functional unit.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: the detailed results presented subsequently consider Global warming potential (GWP) as the only impact category.
+        explanation: 'Limitations: GWP only.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Zirconia was included in the digital workflow only as it requires milling a 'green state' zirconia dioxide softer blank (block or disc) that is subsequently sintered to achieve final dimension and physical properties.
+        explanation: 'Methods 3.6: how zirconia was modelled.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 3 g is required for each Zirconia crown, and 2 g for each LS2 crown.
+        explanation: 'Methods 3.8: material per crown.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 'Digital: Lithium Disilicate block ... Digital: Zirconia block ... Digital: Zirconia disc (460 g) ... Digital: Zirconia disc (300 g) ... Conventional'
+        explanation: Table 3 column headers, in order.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Waste treatment ... Mixed (MT) ... Landfill (LF)
+        explanation: 'Table 3: each digital column is split into mixed treatment and landfill.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Local transport ... 10.89 ... 10.90 ... 10.87 ... 10.79 ... 13.18 ... 13.19 ... 12.39 ... 12.41 ... 9.27
+        explanation: 'Table 3, local transport row, kgCO2e per crown: lithium disilicate block MT, LF; zirconia block MT, LF; 460 g disc MT, LF; 300 g disc MT, LF; conventional LF.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: The highest impacts for both scenarios are directly attributed to patient transport
+        explanation: Results 4.2.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: This 'digital multiple appts' scenario creates 3.9 kgCO2e total GWP impact. The 'conventional' scenario creates 0.8 kgCO2e total impact. The highest impacts are directly attributed to the zirconia discs (460 g) accounting for 61% of the total 3.9 kgCO2e produced in this 'digital multiple appts' scenario.
+        explanation: Results 4.2, transport excluded.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: In the 'conventional' scenario the investment powder used in the manufacturing accounted for 75% of the total 0.8 kgCO2e. Zirconia discs carry the highest impacts compared to other materials, irrespective of the waste management scenario.
+        explanation: Results 4.2, transport excluded.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: This may be attributed to the ratio of the total disc weight and the amount of waste generated from milling an optimised quantity of dental crowns
+        explanation: 'Discussion: why the disc weighs most.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: The larger zirconia disc weighs 460 g and creates a total waste from milling twenty crowns of 400 g, that is disposed of in landfill.
+        explanation: 'Discussion: the waste.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: It is assumed that 20 restorations can be milled from either disc.
+        explanation: 'Methods 3.6: crowns per disc.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: This 'digital one-time appt' scenario creates 0.6 kgCO2e total impact. The highest impacts are directly attributed to the CAD/CAM milling machine accounting for 50% of the total 0.6 kgCO2e produced in these scenarios. The actual fabrication materials (lithium disilicate or zirconia) and the intraoral scanner, each accounted for approximately 21% of the total 0.6 kgCO2e produced in these scenarios.
+        explanation: 'Results 4.2: chairside workflow, patient travel excluded.'
 regulatory_status:
   - agency: FDA
     status: UNKNOWN
@@ -252,7 +405,7 @@ standards:
   - identifier: ISO 13356
     title: Implants for surgery - Ceramic materials based on yttria-stabilized tetragonal zirconia (Y-TZP)
     organization: ISO
-notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record.'
+notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record. The adverse effects from DOI:10.1016/j.dental.2026.07.008 (a scoping review of fractographic studies) and DOI:10.1016/j.dental.2026.05.021 (a modelled life cycle assessment) are recorded here because neither source states the zirconia''s yttria content, except the review''s remark on early 3Y-TZP restorations.'
 parents:
   - OHD:0001033
 creation_date: '2026-09-04'
@@ -402,4 +555,154 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from DOI:10.1016/j.ajodo.2026.01.029 to properties[4].
+  - timestamp: '2026-12-18T22:16:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:16:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:16:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:17:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Hand-wrote adverse_effects[0] (fracture origins in clinically failed zirconia-based prostheses) from DOI:10.1016/j.dental.2026.07.008 and adverse_effects[1] (environmental impact of milled zirconia crowns, life cycle assessment) from DOI:10.1016/j.dental.2026.05.021; extended notes. Evidence was added item by item with add-evidence.
 updated_date: '2026-12-18'

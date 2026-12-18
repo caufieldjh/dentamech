@@ -1,0 +1,1095 @@
+id: dentamech:3ce7d0bb-9e62-4d71-a0a8-2bc2056d1c10
+name: Glass fiber-reinforced vinyl-epoxy polymer preformed crown material
+description: An experimental material for preformed crowns on primary teeth, a vinyl-epoxy resin (two epoxy vinyl ester resins with acrylic diluent monomers) filled with zirconia particles and reinforced with a woven E-glass fibre fabric, heat-cured on a mould into crown forms. In vitro, after thermocycling, its cemented crowns withstood higher fracture loads before and after cyclic loading than commercial preformed resin crowns but lower than preformed metal crowns, which did not fracture; they were retained better than the resin crowns and as well as the metal crowns, and showed no dye leakage at the margin. Its water sorption, solubility and cytotoxicity were within the limits the authors applied.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.021
+    reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: an innovative glass fiber-reinforced resin preformed crown on primary teeth has been created and tested in the present research.
+    explanation: 'Abstract: the authors made and tested the crown.'
+  - reference: DOI:10.1016/j.dental.2026.06.021
+    reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: a copolymer system of modified vinyl-epoxy resin and acrylic resin, incorporated with inorganic fillers such as zirconia and reinforced with glass fibers
+    explanation: 'Abstract: what the material is.'
+  - reference: DOI:10.1016/j.dental.2026.06.021
+    reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Glass fibers (55 vol%) were subsequently impregnated using a hand lay-up process on a positive mold, followed by mold closing and thermal curing.
+    explanation: 'Methods 2.1: fibre lay-up on a mould and thermal cure.'
+  - reference: DOI:10.1016/j.dental.2026.06.021
+    reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the GF-VEP crown ... shows potential as an esthetic, reliable, and scalable restorative option to large defects on primary teeth.
+    explanation: "Abstract: the authors' summary."
+  - reference: DOI:10.1016/j.dental.2026.06.021
+    reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+    explanation: 'Methods 2.4.2: thermocycled before testing.'
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0000036
+synonyms:
+  - GF-VEP
+  - glass fiber-reinforced vinyl-epoxy polymer
+  - GF-VEP crown
+setting_mechanisms:
+  - NONE
+composition:
+  - name: Alicyclic epoxy vinyl ester resin
+    role: MATRIX
+    description: Component 1 of the resin, derived from hydrogenated bisphenol A, with no aromatic rings, for resistance to yellowing. Unbound; the paper names a class of resin, not a defined chemical.
+    proportion: 1:1 by mass with the bisphenol A epoxy vinyl ester resin
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Component 1 was an alicyclic epoxy vinyl ester resin derived from hydrogenated bisphenol A
+        explanation: 'Methods 2.1: component 1.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Component 1 has no aromatic rings, enhancing yellowing resistance, while Component 2 contains aromatic rings and was introduced to improve the rigidity of the resin matrix.
+        explanation: 'Methods 2.1: why each component.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mass ratio of Component 1 to Component 2 was 1:1, and the mass ratio of butyl methacrylate to ethylene glycol methacrylate in the acrylic resin was 2:1
+        explanation: 'Methods 2.1: the mass ratios.'
+  - name: Bisphenol A epoxy vinyl ester resin
+    role: MATRIX
+    description: Component 2 of the resin, aromatic, added for rigidity. Unbound, as above.
+    proportion: 1:1 by mass with the alicyclic epoxy vinyl ester resin
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Component 2 was bisphenol A epoxy vinyl ester resin
+        explanation: 'Methods 2.1: component 2.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Component 1 has no aromatic rings, enhancing yellowing resistance, while Component 2 contains aromatic rings and was introduced to improve the rigidity of the resin matrix.
+        explanation: 'Methods 2.1: why each component.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mass ratio of Component 1 to Component 2 was 1:1, and the mass ratio of butyl methacrylate to ethylene glycol methacrylate in the acrylic resin was 2:1
+        explanation: 'Methods 2.1: the mass ratios.'
+  - name: Butyl methacrylate
+    role: MATRIX
+    description: Acrylic reactive diluent. Unbound; ChEBI has polymers of butyl methacrylate but no term for the monomer (searched "butyl methacrylate" and l~butyl methacrylate, 2026-12-18).
+    proportion: 2:1 by mass with ethylene glycol methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mass ratio of Component 1 to Component 2 was 1:1, and the mass ratio of butyl methacrylate to ethylene glycol methacrylate in the acrylic resin was 2:1
+        explanation: 'Methods 2.1: the diluent monomers and their ratio.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resin system included Component 1, Component 2, acrylic reactive diluents, zirconia fillers, benzoyl peroxide initiator, and processing additives.
+        explanation: 'Methods 2.1: the diluents are acrylic reactive diluents.'
+  - name: Ethylene glycol methacrylate
+    role: MATRIX
+    description: Acrylic reactive diluent. Unbound, as the name could denote more than one ChEBI compound (ethylene glycol dimethacrylate, 2-hydroxyethyl methacrylate).
+    proportion: 1:2 by mass with butyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mass ratio of Component 1 to Component 2 was 1:1, and the mass ratio of butyl methacrylate to ethylene glycol methacrylate in the acrylic resin was 2:1
+        explanation: 'Methods 2.1: the diluent monomers and their ratio.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resin system included Component 1, Component 2, acrylic reactive diluents, zirconia fillers, benzoyl peroxide initiator, and processing additives.
+        explanation: 'Methods 2.1: the diluents are acrylic reactive diluents.'
+  - name: Zirconia filler
+    role: FILLER
+    description: Particles added as an inorganic reinforcing filler, a discontinuous phase. The amount is not stated.
+    chemical:
+      preferred_term: zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Zirconia particles were incorporated as inorganic reinforcing fillers.
+        explanation: 'Methods 2.1: its role.'
+  - name: Benzoyl peroxide
+    role: INITIATOR
+    description: Initiator of the thermal cure.
+    chemical:
+      preferred_term: benzoyl peroxide
+      term:
+        id: CHEBI:82405
+        label: Benzoyl peroxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resin system included Component 1, Component 2, acrylic reactive diluents, zirconia fillers, benzoyl peroxide initiator, and processing additives.
+        explanation: 'Methods 2.1: benzoyl peroxide is the initiator.'
+  - name: E-glass fibre woven fabric
+    role: FILLER
+    description: Alkali-free E-glass woven mesh, filaments 5 to 12 μm, fabric 0.05 mm thick, silane-treated by its manufacturer, laid up by hand on a mould and impregnated with the resin; the continuous reinforcing phase.
+    proportion: 55 vol%
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Alkali-free E-glass fiber woven mesh fabric (filament diameter: 5–12 μm; fabric thickness: 0.05 mm), which had been silane-treated during manufacturing'
+        explanation: 'Methods 2.1: the fabric.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: was used as the continuous reinforcing phase.
+        explanation: 'Methods 2.1: its role, continuing the previous quote.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Glass fibers (55 vol%) were subsequently impregnated using a hand lay-up process on a positive mold, followed by mold closing and thermal curing.
+        explanation: 'Methods 2.1: the fibre fraction and lay-up.'
+properties:
+  - name: Flexural strength
+    property_type: FLEXURAL_STRENGTH
+    value: 381 ± 22.7 (GF-VEP); 78 ± 4 (the resin without fibre)
+    unit: MPa
+    test_method: Three-point bending of bars
+    conditions: In vitro; a commercial crown and bridge resin gave 133.4 ± 4.1 MPa.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: bar-shaped specimens of GF-VEP Resin, VEP Resin, and Crown-Bridge Resin were prepared for three-point bending tests.
+        explanation: 'Methods 2.2: bars in three-point bending.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the flexural strength of GF-VEP Resin specimens was 381 ± 22.7 MPa, which was significantly higher than that of Crown-Bridge Resin specimens (133.4 ± 4.1 MPa) and non-reinforced VEP Resin specimens (78 ± 4 MPa)
+        explanation: 'Results 3.3.1: the values.'
+  - name: Flexural modulus
+    property_type: ELASTIC_MODULUS
+    value: 20.7 ± 1.2
+    unit: GPa
+    test_method: Three-point bending of bars
+    conditions: In vitro.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: bar-shaped specimens of GF-VEP Resin, VEP Resin, and Crown-Bridge Resin were prepared for three-point bending tests.
+        explanation: 'Methods 2.2: bars in three-point bending.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the flexural modulus of GF-VEP Resin specimens was 20.7 ± 1.2 GPa
+        explanation: Results 3.3.1.
+  - name: Micro-Vickers hardness
+    property_type: HARDNESS
+    value: 59.90 ± 0.42
+    unit: HV0.2
+    test_method: Micro-Vickers, 1.961 N for 10 s, plate-shaped specimens
+    conditions: In vitro.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the micro-Vickers hardness of GF-VEP resin was 59.90 ± 0.42 HV0.2
+        explanation: Results 3.2.
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Micro-Vickers hardness was measured using plate-shaped specimens under a load of 1.961 N for 10 s.
+        explanation: 'Methods 2.2: load, time and specimens.'
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    value: 26.8 ± 1.8
+    unit: μg/mm³
+    conditions: In vitro.
+    description: Within the standard limits the authors applied (given in their supplement).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption and solubility were 26.8 ± 1.8 μg/mm³ and 0.29 ± 0.07 μg/mm³, respectively.
+        explanation: 'Results 3.2: both values.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All of them were within the relevant standard limits
+        explanation: 'Results 3.2: within the limits.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (Supplementary Table 1)
+        explanation: 'Results 3.2: the limits are in the supplement.'
+  - name: Solubility
+    property_type: SOLUBILITY
+    value: 0.29 ± 0.07
+    unit: μg/mm³
+    conditions: In vitro.
+    description: Within the standard limits the authors applied (given in their supplement).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption and solubility were 26.8 ± 1.8 μg/mm³ and 0.29 ± 0.07 μg/mm³, respectively.
+        explanation: 'Results 3.2: both values.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All of them were within the relevant standard limits
+        explanation: 'Results 3.2: within the limits.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (Supplementary Table 1)
+        explanation: 'Results 3.2: the limits are in the supplement.'
+  - name: Fracture load of cemented crowns
+    property_type: OTHER
+    value: 1559.8 ± 83 (GF-VEP crowns); 962.7 ± 46 (preformed resin crowns); above 5000 (preformed metal crowns, not fractured)
+    unit: N
+    test_method: Vertical load through a 4 mm spherical indenter on the occlusal surface until fracture, n = 6
+    conditions: 'In vitro: preformed maxillary first primary molar crowns, 0.5 mm thick at the walls and 1.0 mm occlusally, cemented with RelyX U200 on resin dies, stored 24 h and thermocycled 10,000 times; compared with commercial preformed metal crowns (Shinhung) and preformed resin crowns (Jingci).'
+    description: 'The paper calls this compressive strength; it is a load on a crown, not a stress, so it is typed OTHER rather than COMPRESSIVE_STRENGTH. The fibres pulled out of the matrix at fracture.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The compressive strength of GF-VEP crowns was 1559.8 ± 83 N, significantly higher ... than that of preformed resin crowns (962.7 ± 46 N)
+        explanation: 'Results 3.3.1: GF-VEP and preformed resin crowns.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: preformed metal crowns did not fracture when the applied load reached the maximum capacity of the testing machine (5000 N)
+        explanation: 'Results 3.3.1: the metal crowns did not fracture.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a 4 mm spherical indenter vertically loaded onto the occlusal surface
+        explanation: 'Methods 2.4.2: the test.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The maximum load at fracture (N) was recorded (n = 6).
+        explanation: 'Methods 2.4.2: n.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: fracture surfaces of GF-VEP crowns ... accompanied by fiber pull-out during fracture.
+        explanation: 'Results 3.3.3: fibre pull-out at fracture.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: preformed metal crowns (PMCs; Shinhung Co., Ltd., South Korea) and preformed resin crowns (Jingci Medical Devices Co., Beijing, China)
+        explanation: 'Methods 2.4.2: the comparators.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+        explanation: 'Methods 2.4.2: cement and dies.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+        explanation: 'Methods 2.4.2: storage and thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resulting crown had a lateral wall thickness of 0.5 mm and an occlusal thickness of 1.0 mm.
+        explanation: 'Methods 2.4.1: crown thickness.'
+  - name: Fracture load of cemented crowns after cyclic loading
+    property_type: OTHER
+    value: 1152.2 ± 103.6 (GF-VEP crowns); 785.9 ± 81.5 (preformed resin crowns); above 5000 (preformed metal crowns, not fractured)
+    unit: N
+    test_method: 100,000 cycles of 100 N at 1 Hz, then loaded to fracture, n = 6
+    conditions: 'In vitro: the same crowns, cement, dies and thermocycling as the fracture load test.'
+    description: The paper calls this fatigue strength; it is a load on a crown after cyclic loading, so it is typed OTHER.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: preformed metal crowns (PMCs; Shinhung Co., Ltd., South Korea) and preformed resin crowns (Jingci Medical Devices Co., Beijing, China)
+        explanation: 'Methods 2.4.2: the comparators.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+        explanation: 'Methods 2.4.2: cement and dies.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+        explanation: 'Methods 2.4.2: storage and thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: crowns exhibited a fatigue strength of 1152.2 ± 103.6 N, which was significantly higher ... than that of preformed resin crowns (785.9 ± 81.5 N)
+        explanation: 'Results 3.3.1: GF-VEP and preformed resin crowns.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: cyclic loading of 100 N at 1 Hz for 100,000 cycles, followed by compressive testing
+        explanation: 'Methods 2.4.2: the cyclic loading.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The maximum load at fracture (N) was recorded (n = 6).
+        explanation: 'Methods 2.4.2: n.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Preformed metal crowns again did not fracture at 5000 N
+        explanation: 'Results 3.3.1: the metal crowns again did not fracture.'
+  - name: Wear depth
+    property_type: WEAR_RESISTANCE
+    value: 0.029 ± 0.001 (GF-VEP); 0.003 ± 0.0004 (steatite antagonist)
+    unit: mm
+    test_method: 100,000 cycles at 50 N against a steatite antagonist, n = 6
+    conditions: In vitro, on 10 × 10 mm plates of the material, not on crowns.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The wear depth of the GF-VEP resin specimens was 0.029 ± 0.001 mm, while the antagonist steatite wear depth was 0.003 ± 0.0004 mm.
+        explanation: Results 3.3.1.
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: GF-VEP resin, crown-bridge resin, and dental casting alloy specimens were tested against a steatite antagonist under a 50 N load for 100,000 cycles.
+        explanation: 'Methods 2.4.2: the test.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: plate-shaped specimens (10 mm × 10 mm, n = 6)
+        explanation: 'Methods 2.4.2: on plates, n.'
+  - name: Retention load of cemented crowns
+    property_type: OTHER
+    value: 394.9 ± 79.1 (GF-VEP crowns); 215.3 ± 66.1 (preformed resin crowns); 343.6 ± 57.7 (preformed metal crowns)
+    unit: N
+    test_method: Tensile debonding of the cemented crown, n = 6
+    conditions: 'In vitro: the same crowns, cement, dies and thermocycling as the fracture load test.'
+    description: 'The paper calls this bonding strength; it is the load to pull off a cemented crown, not a stress on a bonded area, so it is typed OTHER. GF-VEP crowns were retained better than preformed resin crowns and no differently from preformed metal crowns.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: preformed metal crowns (PMCs; Shinhung Co., Ltd., South Korea) and preformed resin crowns (Jingci Medical Devices Co., Beijing, China)
+        explanation: 'Methods 2.4.2: the comparators.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+        explanation: 'Methods 2.4.2: cement and dies.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+        explanation: 'Methods 2.4.2: storage and thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: GF-VEP crowns exhibited the highest bonding strength, with a maximum tensile load of 394.9 ± 79.1 N, which was significantly higher
+        explanation: 'Results 3.3.2: GF-VEP crowns.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: than that of preformed resin crowns (215.3 ± 66.1 N, p = 0.001). No significant difference was observed between GF-VEP crowns and preformed metal crowns (343.6 ± 57.7 N, p > 0.05).
+        explanation: 'Results 3.3.2: the comparators.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bonding strength was evaluated using a tensile debonding test
+        explanation: Methods 2.4.3.
+  - name: Marginal sealing of cemented crowns
+    property_type: OTHER
+    test_method: Basic fuchsin (0.5 wt%) dye penetration for 24 h, sectioned
+    conditions: 'In vitro: the same crowns, cement, dies and thermocycling as the fracture load test.'
+    description: 'No dye penetrated at GF-VEP or preformed resin crowns; the cement layer of preformed metal crowns was stained. OTHER: the enum has no type for marginal leakage.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: preformed metal crowns (PMCs; Shinhung Co., Ltd., South Korea) and preformed resin crowns (Jingci Medical Devices Co., Beijing, China)
+        explanation: 'Methods 2.4.2: the comparators.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+        explanation: 'Methods 2.4.2: cement and dies.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+        explanation: 'Methods 2.4.2: storage and thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the marginal sealing test, no obvious basic fuchsin penetration was observed in GF-VEP crowns or preformed resin crowns
+        explanation: Results 3.3.2.
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The adhesive layer of preformed metal crowns was extensively stained (Fig. 9).
+        explanation: 'Results 3.3.2: the metal crowns.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thermocycled specimens were immersed in 0.5 wt% basic fuchsin solution for 24 h
+        explanation: Methods 2.4.3.
+  - name: Cytotoxicity and hemolysis
+    property_type: BIOCOMPATIBILITY
+    value: relative growth rate ≥ 90% (L929, 24 to 72 h); hemolysis 1.78%
+    test_method: CCK-8 assay of L929 fibroblasts in resin extracts; hemolysis of rabbit blood in saline extracts
+    conditions: In vitro.
+    description: Grade I cytotoxicity, which the authors take as meeting the biological evaluation requirements for medical devices.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: L929 fibroblasts cultured with GF-VEP resin extract for 24–72 h showed relative growth rates (RGRs) ≥ 90%
+        explanation: 'Results 3.2: relative growth rate.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hemolysis rate of the GF-VEP resin extract was 1.78%.
+        explanation: 'Results 3.2: hemolysis.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The GF-VEP resin showed a grade I cytotoxicity
+        explanation: 'Discussion: cytotoxicity grade.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: extracts were prepared in 0.9% saline and incubated with diluted anticoagulated rabbit blood
+        explanation: 'Methods 2.3: hemolysis test.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: meeting the biological evaluation requirements for medical devices.
+        explanation: "Results 3.2: the authors' reading."
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell viability was assessed using a CCK-8 assay
+        explanation: 'Methods 2.3: the cytotoxicity assay.'
+clinical_uses:
+  - name: Preformed crowns for primary molars
+    use_context: INDIRECT_RESTORATION
+    description: Proposed as an esthetic preformed crown for primary teeth with large defects. Tested in vitro only, as a maxillary first primary molar crown.
+    anatomical_site:
+      preferred_term: primary molar tooth
+      term:
+        id: UBERON:0013616
+        label: primary molar tooth
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: an innovative glass fiber-reinforced resin preformed crown on primary teeth has been created and tested in the present research.
+        explanation: 'Abstract: a preformed crown for primary teeth.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the GF-VEP crown ... shows potential as an esthetic, reliable, and scalable restorative option to large defects on primary teeth.
+        explanation: 'Abstract: for large defects on primary teeth.'
+      - reference: DOI:10.1016/j.dental.2026.06.021
+        reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+        explanation: 'Methods 2.4.2: the tooth tested, a maxillary first primary molar.'
+discussions:
+  - discussion_id: term-glass-fiber-reinforced-preformed-crown-material
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for a fibre-reinforced composite or a vinyl ester resin material (fiber and vinyl searched for this batch). A term at the grain of fibre-reinforced composite, under resin-based composite (OHD:0000036), would hold this material and other glass fibre-reinforced materials; whether OHD wants that, and whether this experimental formulation needs a term of its own, is for OHD and the project''s expert.'
+  - discussion_id: evidence-threshold-gf-vep
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'This record rests on one in vitro study by the developers of the material, who hold a patent on the crown. Whether that is enough evidence for an experimental record is question 3 for the project''s expert on #50.'
+notes: 'Values are those of DOI:10.1016/j.dental.2026.06.021 only. category RESIN_COMPOSITE and restorative_class COMPOSITE follow the enums'' definition, a polymer matrix reinforced with filler; the reinforcement here is mostly a continuous woven glass fabric with some zirconia particles. Parent is resin-based composite (OHD:0000036), the curator''s choice; its definition names filler particles or short fibres and light or chemical activation, while this material has continuous fibres and a heat cure, so the fit is loose, and dental restoration material (OHD:0000000) is the alternative. setting_mechanisms is NONE because the crown is supplied preformed, as on the stainless steel record; it is heat-cured at manufacture (75 °C, then 130 °C), for which SettingMechanismEnum has no value. Comparators are not classified: the paper calls them preformed metal crowns (Shinhung), preformed resin crowns and crown-bridge resin (Jingci), dental casting alloy (Shinhung) and a light-curing resin (Charisma), without saying what alloy or resin. The patent on the crown (CN 117883289 A) is not a product, so products is empty. use_context is INDIRECT_RESTORATION, a crown made outside the mouth and cemented; the stainless steel record uses TEMPORARY because 21 CFR 872.3330 frames a preformed crown as interim, but no regulation covers this experimental material and the paper presents it as a restoration of primary teeth.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:05:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:12:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to description.
+  - timestamp: '2026-12-18T22:12:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to description.
+  - timestamp: '2026-12-18T22:12:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to description.
+  - timestamp: '2026-12-18T22:12:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to description.
+  - timestamp: '2026-12-18T22:12:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to description.
+  - timestamp: '2026-12-18T22:12:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[0].
+  - timestamp: '2026-12-18T22:12:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[0].
+  - timestamp: '2026-12-18T22:12:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[0].
+  - timestamp: '2026-12-18T22:12:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[1].
+  - timestamp: '2026-12-18T22:12:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[1].
+  - timestamp: '2026-12-18T22:12:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[1].
+  - timestamp: '2026-12-18T22:12:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[2].
+  - timestamp: '2026-12-18T22:12:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[3].
+  - timestamp: '2026-12-18T22:12:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[4].
+  - timestamp: '2026-12-18T22:12:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[4].
+  - timestamp: '2026-12-18T22:12:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[5].
+  - timestamp: '2026-12-18T22:12:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[6].
+  - timestamp: '2026-12-18T22:12:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[6].
+  - timestamp: '2026-12-18T22:12:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[6].
+  - timestamp: '2026-12-18T22:12:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[0].
+  - timestamp: '2026-12-18T22:13:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[1].
+  - timestamp: '2026-12-18T22:13:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[0].
+  - timestamp: '2026-12-18T22:13:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[0].
+  - timestamp: '2026-12-18T22:13:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[1].
+  - timestamp: '2026-12-18T22:13:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[2].
+  - timestamp: '2026-12-18T22:13:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[2].
+  - timestamp: '2026-12-18T22:13:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[3].
+  - timestamp: '2026-12-18T22:13:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[3].
+  - timestamp: '2026-12-18T22:13:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[3].
+  - timestamp: '2026-12-18T22:13:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[4].
+  - timestamp: '2026-12-18T22:13:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[4].
+  - timestamp: '2026-12-18T22:13:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[4].
+  - timestamp: '2026-12-18T22:13:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:13:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:13:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:13:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:13:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:13:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:13:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[5].
+  - timestamp: '2026-12-18T22:13:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[6].
+  - timestamp: '2026-12-18T22:13:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[7].
+  - timestamp: '2026-12-18T22:14:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[7].
+  - timestamp: '2026-12-18T22:14:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[7].
+  - timestamp: '2026-12-18T22:14:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:14:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:14:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[8].
+  - timestamp: '2026-12-18T22:14:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:14:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:14:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[9].
+  - timestamp: '2026-12-18T22:14:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:14:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:14:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:14:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:14:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:14:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to clinical_uses[0].
+
+  - timestamp: '2026-12-18T22:14:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote the record from DOI:10.1016/j.dental.2026.06.021: description, parent (resin-based composite, curator's choice), setting mechanism, seven components (zirconia and benzoyl peroxide bound to ChEBI, the resins and diluents left unbound), eleven properties (flexural strength and modulus, hardness, water sorption and solubility, crown fracture loads before and after cyclic loading, wear, crown retention, marginal sealing, cytotoxicity and hemolysis), the primary molar crown use, two discussions and notes on classification and unclassified comparators. Set to PROPOSED."
+  - timestamp: '2026-12-18T22:20:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[2].
+  - timestamp: '2026-12-18T22:20:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[3].
+  - timestamp: '2026-12-18T22:20:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to composition[5].
+  - timestamp: '2026-12-18T22:20:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.021 to properties[10].
+  - timestamp: '2026-12-18T22:57:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.06.021 to stay within the 10% fair-use cap for signed excerpts: removed the two background (OTHER) introduction quotes, the reference-tooth, crown-bridge-resin supplier, slurry-mixing and cytotoxicity-extract method quotes (each covered by another quote), and shortened fourteen long quotes to the parts that carry the claim. The clinical use cites the cement-and-dies quote for the tooth tested, and its description no longer lists the crowns in use now.'

@@ -1,0 +1,244 @@
+reference_id: DOI:10.1016/j.dental.2026.06.015
+title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+source_char_count: 66492
+excerpts:
+- text: 3–8 μm Li₂Si₂O₅ powders (Fig. S1) were hydrofluoric-acid etched to obtain porous fillers and subsequently silanized with γ-methacryloxypropyltrimethoxysilane (γ-MPS), with non-porous Li₂Si₂O₅ and SiO₂ treated as controls.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 60% Li₂Si₂O₅-120s + 40% TMBP-EMA
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After polymerization, the biphenyl units act as rigid bridges within the crosslinked network, restricting the mobility of polymer chains, reducing volumetric shrinkage during polymerization, and thereby enhancing the mechanical strength of the resin matrix.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Color difference (ΔE) of the resin and dentin specimens was measured using a portable colorimeter based on the CIELab* system under D50 illumination.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Composite resin specimens were light-cured, extracted in cell culture medium, and incubated with L929 cells, after which cell viability was assessed using the CCK− 8 assay.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Differences between the Li₂Si₂O₅ groups and the SiO₂ group were not statistically significant (P > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'F: Li₂Si₂O₅-120s'
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural strength and modulus were determined by a three-point bending test, while Vickers microhardness was measured using a diamond indenter under a constant load
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In addition, the pure TMBP-EMA matrix and the porous Li₂Si₂O₅-120s group exhibited significantly higher water sorption than SiO₂ (P < 0.01).
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In comparison with the conventional SiO₂-filled composite, the 20 s and 60 s groups showed a statistically significant reduction in polymerization shrinkage.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In contrast, the SiO₂ group (Fig. 8g) exhibits the roughest surface with pronounced wear grooves and a maximum wear depth of about 15–16 μm, indicating the poorest wear resistance.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In contrast, the SiO₂-filled composite (Group G) showed a higher ΔE value, exceeding the clinically acceptable limit.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Mechanical performance improved progressively as etching time increased from 20 s to 120 s, with the 120 s group exhibiting the best comprehensive mechanical properties.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, the DC values of the HF-etched porous Li₂Si₂O₅ groups ranged from 51.07 ± 0.45% to 52.00 ± 1.08%, slightly lower than the unetched Li₂Si₂O₅ group but slightly higher than the traditional SiO₂ group.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Polymerization Shrinkage (PS) was determined according to ISO 3521:1997 and ISO 17304:2013
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens were light-cured, stored in deionized water at 37 °C for 24 ± 2 h, and polished prior to testing.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: TMBP-EMA is a newly designed biphenyl-based monomer developed by our group.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tetramethyl bisphenol (TMB) was reacted with epichlorohydrin to obtain the intermediate TMBP, which was subsequently esterified with methacrylic acid to synthesize TMBP-EMA under catalytic and inert conditions.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The TMBP-EMA monomer, HEMA, CQ, and DMAEMA were mixed at a weight ratio of 140:58:1:1 under light-protected conditions, followed by incorporation of fillers at predetermined contents.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The corresponding flexural strengths were 103.30 ± 5.35, 108.20 ± 4.86, 113.90 ± 5.43, and 122.10 ± 8.21 MPa
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The degree of conversion (DC) was determined by FTIR spectroscopy
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The flexural modulus of the 20 s, 40 s, 60 s, and 120 s groups was 6.55 ± 0.31, 6.97 ± 0.12, 7.23 ± 0.12, and 7.63 ± 0.24 GPa, respectively (P < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The porous Li₂Si₂O₅ groups (Fig. 8c–f) show relatively shallow and uniformly distributed wear scars, with maximum wear depths of about 5–6 μm.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The ΔE values of groups A–G were 10.69 ± 0.87, 3.88 ± 0.14, 3.57 ± 0.22, 3.30 ± 0.67, 3.14 ± 0.38, 2.59 ± 0.27, and 5.18 ± 0.49, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This study aims to design and investigate the mechanical, aesthetic, tribological, and biocompatibility performance of a tetramethyl-biphenyl dimethacrylate (TMBP-EMA)–based dental composite resin reinforced with porous lithium disilicate (Li₂Si₂O₅) microcrystalline particles.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Throughout the entire culture period, all experimental groups exhibited cell viability values above 70%, indicating good cytocompatibility.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Together with chemical bonding provided by the silane coupling agent, the porous Li₂Si₂O₅ fillers and TMBP-EMA resin matrix form a dual interfacial reinforcement system (physical + chemical)
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tribological behavior of the composite resins was evaluated using a ball-on-disk tribometer with a GCr15 steel ball as the counterpart.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Water sorption (WS) and solubility (SL) were evaluated according to ISO 4049 using disc specimens.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all Li₂Si₂O₅ groups show significantly lower wear depths than both the pure TMBP-EMA matrix and the SiO₂ group (P < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: and SiO₂ were 32.65 ± 0.50, 31.90 ± 0.20, 32.00 ± 0.26, 33.38 ± 0.16, 36.36 ± 0.41, and 34.16 ± 0.26 μg/mm, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: and SiO₂ were 5.96 ± 0.17, 6.73 ± 0.17, 6.93 ± 0.25, 5.83 ± 0.17, 5.77 ± 0.15, and 6.10 ± 0.04 μg/mm, respectively
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: based on density changes before and...after curing (Fig. S3)
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: for the 20 s, 40 s, 60 s, and 120 s groups were 2.50 ± 0.10%, 3.50 ± 0.20%, 2.70 ± 0.20%, and 2.80 ± 0.10%, respectively (P < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: indicating that the etching process does not destroy the crystalline phase
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: present the cell viability results of the seven composite resin groups after 1, 4, and 7 days of incubation
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the 20 s, 40 s, 60 s, and 120 s groups showed 29.17 ± 1.16, 29.77 ± 1.29, 29.57 ± 1.06, and 29.67 ± 1.15 HV, respectively; and the SiO₂ group showed 29.43 ± 1.80 HV
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: while the SiO₂ group showed 6.69 ± 0.19 GPa and 100.20 ± 2.02 MPa, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: while the traditional SiO₂ group showed 3.30 ± 0.10% (P < 0.01)
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: with ΔE ≤ 3.3 considered clinically acceptable
+  verification:
+    method: local_full_text
+    source_sha256: 6f9cdb30888b2d0af4edae6025023076345e69cff9ca11adcf3d6b6291ee858b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

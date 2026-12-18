@@ -1,0 +1,262 @@
+reference_id: DOI:10.1016/j.dental.2026.06.008
+title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+source_char_count: 46788
+excerpts:
+- text: 0.277 ± 0.073ab ... 0.271 ± 0.056a ... 0.375 ± 0.068b ... 0.235 ± 0.096a ... 0.224 ± 0.094a
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 3.66 ± 0.72a ... 9.49 ± 1.13c
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 35.04 ± 4.98a ... 35.16 ± 5.67a ... 42.25 ± 4.65b ... 34.51 ± 3.18a
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 9.49 ± 1.13c ... 11.59 ± 1.3d ... 19.14 ± 1.93e ... 7.78 ± 1.16b ... 4.06 ± 0.9a
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A load of 1.96 N (HV0.2) was applied for 10 s using a diamond indenter
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A total of forty disk-shaped specimens (5 mm × 2 mm) were prepared for each composite resin using a plexiglass mold and polyester matrix strips, with ten specimens allocated for each test. The specimens were light-cured for 20 s with a LED curing unit (Valo Cordless, Ultradent, USA; 1000 mW/cm2), with the light guide positioned directly on the specimen surface.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 7 days, FL again demonstrated the highest ΔE2 value (19.14 ± 1.93), while NC showed the lowest color change (4.06 ± 0.90) (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After polymerization, the composite samples were sequentially polished from coarse to fine grits using aluminum oxide Sof-Lex discs (3 M ESPE, USA) under constant water irrigation.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Among all groups, the lowest S. mutans adhesion was observed in the FU group, whereas the highest adhesion occurred in the FL group (p < 0.001). Similar trends were observed for L. casei, with the lowest adhesion detected in the FU and NC groups and the highest adhesion in the FL group.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Among the self-adhesive materials, Co exhibited a significantly higher microhardness value (42.25 ± 4.65) compared to VF, FL, and NC (p < 0.001), while no significant differences were observed among VF, FL and NC (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bacterial adhesion and growth inhibition of Streptococcus mutans and Lactobacillus casei were assessed using a crystal violet assay, supported by scanning electron microscopy (SEM).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bacterial adhesion patterns could not be explained by surface roughness alone.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bacterial adhesion was material-dependent; FU and NC showed the lowest adhesion for both bacterial species, whereas FL exhibited the highest bacterial affinity (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Color differences (ΔE) between baseline and 24 h (ΔE1) and baseline and 7 days (ΔE2) were calculated using the CIELAB formula
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Different superscript letters indicate statistically significant differences among groups (; one-way ANOVA, Tukey post hoc test).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: FU showed the highest mean VHN value (55.54 ± 3.93), which was significantly higher than those of the self-adhesive composites.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'FU: Filtek Ultimate Flowable; VF: Vertise Flow; FL: Fusio Liquid Dentin; Co: Constic; NC: Nova Compo SF.'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Five flowable composite resins were investigated: Vertise Flow (VF), Fusio Liquid Dentin (FL), Constic (Co), Nova Compo SF (NC), and a conventional flowable composite, Filtek Ultimate Flowable (FU) (n = 10).'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: GPDM, glycerol phosphate dimethacrylate; 4-META, 4-methacryloxyethyl trimellitate anhydride; MDP, 10-methacryloyloxydecyl dihydrogen phosphate;
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: HEMA, 2-hydroxyethyl methacrylate;
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, these monomers increase the hydrophilicity of the resin matrix, which may promote water sorption and solubility and compromise resin matrix stability over time
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Material compositions were obtained from the manufacturers' technical data sheets and material safety data sheets (MSDS) and are presented as reported by the manufacturers.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Measurements were obtained at baseline, after 24 h, and after 7 days of immersion in a coffee solution (5 g/250 mL; Nescafe Gold, Brazil) at 37°C.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Measurements were performed at three different locations on each specimen over a tracing length of 1.75 mm
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Self-adhesive flowable composite resins exhibited distinct mechanical, optical, and microbiological behaviors compared to a conventional flowable composite.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Subsequently, the specimens were then stored in distilled water at room temperature for 24 h.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Surface roughness (Ra) values of the tested materials are presented in Table 3.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Surface roughness (Ra) was measured using a contact profilometer (Mahr M300C, Carl Mahr, Germany) on ten specimens per group (n = 10).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The FL group exhibited the highest Ra (0.375 ± 0.068 μm), whereas NC showed the lowest (0.224 ± 0.094 μm).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The conventional flowable composite exhibited the highest microhardness and the lowest bacterial adhesion values.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The filler: Amorphous silica, silanized barium glass'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The filler: Barium glass'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The filler: Barium glass, fluoroaluminosilicate glass.'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The filler: Prepolymerized fillers, barium glass, colloidal silica, ytterbium fluoride'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The resin matrix: 10-MDP, 4-META, Bis-GPDMP, Bis-HEMA P, HEMA, hydrophilic and hydrophobic aliphatic dimethacrylates.'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The resin matrix: Bis-GMA, EBADMA, UDMA, MDP, HEMA, TEGDMA, HDMA'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The resin matrix: HEMA, GPDM, hydroquinone monomethyl ether'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'The resin matrix: UDMA, TEGDMA, HEMA, 4-META'
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Their formulations are based on traditional methacrylate chemistry but incorporate acidic monomers similar to those found in self-etch adhesives
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: These self-adhesive composite resins (SACRs) incorporate an all-in ... one formulation containing acidic, priming, and bonding components. Thus, they can be applied directly to the tooth surface without the use of a separate adhesive.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Three measurements were performed on each specimen, and the mean value was recorded as the final microhardness value.
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vickers microhardness (VHN) was measured using a microhardness tester (HMV-2, Shimadzu, Japan) on ten specimens per group (n = 10).
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: certain self-adhesive composites exhibited comparable surface roughness, favorable color stability, and reduced bacterial adhesion
+  verification:
+    method: local_full_text
+    source_sha256: 94737e3067f25e1466cdcb4897c055df2bd2866ab15d08b0456f571f8ca30181
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

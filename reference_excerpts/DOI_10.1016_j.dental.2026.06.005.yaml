@@ -1,0 +1,208 @@
+reference_id: DOI:10.1016/j.dental.2026.06.005
+title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+source_char_count: 36883
+excerpts:
+- text: 0.15 (0.02) d ... 0.25 (0.03) c ... 0.30 (0.03) b ... 0.16 (0.02) d ... 0.33 (0.03) a
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 3.58 (0.47) a ... 2.56 (0.26) b ... 2.96 (0.39) b ... 2.48 (0.55) b ... 2.46 (0.46) b
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Amber Mill (AM), Amber Mill Direct (AMD), CEREC Tessera (CT), GC Initial LiSi Block (LiSi), and IPS e.max CAD (EM). AM, CT, and EM specimens were crystallized according to the manufacturer's instructions.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Amber Mill ... 0.54 (0.09) d ... Amber Mill Direct ... 1.22 (0.17) b ... Cerec Tessera ... 1.48 (0.24) ab ... GC Initial LiSi Block ... 0.81 (0.14) c ... IPS e.max CAD ... 1.56 (0.20) a
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Amber Mill ... 619.80 (6.99) c* ... 533.67 (11.71) A
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Amber Mill Direct ... 667.45 (11.69) ab* ... 538.50 (14.76) A
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Antagonist volumetric loss (mm3)
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CEREC Tessera ... 658.90 (12.50) b* ... 544.92 (14.96) A
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fifty rectangular-shaped specimens (n = 10 per material) were sectioned from CAD/CAM blocks
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For maximum vertical wear depth, IPS e.max CAD showed significantly the greatest depth, while Amber Mill and GC Initial LiSi Block showed the shallowest wear depths.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For volumetric loss, Amber Mill exhibited the lowest values, whereas CEREC Tessera and IPS e.max CAD showed the highest material losses. No significant differences in wear areas were observed among the lithium disilicate materials tested.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fully crystallized lithium disilicate ceramic
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: GC Initial LiSi BLock ... 677.80 (11.50) a* ... 547.39 (15.43) A
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: IPS e.max CAD ... 583.38 (6.79) d* ... 536.15 (16.10) A
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Light-body polyvinyl siloxane impressions (Silagum, DMG, Hamburg, Germany) were obtained from each wear facet and digitized with a three-dimensional (3D) optical profilometer
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Lithium disilicate specimens were fixed to the lower platform and immersed in distilled water for the duration of testing
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Lithium disilicate volumetric loss (mm3)
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Materials that exhibited finer, well-interlocked, and more uniformly distributed crystals in the submicron-to-nanometer range, such as Amber Mill, tended to enhance resistance to volumetric loss; however, this was associated with increased wear of the opposing material, highlighting the importance of evaluating both restorative and antagonist wear.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Maximum vertical wear depth (mm)
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Mean Vickers microhardness values before and after chewing simulation are reported in Table 3.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Mean volumetric loss and wear area for the steatite antagonist are also presented in Table 2.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Mean volumetric loss, wear area, and maximum vertical wear depth for the lithium disilicate specimens are summarized in Table 2.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Objectives: To compare the two-body wear behavior of several commercially available lithium disilicate ceramics and their effects on steatite antagonists using a chewing simulator.'
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Pre-wear microhardness ... Post-wear microhardness
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Prior to chewing simulation, five indentations were placed within the non-worn regions of each specimen; following chewing simulation, five indentations were placed within the worn regions.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Prior to simulation, Amber Mill Direct and GC Initial LiSi Block demonstrated significantly higher microhardness values, while IPS e.max CAD exhibited the lowest hardness. Following simulation, microhardness values decreased significantly for all lithium disilicate ceramics, with no significant differences observed among materials.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Spherical steatite antagonists (SD Mechatronics, Feldkirchen-Westerham, Germany; diameter 6.0 mm) were employed for wear testing.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Steatite specimens opposing Amber Mill exhibited significantly higher volumetric loss compared to the other lithium disilicate materials, which showed no significant differences.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vickers microhardness values (HV) of lithium disilicate materials before and after chewing simulation.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Vickers microhardness was measured with a microhardness tester (Mitutoya, Takatsu-ku, Japan) under a load of 500 g and a dwell time of 25 s.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Volumetric loss and maximum depth were computed relative to this plane in accordance with ISO 25178 using the analysis software
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Wear testing was performed in a chewing simulator (SD Mechatronics).
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: under a constant load of 50 N. A total of 1,200,000 loading cycles were applied.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were finally polished with 1 μm diamond paste to achieve a mirror-like surface finish.
+  verification:
+    method: local_full_text
+    source_sha256: 2ee4c42cdde88d76865ff8579acd34b4c5da4ee0994cdaa6587c6c5c9f001b52
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

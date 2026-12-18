@@ -1,0 +1,319 @@
+id: dentamech:8eb2ea72-5cd8-46fc-9406-8f12fafaa288
+name: Calcium hydroxide-iodoform root canal filling paste
+description: A resorbable paste of calcium hydroxide and iodoform used to fill the root canals of primary teeth after pulpectomy. Calcium hydroxide disinfects and favours remineralization; iodoform is radiopaque and antiseptic. Vitapex is a commonly used commercial example. The paste can resorb faster than the primary tooth roots, which is thought to explain some pulpectomy failures.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.016
+    reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Calcium Hydroxide/Iodoform pastes (CH-I) are used for pulpectomy in primary teeth.
+    explanation: Abstract, objectives.
+  - reference: DOI:10.1016/j.dental.2026.06.016
+    reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Vitapex®, mainly formulated of calcium hydroxide (CH) and iodoform, is one of the most commonly used filling materials for primary teeth in clinical practice.
+    explanation: Introduction.
+  - reference: DOI:10.1016/j.dental.2026.06.016
+    reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The rapid degradation of CH/iodoform pastes, which causes leakage, loss of antimicrobial properties, and reinfection, may account for the low success rate of pulpectomy
+    explanation: Introduction, citing earlier work.
+status: PROPOSED
+category: OTHER
+parents:
+  - OHD:0001045
+synonyms:
+  - CH-I paste
+  - calcium hydroxide/iodoform paste
+  - CH/iodoform paste
+composition:
+  - name: Calcium hydroxide
+    role: OTHER
+    description: 'Root canal disinfectant that also starts remineralization. OTHER: ComponentRoleEnum has no role for an active agent.'
+    chemical:
+      preferred_term: calcium hydroxide
+      term:
+        id: CHEBI:31341
+        label: calcium dihydroxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: CH is a potent root canal disinfectant for inhibiting bacterial growth and initiating the remineralization process
+        explanation: 'Introduction: the role of calcium hydroxide.'
+  - name: Iodoform
+    role: RADIOPACIFIER
+    description: Triiodomethane, radiopaque, relatively insoluble in water, and antiseptic through the iodine it releases.
+    chemical:
+      preferred_term: iodoform
+      term:
+        id: CHEBI:37758
+        label: iodoform
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Iodoform (triiodomethane) is radiopaque, relatively water-insoluble and releases iodine, which has good antiseptic properties
+        explanation: 'Introduction: the role of iodoform.'
+properties:
+  - name: Solubility
+    property_type: SOLUBILITY
+    test_method: Micro-CT of filled extracted teeth and polyethylene tubes
+    conditions: In vitro, Vitapex, up to 6 months.
+    description: At 6 months Vitapex had dissolved further down the canal than an experimental polyphosphate-modified paste and the plain calcium hydroxide-iodoform paste of the same study, and lost more volume than the polyphosphate-modified paste in tubes.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At 6 months, Vitapex had a greater solubility distance than CH-I and CH-PP-I (Fig. 2A).
+        explanation: Results 3.3.2, extracted teeth.
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At 6 months, CH-PP-I showed lower solubility than Vitapex in teeth (p = 0.241) and PE tubes (p = 0.0237)
+        explanation: 'Results 3.3.2: volume loss; the difference was significant in tubes only.'
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: scanned with the Quantum GX2 Micro-computed Tomographic scanner
+        explanation: Methods 2.2.4.
+  - name: Antibacterial activity against Enterococcus faecalis
+    property_type: ANTIBACTERIAL_ACTIVITY
+    value: 21.6 ± 6.1 (day 1); 43.5 ± 2.4 (day 30)
+    unit: '% dead bacteria'
+    test_method: Dentin infection model; direct contact test
+    conditions: In vitro, Vitapex.
+    description: Vitapex killed bacteria steadily over 30 days, but fewer than the calcium hydroxide-iodoform pastes made in the same study, and it inhibited E. faecalis less in the direct contact test.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In DCT, CH-PP-I showed significantly stronger inhibition on E. faecalis compared to Vitapex at all time points
+        explanation: Results 3.4.1.
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: On day 1, nearly half of the bacteria were killed by CH-PP-I (52.79 ± 2.9%) and CH-I (46.21 ± 7%), significantly outperforming Vitapex (21.6 ± 6.1%) (p < 0.0001). On day 30, the CH-PP-I group (55.97 ± 0.9%) also had a significantly higher percentage of dead cells than the Vitapex group (43.5 ± 2.4%)
+        explanation: Results 3.4.1, dentin infection model.
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the Vitapex group, bacterial death increased steadily over 30 days.
+        explanation: Discussion.
+  - name: Degradation after subcutaneous implantation
+    property_type: OTHER
+    value: 52.1 ± 4.3 (in teeth); 48.2 ± 6.9 (in polyethylene tubes)
+    unit: '% degraded at 90 days'
+    conditions: In vivo, subcutaneous implantation, Vitapex.
+    description: 'Vitapex degraded the most of the three pastes tested. OTHER: PropertyTypeEnum has no type for in vivo degradation.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vitapex in teeth degraded the most (52.1 ± 4.3%), followed by CH-I (43.0 ± 0.4%) and CH-PP-I (33.0 ± 3.2%) at 90 days post-implantation. In PE tubes, CH-PP-I (34.5 ± 6.6%) degraded lower than Vitapex (48.2 ± 6.9%)
+        explanation: Results 3.4.3; rat subcutaneous implantation.
+  - name: Tissue response after subcutaneous implantation
+    property_type: BIOCOMPATIBILITY
+    conditions: In vivo, subcutaneous implantation, Vitapex.
+    description: Vitapex drew a more extensive, mainly neutrophilic, inflammatory response at day 15 than the pastes made in the study, and inflammation stayed moderate for 60 days.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CH-I and CH-PP-I induced moderate...inflammatory infiltrate, while Vitapex triggered a more extensive response, primarily neutrophils.
+        explanation: Results 3.4.3, day 15; rat subcutaneous implantation.
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: whereas Vitapex maintained moderate inflammation for 60 days
+        explanation: Results 3.4.3.
+clinical_uses:
+  - name: Root canal filling of primary teeth after pulpectomy
+    use_context: ENDODONTIC
+    description: A resorbable root canal filling placed after removing necrotic or infected pulp from primary teeth.
+    anatomical_site:
+      preferred_term: primary tooth
+      term:
+        id: UBERON:0007115
+        label: deciduous tooth
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: A pulpectomy is the last attempt to preserve impaired primary teeth, which includes removing all necrotic or infected tissue and filling the root canal system with a resorbable material
+        explanation: Introduction.
+clinical_performance:
+  - name: 24-month clinical success of Vitapex pulpectomy
+    measure_type: SUCCESS_RATE
+    value: 55.3-78.4
+    unit: '%'
+    follow_up_years: 2
+    population: Primary teeth treated by pulpectomy and filled with Vitapex
+    description: As low as 55.3% to 78.4% at 24 months, from earlier clinical studies the paper cites.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: the 24-month clinical success rates with Vitapex are as low as 55.3%- 78.4%
+        explanation: Introduction, citing three earlier clinical studies.
+adverse_effects:
+  - name: Resorption faster than the roots of the primary tooth
+    effect_category: OTHER
+    description: 'The paste resorbs faster than the primary tooth roots; rapid degradation can cause leakage, loss of antimicrobial effect and reinfection, and Vitapex pulpectomy failure has been linked to it. OTHER: AdverseEffectCategoryEnum has no category for premature resorption of a material.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Researchers found that the resorption of the material is faster than that of the primary tooth roots
+        explanation: Introduction, citing earlier work.
+      - reference: DOI:10.1016/j.dental.2026.06.016
+        reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: It is thereby confirmed that the failure of Vitapex pulpectomy was related to material resorption
+        explanation: Introduction, citing earlier work.
+discussions:
+  - discussion_id: ohd-term-calcium-hydroxide-iodoform-root-canal-filling-paste
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for a calcium hydroxide-iodoform root canal filling paste (l~iodoform, l~paste, l~root canal and l~endodontic find no material term; l~calcium hydroxide finds only calcium hydroxide cement, searched 2026-12-18). Propose one, as a child of calcium hydroxide cement dental restoration material or of a root canal filling material class: a resorbable paste of calcium hydroxide and iodoform in a vehicle, used to fill the root canals of primary teeth.'
+notes: 'A class record for commercial calcium hydroxide-iodoform pastes. The one product curated is Vitapex, from DOI:10.1016/j.dental.2026.06.016, which describes it as mainly calcium hydroxide and iodoform; it is named in conditions, not under products. The paper does not give Vitapex''s vehicle. Category is OTHER because the material is a paste that does not set as a cement. The clinical success figures are background the paper cites, not its own data. The paper''s animal work is recorded under IN_VITRO, as EvidenceSourceEnum has no value for animal studies. Parent is Calcium hydroxide cement, the curator''s choice: OHD defines it as calcium hydroxide suspended in a carrier, though its records are cavity liners. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:59:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:18:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to description.
+  - timestamp: '2026-12-18T22:18:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to description.
+  - timestamp: '2026-12-18T22:18:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to description.
+  - timestamp: '2026-12-18T22:18:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to composition[0].
+  - timestamp: '2026-12-18T22:18:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to composition[1].
+  - timestamp: '2026-12-18T22:18:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[0].
+  - timestamp: '2026-12-18T22:18:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[0].
+  - timestamp: '2026-12-18T22:18:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[0].
+  - timestamp: '2026-12-18T22:18:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[1].
+  - timestamp: '2026-12-18T22:18:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[1].
+  - timestamp: '2026-12-18T22:18:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[1].
+  - timestamp: '2026-12-18T22:18:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[2].
+  - timestamp: '2026-12-18T22:18:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[3].
+  - timestamp: '2026-12-18T22:18:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to properties[3].
+  - timestamp: '2026-12-18T22:18:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:18:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to clinical_performance[0].
+  - timestamp: '2026-12-18T22:18:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:18:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.016 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the class record by hand from DOI:10.1016/j.dental.2026.06.016 (Vitapex): description, composition, solubility, antibacterial, degradation and tissue-response properties, primary-tooth pulpectomy use, cited 24-month clinical success, premature resorption as an adverse effect, an OHD term CURATION_TODO and notes. Category changed from CEMENT to OTHER after scaffolding. Set status PROPOSED.'

@@ -1,0 +1,469 @@
+id: dentamech:a6fc0b06-1a3d-4b37-9548-31548698f4a8
+name: Amorphous copper phosphate dentin pretreatment
+status: PROPOSED
+category: ADHESIVE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+description: An experimental two-solution pretreatment for acid-etched dentin, copper sulfate followed by dipotassium hydrogen phosphate, that forms amorphous copper phosphate nanoparticles (Nano-ACuP) in situ on the demineralized dentin matrix before the adhesive is applied. In vitro it reduced the water held in the matrix, improved adhesive infiltration, raised microtensile bond strength with Single Bond 2 and Single Bond Universal and limited its loss over 1 year of water ageing, inhibited collagen-degrading enzymes, and was antibacterial.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.014
+    reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: We designed a pretreatment agent consisting of copper sulfate and dipotassium hydrogen phosphate to form amorphous copper phosphate nanoparticles (Nano-ACuP) in situ for improved dentin bonding.
+    explanation: 'Abstract, objective: the pretreatment and what it forms.'
+  - reference: DOI:10.1016/j.dental.2026.07.014
+    reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Pre-treatment with copper sulfate and dipotassium hydrogen phosphate enabled the in situ formation of Nano-ACuP in the DDM, which reduced interfacial hydration,
+    explanation: 'Conclusion: effects, first part.'
+  - reference: DOI:10.1016/j.dental.2026.07.014
+    reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: improved adhesive infiltration, increased the dentin bonding strength, and improved the initial bond strength and long-term durability of dentin bonding.
+    explanation: 'Conclusion: effects, second part.'
+parents:
+  - OHD:0000000
+synonyms:
+  - Nano-ACuP pretreatment
+  - amorphous copper phosphate nanoparticle pretreatment
+composition:
+  - name: Copper sulfate solution
+    role: OTHER
+    description: 'First solution, 0.015 M (L-Cu) or 0.15 M (H-Cu) CuSO4, 20 μL rubbed on the dentin for 20 s. OTHER: a reactant that, with the phosphate, forms the copper phosphate deposit; ComponentRoleEnum has no role for it.'
+    proportion: 0.015 M or 0.15 M
+    chemical:
+      preferred_term: copper(II) sulfate
+      term:
+        id: CHEBI:23414
+        label: copper(II) sulfate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the L-Cu group, the dentin surface was first rubbed with 20 μL of 0.015 M CuSO4 solution for 20 s.
+        explanation: 'Methods: the low-concentration copper step.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the H-Cu group, Nano-ACuP pretreatment was performed with the concentrations of the pretreatment agents increased to 0.15 M CuSO4 solution and 0.1 M K2HPO4 solution.
+        explanation: 'Methods: the high concentrations.'
+  - name: Dipotassium hydrogen phosphate solution
+    role: OTHER
+    description: 'Second solution, 0.01 M (L-Cu) or 0.1 M (H-Cu) K2HPO4, 20 μL rubbed on for 20 s after the excess copper solution is blotted; the surface is then rinsed with deionized water for 20 s. OTHER: the second reactant.'
+    proportion: 0.01 M or 0.1 M
+    chemical:
+      preferred_term: dipotassium hydrogen phosphate
+      term:
+        id: CHEBI:131527
+        label: dipotassium hydrogen phosphate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The excess solution was absorbed with a small dry brush, and then the dentin surface was rubbed with 20 μL of 0.01 M K2HPO4 solution for 20 s. After the dentin surface was rinsed with deionized water for 20 s, excess water was removed with a small brush. This operation was named Nano-ACuP pretreatment.
+        explanation: 'Methods: the phosphate step and rinse.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the H-Cu group, Nano-ACuP pretreatment was performed with the concentrations of the pretreatment agents increased to 0.15 M CuSO4 solution and 0.1 M K2HPO4 solution.
+        explanation: 'Methods: the high concentrations.'
+  - name: Amorphous copper phosphate nanoparticles
+    role: OTHER
+    description: 'The product formed in situ: amorphous copper phosphate nanoparticles of 5-10 nm, aggregated into clusters, deposited on collagen fibres and in dentin tubules; more at the higher concentration. OTHER: the active deposit. Unbound; ChEBI searches for copper phosphate found no term (2026-12-18).'
+    chemical:
+      preferred_term: amorphous copper phosphate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Low-temperature transmission electron microscopy images showed that copper phosphate existed as nanoparticles (sizes of 5-10 nm) aggregated into clusters (Fig. 1D). SAED profiles indicated that the nanoparticles were amorphous.
+        explanation: 'Results: size, clustering and amorphous state.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SEM images of the demineralized dentin surfaces showed that nanoparticles were deposited on surface collagen fibers and dentin tubules in the H-Cu and L-Cu groups.
+        explanation: 'Results: where the particles deposit.'
+clinical_uses:
+  - name: Pretreatment of etched dentin before adhesive bonding
+    use_context: ADHESIVE
+    description: Applied after etching and rinsing, before the adhesive, in moist (conventional) or air-dried dentin; tested in vitro only, with Single Bond 2 and Single Bond Universal. The authors say the procedure needs simplifying and in vivo study before clinical use.
+    anatomical_site:
+      preferred_term: acid-etched dentin
+      term:
+        id: UBERON:0001751
+        label: dentine
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the Control group, the dentin surface was first etched and rinsed
+        explanation: 'Methods: the dentin is etched and rinsed first (stated for the control; the pretreatment groups follow it).'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In conventional mode, after acid etching and rinsing, the dentin surface was kept moist by removing excess water with a small brush.
+        explanation: 'Methods: moist (conventional) mode.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In dry mode, after etching and rinsing, the dentin surface was kept dry by gently blowing on it with an air gun for 5 s.
+        explanation: 'Methods: dry mode.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Microtensile bond strength (μTBS, n = 10) of dentin bonding with Single Bond 2 (i) and Single Bond Universal (ii) at different aging times.
+        explanation: 'Fig. 4 caption: the two adhesives.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The operational complexity of the pretreatment process also requires further optimization, and in vivo studies are needed to validate the safety and efficacy of this approach.
+        explanation: 'Discussion, limitations: needs simplifying and in vivo study.'
+properties:
+  - name: Microtensile bond strength to dentin, 1 day and 1 year
+    property_type: BOND_STRENGTH
+    test_method: Microtensile, microstretch tester
+    conditions: In vitro, etched dentin bonded with Single Bond 2 or Single Bond Universal in moist or air-dried mode, 10 per group, 1 day and 1 year of water ageing.
+    description: Higher than the untreated control at both concentrations with either adhesive. After 1 year of water ageing the control lost more than 25% and the pretreated groups about 10%. On air-dried dentin the pretreated groups still bonded strongly, while the controls bonded poorly or not at all. Values are given only in a figure.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: With the application of Single Bond 2 adhesive or SBU adhesive, the ... μ-TBS of the L-Cu and H-Cu groups was significantly higher than that of the control group. After 1 year of water aging, the μ-TBS of the control group decreased by more than 25%, while that of the L-Cu and H-Cu ... groups decreased by only 10%.
+        explanation: 'Results: bond strength and its loss after 1 year.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the dry mode, the SB2 control group failed to form an effective bond, and the SBU control group had poor bonding results. The dry mode resulted in significantly stronger bonds for the L-Cu and H-Cu groups, regardless of whether SB2 or SBU was used.
+        explanation: 'Results: dry mode.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Microtensile bond strength (μTBS, n = 10) of dentin bonding with Single Bond 2 (i) and Single Bond Universal (ii) at different aging times.
+        explanation: 'Fig. 4 caption: n and adhesives; values only in the figure.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The microtensile bond strength (μ-TBS) was determined using a microstretch tester (BISCO, Schaumburg, IL, USA).
+        explanation: 'Methods: test instrument.'
+  - name: Nanoleakage
+    property_type: OTHER
+    test_method: Silver staining, semi-quantitative
+    description: 'Reduced after pretreatment at 1 day; after 12 months it rose in every group, less in the pretreated ones. OTHER: PropertyTypeEnum has no value for nanoleakage.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After pretreatment with Nano-ACuP for 1 day, the nano-leakage rate was significantly reduced. After 12 months of water aging, the nano-leakage rate increased in all groups, although the increase was smaller in the Nano-ACuP pretreatment groups than in the control group
+        explanation: 'Results: nanoleakage.'
+  - name: Adhesive infiltration of the hybrid layer
+    property_type: OTHER
+    test_method: Nile red dye and confocal microscopy
+    description: 'Stronger, more uniform dye signal and deeper resin tags in the pretreated groups. OTHER: PropertyTypeEnum has no value for infiltration.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the conventional mode, the fluorescence of Nile red was significantly stronger and more uniform in the L-Cu and H-Cu groups than in the control group (Fig. 3B, C). Infiltration of both the resin tags and binder was deeper in the pretreatment groups than in the control group.
+        explanation: 'Results: dye infiltration.'
+  - name: Collagen protection and enzyme inhibition
+    property_type: OTHER
+    value: 11.0 ± 2.4 (H-Cu), 13.2 ± 2.8 (L-Cu), 15.8 ± 3.2 (control)
+    unit: μg/mL hydroxyproline released
+    test_method: In situ zymography; hydroxyproline release after collagenase challenge
+    description: 'Gelatinase activity in the hybrid layer was significantly inhibited, and less collagen was degraded. OTHER: PropertyTypeEnum has no value for enzyme inhibition.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CLSM images and semi-quantitative fluorescence measurements showed that pretreatment with Nano-ACuP significantly inhibited the ... activity of gelatinase
+        explanation: 'Results: gelatinase inhibition (the sentence is split by a figure).'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hydroxyproline release assay showed that the H-Cu group exhibited significantly lower hydroxyproline release (11.0 ± 2.4 μg/mL) compared to the control group (15.8 ± 3.2 μg/mL, P = 0.003), while the L-Cu group showed a moderate reduction (13.2 ± 2.8 μg/mL, P = 0.048)
+        explanation: 'Results: hydroxyproline release, mean ± SD.'
+  - name: Antibacterial activity
+    property_type: ANTIBACTERIAL_ACTIVITY
+    test_method: Direct contact and agar diffusion tests; live/dead staining in infected dentin
+    description: Antibacterial, more so at the higher concentration; there were no dead bacteria in the control dentin.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Using direct contact and agar diffusion tests, we confirmed that Nano-ACuP had an antibacterial effect, which positively correlated with the concentration of the pretreatment agent
+        explanation: 'Discussion: antibacterial effect by concentration.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: there were no dead bacteria in the control group ... A stronger antibacterial effect was observed in the H-Cu group than in the L-Cu group
+        explanation: 'Results: live/dead in dentin.'
+  - name: Cytotoxicity
+    property_type: BIOCOMPATIBILITY
+    test_method: CCK-8 assay, L929 fibroblasts
+    description: No acute cytotoxicity under the conditions tested; the authors call this preliminary, not a full biosafety validation.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The CCK-8 assay confirmed that Nano-ACuP did not induce acute cytotoxicity in L929 fibroblasts under the tested conditions. However, this preliminary ... assessment does not constitute comprehensive biosafety validation.
+        explanation: 'Discussion: cytotoxicity, and its limits.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Long-term cytocompatibility, pulp response, and in vivo safety studies are necessary before clinical translation.
+        explanation: 'Discussion: what is still untested.'
+  - name: Water absorption and stiffness of the demineralized dentin matrix
+    property_type: OTHER
+    test_method: Water absorption of dentin powder; nanoindentation
+    description: 'The pretreated matrix absorbed less water than the control, and the Young''s modulus of the H-Cu group was significantly higher. OTHER: properties of the treated dentin, not of a set material.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water absorption was highest in the control group, followed by the L-Cu and H-Cu groups
+        explanation: 'Results: water absorption.'
+      - reference: DOI:10.1016/j.dental.2026.07.014
+        reference_title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The nanoindentation test showed that the Young's modulus of the H-Cu group was significantly higher than that of the control group (Fig. 2H).
+        explanation: 'Results: nanoindentation.'
+discussions:
+  - discussion_id: ohd-term-dentin-bonding-pretreatment
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: OHD has no term for a dental adhesive, nor for a pretreatment applied as a step of adhesive bonding (see the CURATION_TODO on Universal adhesive). When a dental adhesive term is proposed, consider a child for dentin bonding pretreatment agents, under which this record would sit. Its parent here is dental restoration material (OHD:0000000), the curator's choice.
+    rationale: docs/DOMAIN.md, Identity, asks a minted record to carry a CURATION_TODO proposing its term. The grain proposed is the pretreatment class, not this formulation.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+  - discussion_id: in-vitro-only-copper-phosphate-pretreatment
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study (DOI:10.1016/j.dental.2026.07.014). Long-term cytocompatibility, pulp response and in vivo safety are untested, and the bond strength values are in a figure only.
+    rationale: The authors list these as needed before clinical translation.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One study, DOI:10.1016/j.dental.2026.07.014, at two concentrations (L-Cu and H-Cu). In scope as a bonding agent: the pretreatment is applied as a step of the adhesive bonding procedure. Category is ADHESIVE. Purpose is RESTORATIVE because the copper phosphate deposit stays in the hybrid layer of a resin composite restoration (AUXILIARY is for materials that do not become part of the restoration); restorative_class COMPOSITE names that restoration, since none of the four classes names a pretreatment (issue #56). Parent is dental restoration material (OHD:0000000), the curator''s choice, as for Universal adhesive. No setting mechanism: the nanoparticles precipitate; nothing sets. No regulatory status: experimental. The untreated Single Bond Universal control is also recorded on Universal adhesive. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:56:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:12:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to description.
+  - timestamp: '2026-12-18T22:12:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to description.
+  - timestamp: '2026-12-18T22:12:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to description.
+  - timestamp: '2026-12-18T22:12:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[0].
+  - timestamp: '2026-12-18T22:12:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[0].
+  - timestamp: '2026-12-18T22:12:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[1].
+  - timestamp: '2026-12-18T22:12:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[1].
+  - timestamp: '2026-12-18T22:12:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[2].
+  - timestamp: '2026-12-18T22:12:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to composition[2].
+  - timestamp: '2026-12-18T22:12:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:12:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:12:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:12:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:12:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:12:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[0].
+  - timestamp: '2026-12-18T22:12:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[0].
+  - timestamp: '2026-12-18T22:12:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[0].
+  - timestamp: '2026-12-18T22:13:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[0].
+  - timestamp: '2026-12-18T22:13:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[0].
+  - timestamp: '2026-12-18T22:13:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[1].
+  - timestamp: '2026-12-18T22:13:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[2].
+  - timestamp: '2026-12-18T22:13:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[3].
+  - timestamp: '2026-12-18T22:13:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[3].
+  - timestamp: '2026-12-18T22:13:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[4].
+  - timestamp: '2026-12-18T22:13:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[4].
+  - timestamp: '2026-12-18T22:13:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[5].
+  - timestamp: '2026-12-18T22:13:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[5].
+  - timestamp: '2026-12-18T22:13:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[6].
+  - timestamp: '2026-12-18T22:13:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.014 to properties[6].
+  - timestamp: '2026-12-18T22:13:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote description, parent, synonyms, composition (the two solutions and the nanoparticles they form), one clinical use, seven properties (bond strength, nanoleakage, infiltration, enzyme inhibition, antibacterial activity, cytotoxicity, treated dentin), two discussions and notes from DOI:10.1016/j.dental.2026.07.014 (local full text); set status PROPOSED.'
+  - timestamp: '2026-12-18T22:57:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.07.014 to stay within the 10% fair-use cap for signed excerpts: removed the two-way ANOVA statistics quote from bond strength (the ageing periods are in the results quote) and shortened the live/dead staining quote under antibacterial activity.'
