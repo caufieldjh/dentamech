@@ -221,7 +221,7 @@ clinical_performance:
     follow_up_years: 5
     population: Systematic review and meta-analysis of 64 clinical studies of tooth-supported single crowns (3,509 metal-ceramic and 8,051 all-ceramic), mean follow-up of at least 3 years
     comparator: Monolithic lithium disilicate crowns; metal-ceramic crowns (97.1%)
-    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, 94.3% for glass-infiltrated alumina and 90.4% for feldspathic/silica-based ceramic. All but monolithic lithium disilicate were significantly lower than monolithic lithium disilicate. 
+    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, 94.3% for glass-infiltrated alumina and 90.4% for feldspathic/silica-based ceramic. All but monolithic lithium disilicate were significantly lower than monolithic lithium disilicate.
     evidence:
       - reference: PMID:41489982
         reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
@@ -368,4 +368,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: notes now say the setting mechanisms follow the child records, without claiming an unquoted source."
+  - timestamp: '2026-12-19T18:02:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: removed a trailing space."
 updated_date: '2026-12-19'
