@@ -151,7 +151,7 @@ properties:
     unit: MPa
     test_method: Shear bond test of a resin cement (DuoLink Universal) after 24 h, with or without silane, zirconia primer and a universal bonding agent (All-Bond Universal)
     conditions: In vitro; discs shaped with a light curing unit and post-cured, not cured within the printer; sandblasted with 25 µm alumina
-    description: A bonding agent raised the bond strength of Rodin Sculpture 1.0 from about 23 MPa to about 35 to 38 MPa; the paper does not say which value belongs to which primer condition, so none is recorded in `value`. Silane or zirconia primer alone increased adhesive failures on this resin. The authors recommend a bonding agent and a silane primer.
+    description: A bonding agent raised the bond strength of Rodin Sculpture 1.0 from about 23 MPa to about 35 to 38 MPa; the quoted sentence pairs the values (22.93 to 38.12, 23.16 to 35.08) but does not name the two conditions, so none is recorded in `value`. Silane or zirconia primer alone increased adhesive failures on this resin. The authors recommend a bonding agent and a silane primer.
     evidence:
       - reference: DOI:10.3390/polym16131838
         reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
@@ -381,4 +381,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review notes on PR #131: added a quote from the methods for the 14 x 1 mm disc size, ball-on-ring test and n = 20 of the flexural strength row."
+  - timestamp: '2026-12-19T19:14:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: the bond strength description now says the quote pairs the values but does not name the two conditions."
 updated_date: '2026-12-19'
