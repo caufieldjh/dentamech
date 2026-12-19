@@ -98,21 +98,36 @@ clinical_uses:
         evidence_source: OTHER
         snippet: "Feldspathic and leucite-reinforced ceramics excel in anterior aesthetics for veneers, inlays, and onlays due to their translucency, though they exhibit lower strength."
         explanation: "Veneers, inlays and onlays for the weaker, more translucent subtypes."
-  - name: Inlays and onlays
+  - name: Inlays
     use_context: INDIRECT_RESTORATION
     procedure:
       preferred_term: ceramic inlay
       term:
         id: OHD:0000094
         label: ceramic inlay restoration procedure
-    description: Single-tooth inlays and onlays. OHD:0000095 (ceramic onlay restoration procedure) covers onlays.
+    description: Single-tooth inlays.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
         supports: SUPPORT
         evidence_source: OTHER
         snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
-        explanation: "Inlays, onlays and crowns, single-tooth only in the posterior arch."
+        explanation: "Inlays among the single-tooth restorations, posterior arch."
+  - name: Onlays
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic onlay
+      term:
+        id: OHD:0000095
+        label: ceramic onlay restoration procedure
+    description: Single-tooth onlays.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
+        explanation: "Onlays among the single-tooth restorations, posterior arch."
   - name: Single crowns
     use_context: INDIRECT_RESTORATION
     procedure:
@@ -330,4 +345,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Addressed review of PR #130: removed two clauses in the crystalline phase description that no quote supported (leucite in feldspathic ceramics; the glass-infiltrated core materials).'
+  - timestamp: '2026-12-19T17:41:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: split the inlay and onlay use into two clinical uses, so the onlay procedure term OHD:0000095 is bound rather than only named."
 updated_date: '2026-12-19'
