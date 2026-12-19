@@ -14,6 +14,12 @@ excerpts:
     source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
     validator_version: 0.10.0
     verified_at: '2026-12-19'
+- text: Forty disc specimens (20 each for URG and CG) measuring 14 × 1 mm underwent testing to determine their BFS using the ball-on-ring test method.
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
 - text: In contrast, the CG's lower BFS was linked to porosity and filler particle settling during printing.
   verification:
     method: local_full_text

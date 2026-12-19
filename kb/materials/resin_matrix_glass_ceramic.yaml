@@ -258,6 +258,12 @@ properties:
         reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
         supports: SUPPORT
         evidence_source: IN_VITRO
+        snippet: Forty disc specimens (20 each for URG and CG) measuring 14 × 1 mm underwent testing to determine their BFS using the ball-on-ring test method.
+        explanation: Disc size, test method and number of specimens per group.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
         snippet: In contrast, the CG's lower BFS was linked to porosity and filler particle settling during printing.
         explanation: The authors' explanation of the lower strength.
       - reference: DOI:10.1055/s-0045-1813750
@@ -369,4 +375,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review notes on PR #131: removed two Rodin-branded 510(k) numbers from the regulatory notes; they had no cited source and are not this material."
+  - timestamp: '2026-12-19T19:13:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: added a quote from the methods for the 14 x 1 mm disc size, ball-on-ring test and n = 20 of the flexural strength row."
 updated_date: '2026-12-19'
