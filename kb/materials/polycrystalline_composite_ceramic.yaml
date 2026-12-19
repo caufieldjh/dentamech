@@ -45,7 +45,6 @@ composition:
         id: CHEBI:30187
         label: aluminium oxide
     description: The matrix of ZTA and the dispersed phase of ATZ. Experimental ZTA composites have held 70% or 80% alumina; one ATZ product holds 20%.
-    proportion: 20-80%
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
@@ -79,7 +78,6 @@ composition:
         id: CHEBI:747200
         label: zirconium dioxide
     description: Tetragonal zirconia, the dispersed phase of ZTA and the matrix of ATZ. Experimental ZTA composites have held 20% or 30% zirconia; one ATZ product holds 76%.
-    proportion: 20-76%
     evidence:
       - reference: PMID:38598918
         reference_title: "Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems."
@@ -106,7 +104,7 @@ composition:
 clinical_uses:
   - name: Implant abutments
     use_context: IMPLANT
-    description: An ATZ of tetragonal zirconia co-doped with yttria and niobium has been used for abutments of implant-supported prostheses for about a decade.
+    description: An ATZ of tetragonal zirconia co-doped with yttria and niobium has been used for abutments of implant-supported prostheses for about a decade. Its reported survival is recorded on Alumina toughened zirconia ceramic (OHD:0001046).
     evidence:
       - reference: DOI:10.3390/ma16247541
         reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
@@ -193,21 +191,6 @@ properties:
         evidence_source: IN_VITRO
         snippet: "The highest characteristic stress was recorded for 3YSB-E, followed by intermediate values between ZTA and Zpex, and the lowest for alumina."
         explanation: "Strength ranking."
-clinical_performance:
-  - name: ATZ implant abutments, survival
-    measure_type: SURVIVAL_RATE
-    value: '97'
-    unit: '%'
-    follow_up_years: 7
-    population: Implant-supported prostheses with abutments of yttria- and niobium-co-doped ATZ; the number of abutments is not given in the citing review
-    description: Reported secondhand through a narrative review, for up to 7 years of follow-up. The same figure is on Alumina toughened zirconia ceramic.
-    evidence:
-      - reference: DOI:10.3390/ma16247541
-        reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
-        supports: SUPPORT
-        evidence_source: OTHER
-        snippet: "an ATZ composed of tetragonal zirconia co-doped with yttria and niobium ... was introduced in dentistry almost a decade ago for the manufacture of abutments for implant-supported prostheses and has demonstrated a high probability of survival (97%) in up to 7 years of follow-up"
-        explanation: "Survival of ATZ abutments."
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -223,7 +206,7 @@ regulatory_status:
       - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
         use_context: INDIRECT_RESTORATION
     source_url: https://www.ecfr.gov/current/title-21/section-872.6660
-    notes: No regulation names zirconia-alumina composites. This is the material-level device type for dental ceramics (docs/regulatory.md), under which zirconia blanks clear. Paragraph (b) assigns Class II with no 510(k) exemption. No cleared ZTA or ATZ restorative product was looked up, and ATZ implants and abutments may fall under implant regulations, which were not checked.
+    notes: No regulation names zirconia-alumina composites. This is the material-level device type for dental ceramics (docs/regulatory.md), under which zirconia blanks clear. Paragraph (b) assigns Class II with no 510(k) exemption. No cleared ZTA or ATZ restorative product was looked up, and ATZ implants and abutments would fall under implant device types (docs/regulatory.md lists 872.3640, endosseous dental implant) rather than this one; no ATZ implant or abutment product was checked. CLEARED here describes the device type, as on the parent record.
     evidence:
       - reference: CFR:872.6660
         reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -268,5 +251,5 @@ curation_history:
     llm_assisted: true
     model: claude-opus-5-5
     action: EDIT
-    description: Curated the stub at the level of the class. Added description evidence, synonyms, composition (alumina, zirconia, yttria), clinical uses (ATZ abutments and implants, experimental ZTA frameworks), properties (aging resistance, opacity, strength relative to zirconia), ATZ abutment survival, the FDA device type, standards and a KNOWLEDGE_GAP. Status DRAFT to PROPOSED.
+    description: Curated the stub at the level of the class. Added description evidence, synonyms, composition (alumina, zirconia, yttria), clinical uses (ATZ abutments and implants, experimental ZTA frameworks), properties (aging resistance, opacity, strength relative to zirconia), the FDA device type, standards and a KNOWLEDGE_GAP. Status DRAFT to PROPOSED.
 updated_date: '2026-12-19'

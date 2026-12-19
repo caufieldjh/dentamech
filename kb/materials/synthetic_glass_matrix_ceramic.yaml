@@ -1,19 +1,19 @@
 id: OHD:0001052
 name: Synthetic glass matrix ceramic
-description: A glass matrix ceramic dental restoration material in which crystals are grown in a manufactured aluminosilicate glass by controlled heat treatment, rather than made from natural feldspar. The crystals, leucite, lithium disilicate or fluorapatite (and, in zirconia-reinforced lithium silicate, a zirconia-doped glass), are dispersed in a translucent glass and stop cracks from spreading. Synthetic glass ceramics are used for adhesively bonded inlays, onlays, veneers and crowns, and lithium disilicate extends them to posterior crowns and short bridges.
+description: A glass matrix ceramic dental restoration material, one of the three glass-matrix subgroups alongside feldspathic and glass-infiltrated ceramics. Its members are lithium disilicate, leucite-reinforced and fluorapatite-based glass ceramics and zirconia-reinforced lithium silicate. Its microstructure is crystals dispersed in a translucent glass, which strengthen it and stop cracks from spreading. Synthetic glass ceramics are valued for chemical stability, biocompatibility, translucency and strength, and are used for bonded inlays, onlays, veneers and crowns, with lithium disilicate extending to posterior crowns and short-span bridges.
 description_evidence:
   - reference: DOI:10.3390/ma18102235
     reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
     supports: SUPPORT
     evidence_source: OTHER
-    snippet: "Synthetic aluminosilicate glasses are also manufactured for dental ceramics"
-    explanation: "Manufactured, not natural, aluminosilicate glass."
+    snippet: "These ceramics are divided into three subgroups: glass-infiltrated, synthetic, and feldspathic ceramics"
+    explanation: "Synthetic ceramics as one of three glass-matrix subgroups."
   - reference: DOI:10.3390/ma18102235
     reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
     supports: SUPPORT
     evidence_source: OTHER
-    snippet: "Secondary heat treatment can nucleate and grow crystals within the glass matrix, providing additional strength and toughness."
-    explanation: "Crystals grown in the glass by heat treatment."
+    snippet: "Examples include lithium disilicate, leucite-reinforced, fluorapatite-based ceramics, and zirconia-reinforced lithium silicate."
+    explanation: "The members of the subgroup."
   - reference: DOI:10.3390/ma18102235
     reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
     supports: SUPPORT
@@ -24,8 +24,8 @@ description_evidence:
     reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
     supports: SUPPORT
     evidence_source: OTHER
-    snippet: "Examples include lithium disilicate, leucite-reinforced, fluorapatite-based ceramics, and zirconia-reinforced lithium silicate."
-    explanation: "The members of the subgroup."
+    snippet: "Synthetic ceramics are popular due to their chemical stability, biocompatibility, translucency, and mechanical strength, making them ideal for non-retentive bonded restorations"
+    explanation: "Why they are used, and for bonded restorations."
 record_term:
   id: OHD:0001052
   label: synthetic glass matrix ceramic dental restoration material
@@ -177,9 +177,8 @@ clinical_uses:
 properties:
   - name: Flexural strength across subtypes
     property_type: FLEXURAL_STRENGTH
-    value: 90-407
     unit: MPa
-    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa and lithium disilicate about 407 MPa, the highest among silicate ceramics. Measured values are on the child records.
+    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa after crystallization (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
@@ -191,13 +190,13 @@ properties:
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
         supports: SUPPORT
         evidence_source: OTHER
-        snippet: "Its flexural strength of 160 MPa is due to its crystalline composition"
+        snippet: "Leucite-based ceramic is a type of dental material with a heterogeneous glass ceramic state. ... Its flexural strength of 160 MPa is due to its crystalline composition"
         explanation: "Leucite-based."
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
         supports: SUPPORT
         evidence_source: OTHER
-        snippet: "lithium silicate ceramics having the highest strength among all silicate ceramics, with a flexural strength of around 407 MPa"
+        snippet: "Lithium disilicate crystals have a platelet-like microstructure ... with lithium silicate ceramics having the highest strength among all silicate ceramics, with a flexural strength of around 407 MPa"
         explanation: "Lithium disilicate, the high end."
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
@@ -234,12 +233,11 @@ properties:
 clinical_performance:
   - name: Tooth-supported single crowns, five-year survival by synthetic subtype
     measure_type: SURVIVAL_RATE
-    value: 95.7-98.5
     unit: '%'
     follow_up_years: 5
     population: Systematic review and meta-analysis of 64 clinical studies of tooth-supported single crowns (3,509 metal-ceramic and 8,051 all-ceramic), mean follow-up of at least 3 years
     comparator: Monolithic lithium disilicate crowns; metal-ceramic crowns (97.1%)
-    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic and 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, the latter significantly lower. The value is a range across subtypes, not one estimate.
+    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic and 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, the latter significantly lower. 
     evidence:
       - reference: PMID:41489982
         reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
@@ -261,7 +259,6 @@ clinical_performance:
         explanation: "Population."
   - name: Laminate veneers, pooled survival by synthetic subtype
     measure_type: SURVIVAL_RATE
-    value: 93.70-96.81
     unit: '%'
     follow_up_years: 10.4
     population: Systematic review and meta-analysis of 29 clinical studies of anterior and premolar ceramic laminate veneers, follow-up of at least 1 year
@@ -337,7 +334,7 @@ discussions:
     kind: KNOWLEDGE_GAP
     status: OPEN
     prompt: 'Not sourced yet at the level of the subgroup: sodium oxide as a constituent (named in OHD''s definition), adverse effects (antagonist wear, fracture and chipping), measured properties with named tests, and mappings to MeSH or NCIt. Most quotes come from one narrative review (DOI:10.3390/ma18102235). Zirconia-reinforced lithium silicate has no OHD term; that question is open on Lithia based synthetic glass matrix ceramic (OHD:0001054).'
-notes: 'Reported at the level of the subgroup, per DOMAIN.md. Detail belongs to the children: Leucite based (OHD:0001053), Lithia based (OHD:0001054) and Fluorapatite based (OHD:0001055) synthetic glass matrix ceramic, which also list the products. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (heat pressing of ingots, milling of blocks, firing of powders) follow the child records.'
+notes: 'Reported at the level of the subgroup, per DOMAIN.md. Detail belongs to the children: Leucite based (OHD:0001053), Lithia based (OHD:0001054) and Fluorapatite based (OHD:0001055) synthetic glass matrix ceramic, which also list the products. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (heat pressing of ingots, milling of blocks, firing of powders) follow the child records. DOI:10.3390/ma18102235 summarizes two classifications: Gracis et al., whose synthetic subgroup this record is, and McLaren and Giordano. The quotes on the aluminosilicate glass, potassium oxide, lithium oxide and the three crystal types come from its account of the second scheme (glass-based systems, with or without a crystalline phase); they describe the glass and crystals of these materials, not the definition of the subgroup.'
 creation_date: '2026-09-04'
 status: PROPOSED
 curation_history:
