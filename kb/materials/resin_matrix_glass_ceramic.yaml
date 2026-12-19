@@ -1,14 +1,361 @@
 id: OHD:0001049
 name: Resin matrix glass ceramic
-description: A resin matrix ceramic dental restoration material that contains either lithium disilicate or leucite-reinforced glass ceramic filler, typically to improve esthetics, strength, and wear resistance.
+description: A resin matrix ceramic whose filler is a glass ceramic. OHD defines the class by a lithium disilicate or leucite-reinforced glass ceramic filler. In the sources read here it appears as light-cured resins for 3D printing. Rodin Sculpture 1.0 is a commercial printing resin for permanent restorations, described as having 50% lithium disilicate fillers. An experimental BisGMA/TEGDMA resin was printed with 35 wt% leucite glass-ceramic particles. The evidence is in vitro only, and no clinical study was found.
+description_evidence:
+  - reference: DOI:10.1186/s13326-026-00352-x
+    reference_title: Representing dental restoration materials in the oral health and disease ontology
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: A resin matrix ceramic dental restoration material that contains either lithium disilicate or leucite-reinforced glass ceramic filler, typically to improve esthetics, strength, and wear resistance.
+    explanation: The OHD definition of this class, from Table 5 of the paper that describes the OHD dental material terms. The purpose clause ("typically to improve...") is not repeated in the description; see the discussion ohd-definition-glass-ceramic-filler.
+  - reference: DOI:10.3390/polym16131838
+    reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Rodin Sculpture 1.0 Ceramic Nanohybrid (Rodin 1.0; with 50% lithium disilicate fillers)
+    explanation: The commercial lithium disilicate-filled resin, from the materials section. The paper does not say whether the 50% is by weight or by volume.
+  - reference: DOI:10.3390/polym16131838
+    reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: This study evaluates shear bond strengths of high-filler 3D printed materials for permanent restorations with various surface treatments.
+    explanation: The intended use of these resins, permanent restorations made by 3D printing.
+  - reference: DOI:10.1055/s-0045-1813750
+    reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'This mixture was divided into two equal parts: one served as the unfilled resin group (URG), while the other part was combined with (35 wt%) of silanated fine-size leucite glass-ceramic particles'
+    explanation: The experimental leucite-filled resin and its filler fraction.
 record_term:
   id: OHD:0001049
   label: resin matrix glass ceramic dental restoration material
 category: CERAMIC
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+  - LIGHT_CURED
+composition:
+  - name: Lithium disilicate filler
+    role: FILLER
+    proportion: 50%, basis not stated (Rodin Sculpture 1.0)
+    description: Glass ceramic filler of the commercial printing resin Rodin Sculpture 1.0. The paper gives 50% without saying by weight or by volume. A research-grade printing resin from Tethon 3D is also loaded with lithium disilicate, but its filler content is not disclosed. ChEBI returned no term for lithium disilicate (searched by name), so it is unbound.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Rodin Sculpture 1.0 Ceramic Nanohybrid (Rodin 1.0; with 50% lithium disilicate fillers)
+        explanation: Filler kind and fraction, as the paper states them.
+      - reference: DOI:10.3390/polym18212748
+        reference_title: Comparative Evaluation of Hydrofluoric Acid Etchants on a 3D-Printed Lithium Disilicate-Filled Polymer Resin
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: According to the manufacturer, the material is an investigational, research-grade photopolymer loaded with lithium disilicate and intended for ceramic additive manufacturing with subsequent sintering; its filler content, particle size distribution and monomer composition are not disclosed
+        explanation: A second lithium disilicate-filled resin. It is PARTIAL because the manufacturer means it to be sintered into a ceramic; only in the unsintered state tested is it a resin matrix with a glass ceramic filler.
+  - name: Leucite glass-ceramic filler
+    role: FILLER
+    proportion: 35 wt% (experimental printed composite)
+    description: Fine, silane-coated leucite glass-ceramic particles in an experimental BisGMA/TEGDMA printing resin. X-ray diffraction confirmed tetragonal leucite. The particles settled during printing, so the authors think the effective filler fraction was lower than 35 wt%. ChEBI returned no term for leucite (searched "leucite" and "potassium aluminum silicate"), so it is unbound.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'This mixture was divided into two equal parts: one served as the unfilled resin group (URG), while the other part was combined with (35 wt%) of silanated fine-size leucite glass-ceramic particles'
+        explanation: Filler kind, silane treatment and weight fraction.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The X-ray powder diffraction analysis revealed diffraction peaks aligning with the ICDD reference codes 00–038–1423, indicating the presence of tetragonal potassium aluminum silicate (leucite, KAlSi2O6)
+        explanation: Crystal phase of the filler, measured.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the effective filler percentage was likely lower than the intended 35 wt% due to leucite particle settling
+        explanation: The authors' reading of their fractography; the effective fraction was not measured.
+  - name: Methyl methacrylate resin (Rodin Sculpture 1.0)
+    role: MATRIX
+    chemical:
+      preferred_term: methyl methacrylate resin
+    description: The resin of Rodin Sculpture 1.0, as listed in the paper's materials table along with a photoinitiator, a photoinhibitor, pigment and ceramic fillers. No proportion or monomer detail is given, and the table does not say where its compositions come from. Left unbound; "methyl methacrylate resin" does not say whether it means the monomer or a polymer.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Rodin Sculpture 1.0 Ceramic Nanohybrid ... Pac-Dent ... Methyl methacrylate resin, Photo initiator, Photo inhibitor, Pigment, Ceramic fillers
+        explanation: The row for Rodin Sculpture 1.0 in Table 1 (materials used); cells joined with an ellipsis.
+  - name: Bis-GMA (experimental leucite composite)
+    role: MATRIX
+    proportion: 50 wt% of the resin
+    chemical:
+      preferred_term: BisGMA
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    description: Base monomer of the experimental leucite-filled resin.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA (50 wt%) was heated to 60°C in a glass beaker to reduce its viscosity for easy decanting. TEGDMA (50 wt%) was mixed manually with Lucirin TPO (2 wt%)
+        explanation: Resin formulation of the experimental composite.
+  - name: Triethylene glycol dimethacrylate (experimental leucite composite)
+    role: MATRIX
+    proportion: 50 wt% of the resin
+    chemical:
+      preferred_term: TEGDMA
+    description: Diluent monomer of the experimental leucite-filled resin. Left unbound, as on the resin matrix zirconia silica ceramic record, where ChEBI returned no term by name.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA (50 wt%) was heated to 60°C in a glass beaker to reduce its viscosity for easy decanting. TEGDMA (50 wt%) was mixed manually with Lucirin TPO (2 wt%)
+        explanation: Resin formulation of the experimental composite.
+  - name: Lucirin TPO (experimental leucite composite)
+    role: INITIATOR
+    proportion: 2 wt%
+    chemical:
+      preferred_term: diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide
+    description: Photoinitiator of the experimental leucite-filled resin. Not bound to ChEBI. The search by its full name timed out twice, and searches for "trimethylbenzoyl", "trimethylbenzoyl diphenylphosphine oxide" and "TPO" returned no match.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA, TEGDMA, and diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide (Lucirin TPO), obtained from Sigma-Aldrich Co, Dorset, UK
+        explanation: The initiator and its chemical name.
+clinical_uses:
+  - name: 3D-printed permanent indirect restorations
+    use_context: INDIRECT_RESTORATION
+    description: The use Rodin Sculpture 1.0 and similar high-filler printing resins are made for. No clinical study of a lithium disilicate- or leucite-filled printed restoration was found, so no procedure term is bound.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: This study evaluates shear bond strengths of high-filler 3D printed materials for permanent restorations with various surface treatments.
+        explanation: The intended use, stated by the paper for the resins it tests.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: While marketed as suitable for permanent use, variations exist in their mechanical and biological properties, particularly in terms of filler type, size, and weight percentage.
+        explanation: Permanent use is the manufacturers' claim for high-filler printing resins in general, not a clinical finding.
+properties:
+  - name: Shear bond strength of resin cement (Rodin Sculpture 1.0)
+    property_type: BOND_STRENGTH
+    unit: MPa
+    test_method: Shear bond test of a resin cement (DuoLink Universal) after 24 h, with or without silane, zirconia primer and a universal bonding agent (All-Bond Universal)
+    conditions: In vitro; discs shaped with a light curing unit and post-cured, not cured within the printer; sandblasted with 25 µm alumina
+    description: A bonding agent raised the bond strength of Rodin Sculpture 1.0 from about 23 MPa to about 35 to 38 MPa; the quoted sentence pairs the values (22.93 to 38.12, 23.16 to 35.08) but does not name the two conditions, so none is recorded in `value`. Silane or zirconia primer alone increased adhesive failures on this resin. The authors recommend a bonding agent and a silane primer.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After the bonding agent treatment, Rodin 1.0 significantly increased its bond strength compared to the untreated samples (22.93 ± 6.57 and 23.16 ± 7.48 to 38.12 ± 5.89 and 35.08 ± 5.87, respectively)
+        explanation: The bond strengths before and after the bonding agent.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bonding values were recorded in MPa units.
+        explanation: The unit.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Rodin 1.0 exhibited increased adhesive failure with silane or zirconia primer coating, but significantly improved bond strengths with bonding agent application.
+        explanation: The effect of each surface treatment on this resin.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each material was shaped into a disc (diameter 10 mm, thickness 2 mm) using a light curing unit
+        explanation: How the specimens were made.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: First, the 3D printed materials utilized were not cured within the printer, potentially impacting their inherent properties and surface homogeneity.
+        explanation: The authors' own limitation; the specimens were not printed.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: it is recommended to utilize bonding agent and silane primer coating for achieving optimal bond strength when cementing restorations made from 3D printing resin used in this study
+        explanation: The bonding protocol the authors recommend.
+  - name: Surface roughness after alumina sandblasting (Rodin Sculpture 1.0)
+    property_type: OTHER
+    value: '481.12'
+    unit: nm
+    test_method: Optical profilometry; areal roughness Sa
+    conditions: In vitro; light-cured, post-cured discs sandblasted with 25 µm alumina; one representative surface per material
+    description: Rougher than the control composite resin (224.73 nm). The authors attribute it to the sandblasting eroding the resin between the ceramic fillers.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The representative surface topography of three materials after sandblasting treatment is shown in Figure 3. The Sa values were 224.73 nm, 481.12 nm, and 336.29 nm, respectively.
+        explanation: The Sa values, in the order the materials were listed.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three types of specimens (composite resin, Rodin 1.0, and Rodin 2.0) were analyzed using an optical profilometer
+        explanation: The order of the materials, which places 481.12 nm on Rodin 1.0.
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the 3D printed resin samples, the sandblasting eroded the resin matrix between the ceramic fillers, creating the observed deeper grooves.
+        explanation: The authors' explanation of the higher roughness.
+  - name: Surface roughness after hydrofluoric acid etching (printed lithium disilicate-filled resin)
+    property_type: OTHER
+    unit: µm
+    test_method: Non-contact optical profilometry; areal roughness Sa after 20 s of one of four commercial hydrofluoric acid gels
+    conditions: In vitro; Tethon 3D research-grade lithium disilicate-filled resin, printed and post-cured, not sintered
+    description: Every etchant roughened the surface. Mean Sa was 0.1558 µm unetched and 0.9365 µm after the 9% Ultradent gel, about six times higher; the ranking did not follow the stated acid concentration. The authors caution against applying the result to conventional lithium disilicate ceramics. Its evidence is PARTIAL because the resin is meant to be sintered.
+    evidence:
+      - reference: DOI:10.3390/polym18212748
+        reference_title: Comparative Evaluation of Hydrofluoric Acid Etchants on a 3D-Printed Lithium Disilicate-Filled Polymer Resin
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: Mean Sa values were 0.1558 ± 0.0159 µm for G5, 0.3159 ± 0.0313 µm for G1, 0.5093 ± 0.0467 µm for G2, 0.7243 ± 0.0409 µm for G3, and 0.9365 ± 0.0408 µm for G4. The 9% Ultradent etchant produced the greatest roughness, approximately six times the control value.
+        explanation: Measured roughness per group; G5 is the unetched control.
+      - reference: DOI:10.3390/polym18212748
+        reference_title: Comparative Evaluation of Hydrofluoric Acid Etchants on a 3D-Printed Lithium Disilicate-Filled Polymer Resin
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: All etchants significantly increased surface roughness. However, the ranking did not follow nominal acid concentration
+        explanation: The authors' conclusion on the etchants.
+      - reference: DOI:10.3390/polym18212748
+        reference_title: Comparative Evaluation of Hydrofluoric Acid Etchants on a 3D-Printed Lithium Disilicate-Filled Polymer Resin
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: These findings characterize surface modification of a 3D-printed lithium disilicate-filled polymer resin and should not be generalized to conventional lithium disilicate ceramics.
+        explanation: The authors' limit on the result.
+  - name: Biaxial flexural strength (experimental leucite composite)
+    property_type: FLEXURAL_STRENGTH
+    value: '91.62'
+    unit: MPa
+    test_method: Ball-on-ring test on printed discs (14 × 1 mm), n = 20
+    conditions: In vitro; SLA-printed, post-cured BisGMA/TEGDMA resin with 35 wt% leucite glass-ceramic filler
+    description: Significantly lower than the same resin printed without filler (228.83 MPa). The authors link the drop to porosity and to filler settling during printing. They still judge it within acceptable limits for dental applications.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mean BFS of the URG (228.83 MPa) was significantly higher than that of the CG (91.62 MPa).
+        explanation: Mean BFS of the unfilled and the leucite-filled groups.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Forty disc specimens (20 each for URG and CG) measuring 14 × 1 mm underwent testing to determine their BFS using the ball-on-ring test method.
+        explanation: Disc size, test method and number of specimens per group.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the CG's lower BFS was linked to porosity and filler particle settling during printing.
+        explanation: The authors' explanation of the lower strength.
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This study demonstrated that the URG exhibited significantly higher BFS compared with the CG, although both materials performed within acceptable limits for dental applications.
+        explanation: The authors' judgment that the value is acceptable.
+  - name: Weibull modulus of biaxial flexural strength (experimental leucite composite)
+    property_type: OTHER
+    value: '5.48'
+    test_method: Weibull analysis of the ball-on-ring strengths
+    conditions: In vitro; SLA-printed, post-cured BisGMA/TEGDMA resin with 35 wt% leucite glass-ceramic filler
+    description: Lower than the unfilled resin (10.26), so the filled resin's strength was less consistent.
+    evidence:
+      - reference: DOI:10.1055/s-0045-1813750
+        reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull analysis revealed a higher Weibull modulus for URG (10.26) compared with CG (5.48), indicating more consistent mechanical performance.
+        explanation: Weibull moduli of the two groups.
+regulatory_status:
+  - agency: FDA
+    status: UNKNOWN
+    regulation_number: '872.3690'
+    regulation_title: Tooth shade resin material
+    identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+    notes: No cleared product shown to belong to this class was found, so no class, product code or pathway is asserted. 21 CFR 872.3690 is recorded as the likely device type, because the sibling resin matrix zirconia silica ceramic and resin nano ceramic records rest on blocks cleared there under product code EBF, and Pac-Dent, the maker of Rodin Sculpture 1.0, holds K210412 for Pac-Dent Ceramic Nanohybrid Resin under the same code. K210412 is not attached to Rodin Sculpture 1.0, because neither openFDA nor the clearance letter names Rodin Sculpture or a lithium disilicate filler. openFDA 510(k) searches (2026-12-19) by device name ("rodin", "sculpture") found no Rodin Sculpture clearance; a search by applicant Pac-Dent found K210412. The Tethon 3D lithium disilicate-filled resin is not cleared as a restorative material, by the account of the paper that tested it.
+    evidence:
+      - reference: CFR:872.3690
+        reference_title: 21 CFR 872.3690 Tooth shade resin material
+        supports: PARTIAL
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (a) Identification. Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+        explanation: Identification paragraph (a), verbatim from cached eCFR text. PARTIAL because no product of this class is shown to be cleared under it.
+      - reference: DOI:10.3390/polym18212748
+        reference_title: Comparative Evaluation of Hydrofluoric Acid Etchants on a 3D-Printed Lithium Disilicate-Filled Polymer Resin
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: The manufacturer supplies this material for research and development use; it is not cleared as a clinical restorative material.
+        explanation: The regulatory state of one lithium disilicate-filled resin, as the paper reports it.
+      - reference: FDA_PMN:K210412
+        reference_title: Pac-Dent Ceramic Nanohybrid Resin
+        supports: PARTIAL
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K210412 Device name: Pac-Dent Ceramic Nanohybrid Resin Applicant: Pac-Dent, Inc. Product code: EBF Regulation number: 872.3690 Decision date: 2021-07-26 Decision: Substantially Equivalent'
+        explanation: A Pac-Dent ceramic nanohybrid resin cleared under 21 CFR 872.3690, product code EBF. PARTIAL because the record does not name Rodin Sculpture or its filler. Read 2026-12-19 through openFDA, which serves FDA's 510(k) database.
+products:
+  - name: Rodin Sculpture 1.0 Ceramic Nanohybrid
+    synonyms:
+      - Rodin Sculpture 1.0
+      - Rodin 1.0
+    manufacturer: Pac-Dent
+    description: 3D printing resin described as having 50% lithium disilicate fillers (DOI:10.3390/polym16131838). openFDA shows no 510(k) under the name Rodin Sculpture. Pac-Dent's K210412 (Pac-Dent Ceramic Nanohybrid Resin) may be this product but is not attached; see regulatory notes. Rodin Sculpture 2.0, with zirconia and lithium disilicate fillers, is not listed here (see notes).
 parents:
   - OHD:0001047
+notes: 'Membership. OHD defines this class by a lithium disilicate or leucite-reinforced glass ceramic filler. None of the sources read calls its material a resin matrix glass ceramic; each is placed here by its filler. Rodin Sculpture 1.0 is placed here for its lithium disilicate filler and the experimental composite of DOI:10.1055/s-0045-1813750 for its leucite glass-ceramic filler. The Tethon 3D resin of DOI:10.3390/polym18212748 is a sinterable feedstock tested before sintering, so its evidence is PARTIAL and it is not listed as a product.
+
+
+  Not used. Rodin Sculpture 2.0 is described as having zirconia and lithium disilicate fillers in the abstract of DOI:10.3390/polym16131838 and as a zirconia-infused resin in its methods; its results are not recorded here, because its filler would also fit resin matrix zirconia silica ceramic (OHD:0001050). The leucite paper suggests anterior or provisional restorations as possible uses; that is a suggestion, not a tested use, so it is not a clinical use here. VITA Enamic, a glass ceramic network infiltrated with polymer, is not placed here (see discussion ohd-definition-glass-ceramic-filler).
+
+
+  Setting. The two setting mechanisms follow the printed and light-cured specimens of the sources; `setting_mechanisms` carries no evidence. The Rodin specimens were shaped with a light curing unit and, as the authors note, not cured within the printer.
+
+
+  Sources. All quotes cited as DOI: are checked against open-access full text from PMC and signed in reference_excerpts/. DOI:10.3390/polym16131838, DOI:10.3390/polym18212748 and DOI:10.1055/s-0045-1813750 are CC BY 4.0. DOI:10.1186/s13326-026-00352-x, the OHD paper, is CC BY-NC-ND 4.0, and only its definition is quoted.'
+discussions:
+  - discussion_id: ohd-definition-glass-ceramic-filler
+    kind: CURATION_TODO
+    status: OPEN
+    attaches_to:
+      - description
+    prompt: 'Ask OHD to reconcile this definition with its parent. Resin matrix ceramic (OHD:0001047) is defined as a ceramic network infiltrated with a polymer resin, but this child is defined by a glass ceramic filler in a resin. A polymer-infiltrated glass ceramic network such as VITA Enamic fits the parent but not this child as worded. Also check the purpose clause "typically to improve esthetics, strength, and wear resistance": in the one strength study found (DOI:10.1055/s-0045-1813750), adding 35 wt% leucite lowered the biaxial flexural strength of a printed resin from 228.83 to 91.62 MPa, which the authors put down to porosity and filler settling.'
+    rationale: The parent and child definitions describe different structures, and the purpose clause has no support among the sources read.
+  - discussion_id: resin-matrix-glass-ceramic-clinical-and-regulatory
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    attaches_to:
+      - clinical_performance
+      - regulatory_status
+    prompt: 'Is any lithium disilicate- or leucite-filled resin cleared by FDA, and has one been followed clinically? No clinical study was found, and openFDA showed no clearance under the name Rodin Sculpture. Pac-Dent''s K210412, Pac-Dent Ceramic Nanohybrid Resin (EBF, 2021), may be this product, since Rodin Sculpture 1.0''s full name ends in Ceramic Nanohybrid, but neither openFDA nor the clearance letter names Rodin Sculpture or its filler. Confirm the link, for instance from the device listing or labeling, before attaching K210412 to the product. Also not sourced yet: wear, adverse effects, a measured filler content for Rodin Sculpture 1.0 with its basis (wt% or vol%), and the monomers of the methyl methacrylate resin its materials table lists.'
+    rationale: The record rests on three in vitro studies, two of them on specimens that were not made as a clinical restoration would be.
+  - discussion_id: porous-lithium-disilicate-filled-composite-placement
+    kind: CURATION_TODO
+    status: OPEN
+    attaches_to:
+      - description
+    prompt: Decide whether Porous lithium disilicate-filled resin composite (dentamech:63849a66-7e38-4221-a71a-fc9d09af4f7f), now a child of resin-based composite (OHD:0000036), belongs under this class. Its filler is lithium disilicate, which matches this definition; its source calls it a resin composite.
+    rationale: OHD's ceramic and resin-based composite branches overlap for glass-ceramic-filled resins.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -16,4 +363,28 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Resin_Matrix_Glass_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-19T18:39:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Curated from the stub to PROPOSED: description with quoted evidence (the OHD definition, Rodin Sculpture 1.0, an experimental leucite-filled printed resin), additive manufacturing and light curing, seven composition rows, one clinical use, five properties (bond strength, roughness after sandblasting and after hydrofluoric acid etching, biaxial flexural strength, Weibull modulus), FDA status UNKNOWN with 21 CFR 872.3690 as the likely device type, one product, and three discussions.'
+  - timestamp: '2026-12-19T19:13:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: removed two Rodin-branded 510(k) numbers from the regulatory notes; they had no cited source and are not this material."
+  - timestamp: '2026-12-19T19:13:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: added a quote from the methods for the 14 x 1 mm disc size, ball-on-ring test and n = 20 of the flexural strength row."
+  - timestamp: '2026-12-19T19:14:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: the bond strength description now says the quote pairs the values but does not name the two conditions."
+updated_date: '2026-12-19'

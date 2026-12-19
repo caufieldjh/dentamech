@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_matrix_glass_ceramic
+  path: kb/materials/resin_matrix_glass_ceramic.yaml
+session:
+  id: 2026-12-19T191423Z-claude-code-b540d4
+  timestamp: '2026-12-19T19:14:23Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the three non-blocking notes from the approving review of PR #131.'
+  details: Removed RODIN Titan 3D Resin (K240688) and RODIN Cement (K251775) from the regulatory notes,
+    since they had no cited source and are not this material; added a signed quote from DOI:10.1055/s-0045-1813750
+    for the 14 x 1 mm disc size, ball-on-ring test and n = 20 (bundle re-signed); reworded the bond strength
+    description to say the quote pairs its values but does not name the two conditions.
