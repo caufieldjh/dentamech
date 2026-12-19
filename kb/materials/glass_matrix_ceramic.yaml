@@ -324,4 +324,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Curated the stub at the level of the class. Added description evidence, synonyms, setting mechanisms, composition (glass phase, crystalline phase), clinical uses (veneers, inlays and onlays, crowns, veneering of frameworks), properties (glass-to-crystal trade-off, strength range, etching and bonding), clinical performance from two systematic reviews, the FDA device type, standards, a CURATION_TODO for glass-infiltrated ceramics and a KNOWLEDGE_GAP. Quotes from DOI:10.3390/ma18102235 are signed. Status DRAFT to PROPOSED.
+  - timestamp: '2026-12-19T16:46:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Addressed review of PR #130: removed two clauses in the crystalline phase description that no quote supported (leucite in feldspathic ceramics; the glass-infiltrated core materials).'
 updated_date: '2026-12-19'
