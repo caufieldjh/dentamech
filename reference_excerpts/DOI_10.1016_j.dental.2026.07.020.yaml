@@ -200,6 +200,12 @@ excerpts:
     source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: resulting in five representative groups (control, 0.1Cur, 0.1B2, 0.05Cur + 0.05B2, and 0.1Cur + 0.1B2)
+  verification:
+    method: local_full_text
+    source_sha256: ded049f99c5fde04195f2d1fbf72c9f9fb3d94a312cae65e648d1535e7ce3667
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: since these EDRs present the potential for utilization in various clinical contexts, from infiltrants and pit-and-fissure sealants to dental adhesives and coating materials.
   verification:
     method: local_full_text
