@@ -1,0 +1,202 @@
+reference_id: DOI:10.3390/ma18102235
+title: Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry
+source_char_count: 58678
+excerpts:
+- text: Adding up to 10% zirconium oxide to precursor glass has been used since 2013 to reinforce synthetic glass ceramics.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: All glass ceramic restorations will require hydrofluoric acid demineralisation prior to the application of a silane-based primer, bonding agent, and resin cement
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Considering their poor strength, leucite glass ceramics are only suggested for use in the manufacturing of anterior crowns, inlays, and onlays.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns).
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Etchable glass-based systems (including glass-based systems and glass-based systems with a crystalline phase) facilitate bonding, thereby enhancing the long-term success of prosthetic treatment. Materials with a crystalline structure, such as interpenetrating phase ceramics and polycrystalline solids, cannot be etched
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Examples include lithium disilicate, leucite-reinforced, fluorapatite-based ceramics, and zirconia-reinforced lithium silicate.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Feldspars are modified in various ways to produce glasses used in clinical dentistry. Synthetic aluminosilicate glasses are also manufactured for dental ceramics
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Feldspathic and leucite-reinforced ceramics excel in anterior aesthetics for veneers, inlays, and onlays due to their translucency, though they exhibit lower strength.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Glass ceramics are then either pressed to or built up on top of these oxide ceramic substructures to mimic the aesthetic and tribological properties of the natural dentine.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Glasses or ceramics are reinforced by incorporating a dispersed crystalline phase, which inhibits the propagation of cracks within the material.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: In comparison to Y-TZP, these composite materials claim benefits such as resistance to low-temperature deterioration, superior strength and fracture toughness, and cyclic fatigue strength exceeding twice that of Y-TZP ... while the actual performance is highly dependent on the precise composition and processing of the composite.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Leucite is formed in dental porcelain by increasing the potassium oxide component of aluminosilicate glass.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Leucite-based ceramic is a type of dental material with a heterogeneous glass ceramic state. ... Its flexural strength of 160 MPa is due to its crystalline composition
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Lithium disilicate crystals have a platelet-like microstructure ... with lithium silicate ceramics having the highest strength among all silicate ceramics, with a flexural strength of around 407 MPa
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Lithium oxide is incorporated into aluminosilicate glass to generate lithium disilicate crystals. Furthermore, it serves as a flux, lowering the melting point
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Synthetic aluminosilicate glasses are also manufactured for dental ceramics
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Synthetic ceramics are popular due to their chemical stability, biocompatibility, translucency, and mechanical strength, making them ideal for non-retentive bonded restorations
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Synthetic glass ceramics have a microstructure composed of dispersed crystals encased in a translucent glassy phase or matrix. The crystalline phase enhances mechanical qualities ... reducing fracture development and preventing crack propagation.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The difference is that various quantities of multiple crystals have either grown in the glass matrix or been inserted into it.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The materials used in the manufacturing of glass-based systems primarily consist of silicon dioxide, referred to as silica or quartz, together with different quantities of alumina (aluminium oxide, Al2O3)
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The mechanical and aesthetic properties of dental ceramics are mostly determined by the type and proportion of crystalline phase present. Increased glassy phases optimise ceramic translucency; yet they simultaneously compromise structural integrity by reducing crack propagation resistance.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The mechanical characteristics of these ceramics are influenced by intrinsic and extrinsic factors, including crystal size, number, and distribution pattern. These ceramics are influenced by factors such as humidity, cyclic loading, thermical shocks, and pH levels
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The three basic crystal types nowadays are leucite, lithium disilicate, and fluorapatite.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: 'These ceramics are divided into three subgroups: glass-infiltrated, synthetic, and feldspathic ceramics'
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: These dental ceramics are ceramic glass composites with two interpenetrating phases, with aesthetic and strength properties determined by porous core chemical composition
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: To reconstruct anterior teeth, aesthetically pleasing glass ceramics with strength values ranging from 200 to 400 MPa are frequently selected
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Zirconia-reinforced lithium silicate (ZLS) ceramics, while offering enhanced strength due to zirconia inclusion (370 MPa)
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Zirconia-toughened alumina (ZTA) and alumina-toughened zirconia (ATZ) are composite materials where the ratio of zirconia and alumina can be adjusted during manufacturing to achieve specific properties.
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: as a glass ceramic material with fluorapatite crystals for highly aesthetic qualities is suitable for veneers and glazing lithium disilicate frameworks
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: flourapatite-based glass ceramics have a lower flexural strength (90–110 MPa)
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: glass matrix ceramics must include non-metallic inorganic ceramic materials that contain a glass phase in their composition
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: the clinician should distinguish between ZTA, which has an alumina matrix with zirconia particles, and ATZ, which has a zirconia matrix with alumina particles
+  verification:
+    method: local_full_text
+    source_sha256: df86a2dc8a0b354a4fc77c94de60ec625cd80efe7371356ef6dbea98de5f9df3
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'

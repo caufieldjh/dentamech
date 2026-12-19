@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-19T181352Z-claude-code-79d044
+  timestamp: '2026-12-19T18:13:52Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed review rounds 4 and 5 on PR #130 (ceramic class stubs).'
+  details: 'Round 4 notes: removed the synonym synthetic ceramic; added PMID:33940666 (in vitro biaxial
+    flexural strength of three CAD/CAM glass ceramics, lithium disilicate strongest at up to 365.38 MPa)
+    beside the review''s 407 MPa statement on synthetic_glass_matrix_ceramic, with an ACCEPT paper-log
+    row; stripped trailing spaces. Round 5: reworded the ZTA strength ranking on polycrystalline_composite_ceramic
+    to match PMID:32561117 (intermediate together with Zpex, not ranked above it); removed the plural
+    synonym glass-matrix ceramics; split lithium disilicate short-span bridges into a clinical use binding
+    OHD:0000313.'

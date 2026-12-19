@@ -1,6 +1,31 @@
 id: OHD:0001040
 name: Polycrystalline composite ceramic
-description: A polycrystalline ceramic dental restoration material that combines different cryatalline phases to improve specific properties.
+description: A polycrystalline ceramic dental restoration material made of two crystalline phases, zirconia and alumina, with no glass phase. By the predominant phase it is zirconia-toughened alumina (ZTA, an alumina matrix with zirconia particles) or alumina-toughened zirconia (ATZ, a zirconia matrix with alumina particles), and the ratio is set during manufacture. The dispersed second phase limits the aging transformation of zirconia; ATZ is used for implant abutments and is of interest for ceramic implants, while ZTA blocks for prosthesis frameworks are experimental.
+description_evidence:
+  - reference: DOI:10.3390/ma16247541
+    reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "depending on the predominant phase, these composites are named zirconia-toughened alumina (ZTA) and alumina-toughened Zirconia (ATZ)"
+    explanation: "The two members, named by the predominant phase."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "the clinician should distinguish between ZTA, which has an alumina matrix with zirconia particles, and ATZ, which has a zirconia matrix with alumina particles"
+    explanation: "Matrix and dispersed phase of each."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Zirconia-toughened alumina (ZTA) and alumina-toughened zirconia (ATZ) are composite materials where the ratio of zirconia and alumina can be adjusted during manufacturing to achieve specific properties."
+    explanation: "The ratio is set in manufacture."
+  - reference: DOI:10.3390/ma16247541
+    reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "In general terms, polycrystalline ceramics are nonmetallic inorganic ceramic materials that do not contain a glass phase, providing a material with higher strength and fracture toughness relative to glass ceramics"
+    explanation: "No glass phase, as for the parent class."
 record_term:
   id: OHD:0001040
   label: polycrystalline composite ceramic dental restoration material
@@ -8,10 +33,215 @@ category: CERAMIC
 setting_mechanisms:
   - SINTERING
   - MILLING
+composition:
+  - name: Aluminium oxide
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: alumina
+      term:
+        id: CHEBI:30187
+        label: aluminium oxide
+    description: The matrix of ZTA and the dispersed phase of ATZ. Experimental ZTA composites have held 70% or 80% alumina; one ATZ product holds 20%.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "the clinician should distinguish between ZTA, which has an alumina matrix with zirconia particles, and ATZ, which has a zirconia matrix with alumina particles"
+        explanation: "Alumina as matrix (ZTA) or dispersed phase (ATZ)."
+      - reference: PMID:32561117
+        reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "To synthesize a zirconia toughened alumina (ZTA) composite with 70% alumina reinforced by 30% zirconia for dental applications"
+        explanation: "An experimental 70/30 ZTA."
+      - reference: PMID:38598918
+        reference_title: "Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "The ZTA composite comprised of 80% Al2O3 and 20% ZrO2 was synthesized"
+        explanation: "An experimental 80/20 ZTA."
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: "In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts"
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃"
+        explanation: "One ATZ product (Metoxit AG)."
+  - name: Zirconium dioxide
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    description: Tetragonal zirconia, the dispersed phase of ZTA and the matrix of ATZ. Experimental ZTA composites have held 20% or 30% zirconia; one ATZ product holds 76%.
+    evidence:
+      - reference: PMID:38598918
+        reference_title: "Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "XRD evaluation depicted characteristic peaks of alpha alumina and tetragonal zirconia"
+        explanation: "Tetragonal zirconia with alpha alumina in ZTA."
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: "In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts"
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃"
+        explanation: "Zirconia as the main phase of one ATZ."
+  - name: Yttrium oxide
+    role: STABILIZER
+    description: Stabilizer of the zirconia phase; 4% in one ATZ product, and one ATZ for abutments is co-doped with yttria and niobium. No ChEBI term for yttrium oxide was found; `just search-term CHEBI` for "l~yttrium oxide", "l~yttria" and "l~diyttrium", and an OLS4 ChEBI search for "yttrium oxide" and "Y2O3", all returned nothing on 2026-12-19.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: "In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts"
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "the material consists of 76% ZrO₂, 20% Al₂O₃, and 4% Y₂O₃"
+        explanation: "Yttria in one ATZ product."
+clinical_uses:
+  - name: Implant abutments
+    use_context: IMPLANT
+    description: An ATZ of tetragonal zirconia co-doped with yttria and niobium has been used for abutments of implant-supported prostheses for about a decade. Its reported survival is recorded on Alumina toughened zirconia ceramic (OHD:0001046).
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "an ATZ composed of tetragonal zirconia co-doped with yttria and niobium ... was introduced in dentistry almost a decade ago for the manufacture of abutments for implant-supported prostheses and has demonstrated a high probability of survival (97%) in up to 7 years of follow-up"
+        explanation: "ATZ abutments."
+  - name: Ceramic dental implants
+    use_context: IMPLANT
+    description: ATZ is of interest as a ceramic implant material, an alternative to titanium. The evidence is in vitro; see Alumina toughened zirconia ceramic.
+    evidence:
+      - reference: DOI:10.1186/s40729-026-00697-z
+        reference_title: "In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts"
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "the search for optimized biomaterials has spurred interest in ceramic implants as alternatives, particularly Alumina-Toughened Zirconia (ATZ) ceramics"
+        explanation: "Interest in ATZ implants."
+  - name: Fixed dental prosthesis frameworks (experimental)
+    use_context: PROSTHODONTIC
+    procedure:
+      preferred_term: fixed partial denture
+      term:
+        id: OHD:0000313
+        label: fixed partial denture restoration procedure
+    description: Experimental ZTA CAD/CAM blocks are proposed for frameworks of fixed dental prostheses; no clinical data were found for glass-free ZTA.
+    evidence:
+      - reference: PMID:38598918
+        reference_title: "Development of ZTA (80% Al(2)O(3)/20% ZrO(2)) pre-sintered blocks for milling in CAD/CAM systems."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "ZTA composite properties were unaffected by hydrothermal autoclave aging and present a promising alternative for the manufacture of infrastructures of fixed dental prostheses."
+        explanation: "Proposed framework use of experimental ZTA blocks."
+properties:
+  - name: Resistance to low-temperature degradation
+    property_type: OTHER
+    test_method: Accelerated autoclave hydrothermal aging, 20 h at 134 °C and 2.2 bar (in vitro studies)
+    description: The dispersed second phase limits the tetragonal-to-monoclinic transformation that ages zirconia. In an experimental 70/30 ZTA, crystalline content, optical and mechanical properties were stable after aging while those of two 3Y-TZP zirconias changed. Resistance to aging is also among the benefits claimed for the composites over Y-TZP, with performance depending on composition and processing.
+    evidence:
+      - reference: DOI:10.3390/ma16247541
+        reference_title: "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "In both scenarios, the addition of a disperse secondary phase has been shown to be efficient in limiting the progression of phase transformation under different laboratorial aging protocols"
+        explanation: "The second phase limits transformation in aging tests."
+      - reference: PMID:32561117
+        reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "While XRD patterns revealed the preservation of crystalline content in the ZTA composite, an increase in the monoclinic peak was observed for pure zirconias after aging."
+        explanation: "Crystalline content preserved in ZTA, not in zirconias."
+      - reference: PMID:32561117
+        reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Aging affected the optical and mechanical properties of both zirconias, while remained stable for ZTA composite and alumina."
+        explanation: "Properties stable after aging."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "In comparison to Y-TZP, these composite materials claim benefits such as resistance to low-temperature deterioration, superior strength and fracture toughness, and cyclic fatigue strength exceeding twice that of Y-TZP ... while the actual performance is highly dependent on the precise composition and processing of the composite."
+        explanation: "Claimed benefits over Y-TZP, with the caveat."
+  - name: Opacity and masking ability
+    property_type: TRANSLUCENCY
+    test_method: Reflectance, contrast ratio and translucency parameter
+    conditions: In vitro; experimental 70/30 ZTA against alumina and two 3Y-TZP zirconias
+    description: The ZTA composite was the most opaque of the four, with the highest contrast ratio and lowest translucency parameter, which gives it high masking ability.
+    evidence:
+      - reference: PMID:32561117
+        reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Significantly higher CR and lower TP values were observed for the ZTA composite, followed by alumina, 3YSB-E, and Zpex."
+        explanation: "Most opaque of the materials tested."
+  - name: Strength relative to zirconia
+    property_type: FLEXURAL_STRENGTH
+    test_method: Biaxial flexural strength, Weibull analysis
+    conditions: In vitro; experimental 70/30 ZTA against alumina and two 3Y-TZP zirconias, before and after aging
+    description: The ZTA composite's characteristic strength was intermediate, together with that of the Zpex zirconia, below the 3YSB-E zirconia and above alumina; the study does not rank ZTA against Zpex. Measured values for an 80/20 ZTA (464 MPa) are on Zirconia toughened alumina ceramic.
+    evidence:
+      - reference: PMID:32561117
+        reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "The highest characteristic stress was recorded for 3YSB-E, followed by intermediate values between ZTA and Zpex, and the lowest for alumina."
+        explanation: "Strength ranking."
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: No regulation names zirconia-alumina composites. This is the material-level device type for dental ceramics (docs/regulatory.md), under which zirconia blanks clear. Paragraph (b) assigns Class II with no 510(k) exemption. An openFDA 510(k) search by device name on 2026-12-19 ("alumina toughened zirconia", "zirconia toughened alumina", ATZ, ZTA) found no dental ZTA or ATZ clearance; its one hit, K041940, is a BIOLOX delta femoral head for hip replacement (product code LZO), not a dental device. ATZ implants and abutments would fall under implant device types (docs/regulatory.md lists 872.3640, endosseous dental implant) rather than this one; no ATZ implant or abutment product was checked. CLEARED here describes the device type, as on the parent record.
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+        explanation: Identification paragraph, quoted in full.
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (b) Classification. Class II.
+        explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+      - reference: FDA_PRODUCT_CODE:EIH
+        reference_title: Powder, Porcelain
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+        explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+standards:
+  - identifier: ISO 6872
+    title: Dentistry - Ceramic materials
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45644
+  - identifier: ISO 18675
+    title: Dentistry - Machinable ceramic blanks
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45030
 parents:
   - OHD:0001033
+discussions:
+  - discussion_id: gaps-polycrystalline-composite-ceramic
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'Not sourced yet: clinical data for glass-free ZTA restorations (the clinical ZTA literature is on glass-infiltrated In-Ceram Zirconia, a glass-matrix ceramic, and is not used here), cleared dental ZTA or ATZ products (an openFDA device-name search on 2026-12-19 found none; a search by applicant or under 872.3640 was not done), the device type of ATZ implants and abutments, adverse effects, and mappings to MeSH or NCIt. Composites of other crystalline phases, if any, were not searched.'
+notes: 'Reported at the level of the class, per DOMAIN.md. Detail belongs to Zirconia toughened alumina ceramic (OHD:0001041) and Alumina toughened zirconia ceramic (OHD:0001046). OHD cites DOI:10.3390/ma16247541 for this definition; its quotes here are ones already signed for sibling records. DOI:10.3390/ma18102235 (PMC12113582) and DOI:10.3390/ma16247541 (PMC10744432) are open access (CC BY 4.0) and DOI:10.1186/s40729-026-00697-z is quoted through signed excerpts. The experimental ZTA studies (PMID:32561117, PMID:38598918) describe glass-free sintered composites.'
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -19,4 +249,40 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Polycrystalline_Composite_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-19T16:30:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Curated the stub at the level of the class. Added description evidence, synonyms, composition (alumina, zirconia, yttria), clinical uses (ATZ abutments and implants, experimental ZTA frameworks), properties (aging resistance, opacity, strength relative to zirconia), the FDA device type, standards and a KNOWLEDGE_GAP. Status DRAFT to PROPOSED.
+  - timestamp: '2026-12-19T16:46:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Addressed review of PR #130: removed two coined synonyms that no source gives.'
+  - timestamp: '2026-12-19T17:41:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: added the quoted paragraph (a) of 21 CFR 872.6660 as evidence for the identification."
+  - timestamp: '2026-12-19T17:41:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: recorded an openFDA 510(k) device-name search for ZTA and ATZ that found no dental clearance; the regulatory status stays at the device-type level, as on the parent record."
+  - timestamp: '2026-12-19T17:49:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: re-searched ChEBI for yttrium oxide and recorded the searches; no term found."
+  - timestamp: '2026-12-19T18:08:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: reworded the strength ranking to match its quote (ZTA intermediate with Zpex, not ranked above it)."
+updated_date: '2026-12-19'

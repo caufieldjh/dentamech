@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-19T174913Z-claude-code-6acd36
+  timestamp: '2026-12-19T17:49:13Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed three automated review rounds on PR #130 (ceramic class stubs).'
+  details: 'Round 1: dropped unquoted clauses (leucite in feldspathic; glass-infiltrated core materials;
+    ''after crystallization''), removed coined composite synonyms, named a triage history on the REJECT
+    rows. Round 2 notes: quoted 21 CFR 872.6660 paragraph (a) on the composite record; recorded an openFDA
+    510(k) device-name search that found no dental ZTA/ATZ clearance (only K041940, a hip femoral head);
+    split inlay and onlay uses to bind OHD:0000095. Round 3: cut the veneering use to its quote, dropped
+    the McLaren-scheme synonym glass-based ceramic, recorded ChEBI and OLS4 re-searches for lithium and
+    yttrium oxide (none found), and reworded the setting-mechanism notes. CLEARED under 872.6660/EIH on
+    the composite record kept, as on the parent; explained on the PR.'

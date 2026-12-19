@@ -1,14 +1,395 @@
 id: OHD:0001052
 name: Synthetic glass matrix ceramic
-description: A glass matrix ceramic dental restoration material that contains synthetic materials which varies among manufacturers, but commonly includes silicon dioxide (SiO2), potassium oxide (K2O), sodium oxide (Na2O), and aluminum oxide (Al2O3).
+description: A glass matrix ceramic dental restoration material, one of the three glass-matrix subgroups alongside feldspathic and glass-infiltrated ceramics. Its members are lithium disilicate, leucite-reinforced and fluorapatite-based glass ceramics and zirconia-reinforced lithium silicate. Its microstructure is crystals dispersed in a translucent glass, which strengthen it and stop cracks from spreading. Synthetic glass ceramics are valued for chemical stability, biocompatibility, translucency and strength, and are used for bonded inlays, onlays, veneers and crowns, with lithium disilicate extending to posterior crowns and short-span bridges.
+description_evidence:
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "These ceramics are divided into three subgroups: glass-infiltrated, synthetic, and feldspathic ceramics"
+    explanation: "Synthetic ceramics as one of three glass-matrix subgroups."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Examples include lithium disilicate, leucite-reinforced, fluorapatite-based ceramics, and zirconia-reinforced lithium silicate."
+    explanation: "The members of the subgroup."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Synthetic glass ceramics have a microstructure composed of dispersed crystals encased in a translucent glassy phase or matrix. The crystalline phase enhances mechanical qualities ... reducing fracture development and preventing crack propagation."
+    explanation: "Dispersed crystals in a translucent glass stop crack growth."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Synthetic ceramics are popular due to their chemical stability, biocompatibility, translucency, and mechanical strength, making them ideal for non-retentive bonded restorations"
+    explanation: "Why they are used, and for bonded restorations."
 record_term:
   id: OHD:0001052
   label: synthetic glass matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+  - synthetic glass ceramic
+  - synthetic glass-matrix ceramic
+setting_mechanisms:
+  - HEAT_PRESSING
+  - MILLING
+  - SINTERING
+composition:
+  - name: Aluminosilicate glass
+    role: MATRIX
+    chemical:
+      preferred_term: silica
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    description: A manufactured aluminosilicate glass, mostly silica with alumina. OHD's definition also names potassium oxide and sodium oxide as common constituents; potassium oxide is sourced in the next component, sodium oxide is not sourced here.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The materials used in the manufacturing of glass-based systems primarily consist of silicon dioxide, referred to as silica or quartz, together with different quantities of alumina (aluminium oxide, Al2O3)"
+        explanation: "Silica and alumina in the glass."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Synthetic aluminosilicate glasses are also manufactured for dental ceramics"
+        explanation: "The glass is manufactured."
+  - name: Potassium oxide
+    role: OTHER
+    chemical:
+      preferred_term: potassium oxide
+      term:
+        id: CHEBI:88321
+        label: potassium oxide
+    description: Raising the potassium oxide content of the aluminosilicate glass forms leucite crystals.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Leucite is formed in dental porcelain by increasing the potassium oxide component of aluminosilicate glass."
+        explanation: "Potassium oxide gives leucite."
+  - name: Lithium oxide
+    role: OTHER
+    description: Lithium oxide added to the aluminosilicate glass forms lithium disilicate crystals and acts as a flux, lowering the melting point. No ChEBI term for lithium oxide was found; `just search-term CHEBI` for "lithium oxide", "l~lithium oxide" and "l~dilithium", and an OLS4 ChEBI search for "lithium oxide" and "Li2O", all returned nothing on 2026-12-19, while the same OLS4 search finds silicon dioxide (CHEBI:30563).
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium oxide is incorporated into aluminosilicate glass to generate lithium disilicate crystals. Furthermore, it serves as a flux, lowering the melting point"
+        explanation: "Lithium oxide gives lithium disilicate, and is a flux."
+  - name: Crystalline phase
+    role: CRYSTALLINE_PHASE
+    description: Leucite, lithium disilicate or fluorapatite crystals, each described on its own child record (OHD:0001053, OHD:0001054, OHD:0001055). Zirconia-reinforced lithium silicate adds up to 10% zirconium oxide to the precursor glass; OHD has no term for it, and the open question is on Lithia based synthetic glass matrix ceramic.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The three basic crystal types nowadays are leucite, lithium disilicate, and fluorapatite."
+        explanation: "The crystal types."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Adding up to 10% zirconium oxide to precursor glass has been used since 2013 to reinforce synthetic glass ceramics."
+        explanation: "Zirconia-reinforced lithium silicate."
+clinical_uses:
+  - name: Bonded inlays
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic inlay
+      term:
+        id: OHD:0000094
+        label: ceramic inlay restoration procedure
+    description: Non-retentive bonded inlays.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Synthetic ceramics are popular due to their chemical stability, biocompatibility, translucency, and mechanical strength, making them ideal for non-retentive bonded restorations"
+        explanation: "Bonded restorations."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
+        explanation: "Inlays among the single-tooth restorations."
+  - name: Bonded onlays
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic onlay
+      term:
+        id: OHD:0000095
+        label: ceramic onlay restoration procedure
+    description: Non-retentive bonded onlays.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Synthetic ceramics are popular due to their chemical stability, biocompatibility, translucency, and mechanical strength, making them ideal for non-retentive bonded restorations"
+        explanation: "Bonded restorations."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
+        explanation: "Onlays among the single-tooth restorations."
+  - name: Laminate veneers
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: porcelain laminate veneer
+      term:
+        id: OHD:0000046
+        label: porcelain laminate veneer restoration procedure
+    description: Leucite-reinforced and lithium disilicate glass ceramics are recommended for laminate veneers.
+    evidence:
+      - reference: PMID:38220160
+        reference_title: "Clinical performance of laminate veneers: A review of the literature."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs."
+        explanation: "Leucite-reinforced (LRG) and lithium disilicate (LDS) recommended for veneers."
+  - name: Single crowns
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic crown
+      term:
+        id: OHD:0000155
+        label: ceramic crown restoration procedure
+    anatomical_site:
+      preferred_term: tooth crown
+      term:
+        id: UBERON:0003675
+        label: tooth crown
+    description: Leucite-reinforced ceramics are limited to anterior crowns, inlays and onlays; lithium disilicate covers anterior and posterior crowns.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Considering their poor strength, leucite glass ceramics are only suggested for use in the manufacturing of anterior crowns, inlays, and onlays."
+        explanation: "Leucite subtype: anterior crowns."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics."
+        explanation: "Lithium disilicate subtype: posterior crowns."
+  - name: Short-span fixed dental prostheses (lithium disilicate)
+    use_context: PROSTHODONTIC
+    procedure:
+      preferred_term: fixed partial denture
+      term:
+        id: OHD:0000313
+        label: fixed partial denture restoration procedure
+    description: Of the synthetic glass ceramics, lithium disilicate extends to short-span bridges.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics."
+        explanation: "Lithium disilicate subtype: short-span bridges."
+  - name: Veneering and glazing of frameworks
+    use_context: PROSTHODONTIC
+    description: Fluorapatite glass ceramic veneers and glazes lithium disilicate frameworks.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "as a glass ceramic material with fluorapatite crystals for highly aesthetic qualities is suitable for veneers and glazing lithium disilicate frameworks"
+        explanation: "Fluorapatite subtype for veneering."
+properties:
+  - name: Flexural strength across subtypes
+    property_type: FLEXURAL_STRENGTH
+    unit: MPa
+    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none. One in vitro study measured lithium disilicate (IPS e.max CAD) directly, and it had the highest biaxial flexural strength of three CAD/CAM glass ceramics, up to 365.38 MPa after polishing and glazing, above zirconia-reinforced lithium silicate and leucite-reinforced ceramic.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "flourapatite-based glass ceramics have a lower flexural strength (90–110 MPa)"
+        explanation: "Fluorapatite-based, the low end."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Leucite-based ceramic is a type of dental material with a heterogeneous glass ceramic state. ... Its flexural strength of 160 MPa is due to its crystalline composition"
+        explanation: "Leucite-based."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium disilicate crystals have a platelet-like microstructure ... with lithium silicate ceramics having the highest strength among all silicate ceramics, with a flexural strength of around 407 MPa"
+        explanation: "Lithium disilicate, the high end."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Zirconia-reinforced lithium silicate (ZLS) ceramics, while offering enhanced strength due to zirconia inclusion (370 MPa)"
+        explanation: "Zirconia-reinforced lithium silicate."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Group PG3 showed a significantly higher FS (365.38 ± 52.52 MPa) than Group P3 (268.15 ± 48.34)."
+        explanation: "Measured strength of lithium disilicate (Group 3, IPS e.max CAD) after polishing and glazing."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "IPS e.max CAD showed the highest FS, which was significantly greater than that of both Celtra Duo and IPS Empress CAD."
+        explanation: "Lithium disilicate strongest of the three subtypes tested."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "zirconia-reinforced lithium silicate (Celtra Duo, Group 1), leucite-reinforced glass-ceramic (IPS Empress CAD, Group 2), and lithium disilicate ceramic (IPS e.max CAD, Group 3)"
+        explanation: "Identifies Group 3 as lithium disilicate."
+  - name: Environmental sensitivity of strength
+    property_type: OTHER
+    description: Crystal size, number and distribution set the mechanical behavior, and humidity, cyclic loading, thermal shock and pH affect it.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The mechanical characteristics of these ceramics are influenced by intrinsic and extrinsic factors, including crystal size, number, and distribution pattern. These ceramics are influenced by factors such as humidity, cyclic loading, thermical shocks, and pH levels"
+        explanation: "Intrinsic and extrinsic factors."
+  - name: Etchability and adhesive bonding
+    property_type: BOND_STRENGTH
+    description: As glass-based systems with a crystalline phase, synthetic glass ceramics are etched with hydrofluoric acid and silanized before adhesive cementation.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "All glass ceramic restorations will require hydrofluoric acid demineralisation prior to the application of a silane-based primer, bonding agent, and resin cement"
+        explanation: "Bonding protocol."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Etchable glass-based systems (including glass-based systems and glass-based systems with a crystalline phase) facilitate bonding, thereby enhancing the long-term success of prosthetic treatment. Materials with a crystalline structure, such as interpenetrating phase ceramics and polycrystalline solids, cannot be etched"
+        explanation: "Glass-based systems with a crystalline phase are etchable."
+clinical_performance:
+  - name: Tooth-supported single crowns, five-year survival by synthetic subtype
+    measure_type: SURVIVAL_RATE
+    unit: '%'
+    follow_up_years: 5
+    population: Systematic review and meta-analysis of 64 clinical studies of tooth-supported single crowns (3,509 metal-ceramic and 8,051 all-ceramic), mean follow-up of at least 3 years
+    comparator: Monolithic lithium disilicate crowns; metal-ceramic crowns (97.1%)
+    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic and 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, the latter significantly lower.
+    evidence:
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, ... 97.1% for metal-ceramic, ... 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic"
+        explanation: "Survival of the synthetic subtypes, and metal-ceramic as comparator."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "veneered leucite/lithium-disilicate reinforced glass-ceramic (P=0.021) were significantly lower than monolithic lithium-disilicate SCs."
+        explanation: "Veneered below monolithic."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs."
+        explanation: "Population."
+  - name: Laminate veneers, pooled survival by synthetic subtype
+    measure_type: SURVIVAL_RATE
+    unit: '%'
+    follow_up_years: 10.4
+    population: Systematic review and meta-analysis of 29 clinical studies of anterior and premolar ceramic laminate veneers, follow-up of at least 1 year
+    comparator: Feldspathic veneers (96.13%); no difference between materials
+    description: Pooled survival was 93.70% for leucite-reinforced and 96.81% for lithium disilicate veneers. Technical complications were 29.87% for leucite-reinforced and 6.1% for lithium disilicate veneers.
+    evidence:
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials."
+        explanation: "Survival by subtype."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years."
+        explanation: "Complication rates."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Twenty-nine studies were included."
+        explanation: "Population."
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: No regulation names synthetic glass ceramics. This is the material-level device type for dental ceramics (docs/regulatory.md); its identification names kaolin, felspar and quartz and a glass-like finish. Paragraph (b) assigns Class II with no 510(k) exemption. A cleared glass-ceramic product under EIH is on the child record Leucite based synthetic glass matrix ceramic (IPS Empress, K913372). The CFR text and product code were read from the cache on 2026-12-19.
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+        explanation: Identification paragraph, quoted in full.
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (b) Classification. Class II.
+        explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+      - reference: FDA_PRODUCT_CODE:EIH
+        reference_title: Powder, Porcelain
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+        explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k).
+standards:
+  - identifier: ISO 6872
+    title: Dentistry - Ceramic materials
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45644
+  - identifier: ISO 18675
+    title: Dentistry - Machinable ceramic blanks
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45030
 parents:
   - OHD:0001032
+discussions:
+  - discussion_id: gaps-synthetic-glass-matrix-ceramic
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'Not sourced yet at the level of the subgroup: sodium oxide as a constituent (named in OHD''s definition), adverse effects (antagonist wear, fracture and chipping), measured properties with named tests, and mappings to MeSH or NCIt. Most quotes come from one narrative review (DOI:10.3390/ma18102235). Zirconia-reinforced lithium silicate has no OHD term; that question is open on Lithia based synthetic glass matrix ceramic (OHD:0001054).'
+notes: 'Reported at the level of the subgroup, per DOMAIN.md. Detail belongs to the children: Leucite based (OHD:0001053), Lithia based (OHD:0001054) and Fluorapatite based (OHD:0001055) synthetic glass matrix ceramic, which also list the products. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (heat pressing of ingots, milling of blocks, firing of powders) follow the child records; `setting_mechanisms` carries no evidence. DOI:10.3390/ma18102235 summarizes two classifications: Gracis et al., whose synthetic subgroup this record is, and McLaren and Giordano. The quotes on the aluminosilicate glass, potassium oxide, lithium oxide and the three crystal types come from its account of the second scheme (glass-based systems, with or without a crystalline phase); they describe the glass and crystals of these materials, not the definition of the subgroup.'
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -16,4 +397,58 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Synthetic_Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-19T16:29:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Curated the stub at the level of the subgroup. Added description evidence, synonyms, setting mechanisms, composition (aluminosilicate glass, potassium oxide, lithium oxide, crystalline phase), clinical uses, properties (flexural strength across subtypes, environmental sensitivity, etching and bonding), clinical performance from two systematic reviews, the FDA device type, standards and a KNOWLEDGE_GAP. Quotes from DOI:10.3390/ma18102235 are signed. Status DRAFT to PROPOSED.
+  - timestamp: '2026-12-19T16:46:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Addressed review of PR #130: removed the unquoted "after crystallization" from the flexural strength description.'
+  - timestamp: '2026-12-19T17:41:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: split the inlay and onlay use into two clinical uses, so the onlay procedure term OHD:0000095 is bound rather than only named."
+  - timestamp: '2026-12-19T17:49:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: re-searched ChEBI for lithium oxide and recorded the searches; no term found."
+  - timestamp: '2026-12-19T17:49:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: notes now say the setting mechanisms follow the child records, without claiming an unquoted source."
+  - timestamp: '2026-12-19T18:02:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: removed the broad synonym synthetic ceramic."
+  - timestamp: '2026-12-19T18:02:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: added a measured lithium disilicate biaxial flexural strength from PMID:33940666 alongside the review's 407 MPa statement, which says lithium silicate."
+  - timestamp: '2026-12-19T18:02:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: removed a trailing space."
+  - timestamp: '2026-12-19T18:08:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: split short-span bridges into their own clinical use, binding OHD:0000313 (fixed partial denture restoration procedure)."
+updated_date: '2026-12-19'

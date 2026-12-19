@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-19T164559Z-claude-code-691ac4
+  timestamp: '2026-12-19T16:45:59Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: GENERAL
+  outcome: changed
+  summary: 'Triage for the ceramic class stubs (PR #130): ten papers read and rejected.'
+  details: 'Searched PubMed and Europe PMC for class-level sources on glass-matrix, synthetic glass-matrix
+    and polycrystalline composite ceramics. Rejected PMID:40044284, 37776023, 38729288, 39021367, 30853210,
+    36089409, 38999164, 28902238, 36688803 and 30338002: abstracts too general or subtype-specific, full
+    text closed or CC BY-NC, or not a dental material. The CC BY review DOI:10.3390/ma18102235 was chosen
+    instead.'
