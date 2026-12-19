@@ -8,55 +8,7 @@ excerpts:
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: 21.96 (8.19) a A ... 16.56 (9.72) a AB ... 11.94 (2.91) ab B
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: 22.14 (6.27) a A ... 23.97 (12.85) a A ... 15.18 (3.35) a A
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: 23.08 (11.18) a A ... 19.78 (8.77) a A ... 17.22 (1.81) a A
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: A resin composite build-up (Charisma Diamond, Heraeus Kulzer, Hanau, Germany; shade A1) approximately 4 mm in height was constructed over the bonded dentin in two increments of 2 mm each.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Accordingly, baicalein, kaempferol, and naringin (Merck KGaA, Darmstadt, Germany) were prepared at this concentration using 20% ethanol as the solvent and applied as experimental dentin primers.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: After 24 h, no significant differences were observed between the Controls and experimental groups (p > 0.05). After one year of water storage, both nanohardness and Young's modulus values decreased compared with the 24-hours period. However, no significant differences were detected among the groups after aging (p > 0.05).
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: All dentin surfaces, independent of the experimental group, were conditioned with 35% phosphoric acid ... for 15 s, followed by rinsing with water for an additional 15 s using an oil-free air/water spray. The dentin was kept visibly moist prior to the application of 15 μL of each primer (experimental or control), which was left in contact with the etched surface for 60 s. Excess material was then gently removed using absorbent paper. Subsequently, a universal adhesive (Clearfil Universal Bond Quick, Kuraray Noritake Dental Inc., Tokyo, Japan) was actively applied for 15 s, followed by air thinning for 3 s and light activation for 10 s
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Among the tested compounds, BA and NA showed the most consistent performance, maintaining dentin bonding durability and reducing bacterial viability without affecting the morphology of the adhesive-dentin interface. Within the limitations of this in vitro study,
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Antibacterial activity was evaluated using a microcosm biofilm model through colony-forming unit (CFU), confocal microscopy (live/dead), and biofilm morphology under SEM after 24 h of incubation.
   verification:
     method: local_full_text
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
@@ -68,61 +20,7 @@ excerpts:
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: BA and NA exhibited strong antibacterial effects, reducing S. mutans and total lactobacilli counts and disrupting biofilm structure, with cell death proportions comparable to CHX.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Collagen crosslinking within the hybrid layer was suggested exclusively in the BA group, as illustrated in Fig. 3. This was evidenced by the increased intensity and proper definition of the Amide III peak at 1235 cm-1, along with the appearance of a "shoulder" at 1117 cm-1, when compared with the negative Control (CONT). In contrast, the other experimental groups showed no evident peak or shoulder formation in these regions.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: 'Extracted human molars with artificially created CAD were treated with experimental primers (20 mM BA, KA, or NA) or 3 controls: commercial adhesive only (CONT), 20% ethanol (SOL), or 0.2% chlorhexidine (CHX).'
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Flavonoid-based primers, particularly those containing baicalein and naringin, demonstrated dual chemical-biological mechanism in CAD that enhanced the dentin bonding longevity with sustained antibacterial activity.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: In contrast, the CHX, PA, BA, and NA groups displayed less compact biofilm structures.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: In the SEM images of the CONT, SOL, and KA groups, the biofilm exhibited a thick and compact architecture.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: In this context, a conservative approach for managing deep carious lesions has been advocated, recommending selective removal of infected tissue while preserving affected dentin to avoid pulp exposure and more invasive treatments
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Nanohardness and elastic modulus measurements were performed exclusively in the hybrid layer using a Hysitron Custom Triboindenter (Hysitron, Minneapolis, MN, USA) equipped with a Berkovich diamond tip.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Quantitative analysis of live/dead cell ratios confirmed that the BA-based primer exhibited high percentage of dead cells (62%), followed by NA and KA.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Restoring cavities with caries-affected dentin is a challenge for restorative dentistry, which can be minimized by applying flavonoid-based primers that prevent early degradation of dentin adhesion and act as an antibacterial agent in contaminated tissue.
   verification:
     method: local_full_text
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
@@ -140,49 +38,7 @@ excerpts:
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: The BA group showed lower S. mutans viability than SOL and CONT.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The BA, CHX, and PA groups showed the lowest total lactobacilli viability. NA and KA groups exhibited intermediate values, which did not differ significantly from each other (p = 1.00).
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The concentration of 20 mM was selected based on previous studies from our research group demonstrating its superior performance in terms of bond stability and adhesive interface characteristics after one year of aging
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The evaluation of collagen crosslink formation within the hybrid layer was performed using a micro-Raman spectrophotometer
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The remaining specimens were stored under the same conditions and evaluated after 12 and 24 months
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The specimens were then stored in Hank's balanced salt solution for 1 year to simulate aging
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: The specimens were then subjected to tensile loading at a crosshead speed of 1.0 mm/min until failure occurred.
-  verification:
-    method: local_full_text
-    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: This study investigated the effects of experimental primers containing baicalein (BA), kaempferol (KA), or naringin (NA) when applied to caries-affected dentin (CAD) on the adhesion, collagen stability, and antibacterial potential.
   verification:
     method: local_full_text
     source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
