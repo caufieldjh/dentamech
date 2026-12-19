@@ -355,7 +355,7 @@ discussions:
     kind: KNOWLEDGE_GAP
     status: OPEN
     prompt: 'Not sourced yet at the level of the subgroup: sodium oxide as a constituent (named in OHD''s definition), adverse effects (antagonist wear, fracture and chipping), measured properties with named tests, and mappings to MeSH or NCIt. Most quotes come from one narrative review (DOI:10.3390/ma18102235). Zirconia-reinforced lithium silicate has no OHD term; that question is open on Lithia based synthetic glass matrix ceramic (OHD:0001054).'
-notes: 'Reported at the level of the subgroup, per DOMAIN.md. Detail belongs to the children: Leucite based (OHD:0001053), Lithia based (OHD:0001054) and Fluorapatite based (OHD:0001055) synthetic glass matrix ceramic, which also list the products. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (heat pressing of ingots, milling of blocks, firing of powders) follow the child records. DOI:10.3390/ma18102235 summarizes two classifications: Gracis et al., whose synthetic subgroup this record is, and McLaren and Giordano. The quotes on the aluminosilicate glass, potassium oxide, lithium oxide and the three crystal types come from its account of the second scheme (glass-based systems, with or without a crystalline phase); they describe the glass and crystals of these materials, not the definition of the subgroup.'
+notes: 'Reported at the level of the subgroup, per DOMAIN.md. Detail belongs to the children: Leucite based (OHD:0001053), Lithia based (OHD:0001054) and Fluorapatite based (OHD:0001055) synthetic glass matrix ceramic, which also list the products. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (heat pressing of ingots, milling of blocks, firing of powders) follow the child records; `setting_mechanisms` carries no evidence. DOI:10.3390/ma18102235 summarizes two classifications: Gracis et al., whose synthetic subgroup this record is, and McLaren and Giordano. The quotes on the aluminosilicate glass, potassium oxide, lithium oxide and the three crystal types come from its account of the second scheme (glass-based systems, with or without a crystalline phase); they describe the glass and crystals of these materials, not the definition of the subgroup.'
 creation_date: '2026-09-04'
 status: PROPOSED
 curation_history:
@@ -389,4 +389,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: re-searched ChEBI for lithium oxide and recorded the searches; no term found."
+  - timestamp: '2026-12-19T17:49:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: notes now say the setting mechanisms follow the child records, without claiming an unquoted source."
 updated_date: '2026-12-19'
