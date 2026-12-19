@@ -20,7 +20,7 @@ events:
   - clinical_uses
   - properties
   summary: New record from the Dental Materials batch of 2026-12-18.
-  details: 'Curated from DOI:10.1016/j.dental.2026.05.019, DOI:10.1016/j.dental.2026.07.012 (local full
+  details: 'Curated from DOI:10.1016/j.dental.2026.05.019 (local full
     text from a zip batch of 41 Dental Materials papers; quotes signed into reference_excerpts/). Sections
     touched: description_evidence, composition, clinical_uses, properties. Drafted by a curation sub-agent
     working on one group of papers; the coordinator re-checked every quote against pdftotext of the PDF
