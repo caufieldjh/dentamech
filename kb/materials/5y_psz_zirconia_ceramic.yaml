@@ -162,7 +162,7 @@ clinical_uses:
         explanation: Anterior three-unit FDP indication under ISO 6872.
   - name: Custom CAD/CAM abutments on titanium bases with cemented crowns (Katana UTML, in vitro)
     use_context: IMPLANT
-    description: Custom milled 5Y-PSZ (Katana UTML) abutments for a maxillary central incisor, cemented onto titanium bases (hybrid abutments), carrying 5Y-PSZ crowns, tested in vitro as uncoated controls in a study of an experimental glass coating. In step-stress fatigue most failures were in the titanium bases rather than the zirconia. No OHD procedure term was bound. The paper names this zirconia both Katana UTML and Katana Super Translucent Multi Layered.
+    description: Custom milled 5Y-PSZ (Katana UTML) abutments for a maxillary central incisor, cemented onto titanium bases (hybrid abutments), carrying 5Y-PSZ crowns, tested in vitro as uncoated controls in a study of an experimental glass coating. In step-stress fatigue most failures were in the titanium bases rather than the zirconia. No OHD procedure term was bound. The paper's product labelling is uncertain. Methods names Katana UTML, but Table 1 lists both Katana Super Translucent Multi Layered (the trade name of Katana STML, a 4Y-PSZ per PMID:30853208) and UTML. The paper calls the material 5Y-PSZ throughout, so it is kept here, under the UTML name only.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.06.009
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
@@ -202,10 +202,10 @@ clinical_uses:
         explanation: "Discussion: where the assemblies failed; the strength figures are cited background, not this study's."
       - reference: DOI:10.1016/j.dental.2026.06.009
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: IN_VITRO
         snippet: Katana Super Translucent Multi Layered, UTML, Kuraray Noritake Dental, Miyoshi, JP
-        explanation: "Table 1: the paper's other name for the product."
+        explanation: "Table 1 gives two product names in one entry: Super Translucent Multi Layered is Katana STML, a 4Y-PSZ (PMID:30853208), while UTML is the 5Y-PSZ product. The paper's labelling is uncertain; not adopted as a name for this record's product."
 properties:
   - name: Flexural strength (pooled across laboratory studies)
     property_type: FLEXURAL_STRENGTH
@@ -468,6 +468,8 @@ notes: 'Nomenclature. Several cited studies (PMID:39138093, PMID:41007221) refer
 
   Standards. ISO 6872 is included because PMID:40738693 explicitly grounds its 5Y-PSZ anterior three-unit FDP indication in ISO 6872.
 
+  Katana labelling in DOI:10.1016/j.dental.2026.06.009. The paper names its zirconia Katana UTML in Methods, but Table 1 lists it as "Katana Super Translucent Multi Layered, UTML". Super Translucent Multi Layered is the trade name of Katana STML, which PMID:30853208 identifies as 4Y-PSZ; UTML is the 5Y-PSZ product. Which product was used is uncertain. The use is kept here because the paper calls the material 5Y-PSZ throughout, and the STML name is not adopted.
+
   Evidence sources. PMID:38521694 is a narrative review and is marked OTHER. PMID:39164712 reports aging-time non-significance pooled across five zirconia grades and is marked PARTIAL. Conflicting clinical wear results (PMID:41219104 vs PMID:39138093) are both retained with REFUTE and a CONTROVERSY discussion.'
 parents:
   - OHD:0001034
@@ -558,4 +560,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added clinical_uses[3], custom CAD/CAM Katana UTML hybrid implant abutments and crowns tested in vitro as uncoated controls, from DOI:10.1016/j.dental.2026.06.009; evidence added with add-evidence.
+  - timestamp: '2026-12-19T00:10:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: no longer adopts 'Katana Super Translucent Multi Layered' (the trade name of Katana STML, a 4Y-PSZ) as a second name for the product in DOI:10.1016/j.dental.2026.06.009; the clinical use, the Table 1 evidence (now PARTIAL) and the notes say the paper's labelling is uncertain."
 updated_date: '2026-12-18'
