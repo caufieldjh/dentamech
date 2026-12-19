@@ -103,6 +103,12 @@ composition:
         evidence_source: IN_VITRO
         snippet: Before aging, Rietveld refinement of the XRD patterns showed that both Ca-TZP and 3Y-TZP were primarily composed of tetragonal ZrO₂ with a minor fraction of cubic ZrO₂.
         explanation: 'Results 3.2: phases as sintered.'
+      - reference: DOI:10.1016/j.dental.2026.07.022
+        reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No detectable monoclinic ZrO2 was observed within the detection limit of XRD.
+        explanation: 'Results 3.2: no monoclinic phase as sintered, the sentence after the Rietveld result.'
   - name: Calcium oxide
     role: STABILIZER
     description: The stabilizer, 4.4 mol% in the starting powder (HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO).
@@ -150,8 +156,8 @@ properties:
         reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: Ca-TZP sintered at 500 °C/min with a 10 min holding time was subjected to this test.
-        explanation: 'Results 3.2: the schedule of the specimens compared (the same 500 °C/min schedule as Fig. 1h).'
+        snippet: The Ca-TZP with heating rate of 500 °C/min and a holding time of 10 min exhibited satisfied mechanical and optical properties.
+        explanation: 'Conclusions: the fast-sintering schedule (500 °C/min, 10 min hold) whose mechanical properties the paper reports; Fig. 1h compares Ca-TZP fast sintered at 500 °C/min.'
       - reference: DOI:10.1016/j.dental.2026.07.022
         reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
         supports: SUPPORT
@@ -170,7 +176,7 @@ properties:
     unit: MPa·m1/2
     test_method: Single-edge V-notched beam (SEVNB), three-point bending, support span 16 mm
     conditions: In vitro; as-sintered bars 20 mm × 4 mm × 3 mm, n = 6 per group; Ca-TZP heated at 500 °C/min with a 10 min hold.
-    description: Significantly higher than the 3Y-TZP comparator, whose value is given only in a figure. After 100 h of accelerated ageing an indentation-derived toughness estimate fell modestly; the paper treats that estimate as semi-quantitative only.
+    description: Significantly higher than the 3Y-TZP comparator, whose value is given only in a figure. The 13 is stated once in the running text, without SD; see notes. After 100 h of accelerated ageing an indentation-derived toughness estimate fell modestly; the paper treats that estimate as semi-quantitative only.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.022
         reference_title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
@@ -462,7 +468,7 @@ clinical_uses:
         evidence_source: IN_VITRO
         snippet: additional studies on clinically relevant post-processing procedures, such as coloring and glazing, are still required before its practical applicability as an alternative to conventional 3Y-TZP.
         explanation: 'Discussion: what remains to be shown.'
-notes: 'One study, DOI:10.1016/j.dental.2026.07.022. The comparator is a 3Y-TZP the authors pressed and sintered from a supplied powder (HSY-3FSD-J), not a commercial dental product, so its values are recorded here only as comparisons and not on the 3Y-TZP record. Values shown only in figures (hardness, 3Y-TZP toughness) and in the supplement are not recorded. The parent is zirconia polycrystalline ceramic (OHD:0001034), the curator''s choice: OHD''s zirconia children are all yttria-stabilized.'
+notes: 'One study, DOI:10.1016/j.dental.2026.07.022. The comparator is a 3Y-TZP the authors pressed and sintered from a supplied powder (HSY-3FSD-J), not a commercial dental product, so its values are recorded here only as comparisons and not on the 3Y-TZP record. Values shown only in figures (hardness, 3Y-TZP toughness) and in the supplement are not recorded. The parent is zirconia polycrystalline ceramic (OHD:0001034), the curator''s choice: OHD''s zirconia children are all yttria-stabilized. The SEVNB toughness of 13 MPa·m½ is recorded as the paper states it, once, in the running text of Results 3.1, without SD; the abstract gives no value and the 3Y-TZP value is only in Fig. 1g. It is well above the 8.3 MPa·m½ the paper''s introduction cites for nano-grain Ca-TZP (its ref. 21), and the methods describe the notch as U-shaped with a root radius of about 0.08 mm; in the curator''s reading, not the paper''s, so blunt a notch may overestimate toughness. Treat it with caution until another study reports Ca-TZP toughness.'
 discussions:
   - discussion_id: ohd-term-calcia-stabilized-zirconia
     kind: CURATION_TODO
@@ -843,3 +849,21 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.07.022 to stay within the 10% fair-use cap for signed excerpts: the description''s opacity quote now reuses the translucency property''s quote, and the heating-rate (properties[0]) and cross-section (properties[4]) quotes were shortened.'
+  - timestamp: '2026-12-19T00:22:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: added the quote that XRD detected no monoclinic zirconia before ageing, so the zirconia composition entry's 'no detectable monoclinic phase' is supported."
+  - timestamp: '2026-12-19T00:22:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the biaxial flexural strength schedule (500 °C/min, 10 min hold) now rests on the conclusions sentence that states it, not on the sentence from the ageing test in Results 3.2."
+  - timestamp: '2026-12-19T00:22:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: checked the SEVNB toughness of 13 MPa·m½ against the paper: it is stated once, in the running text, with no SD; kept the value, noted in the property description that it is stated once without SD, and put the caveat in notes (8.3 MPa·m½ cited in the paper's introduction; 0.08 mm notch root radius, the blunt-notch reading being the curator's)."

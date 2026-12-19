@@ -62,6 +62,12 @@ excerpts:
     source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: Ca-TZP maintained a uniform microstructure without a detectable m-phase formation layer, while 3Y-TZP developed a continuous transformed layer approximately 10 μm thick
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: Ca-TZP powders (4.4 mol% CaO, HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO CO., Ltd., Osaka, Japan)
   verification:
     method: local_full_text
@@ -116,6 +122,12 @@ excerpts:
     source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: Grain size remained stable with increasing heating rate (~120 nm) and mechanical properties ... were nearly unaffected by heating rate
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: Grinding and polishing were performed for machinability tests by a trained operator using coarse diamond burs
   verification:
     method: local_full_text
@@ -135,6 +147,12 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: Interestingly, the fast-sintered Ca-TZP exhibited even higher resistance to low-temperature degradation (LTD) compared with the slow-sintered counterpart (Figure S11).
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No detectable monoclinic ZrO2 was observed within the detection limit of XRD.
   verification:
     method: local_full_text
     source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
@@ -285,18 +303,6 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: which showed close intensities and reflected a comparable osteogenic induction property.
-  verification:
-    method: local_full_text
-    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Ca-TZP maintained a uniform microstructure without a detectable m-phase formation layer, while 3Y-TZP developed a continuous transformed layer approximately 10 μm thick
-  verification:
-    method: local_full_text
-    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Grain size remained stable with increasing heating rate (~120 nm) and mechanical properties ... were nearly unaffected by heating rate
   verification:
     method: local_full_text
     source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
