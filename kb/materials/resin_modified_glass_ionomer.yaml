@@ -297,7 +297,7 @@ properties:
     unit: mg/mL
     test_method: GC/MS
     conditions: In vitro, Fuji Lining LC, a two-paste light-cured resin-modified glass ionomer liner, discs 6 mm in diameter and 1 mm thick, light cured 20 s, each in 1 mL methanol or deionized water at 37 °C in the dark for 3 days, n = 4. Methanol is a worst-case extraction, not a clinical exposure.
-    description: 'Of six liner materials tested, Fuji Lining LC released the most HEMA and the most camphorquinone (CQ) into methanol. No organic substance was detected in water. OTHER: PropertyTypeEnum has no type for leachables.'
+    description: 'HEMA was detected at a high concentration in Fuji Lining LC''s methanol eluate, and of six liner materials tested it released the most camphorquinone (CQ) into methanol. No organic substance was detected in water. OTHER: PropertyTypeEnum has no type for leachables.'
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.021
         reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
@@ -793,4 +793,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added a property for organic substances released from Fuji Lining LC, from DOI:10.1016/j.dental.2026.07.021, which classes it as a resin-modified glass ionomer cement.
+  - timestamp: '2026-12-19T00:11:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the leachables description no longer says Fuji Lining LC released the most HEMA; it now says what the quote says, that HEMA was detected at a high concentration."
 updated_date: '2026-12-18'

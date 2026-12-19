@@ -27,7 +27,7 @@ properties:
     unit: mg/mL
     test_method: GC/MS
     conditions: In vitro, Dycal, a two-paste calcium hydroxide material mixed by hand and left to set, discs 6 mm in diameter and 1 mm thick, each in 1 mL methanol or deionized water at 37 °C in the dark for 3 days, n = 4. Methanol is a worst-case extraction, not a clinical exposure.
-    description: 'Of six liner materials tested, Dycal released the least organic matter: triphenyl stibine (TPSB) was the only substance detected in methanol, at a low concentration, and nothing was detected in water. OTHER: PropertyTypeEnum has no type for leachables.'
+    description: 'Dycal released minimal organic matter: triphenyl stibine (TPSB) was the only substance detected in methanol, at a low concentration, and nothing was detected in water. OTHER: PropertyTypeEnum has no type for leachables.'
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.021
         reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
@@ -209,4 +209,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added a properties section with organic substances released from Dycal, from DOI:10.1016/j.dental.2026.07.021, which classes Dycal as calcium hydroxide.
+  - timestamp: '2026-12-19T00:11:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the leachables description no longer says Dycal released the least organic matter of six liners; it now says minimal, as the quote does."
 updated_date: '2026-12-18'
