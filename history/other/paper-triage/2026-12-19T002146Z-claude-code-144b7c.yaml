@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-19T002146Z-claude-code-144b7c
+  timestamp: '2026-12-19T00:21:46Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Addressed the automated review of PR #129 (Dental Materials batch).'
+  details: 'One commit per finding. Removed two records as out of scope (flavonoid_dentin_primer: a phytochemical
+    in ethanol; amorphous_copper_phosphate_dentin_pretreatment: a sequential ion-solution regimen, as
+    for 07.015); 06.012 and 07.014 stay ACCEPT only for adhesive control data on universal_adhesive, and
+    their bundles were re-signed. Dropped the 07.012 background quote and its log row from two_step_self_etch_adhesive;
+    clarified the 05.019 note. Animal evidence retagged OTHER per #63; quotes whose figures conflict with
+    recorded values set to PARTIAL; overstatements reworded to the quotes (07.021 superlatives, gastric
+    acid, CNC cytotoxicity, GF-VEP limits, modulus comparison, photosensitizer groups, Weibull and fracture-load
+    labels, thiourethane gain); OPEN_QUESTIONs added for purpose/restorative_class values that fit no
+    enum value and for filled PEEK; Katana UTML/STML naming flagged as uncertain; LCA scenario and printed-crown
+    tolerance quoted; synonyms narrowed. Judged differently from the reviewer: the BisGMA degree-of-conversion
+    statements compare different groups, not a contradiction; in situ biofilm quotes from 07.002 stay
+    HUMAN_CLINICAL. Bundles re-signed: 06.009, 06.012, 05.021, 07.006, 07.014, 07.020, 07.022, 07.024.
+    The long lithium disilicate record id was not renamed.'

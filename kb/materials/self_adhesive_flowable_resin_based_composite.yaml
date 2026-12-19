@@ -1,0 +1,694 @@
+id: dentamech:b9eacd08-47ae-4478-8b96-7ec5ebe7bf1e
+name: Self-adhesive flowable resin-based composite
+status: PROPOSED
+category: RESIN_COMPOSITE
+description: A flowable resin-based composite that bonds to tooth structure without a separate adhesive, because acidic functional monomers like those of self-etch adhesives are built into its methacrylate matrix, combining the acidic, priming and bonding steps with the restorative. Commercial products use different acidic monomers, such as GPDM, 4-META and 10-MDP. In vitro, four commercial products were softer than a conventional flowable composite and differed from each other in roughness, staining and bacterial adhesion.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.008
+    reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: These self-adhesive composite resins (SACRs) incorporate an all-in ... one formulation containing acidic, priming, and bonding components. Thus, they can be applied directly to the tooth surface without the use of a separate adhesive.
+    explanation: "Introduction: what the class is. OTHER: background, not the study's result."
+  - reference: DOI:10.1016/j.dental.2026.06.008
+    reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Their formulations are based on traditional methacrylate chemistry but incorporate acidic monomers similar to those found in self-etch adhesives
+    explanation: 'Introduction: acidic monomers like those of self-etch adhesives. OTHER: background citing other work.'
+  - reference: DOI:10.1016/j.dental.2026.07.012
+    reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: To this end, self-adhesive flowable resin composites (SAFRC) formulations emerged in the late 2000s as a means to integrate adhesive and restorative functions within a single material
+    explanation: 'Introduction of a formulation study: the class combines adhesive and restorative functions. OTHER: background.'
+  - reference: DOI:10.1016/j.dental.2026.06.008
+    reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Self-adhesive flowable composite resins exhibited distinct mechanical, optical, and microbiological behaviors compared to a conventional flowable composite.
+    explanation: Abstract, conclusions.
+parents:
+  - OHD:0001012
+synonyms:
+  - self-adhesive flowable composite
+  - self-adhesive flowable composite resin
+  - SAFRC
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Acidic functional monomers
+    role: MATRIX
+    description: 'The monomers that make the material self-adhesive; products differ in which they use: GPDM (glycerol phosphate dimethacrylate) in Vertise Flow, 4-META in Fusio Liquid Dentin, MDP in Constic, and 10-MDP with 4-META in Nova Compo SF, as their manufacturers list them. They make the matrix more hydrophilic. Unbound; no ChEBI term was found for 10-MDP, and GPDM and 4-META were not searched.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Commercial SAFRC formulations rely on incorporated acidic functional monomers to promote substrate interaction ... with products using distinct chemistries, including GPDM, 4-META and 10-MDP or
+        explanation: 'Introduction of a formulation study: commercial products rely on different acidic monomers. OTHER: background citing other work.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: HEMA, GPDM, hydroquinone monomethyl ether'
+        explanation: 'Table 1, Vertise Flow row: GPDM.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: UDMA, TEGDMA, HEMA, 4-META'
+        explanation: 'Table 1, Fusio Liquid Dentin row: 4-META.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: Bis-GMA, EBADMA, UDMA, MDP, HEMA, TEGDMA, HDMA'
+        explanation: 'Table 1, Constic row: MDP.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: 10-MDP, 4-META, Bis-GPDMP, Bis-HEMA P, HEMA, hydrophilic and hydrophobic aliphatic dimethacrylates.'
+        explanation: 'Table 1, Nova Compo SF row: 10-MDP and 4-META.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: GPDM, glycerol phosphate dimethacrylate; 4-META, 4-methacryloxyethyl trimellitate anhydride; MDP, 10-methacryloyloxydecyl dihydrogen phosphate;
+        explanation: 'Table 1 footnote: what the abbreviations stand for.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Material compositions were obtained from the manufacturers' technical data sheets and material safety data sheets (MSDS) and are presented as reported by the manufacturers.
+        explanation: "Table 1 footnote: compositions are the manufacturers'."
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: However, these monomers increase the hydrophilicity of the resin matrix, which may promote water sorption and solubility and compromise resin matrix stability over time
+        explanation: 'Introduction: the acidic monomers make the matrix hydrophilic. OTHER: background citing other work.'
+  - name: HEMA
+    role: MATRIX
+    description: Listed for all four commercial products tested in one study.
+    chemical:
+      preferred_term: 2-hydroxyethyl methacrylate
+      term:
+        id: CHEBI:34288
+        label: 2-hydroxyethyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: HEMA, GPDM, hydroquinone monomethyl ether'
+        explanation: Table 1, Vertise Flow row.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: UDMA, TEGDMA, HEMA, 4-META'
+        explanation: Table 1, Fusio Liquid Dentin row.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: Bis-GMA, EBADMA, UDMA, MDP, HEMA, TEGDMA, HDMA'
+        explanation: Table 1, Constic row.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The resin matrix: 10-MDP, 4-META, Bis-GPDMP, Bis-HEMA P, HEMA, hydrophilic and hydrophobic aliphatic dimethacrylates.'
+        explanation: Table 1, Nova Compo SF row.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: HEMA, 2-hydroxyethyl methacrylate;
+        explanation: 'Table 1 footnote: HEMA.'
+  - name: Barium glass filler
+    role: FILLER
+    description: Listed as a filler for all four commercial products tested in one study, with prepolymerized fillers, colloidal or amorphous silica, ytterbium fluoride or fluoroaluminosilicate glass in some. Unbound.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The filler: Prepolymerized fillers, barium glass, colloidal silica, ytterbium fluoride'
+        explanation: Table 1, Vertise Flow filler.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The filler: Amorphous silica, silanized barium glass'
+        explanation: Table 1, Fusio Liquid Dentin filler.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The filler: Barium glass'
+        explanation: Table 1, Constic filler.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'The filler: Barium glass, fluoroaluminosilicate glass.'
+        explanation: Table 1, Nova Compo SF filler.
+clinical_uses:
+  - name: Restoration without a separate adhesive
+    use_context: DIRECT_RESTORATION
+    description: Placed directly on the tooth as a one-step restorative, without a separate adhesive. The one-step procedure is suggested for minimally invasive procedures, difficult isolation and pediatric dentistry.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: These self-adhesive composite resins (SACRs) incorporate an all-in ... one formulation containing acidic, priming, and bonding components. Thus, they can be applied directly to the tooth surface without the use of a separate adhesive.
+        explanation: 'Introduction: applied directly without a separate adhesive. OTHER: background.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: A one-step restorative material may be advantageous in minimally invasive procedures, difficult isolation scenarios and pediatric dentistry
+        explanation: 'Introduction of a formulation study: where the one-step approach may help. OTHER: background citing other work.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A total of forty disk-shaped specimens (5 mm × 2 mm) were prepared for each composite resin using a plexiglass mold and polyester matrix strips, with ten specimens allocated for each test. The specimens were light-cured for 20 s with a LED curing unit (Valo Cordless, Ultradent, USA; 1000 mW/cm2), with the light guide positioned directly on the specimen surface.
+        explanation: 'Methods: specimens light-cured; the source for LIGHT_CURED.'
+properties:
+  - name: Vickers microhardness against a conventional flowable composite
+    property_type: HARDNESS
+    value: 35.04 ± 4.98 (Vertise Flow); 35.16 ± 5.67 (Fusio Liquid Dentin); 42.25 ± 4.65 (Constic); 34.51 ± 3.18 (Nova Compo SF)
+    unit: VHN
+    test_method: Vickers, 1.96 N (HV0.2) for 10 s, three indentations per specimen
+    conditions: In vitro, 5 mm by 2 mm discs light-cured 20 s at 1000 mW/cm2, polished with Sof-Lex discs, stored 24 h in distilled water; 10 per material.
+    description: All four were significantly softer than the conventional flowable composite Filtek Ultimate Flowable (55.54 ± 3.93); Constic was the hardest of the four.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 35.04 ± 4.98a ... 35.16 ± 5.67a ... 42.25 ± 4.65b ... 34.51 ± 3.18a
+        explanation: 'Table 2, VF, FL, Co, NC rows in that order: VHN mean ± SD with significance letters.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: FU showed the highest mean VHN value (55.54 ± 3.93), which was significantly higher than those of the self-adhesive composites.
+        explanation: 'Results: the conventional flowable was hardest.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Among the self-adhesive materials, Co exhibited a significantly higher microhardness value (42.25 ± 4.65) compared to VF, FL, and NC (p < 0.001), while no significant differences were observed among VF, FL and NC (p > 0.05).
+        explanation: 'Results: Constic hardest of the four.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'FU: Filtek Ultimate Flowable; VF: Vertise Flow; FL: Fusio Liquid Dentin; Co: Constic; NC: Nova Compo SF.'
+        explanation: 'Table footnote: the abbreviations.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vickers microhardness (VHN) was measured using a microhardness tester (HMV-2, Shimadzu, Japan) on ten specimens per group (n = 10).
+        explanation: 'Methods: instrument and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A load of 1.96 N (HV0.2) was applied for 10 s using a diamond indenter
+        explanation: 'Methods: load and time.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three measurements were performed on each specimen, and the mean value was recorded as the final microhardness value.
+        explanation: 'Methods: indentations per specimen.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A total of forty disk-shaped specimens (5 mm × 2 mm) were prepared for each composite resin using a plexiglass mold and polyester matrix strips, with ten specimens allocated for each test. The specimens were light-cured for 20 s with a LED curing unit (Valo Cordless, Ultradent, USA; 1000 mW/cm2), with the light guide positioned directly on the specimen surface.
+        explanation: 'Methods: specimen size and curing.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After polymerization, the composite samples were sequentially polished from coarse to fine grits using aluminum oxide Sof-Lex discs (3 M ESPE, USA) under constant water irrigation.
+        explanation: 'Methods: polishing.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Subsequently, the specimens were then stored in distilled water at room temperature for 24 h.
+        explanation: 'Methods: storage before testing.'
+  - name: Surface roughness after polishing
+    property_type: OTHER
+    value: 0.271 ± 0.056 (Vertise Flow); 0.375 ± 0.068 (Fusio Liquid Dentin); 0.235 ± 0.096 (Constic); 0.224 ± 0.094 (Nova Compo SF)
+    unit: μm (Ra)
+    test_method: Contact profilometer, three tracings per specimen
+    conditions: In vitro, specimens as for microhardness; 10 per material.
+    description: 'Fusio Liquid Dentin was significantly rougher than the other three, which did not differ from each other; by the significance letters of the source, none differed from the conventional flowable (0.277 ± 0.073). OTHER: PropertyTypeEnum has no value for surface roughness.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 0.277 ± 0.073ab ... 0.271 ± 0.056a ... 0.375 ± 0.068b ... 0.235 ± 0.096a ... 0.224 ± 0.094a
+        explanation: 'Table 3, FU, VF, FL, Co, NC rows in that order: Ra mean ± SD with significance letters.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface roughness (Ra) values of the tested materials are presented in Table 3.
+        explanation: 'Results: Table 3 is surface roughness.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Different superscript letters indicate statistically significant differences among groups (; one-way ANOVA, Tukey post hoc test).
+        explanation: 'Table 3 footnote: the letters mark significant differences.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The FL group exhibited the highest Ra (0.375 ± 0.068 μm), whereas NC showed the lowest (0.224 ± 0.094 μm).
+        explanation: 'Results: roughest and smoothest.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: certain self-adhesive composites exhibited comparable surface roughness, favorable color stability, and reduced bacterial adhesion
+        explanation: 'Clinical significance: comparable roughness for some self-adhesive products.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface roughness (Ra) was measured using a contact profilometer (Mahr M300C, Carl Mahr, Germany) on ten specimens per group (n = 10).
+        explanation: 'Methods: profilometer and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Measurements were performed at three different locations on each specimen over a tracing length of 1.75 mm
+        explanation: 'Methods: tracings.'
+  - name: Color change in coffee
+    property_type: COLOR_STABILITY
+    value: ΔE after 7 days 11.59 ± 1.3 (Vertise Flow); 19.14 ± 1.93 (Fusio Liquid Dentin); 7.78 ± 1.16 (Constic); 4.06 ± 0.9 (Nova Compo SF)
+    unit: ΔE (CIELAB)
+    test_method: Spectrophotometer at baseline, 24 h and 7 days of immersion in coffee at 37 °C
+    conditions: In vitro, 10 per material.
+    description: Strongly product-dependent; Nova Compo SF changed least and Fusio Liquid Dentin most, against 9.49 ± 1.13 for the conventional flowable.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 9.49 ± 1.13c ... 11.59 ± 1.3d ... 19.14 ± 1.93e ... 7.78 ± 1.16b ... 4.06 ± 0.9a
+        explanation: Table 4, ΔE2 column, FU, VF, FL, Co, NC rows in that order.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 7 days, FL again demonstrated the highest ΔE2 value (19.14 ± 1.93), while NC showed the lowest color change (4.06 ± 0.90) (p < 0.001).
+        explanation: 'Results: highest and lowest at 7 days.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Measurements were obtained at baseline, after 24 h, and after 7 days of immersion in a coffee solution (5 g/250 mL; Nescafe Gold, Brazil) at 37°C.
+        explanation: 'Methods: staining in coffee.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Color differences (ΔE) between baseline and 24 h (ΔE1) and baseline and 7 days (ΔE2) were calculated using the CIELAB formula
+        explanation: 'Methods: CIELAB ΔE.'
+  - name: Bacterial adhesion
+    property_type: ANTIBACTERIAL_ACTIVITY
+    test_method: Crystal violet assay of Streptococcus mutans and Lactobacillus casei adhesion after 24 h, with SEM
+    conditions: In vitro, 10 per material.
+    description: Product-dependent and not explained by roughness alone. Fusio Liquid Dentin attracted the most bacteria; Nova Compo SF and the conventional flowable the least.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bacterial adhesion was material-dependent; FU and NC showed the lowest adhesion for both bacterial species, whereas FL exhibited the highest bacterial affinity (p < 0.05).
+        explanation: Abstract, results.
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bacterial adhesion patterns could not be explained by surface roughness alone.
+        explanation: 'Abstract, results: not explained by roughness.'
+      - reference: DOI:10.1016/j.dental.2026.06.008
+        reference_title: In vitro evaluation of physical properties and bacterial adhesion of different self-adhesive flowable composite resins
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bacterial adhesion and growth inhibition of Streptococcus mutans and Lactobacillus casei were assessed using a crystal violet assay, supported by scanning electron microscopy (SEM).
+        explanation: Abstract, methods.
+products:
+  - name: Vertise Flow
+    manufacturer: Kerr
+    description: Self-adhesive flowable composite tested in DOI:10.1016/j.dental.2026.06.008. No 510(k) record was looked up.
+  - name: Fusio Liquid Dentin
+    manufacturer: Pentron
+    description: Self-adhesive flowable composite tested in DOI:10.1016/j.dental.2026.06.008. No 510(k) record was looked up.
+  - name: Constic
+    manufacturer: DMG
+    description: Self-adhesive flowable composite tested in DOI:10.1016/j.dental.2026.06.008. No 510(k) record was looked up.
+  - name: Nova Compo SF
+    manufacturer: Imicryl
+    description: Self-adhesive flowable composite tested in DOI:10.1016/j.dental.2026.06.008. No 510(k) record was looked up.
+discussions:
+  - discussion_id: ohd-term-self-adhesive-flowable-composite
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: OHD has no term for a self-adhesive flowable composite (searched; OHD lacks self-adhesive terms). Propose self-adhesive flowable resin-based composite dental restoration material to OHD as a child of flowable resin-based composite dental restoration material (OHD:0001012), defined by acidic functional monomers that let it bond without a separate adhesive.
+    rationale: docs/DOMAIN.md, Identity, asks a minted record to carry a CURATION_TODO proposing its term. The class is named consistently across sources and has several commercial products.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+  - discussion_id: evidence-self-adhesive-flowable-composite
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: The properties are from one in vitro study of four products (DOI:10.1016/j.dental.2026.06.008), and the class description rests on the introductions of that study and of a formulation study (DOI:10.1016/j.dental.2026.07.012), quoted as OTHER. Bond strength of the commercial products, and clinical performance, are not recorded here; the systematic reviews those introductions cite are leads to fetch. Flowable resin-based composite already records one review of self-adhesive against conventional flowables in occlusal cavities.
+    rationale: Background statements are leads, not primary evidence.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'Class record for commercial self-adhesive flowable composites; products tested are entries under products, not records. Parent is flowable resin-based composite (OHD:0001012). Experimental formulations of this kind are on Experimental self-adhesive flowable resin composite, a child of this record. Purpose is not set, as the record is not experimental. Compositions are the manufacturers'' lists as tabulated in DOI:10.1016/j.dental.2026.06.008. The conventional comparator Filtek Ultimate Flowable is recorded on Flowable resin-based composite. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF; table values are quoted as joined cell spans.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:56:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:33:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to description.
+  - timestamp: '2026-12-18T22:33:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to description.
+  - timestamp: '2026-12-18T22:33:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to description.
+  - timestamp: '2026-12-18T22:33:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to description.
+  - timestamp: '2026-12-18T22:33:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[0].
+  - timestamp: '2026-12-18T22:33:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[0].
+  - timestamp: '2026-12-18T22:33:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[1].
+  - timestamp: '2026-12-18T22:33:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[1].
+  - timestamp: '2026-12-18T22:33:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[1].
+  - timestamp: '2026-12-18T22:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[1].
+  - timestamp: '2026-12-18T22:34:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[1].
+  - timestamp: '2026-12-18T22:34:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[2].
+  - timestamp: '2026-12-18T22:34:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[2].
+  - timestamp: '2026-12-18T22:34:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[2].
+  - timestamp: '2026-12-18T22:34:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to composition[2].
+  - timestamp: '2026-12-18T22:34:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:34:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:34:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:34:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[0].
+  - timestamp: '2026-12-18T22:34:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[1].
+  - timestamp: '2026-12-18T22:34:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[2].
+  - timestamp: '2026-12-18T22:34:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[2].
+  - timestamp: '2026-12-18T22:34:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[2].
+  - timestamp: '2026-12-18T22:34:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[2].
+  - timestamp: '2026-12-18T22:34:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[3].
+  - timestamp: '2026-12-18T22:34:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[3].
+  - timestamp: '2026-12-18T22:34:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.008 to properties[3].
+  - timestamp: '2026-12-18T22:34:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote description, parent (flowable resin-based composite), synonyms, setting, composition (acidic functional monomers, HEMA, barium glass), one clinical use, four properties of four commercial products (microhardness, roughness, colour change, bacterial adhesion), four products, a CURATION_TODO proposing the term and a KNOWLEDGE_GAP, from DOI:10.1016/j.dental.2026.06.008 with background from DOI:10.1016/j.dental.2026.07.012 (local full text); set status PROPOSED.'
+  - timestamp: '2026-12-19T00:10:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: removed the synonym 'self-adhesive composite resin', which also covers non-flowable materials."

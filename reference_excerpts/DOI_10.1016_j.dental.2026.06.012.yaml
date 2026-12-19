@@ -1,0 +1,64 @@
+reference_id: DOI:10.1016/j.dental.2026.06.012
+title: Bioactive flavonoid primers for stable and antibacterial bonding to caries-affected dentin
+source_char_count: 57622
+excerpts:
+- text: 14.63 (3.58) a A ... 8.44 (4.55) b B ... 6.19 (2.56) c B
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A resin composite build-up (Charisma Diamond, Heraeus Kulzer, Hanau, Germany; shade A1) approximately 4 mm in height was constructed over the bonded dentin in two increments of 2 mm each.
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 24 h, no significant differences in μTBS were observed among groups (p > 0.05). At one year, the Controls (CONT, SOL and CHX) showed significant μTBS reduction compared with 24 h (p < 0.05). At 2 years, the Controls and KA groups exhibited significant reductions compared with their respective 24 h results (p < 0.05). In contrast, the μTBS of NA and BA groups did not reduce after 1- and 2-year aging (p > 0.05). At the 2-year evaluation, these groups (NA and BA) presented significantly higher μTBS than the CONT, SOL and CHX groups (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Extracted human molars with artificially created CAD were treated with experimental primers (20 mM BA, KA, or NA) or 3 controls: commercial adhesive only (CONT), 20% ethanol (SOL), or 0.2% chlorhexidine (CHX).'
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Seventy-two teeth were randomly allocated into six groups (n = 12) according to the flavonoid application strategy.
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Table 1 Microtensile bond strength means (± SD) for the experimental and control groups at different storage times (in MPa).
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were then subjected to tensile loading at a crosshead speed of 1.0 mm/min until failure occurred.
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: negative control group consisted of applying the commercial adhesive system without any prior dentin pretreatment.
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were conditioned with 35% phosphoric acid ... a universal adhesive (Clearfil Universal Bond Quick, Kuraray Noritake Dental Inc., Tokyo, Japan) was actively applied for 15 s
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: yielding 8-16 stick-shaped specimens per tooth with a cross-sectional area of approximately 1.0 mm2. One-third of the stick-shaped specimens were tested after 24 h of storage in simulated body fluid
+  verification:
+    method: local_full_text
+    source_sha256: ac33f072c1cb7eb014579ac111f65d2b3c7a676b39a7752fd5a59412b135c375
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

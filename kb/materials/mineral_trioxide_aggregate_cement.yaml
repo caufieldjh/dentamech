@@ -69,6 +69,60 @@ properties:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: MTA has some known drawbacks such as a long setting time, high cost, and potential of discoloration.
         explanation: Setting time named among the drawbacks.
+  - name: Organic substances released into methanol
+    property_type: OTHER
+    test_method: GC/MS
+    conditions: In vitro, Medcem MTA, which the study classes as a hydraulic silicate cement of Portland cement and zirconium oxide, discs 6 mm in diameter and 1 mm thick, set 4 h at 37 °C and 100% humidity, each in 1 mL methanol or deionized water at 37 °C in the dark for 3 days, n = 4.
+    description: 'Medcem MTA released no HEMA, camphorquinone or BHT into methanol, and nothing was detected in water. Of the five other liners tested alongside it, all but Dycal released camphorquinone and BHT; HEMA was also absent from three of them, including the resin-containing TheraCal LC. OTHER: PropertyTypeEnum has no type for leachables.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Medcem MTA® (MC)...Hydraulic silicate cement...Portland cement: tricalcium aluminateand silicate, dicalcium silicate,tetracalcium aluminoferrite, calciumoxide + zirconium oxide'
+        explanation: 'Table 1, Medcem MTA row: the class the paper gives it and its declared composition.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For MC, samples were stored at 37°C and 100% humidity for 4 h prior to incubation
+        explanation: 'Methods 2.1.2: setting before extraction.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: whereas no HEMA was detected in EXP, TC, DY, or MC
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The photoinitiator CQ was identified in all materials except DY and MC
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BHT was detected in all materials except DY and MC
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No organic substances were detected in the water extracts of EXP, TC, DY, LL, FL, or MC.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: zirconia molds (6 mm diameter, 1 mm thickness)...Four samples were prepared per material and per elution medium (n = 4).
+        explanation: 'Methods 2.1.2: specimens.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each specimen (1 disc per vial) was incubated in 1 mL of either methanol...Incubation was carried out at 37°C in the dark for 3 d.
+        explanation: 'Methods 2.1.2: extraction.'
 adverse_effects:
   - name: Tooth discoloration
     effect_category: ESTHETIC
@@ -99,4 +153,64 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Mineral_Trioxide_Aggregate_Cement.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-18T22:10:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:10:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.021 to properties[1].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added a property for organic substances not released from Medcem MTA, from DOI:10.1016/j.dental.2026.07.021, which classes it as a hydraulic silicate cement of Portland cement and zirconium oxide.
+  - timestamp: '2026-12-19T00:11:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the leachables description no longer contrasts Medcem MTA with all resin-containing liners, since TheraCal LC also released no HEMA; it now states which liners released which substances, as the quotes do."
+updated_date: '2026-12-18'

@@ -1,0 +1,40 @@
+reference_id: DOI:10.1016/j.dental.2026.07.014
+title: In situ formation of amorphous cupric phosphate for improved dentin bonding
+source_char_count: 40840
+excerpts:
+- text: For the Control group, the dentin surface was first etched and rinsed
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In dry mode, after etching and rinsing, the dentin surface was kept dry by gently blowing on it with an air gun for 5 s.
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the dry mode, the SB2 control group failed to form an effective bond, and the SBU control group had poor bonding results. The dry mode resulted in significantly stronger bonds for the L-Cu and H-Cu groups, regardless of whether SB2 or SBU was used.
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Microtensile bond strength (μTBS, n = 10) of dentin bonding with Single Bond 2 (i) and Single Bond Universal (ii) at different aging times.
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The microtensile bond strength (μ-TBS) was determined using a microstretch tester (BISCO, Schaumburg, IL, USA).
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: With the application of Single Bond 2 adhesive or SBU adhesive, the ... μ-TBS of the L-Cu and H-Cu groups was significantly higher than that of the control group. After 1 year of water aging, the μ-TBS of the control group decreased by more than 25%, while that of the L-Cu and H-Cu ... groups decreased by only 10%.
+  verification:
+    method: local_full_text
+    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

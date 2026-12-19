@@ -1,0 +1,773 @@
+id: dentamech:a5821e40-a297-4cd5-b49a-f3b757e54083
+name: Silanized cellulose nanocrystal-reinforced 3D-printing resin
+description: An experimental urethane acrylate resin for digital light processing (DLP) 3D printing of dental restorations, reinforced with a small amount of cellulose nanocrystals grafted with a methacrylate silane. Silanization made the nanocrystals disperse instead of clumping. In the one study curated, 0.5 wt% of them gave the most accurate printed crowns and bridges and the highest degree of conversion, hardness and tensile strength, with a smoother surface, while flexural strength stayed about that of the unfilled resin.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study aimed to synthesize silanized cellulose nanocrystals (Si-CNCs) and evaluate their efficacy as reinforcing nanofillers for enhancing the printing accuracy, mechanical properties, and surface quality of dental restorations fabricated via DLP.
+    explanation: What the material is for.
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Si-CNCs were synthesized by grafting 3-methacryloxypropyltrimethoxysilane onto CNC surfaces
+    explanation: Silanized nanocrystals.
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: AFM images confirmed that silanization converted CNCs from bundled agglomerates into a homogeneous dispersion.
+    explanation: Dispersion instead of clumping.
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Nanocomposite resins were formulated by incorporating CNCs or Si-CNCs (0.1–2 wt%) into a UA matrix.
+    explanation: Urethane acrylate (UA) matrix, small filler amounts.
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Si-CNCs reconcile high printing accuracy with robust mechanical performance in DLP dental resins.
+    explanation: Authors' summary.
+  - reference: DOI:10.1016/j.dental.2026.06.011
+    reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In contrast, the Si-CNC series maintained flexural strength at low concentrations comparable to the control (108.80 ± 7.79 MPa, p > 0.05) and simultaneously enhanced the modulus (p < 0.05).
+    explanation: Flexural strength about that of the unfilled resin.
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0000036
+synonyms:
+  - Si-CNC nanocomposite resin
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+  - LIGHT_CURED
+composition:
+  - name: Aliphatic urethane hexa-acrylate
+    role: MATRIX
+    description: Base oligomer, 40 wt% of the resin. Unbound.
+    proportion: 40 wt% of the resin
+    chemical:
+      preferred_term: aliphatic urethane hexa-acrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resin matrix was composed of a blend of 40 wt% aliphatic urethane hexa-acrylate and 40 wt% ethoxylated pentaerythritol tetraacrylate, balanced to optimize viscosity
+        explanation: 40 wt%.
+  - name: Ethoxylated pentaerythritol tetraacrylate
+    role: MATRIX
+    description: Multifunctional acrylate, 40 wt% of the resin. Unbound.
+    proportion: 40 wt% of the resin
+    chemical:
+      preferred_term: ethoxylated pentaerythritol tetraacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resin matrix was composed of a blend of 40 wt% aliphatic urethane hexa-acrylate and 40 wt% ethoxylated pentaerythritol tetraacrylate, balanced to optimize viscosity
+        explanation: 40 wt%.
+  - name: Isobornyl acrylate
+    role: MATRIX
+    description: Reactive diluent, 12 wt% of the resin, added for rigidity. Unbound; ChEBI has only its polymer.
+    proportion: 12 wt% of the resin
+    chemical:
+      preferred_term: isobornyl acrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 12 wt% isobornyl acrylate was introduced as a reactive diluent to enhance mechanical rigidity, while 5 wt% methyl methacrylate was added to further adjust the rheological properties
+        explanation: 12 wt%, reactive diluent.
+  - name: Methyl methacrylate
+    role: MATRIX
+    description: 5 wt% of the resin, added to adjust its flow.
+    proportion: 5 wt% of the resin
+    chemical:
+      preferred_term: methyl methacrylate
+      term:
+        id: CHEBI:34840
+        label: methyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 12 wt% isobornyl acrylate was introduced as a reactive diluent to enhance mechanical rigidity, while 5 wt% methyl methacrylate was added to further adjust the rheological properties
+        explanation: 5 wt%, flow adjustment.
+  - name: TPO
+    role: INITIATOR
+    description: Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide, the photoinitiator, 3 wt% of the resin. Unbound; a ChEBI search (l~trimethylbenzoyl) found no term for it.
+    proportion: 3 wt% of the resin
+    chemical:
+      preferred_term: diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide (TPO) (3 wt%) served as the photoinitiator.
+        explanation: Photoinitiator.
+  - name: Silanized cellulose nanocrystals
+    role: FILLER
+    description: Commercial cellulose nanocrystals grafted with 3-methacryloxypropyltrimethoxysilane. Tested at 0.1 to 2 wt%; 0.5 wt% performed best. Unbound; a ChEBI search (l~cellulose nanocrystal) found no term, only the general nanocrystal.
+    proportion: 0.5 wt% (0.1 to 2 wt% tested)
+    chemical:
+      preferred_term: cellulose nanocrystal
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CNCs (CelluRods, CelluForce, Montreal, Quebec, Canada)
+        explanation: Commercial nanocrystal source.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Si-CNCs were synthesized by grafting 3-methacryloxypropyltrimethoxysilane onto CNC surfaces
+        explanation: Silanization.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the CNCs and Si-CNCs were incorporated into the UA resin at concentrations of 0.1, 0.5, 1, and 2
+        explanation: Loadings tested (wt%).
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The 0.5 wt% Si-CNC group demonstrated the best balance of properties. It achieved the highest tensile strength and modulus (47.93 ± 4.77 MPa, 3.09 ± 0.24 GPa). These values represent a substantial improvement over the UA resin (p < 0.05).
+        explanation: 0.5 wt% best.
+  - name: 3-Methacryloxypropyltrimethoxysilane
+    role: COUPLING_AGENT
+    description: Silane grafted onto the nanocrystal surface. Unbound; not looked up in ChEBI.
+    chemical:
+      preferred_term: 3-(trimethoxysilyl)propyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Si-CNCs were synthesized by grafting 3-methacryloxypropyltrimethoxysilane onto CNC surfaces
+        explanation: The silane.
+clinical_uses:
+  - name: 3D-printed crowns and bridges (proposed)
+    use_context: INDIRECT_RESTORATION
+    description: Proposed for high-precision restorations printed by DLP; the study printed an incisor crown and a 3-unit bridge. The authors note that DLP-printed resins are accepted for temporary restorations but are limited for permanent crowns and fixed prostheses. Not tested clinically.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This system offers a viable strategy for high-precision dental restorations.
+        explanation: Proposed use.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a maxillary central incisor and a 3-unit bridge were selected as reference models
+        explanation: What was printed.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: DLP-printed resins have already gained broad clinical acceptance for surgical guides, orthodontic aligners, occlusal splints, and temporary restorations
+        explanation: 'Background: accepted uses of DLP resins.'
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Their translation to permanent applications such as crowns and fixed dental prostheses nevertheless remains constrained by the intrinsic limitations of acrylate-based photopolymers
+        explanation: 'Background: limits for permanent use.'
+properties:
+  - name: Printing accuracy of crowns and bridges
+    property_type: OTHER
+    value: 35.48 ± 1.32 (crown); 57.25 ± 4.49 (3-unit bridge); unfilled resin 50.85 ± 4.14 and 83.49 ± 4.49
+    unit: µm (RMS deviation)
+    test_method: Optical scan of printed crowns and bridges superimposed on the design; root mean square deviation
+    conditions: In vitro; 0.5 wt% nanocrystals; DLP printer at 385 nm, 50 µm layers, 3.7 s per layer, post-cured 20 min; n = 15
+    description: 'The 0.5 wt% group was the most accurate, significantly better than the unfilled resin. OTHER: PropertyTypeEnum has no type for printing accuracy.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The 0.5 wt% Si-CNC group achieved the lowest RMS for the crown (35.48 ± 1.32 µm, p < 0.05 vs. UA) and bridge (57.25 ± 4.49 µm, p < 0.05 vs. UA).
+        explanation: Values for 0.5 wt%.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The UA control group exhibited the highest RMS values for both geometries, with 50.85 ± 4.14 µm for the crown and 83.49 ± 4.49 µm for the bridge
+        explanation: Unfilled resin.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a maxillary central incisor and a 3-unit bridge were selected as reference models
+        explanation: Models.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The discrepancy between the printed objects and the reference design was quantified by calculating the root mean square (RMS) value.
+        explanation: Measure.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: printed using the experimental resins (n = 15)
+        explanation: n = 15.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3D printing was performed using a 385 nm DLP printer (Asiga Max, Asiga, Alexandria, NSW, Australia) with a layer thickness of 50 µm and an exposure time of 3.7 s per layer.
+        explanation: Printing parameters.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the samples were post-cured for 20 min in a LC 3D Print Box (NextDent, 3D Systems, Rock Hill, SC, USA)
+        explanation: Post-curing.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the external geometries of the fabricated specimens were digitized using a high-precision optical scanner
+        explanation: Optical scan.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The scanned experimental meshes were superimposed onto the original CAD reference data using a global best-fit alignment algorithm.
+        explanation: Superimposition.
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 82.51 ± 2.39
+    unit: '%'
+    test_method: ATR-FTIR, peak height method
+    conditions: In vitro; 0.5 wt% nanocrystals
+    description: Highest of all groups, significantly above the unfilled resin.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Si-CNC group at 0.5 wt% exhibited the highest DC (82.51 ± 2.39%), significantly outperforming both the UA control and the CNC group (p < 0.05).
+        explanation: Value.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The DC was determined using FTIR spectroscopy in ATR mode.
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The DC was calculated using the peak height method.
+        explanation: Calculation.
+  - name: Vickers hardness
+    property_type: HARDNESS
+    value: 25.83 ± 0.69 (0.5 wt%); 21.84 ± 0.50 (unfilled resin)
+    unit: HV
+    test_method: Vickers, 200 gf, 15 s, three indentations per specimen
+    conditions: In vitro
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: hardness increased with nanofiller loading and reached a maximum of 25.83 ± 0.69 HV at 0.5 wt%.
+        explanation: Silanized series maximum.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Hardness values for this group remained consistently below the UA control (21.84 ± 0.50 HV) at every concentration (p < 0.05).
+        explanation: Unfilled resin value (the sentence is about the unsilanized series).
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three indentations were performed per specimen with a 200 gf load and a 15 s dwell time
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disc specimens (Ø 10 mm × 2 mm) were prepared (n = 15), polished, and conditioned in distilled water at 37 °C for 24 h.
+        explanation: Specimens, n = 15.
+  - name: Tensile strength
+    property_type: TENSILE_STRENGTH
+    value: 47.93 ± 4.77
+    unit: MPa
+    test_method: ISO 527-2 Type 1BA dumbbells
+    conditions: In vitro; 0.5 wt% nanocrystals; polished, stored in distilled water at 37 °C for 24 h; n = 15
+    description: Highest of all groups, significantly above the unfilled resin. Tensile modulus was 3.09 ± 0.24 GPa.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The 0.5 wt% Si-CNC group demonstrated the best balance of properties. It achieved the highest tensile strength and modulus (47.93 ± 4.77 MPa, 3.09 ± 0.24 GPa). These values represent a substantial improvement over the UA resin (p < 0.05).
+        explanation: Value.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tensile properties were assessed strictly following the ISO 527–2 Type 1BA standard.
+        explanation: Standard.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Dumbbell-shaped specimens (n = 15) were prepared, polished, and conditioned in distilled water at 37 °C for 24 h.
+        explanation: Specimens.
+  - name: Flexural strength
+    property_type: FLEXURAL_STRENGTH
+    test_method: Three-point bending, ISO 4049, 20 mm span, 1 mm/min
+    conditions: In vitro; polished bars stored in distilled water at 37 °C for 24 h; n = 15
+    description: At low loadings flexural strength stayed comparable to the unfilled resin (108.80 ± 7.79 MPa), while flexural modulus rose; the nanocrystals did not significantly improve flexural strength.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the Si-CNC series maintained flexural strength at low concentrations comparable to the control (108.80 ± 7.79 MPa, p > 0.05) and simultaneously enhanced the modulus (p < 0.05).
+        explanation: Comparable to the unfilled resin.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural analysis demonstrated that while both fillers enhance the flexural modulus, Si-CNCs do not significantly improve flexural strength.
+        explanation: No gain in strength.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three-point bending tests were performed in accordance with ISO 4049. Rectangular bar specimens (n = 15) were prepared, polished, and conditioned in distilled water at 37 °C for 24 h.
+        explanation: Method and specimens.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: with a support span of 20 mm at a crosshead speed of 1 mm/min
+        explanation: Span and speed.
+  - name: Surface roughness
+    property_type: OTHER
+    quality_term:
+      preferred_term: surface roughness
+      term:
+        id: PATO:0000700
+        label: rough
+    value: 39.17 ± 9.53 (Ra, 0.5 wt%)
+    unit: nm
+    test_method: Profilometer
+    conditions: In vitro; polished discs
+    description: 'Significantly smoother than the unfilled resin and the unsilanized nanocrystal resin, and far below the 200 nm roughness the authors cite as the threshold for bacterial retention. OTHER: PropertyTypeEnum has no type for surface roughness.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: groups produced surfaces with a mean Ra of 39.17 ± 9.53 nm at 0.5 wt%, significantly lower than both the UA control (p < 0.05) and the corresponding CNC group (p < 0.05).
+        explanation: Value for the silanized series at 0.5 wt%.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The arithmetic mean surface roughness (Ra) of the nanocomposite resin was quantified using a profilometer
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disc specimens (Ø 10 mm × 2 mm) were prepared (n = 15), polished, and conditioned in distilled water at 37 °C for 24 h.
+        explanation: Polished discs.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: A surface roughness exceeding 200 nm is clinically regarded as a threshold for bacterial retention
+        explanation: Threshold cited from other work.
+  - name: Cytotoxicity
+    property_type: BIOCOMPATIBILITY
+    value: viability above 110% for the loadings above 0.1 wt% as a group
+    test_method: Extract test, human gingival fibroblasts, WST-8, 24 h
+    conditions: In vitro
+    description: The paper gives viability for the control and 0.1 wt% and then only for "higher filler loadings" together; 0.5, 1 and 2 wt% were tested, so the figure covers this 0.5 wt% formulation only as one of that group. Its own value is shown only in a figure and is not recorded.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: At higher filler loadings, viability rates exceeded 110% for both CNC and Si-CNC groups.
+        explanation: 'Results 3.6: a figure for the loadings above 0.1 wt% together, not for 0.5 wt% alone.'
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Primary human gingival fibroblasts (HGF)
+        explanation: Cells.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Material extracts were prepared according to ISO 10993–12
+        explanation: Extract test.
+      - reference: DOI:10.1016/j.dental.2026.06.011
+        reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 24 h of exposure, cell viability was quantified using a WST− 8 assay
+        explanation: Assay.
+discussions:
+  - discussion_id: in-vitro-only-silanized-cellulose-nanocrystal-3d-printing-resin
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study (DOI:10.1016/j.dental.2026.06.011), under static, short-term conditions. Wear, fatigue, ageing, fit on clinical scans, and clinical performance are untested.
+    rationale: The authors list static short-term testing and the lack of wear and fatigue tests among their limitations.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One formulation from one study, DOI:10.1016/j.dental.2026.06.011; values are for the 0.5 wt% silanized nanocrystal group unless stated. Category is RESIN_COMPOSITE because the paper describes a nanocomposite of filler bound to the resin through a silane, though the filler content is very low (at most 2 wt%) and the matrix is an acrylate printing resin; POLYMER would also be defensible. Whether the material is meant for definitive or interim restorations is not stated. The flexural strength sentence gives 108.80 MPa for the unfilled control, so no value is recorded for the nanocrystal resin. No CURATION_TODO is opened: this is a single formulation, and the 3D-printed resin-based composite term is already proposed on the Resin-based composite record. Parent is Resin-based composite, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:18:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:21:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:21:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:22:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:22:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:22:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:22:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to description.
+  - timestamp: '2026-12-18T22:22:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[0].
+  - timestamp: '2026-12-18T22:22:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[1].
+  - timestamp: '2026-12-18T22:22:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[2].
+  - timestamp: '2026-12-18T22:22:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[3].
+  - timestamp: '2026-12-18T22:22:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[4].
+  - timestamp: '2026-12-18T22:22:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[5].
+  - timestamp: '2026-12-18T22:22:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[5].
+  - timestamp: '2026-12-18T22:22:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[5].
+  - timestamp: '2026-12-18T22:22:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[5].
+  - timestamp: '2026-12-18T22:22:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to composition[6].
+  - timestamp: '2026-12-18T22:22:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:22:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:22:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:22:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:22:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:22:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[1].
+  - timestamp: '2026-12-18T22:22:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[1].
+  - timestamp: '2026-12-18T22:22:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[1].
+  - timestamp: '2026-12-18T22:22:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[2].
+  - timestamp: '2026-12-18T22:22:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[2].
+  - timestamp: '2026-12-18T22:22:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[2].
+  - timestamp: '2026-12-18T22:23:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[2].
+  - timestamp: '2026-12-18T22:23:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[3].
+  - timestamp: '2026-12-18T22:23:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[3].
+  - timestamp: '2026-12-18T22:23:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[3].
+  - timestamp: '2026-12-18T22:23:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[4].
+  - timestamp: '2026-12-18T22:23:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[4].
+  - timestamp: '2026-12-18T22:23:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[4].
+  - timestamp: '2026-12-18T22:23:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[4].
+  - timestamp: '2026-12-18T22:23:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[5].
+  - timestamp: '2026-12-18T22:23:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[5].
+  - timestamp: '2026-12-18T22:23:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[5].
+  - timestamp: '2026-12-18T22:23:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[5].
+  - timestamp: '2026-12-18T22:23:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[6].
+  - timestamp: '2026-12-18T22:23:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[6].
+  - timestamp: '2026-12-18T22:23:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[6].
+  - timestamp: '2026-12-18T22:23:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[6].
+  - timestamp: '2026-12-18T22:27:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, clinical use, seven properties, a KNOWLEDGE_GAP discussion and notes from DOI:10.1016/j.dental.2026.06.011, all quoted from the local full text; set status PROPOSED."
+  - timestamp: '2026-12-18T22:35:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-18T22:35:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-19T00:11:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Removed no cytotoxicity from the description, since the paper gives no viability figure for 0.5 wt% alone; the cytotoxicity property value now says the over-110% figure is for the loadings above 0.1 wt% as a group, a description explains, and its quote is PARTIAL.'

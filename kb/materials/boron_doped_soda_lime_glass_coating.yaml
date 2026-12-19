@@ -1,0 +1,787 @@
+id: dentamech:f37c7baa-395d-4ad9-acbe-05549e082c8b
+name: Boron-doped soda-lime glass coating
+description: An experimental boron-doped soda-lime glass, fired as a coating onto the emergence profile of 5Y-PSZ zirconia implant abutments to reduce microbial leakage at the implant-abutment interface. A variant with silver was made by including silver nitrate in the glass batch. In the one study curated, the silver-free coating reduced microbial counts inside the implant for all three test organisms and did not significantly change the fatigue lifetime of the crown-abutment assembly; the silver variant showed no antimicrobial effect.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: two soda-lime-based glass compositions were developed based on the formulation studied by López et al. (2022) ... boron-doped soda-lime glass (BSL) and boron-doped soda-lime glass containing silver (BSLAg).
+    explanation: "Introduction, last paragraphs: the two experimental glasses, the study's own formulations adapted from earlier work."
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: with the aid of a brush, the mixture was applied to the emergence profile of the sintered zirconia abutments.
+    explanation: 'Methods 2.4: applied as a coating on the abutment emergence profile.'
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The BSL group significantly reduced microbial leakage for all tested specimens
+    explanation: Abstract, results.
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Given the absence of antimicrobial activity observed in the CFU analysis, the BSLAg group was not considered for the fatigue testing.
+    explanation: 'Results: the silver variant had no antimicrobial effect.'
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No significant difference could be detected between the groups after the fatigue lifetime analysis.
+    explanation: 'Abstract, results: fatigue, coated against uncoated.'
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: After 7 days of incubation period, the internal content of each implant was cultured, and microbial growth was quantified as colony-forming units per milliliter (CFU/mL)
+    explanation: "Methods 2.7: counts are of the implant's interior."
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+    explanation: "Methods 2.2: silver nitrate in the silver variant's batch."
+  - reference: DOI:10.1016/j.dental.2026.06.009
+    reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thirty crowns and forty-five abutments were milled in 5Y-PSZ zirconia (Katana UTML, Kuraray Noritake, Tokyo, JP)
+    explanation: 'Methods 2.3: the substrate is 5Y-PSZ.'
+status: PROPOSED
+category: CERAMIC
+experimental: true
+purpose: RESTORATIVE
+restorative_class: CERAMIC
+setting_mechanisms:
+  - SINTERING
+composition:
+  - name: Silicon dioxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 41.6 wt% in the silver-free glass, 37.4 wt% in the silver variant.
+    proportion: 41.6 wt% (37.4 wt% in the silver variant)
+    chemical:
+      preferred_term: silicon dioxide
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The silicic acid was mixed with the corresponding salts to achieve the mass oxide compositions described in Table 1.
+        explanation: 'Methods 2.2: compositions are by mass.'
+  - name: Sodium oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; unbound, no ChEBI term for sodium oxide was found. 20 wt% in the silver-free glass, 18 wt% in the silver variant.
+    proportion: 20 wt% (18 wt% in the silver variant)
+    chemical:
+      preferred_term: sodium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Calcium oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 19.5 wt% in the silver-free glass, 17.6 wt% in the silver variant.
+    proportion: 19.5 wt% (17.6 wt% in the silver variant)
+    chemical:
+      preferred_term: calcium oxide
+      term:
+        id: CHEBI:31344
+        label: calcium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Aluminium oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 10.1 wt% in the silver-free glass, 9.1 wt% in the silver variant.
+    proportion: 10.1 wt% (9.1 wt% in the silver variant)
+    chemical:
+      preferred_term: aluminium oxide
+      term:
+        id: CHEBI:30187
+        label: aluminium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Boron oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 6.4 wt% in the silver-free glass, 5.8 wt% in the silver variant.
+    proportion: 6.4 wt% (5.8 wt% in the silver variant)
+    chemical:
+      preferred_term: boron trioxide
+      term:
+        id: CHEBI:35777
+        label: boron oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Magnesium oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 0.21 wt% in the silver-free glass, 0.19 wt% in the silver variant.
+    proportion: 0.21 wt% (0.19 wt% in the silver variant)
+    chemical:
+      preferred_term: magnesium oxide
+      term:
+        id: CHEBI:31794
+        label: magnesium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Potassium oxide
+    role: MATRIX
+    description: Constituent oxide of the glass, which is the whole coating; 0.61 wt% in the silver-free glass, 0.55 wt% in the silver variant.
+    proportion: 0.61 wt% (0.55 wt% in the silver variant)
+    chemical:
+      preferred_term: potassium oxide
+      term:
+        id: CHEBI:88321
+        label: potassium oxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+        explanation: 'Methods 2.2: oxide composition of the silver-free glass.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: oxide composition of the silver variant.'
+  - name: Silver nitrate (silver variant only)
+    role: OTHER
+    description: 'The silver source of the silver variant, 10 wt% of its batch; it oxidized during calcination. OTHER: ComponentRoleEnum has no role for an antimicrobial agent.'
+    proportion: 10 wt% (silver variant only)
+    chemical:
+      preferred_term: silver nitrate
+      term:
+        id: CHEBI:32130
+        label: silver(1+) nitrate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+        explanation: 'Methods 2.2: silver nitrate as the silver source, 10 wt%.'
+clinical_uses:
+  - name: Coating of the emergence profile of CAD/CAM 5Y-PSZ zirconia implant abutments (in vitro)
+    use_context: IMPLANT
+    description: Glass powder mixed 1:1 by mass with propylene glycol, brushed onto the emergence profile of sintered, custom-milled 5Y-PSZ (Katana UTML) abutments for a maxillary central incisor, and fired twice (1200 °C for 20 min, 700 °C for 30 min). The abutments were cemented onto titanium bases with a dual-cure resin cement, and 5Y-PSZ crowns were cemented onto them. Studied in vitro only. No OHD procedure term was bound.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The respective glass powders, BSL and BSLAg, were individually diluted in propylene glycol at a ratio of 0.2 g of glass powder to 0.2 g of propylene glycol
+        explanation: 'Methods 2.4: the slurry.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: with the aid of a brush, the mixture was applied to the emergence profile of the sintered zirconia abutments.
+        explanation: 'Methods 2.4: application.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Then, the specimens with soda-lime glass were sintered (InFire HTC Speed, Dentsply Sirona, Charlotte, US), following two firing ... cycles: 1200 °C for 20 min and 700 °C for 30 min.'
+        explanation: 'Methods 2.4: firing.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a custom zirconia abutment for a maxillary central incisor was digitally designed
+        explanation: 'Methods 2.3: abutment design.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thirty crowns and forty-five abutments were milled in 5Y-PSZ zirconia (Katana UTML, Kuraray Noritake, Tokyo, JP)
+        explanation: 'Methods 2.3: the zirconia milled for abutments and crowns.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the zirconia abutments were cemented to the titanium base abutments using dual-cure resin cement (Multilink N, Ivoclar AG), following the manufacturer's instructions.
+        explanation: 'Methods 2.5: abutments on titanium bases.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Subsequently, the internal surfaces of the milled 5Y-PSZ zirconia crowns were sandblasted, silanized, and cemented onto the zirconia abutments using the same protocol employed for abutment cementation.
+        explanation: 'Methods 2.5: crowns on the abutments.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BSL coating represents a promising strategy to reduce peri-implantitis risk
+        explanation: 'Conclusion: the intended use.'
+properties:
+  - name: Microbial leakage at the implant-abutment interface
+    property_type: ANTIBACTERIAL_ACTIVITY
+    value: 'Silver-free coating: significantly fewer CFU than uncoated control for C. albicans (p = 0.028), S. sanguinis (p = 0.002) and E. coli (p = 0.02). Silver variant: no significant difference from control (p > 0.05).'
+    test_method: Outside-in leakage model; CFU/mL of the implant's internal content after 7 days; one-way ANOVA and Tukey's test
+    conditions: In vitro; coated 5Y-PSZ abutment and titanium base assemblies on implants, n = 9 per group, incubated 7 days at 37 °C and 5% CO2 with C. albicans, S. sanguinis and E. coli together.
+    description: The comparator is uncoated as-sintered 5Y-PSZ abutments. Scanning electron microscopy showed less microbial adhesion on the silver-free coating. The silver variant had no antimicrobial effect in this triple-species model.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the BSL group exhibited a significant antimicrobial effect against all tested microorganisms (C. albicans, p = 0.028; S. sanguinis, p = 0.002; E. coli, p = 0.02). In contrast, the BSLAg glass group showed no statistically significant difference compared to the control group for any of the tested microorganisms (p > 0.05).
+        explanation: 'Results 3: values against the uncoated control.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Microbial infiltration was assessed using the outside-in leakage model
+        explanation: 'Methods 2.6: test model.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 7 days of incubation period, the internal content of each implant was cultured, and microbial growth was quantified as colony-forming units per milliliter (CFU/mL)
+        explanation: 'Methods 2.7: what was counted.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: One-way ANOVA and Tukey's test were used to statistically analyze the CFUs
+        explanation: 'Methods 2.7: statistics.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the zirconia abutment/base T assemblies (n = 9)
+        explanation: 'Methods 2.6: specimens per group.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The tubes were incubated for 24 h at 37 °C and 5% CO2 for 7 days.
+        explanation: 'Methods 2.6: incubation.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: absence of antimicrobial activity observed for the BSLAg glass in the triple-species model
+        explanation: 'Discussion: the three organisms were cultured together.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Control (as sintered/control), BSL (5Y-PSZ zirconia coated with boron-doped soda-lime glass), and BSLAg (5Y-PSZ zirconia coated with boron-doped soda-lime glass with silver).
+        explanation: 'Methods 2.3: the uncoated control.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the BSL group micrographs (Fig. 4d–f), microbial adhesion seemed reduced.
+        explanation: 'Results 3: SEM.'
+  - name: Fatigue lifetime of implant-supported crown and coated hybrid abutment assemblies
+    property_type: OTHER
+    value: 'Weibull modulus 1.05 (0.60-1.87) coated vs 0.57 (0.32-1.01) uncoated; fracture load values of the coated group 177-226 N'
+    test_method: Step-stress accelerated life testing, 30° off-axis load at the incisal edge, 2 Hz, stress ratio 0.1, in distilled water at 37 °C; mild, moderate and aggressive profiles, 5 specimens each; survival computed for 2,000,000 cycles at 80 N
+    conditions: In vitro; 5Y-PSZ maxillary central incisor crowns cemented onto coated 5Y-PSZ abutments cemented on titanium bases over implants; silver-free coating only.
+    description: 'OTHER: PropertyTypeEnum has no fatigue type. No significant difference from uncoated controls (overlapping 95% confidence bounds at the early failure range), though the controls had a longer characteristic lifetime. All specimens failed; in both groups failure was mostly bending with or without fracture of the titanium base. The silver variant was not fatigue tested because it showed no antimicrobial effect.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull modulus (β) (lower-upper bounds) ... Control ... 0.57 ... (0.32-1.01)
+        explanation: 'Table 2: the column label, then the uncoated control group''s row; 0.57 is its Weibull modulus and 0.32-1.01 its lower-upper bounds, one value for all three fatigue profiles.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull modulus (β) (lower-upper bounds) ... BSL ... 1.05 ... (0.60 - 1.87)
+        explanation: 'Table 2: the column label, then the BSL (silver-free coating) group''s row; 1.05 is its Weibull modulus and 0.60-1.87 its lower-upper bounds, one value for all three fatigue profiles.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The fracture load values observed for the BSL group (177–226 N) fall within the range of functional masticatory forces
+        explanation: 'Discussion: the range of fracture load values the paper gives for the coated (BSL) group.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 30° off-axis, and the load was applied lingually at the incisal edge of the crown using a flat tungsten carbide indenter of 25 mm at a frequency of 2 Hz with a stress ratio of 0.1 until fracture in distilled water at 37 °C
+        explanation: 'Methods 2.8: test set-up.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: By distributing 5 specimens across three distinct profiles (mild, moderate, and aggressive)
+        explanation: 'Discussion: specimens per profile.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The probability of survival (%) was calculated for the completion of a mission of 2000,000 cycles at 80 N.
+        explanation: 'Methods 2.8: the mission.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: However, at the early failure range (4% probability), the overlap of the 95% confidence interval indicated no significant difference between groups.
+        explanation: 'Results 3: no significant difference.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the control group (black line) exhibited a longer characteristic lifetime than the BSL group (blue line)
+        explanation: 'Results 3: control lifetime longer.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All samples failed during the SSALT test.
+        explanation: Results 3.
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In both groups, bending with or without the Ti base abutment fracture was the most recurrent cause for failure.
+        explanation: 'Results 3: failure mode.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Given the absence of antimicrobial activity observed in the CFU analysis, the BSLAg group was not considered for the fatigue testing.
+        explanation: 'Results 3: silver variant not tested.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Subsequently, the internal surfaces of the milled 5Y-PSZ zirconia crowns were sandblasted, silanized, and cemented onto the zirconia abutments using the same protocol employed for abutment cementation.
+        explanation: 'Methods 2.5: the assembly.'
+      - reference: DOI:10.1016/j.dental.2026.06.009
+        reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a custom zirconia abutment for a maxillary central incisor was digitally designed
+        explanation: 'Methods 2.3: incisor crown and abutment.'
+parents:
+  - OHD:0000135
+notes: 'Grain. The lab-made material proposed in DOI:10.1016/j.dental.2026.06.009 is the glass coating, not the zirconia: the abutments are a commercial 5Y-PSZ (Katana UTML), and the coating is the experimental part, so it has its own record. The silver variant is the same glass system with silver nitrate in the batch, tested side by side; it is described in composition and properties here, not as a second record. Values for the uncoated Katana UTML controls are the comparator here; the fatigue values are of the whole crown, abutment, titanium base and implant assembly, which failed mostly at the titanium base, so they are not recorded as properties of 5Y-PSZ. Parent is ceramic (OHD:0000135), the curator''s choice: the coating is a glass with no crystalline phase reported, so no glass matrix ceramic term fits. Purpose is RESTORATIVE: the coating is fired onto and becomes part of the implant restoration (the abutment), as an antimicrobial composite is still restorative; PREVENTIVE was considered because its aim is to reduce peri-implantitis risk. The glass formulation is adapted from earlier work the paper cites, and earlier studies by the same group tested it on 3Y-TZP and 5Y-PSZ discs; only this paper is curated. No term is proposed to OHD: this is one laboratory coating, not yet a class. The zirconia''s labelling in the paper is uncertain: Methods names Katana UTML (5Y-PSZ), but Table 1 lists "Katana Super Translucent Multi Layered, UTML", and Super Translucent Multi Layered is the trade name of Katana STML, a 4Y-PSZ. The paper calls the zirconia 5Y-PSZ throughout; the STML name is not adopted here.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:59:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:20:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote by hand, from DOI:10.1016/j.dental.2026.06.009: setting mechanism, composition (seven oxides and the silver variant''s silver nitrate, ChEBI terms looked up; sodium oxide unbound), the abutment-coating use, microbial leakage and fatigue properties, parent, notes. Evidence added with add-evidence. Set to PROPOSED.'
+  - timestamp: '2026-12-18T22:03:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to description.
+  - timestamp: '2026-12-18T22:03:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[0].
+  - timestamp: '2026-12-18T22:04:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[0].
+  - timestamp: '2026-12-18T22:04:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[1].
+  - timestamp: '2026-12-18T22:04:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[1].
+  - timestamp: '2026-12-18T22:04:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[2].
+  - timestamp: '2026-12-18T22:04:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[2].
+  - timestamp: '2026-12-18T22:04:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[3].
+  - timestamp: '2026-12-18T22:04:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[3].
+  - timestamp: '2026-12-18T22:04:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[4].
+  - timestamp: '2026-12-18T22:04:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[4].
+  - timestamp: '2026-12-18T22:04:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[5].
+  - timestamp: '2026-12-18T22:04:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[5].
+  - timestamp: '2026-12-18T22:04:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[6].
+  - timestamp: '2026-12-18T22:04:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[6].
+  - timestamp: '2026-12-18T22:04:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[7].
+  - timestamp: '2026-12-18T22:04:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to composition[0].
+  - timestamp: '2026-12-18T22:04:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[0].
+  - timestamp: '2026-12-18T22:04:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:04:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:05:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:05:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:05:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-18T22:05:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-19T00:09:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: Weibull modulus snippets now quote Table 2's column label and group row, with explicit explanations; the fracture-load value no longer says 'mean' or 'across profiles', which the quote does not support."
+  - timestamp: '2026-12-19T00:10:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: notes no longer adopt 'Katana Super Translucent Multi Layered' (Katana STML, a 4Y-PSZ) as a name for the zirconia; they say the paper's labelling is uncertain."

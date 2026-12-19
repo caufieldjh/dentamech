@@ -1,0 +1,659 @@
+id: dentamech:bbc0aa41-4312-43b1-a940-d9c7d9e565fc
+name: Beta-spodumene and lithium metasilicate doped additively manufactured lithium disilicate glass ceramic
+description: An experimental lithium disilicate glass-ceramic for restorations, shaped by digital light processing from a slurry of parent glass powder with beta-spodumene and lithium metasilicate powders, then debound and sintered without pressure. In the one study curated, the formulation with 5 wt% beta-spodumene and 10 wt% lithium metasilicate reached the highest biaxial flexural strength (about 332.5 MPa) and a fracture toughness of about 2.3 MPa m1/2, with relative density above 98%, and in three printed premolar crowns 100% of the scanned surface fell within a plus or minus 120 micrometre deviation tolerance of the design. Adding amorphous silica as well, intended to convert the lithium metasilicate to lithium disilicate, increased porosity and lowered strength.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study aims to improve the densification and strength of additively manufactured lithium disilicate glass-ceramics (LDGCs) for dental restorations
+    explanation: 'Abstract, objectives: the material and its purpose.'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Precursor slurries with varying ratios of β-spodumene, LM, and A-SiO2 were shaped using digital light processing and subsequently sintered without applied pressure.
+    explanation: 'Abstract, methods: shaping and sintering; LM is lithium metasilicate, A-SiO2 amorphous silica.'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The optimized β-spodumene/LM/glass ternary system achieved a maximum flexural strength of ~332.5 MPa and a fracture toughness of ~2.3 MPa⋅m1/2
+    explanation: 'Abstract, results: headline strength and toughness.'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Relative density exceeded 98% in 5β-10LM and 5β-5LM
+    explanation: 'Results 3.2: density of the best formulations.'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Using a 120 μm threshold, 5β-10LM achieved 100% within-tolerance
+    explanation: 'Results 3.5: crown accuracy. Fig. 8d reports this as the proportion of each crown surface within tolerance (see the dimensional accuracy property).'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Printed green bodies were cleaned and subjected to a two-stage thermal treatment. In the first stage, multi-step debinding
+    explanation: 'Methods 2.2: debinding before sintering.'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: In contrast, the introduction of A-SiO2 facilitated the transformation of LM into lithium disilicate, but increased porosity and defects by impeding densification.
+    explanation: 'Abstract, results: the effect of amorphous silica.'
+status: PROPOSED
+category: CERAMIC
+experimental: true
+purpose: RESTORATIVE
+restorative_class: CERAMIC
+parents:
+  - OHD:0001054
+synonyms:
+  - additively manufactured lithium disilicate glass-ceramic
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+  - SINTERING
+composition:
+  - name: Parent glass (SiO2-Li2O-Al2O3-K2O-P2O5)
+    role: MATRIX
+    description: Melt-quenched glass powder, 66.4 SiO2, 26.6 Li2O, 3 Al2O3, 2 K2O and 2 P2O5 mol%, in the slurry's solid phase. Unbound; ChEBI has no term for the glass.
+    proportion: 66.4SiO2-26.6Li2O-3Al2O3-2K2O-2P2O5 mol% (glass composition)
+    chemical:
+      preferred_term: lithium silicate glass
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The parent glass powder (66.4SiO2-26.6Li2O-3Al2O3-2K2O-2P2O5, mol%) was synthesized by melt-quenching
+        explanation: 'Methods 2.1: the glass composition and how it was made.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The solid phase included parent glass powder, β-spodumene
+        explanation: "Methods 2.1: the glass is part of the slurry's solid phase."
+  - name: Beta-spodumene (LiAlSi2O6)
+    role: OTHER
+    description: 'Additive made by solid-state reaction, 5 wt% of the solid phase in the best formulations; it dissolved during sintering. OTHER: ComponentRoleEnum has no role for a sintering additive that does not survive as a phase. Unbound; ChEBI has no term for spodumene (searched l~spodumene).'
+    proportion: 5 wt% of the solid phase
+    chemical:
+      preferred_term: beta-spodumene
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: high-purity β-spodumene was obtained by solid-state reaction
+        explanation: 'Methods 2.1: how the additive was made.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Co-addition of 5 wt% β-spodumene with 5 or 10 wt% LM minimized pore volume fraction, whereas 20 wt% LM alone increased it.
+        explanation: 'Results 3.2: the beta-spodumene proportion in the best formulations.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: β-spodumene fully dissolved during sintering
+        explanation: 'Conclusion 3: it does not remain as a phase.'
+  - name: Lithium metasilicate (Li2SiO3)
+    role: CRYSTALLINE_PHASE
+    description: Crystalline seed powder made from silica and lithium carbonate, 10 wt% of the solid phase in the strongest formulation (5 wt% also performed well, 20 wt% did not). Part of it remains as a minor crystalline phase after sintering when no amorphous silica is added. Unbound; ChEBI has no term (searched l~lithium metasilicate).
+    proportion: 10 wt% of the solid phase
+    chemical:
+      preferred_term: lithium metasilicate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: LM powder was prepared by melting a stoichiometric mixture of silica and lithium carbonate
+        explanation: 'Methods 2.1: how the seed powder was made.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The highest strength was observed in the 5β-10LM and 5β-5LM samples, with 5β-10LM exhibiting the greatest value
+        explanation: 'Results 3.4: 10 wt% lithium metasilicate gave the highest strength, 5 wt% next.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Co-addition of 5 wt% β-spodumene with 5 or 10 wt% LM minimized pore volume fraction, whereas 20 wt% LM alone increased it.
+        explanation: 'Results 3.2: the lithium metasilicate proportions, and 20 wt% worse.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Samples without A-SiO2 showed higher crystallinity, primarily composed of LS2 with minor LM
+        explanation: 'Conclusion 3: lithium metasilicate remains as a minor phase without amorphous silica.'
+  - name: Lithium disilicate (Li2Si2O5)
+    role: CRYSTALLINE_PHASE
+    description: The main crystalline phase after sintering; across all formulations tested its crystallinity was 70% to 80%. Unbound; ChEBI has no term (searched l~lithium disilicate).
+    proportion: 70% to 80% crystallinity (range over all formulations tested)
+    chemical:
+      preferred_term: lithium disilicate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Overall, Li2Si2O5 crystallinity ranged from 70% to 80%.
+        explanation: 'Results 3.3: crystallinity of the lithium disilicate phase over all formulations.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Samples without A-SiO2 showed higher crystallinity, primarily composed of LS2 with minor LM
+        explanation: 'Conclusion 3: lithium disilicate (LS2) is the main phase.'
+properties:
+  - name: Biaxial flexural strength
+    property_type: FLEXURAL_STRENGTH
+    value: about 332.5 (5 wt% beta-spodumene, 10 wt% lithium metasilicate)
+    unit: MPa
+    test_method: ISO 6872, piston-on-three-ball
+    conditions: In vitro; printed and sintered discs polished to 1200 grit, loading rate 1 mm/min, n = 20.
+    description: The highest of the formulations tested; the 5 wt% lithium metasilicate formulation was also among the strongest and had the highest Weibull modulus. The authors state the strength meets ISO 6872 Class 3, for single crowns and three-unit anterior and premolar prostheses.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The optimized β-spodumene/LM/glass ternary system achieved a maximum flexural strength of ~332.5 MPa
+        explanation: 'Abstract, results: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The highest strength was observed in the 5β-10LM and 5β-5LM samples, with 5β-10LM exhibiting the greatest value
+        explanation: 'Results 3.4: which formulation.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull analysis shows the highest modulus in 5β-5LM and the highest characteristic strength in 5β-10LM
+        explanation: 'Results 3.4: Weibull analysis.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Biaxial flexural strength (n = 20) was measured following ISO 6872 ... using a piston-on-three-ball test on disk samples
+        explanation: 'Methods 2.3: test method and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: polished to 1200 grit, at a loading rate of 1 mm/min
+        explanation: 'Methods 2.3: surface and loading rate.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: According to ISO 6872, the strength of this ternary system meets the requirements for Class 3 dental ceramics, qualifying it for single crowns and three-unit anterior/premolar prostheses under both adhesive and non-adhesive conditions
+        explanation: "Discussion 4.4: the authors' ISO 6872 class."
+  - name: Fracture toughness
+    property_type: FRACTURE_TOUGHNESS
+    value: 2.2-2.3 (5 wt% beta-spodumene with 10 or 5 wt% lithium metasilicate)
+    unit: MPa m1/2
+    test_method: Chevron-notched beam, ASTM C1421-18
+    conditions: In vitro, n = 10.
+    description: The two best formulations did not differ. With 20 wt% lithium metasilicate or without beta-spodumene toughness fell to 1.6-1.7 MPa m1/2, and with amorphous silica added to about 1.3 MPa m1/2.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The toughness of the 5β-10LM and 5β-5LM samples showed no significant difference, with values distributed in the range of 2.2-2.3 MPa
+        explanation: 'Results 3.4: the value, in MPa m1/2.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Increasing the LM content to 20 wt% or omitting β-spodumene caused the toughness to drop to 1.6-1.7 MPa ... while the incorporation of A-SiO2 further reduced toughness to approximately 1.3 MPa
+        explanation: 'Results 3.4: the other formulations, in MPa m1/2.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fracture toughness (n = 10) was determined using the chevron-notched beam (CNB) method in accordance with ASTM C1421-18
+        explanation: 'Methods 2.3: test method and n.'
+  - name: Vickers hardness
+    property_type: HARDNESS
+    value: 5.1-5.2 (beta-spodumene and lithium metasilicate co-added formulations)
+    unit: GPa
+    test_method: Vickers, 9.8 N load, 15 s dwell
+    conditions: In vitro, n = 10.
+    description: The authors compare it with a reported value for natural enamel of 3.4-4.9 GPa.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Vickers hardness of the samples with addition of β-spodumene and LM is 5.1-5.2 GPa
+        explanation: 'Results 3.4: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vickers hardness was tested using a microhardness tester (Micromet 6000, Buehler, USA) under a 9.8 N load with 15 s dwell time (n = 10)
+        explanation: 'Methods 2.3: test conditions and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: matches that of natural enamel (3.4-4.9 GPa)
+        explanation: 'Discussion 4.4: the enamel value is cited from other work.'
+  - name: Elastic modulus
+    property_type: ELASTIC_MODULUS
+    test_method: Three-point bending of bars
+    conditions: In vitro, n = 8.
+    description: No value is recorded because the paper gives it only in a figure. It did not differ among the beta-spodumene and lithium metasilicate co-added formulations and was lower with amorphous silica or without beta-spodumene; the authors call it comparable to natural enamel.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Elastic modulus (n = 8) was measured using a three-point bending test on bar samples
+        explanation: 'Methods 2.3: test method and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: There was no significant difference in the elastic modulus among the β-spodumene/LM co-added groups
+        explanation: Results 3.4.
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the groups containing A-SiO2 or lacking β-spodumene addition exhibited a noticeable decrease in elastic modulus.
+        explanation: Results 3.4.
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while exhibiting hardness and elastic modulus comparable to natural enamel.
+        explanation: "Abstract, results: the authors' comparison."
+  - name: Relative density
+    property_type: DENSITY
+    value: above 98% (5 wt% beta-spodumene with 10 or 5 wt% lithium metasilicate)
+    unit: percent of true density
+    test_method: Archimedes bulk density over gas pycnometer true density
+    conditions: In vitro; bulk density n = 10, true density n = 3.
+    description: Co-adding beta-spodumene with 5 or 10 wt% lithium metasilicate gave the smallest pore volume fraction.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Relative density exceeded 98% in 5β-10LM and 5β-5LM
+        explanation: 'Results 3.2: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bulk density (n = 10) was measured by the Archimedes method.
+        explanation: Methods 2.3.
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: True density (n = 3) was obtained on sintered powders using a gas pycnometer
+        explanation: Methods 2.3.
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: relative density was calculated as the bulk-to-true density ratio
+        explanation: Methods 2.3.
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Co-addition of 5 wt% β-spodumene with 5 or 10 wt% LM minimized pore volume fraction, whereas 20 wt% LM alone increased it.
+        explanation: 'Results 3.2: porosity.'
+  - name: Dimensional accuracy of printed crowns
+    property_type: OTHER
+    value: 100% of the surface within tolerance (5 wt% beta-spodumene, 10 wt% lithium metasilicate)
+    unit: percent within plus or minus 120 micrometres
+    test_method: Three-dimensional deviation analysis of scanned crowns against the CAD model (Geomagic Control X)
+    conditions: In vitro; maxillary first premolar crowns printed with shrinkage compensation, n = 3.
+    description: 'OTHER: PropertyTypeEnum has no value for shape fidelity of a printed restoration. This formulation also had the lowest average and root-mean-square deviations of the formulations compared.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Using a 120 μm threshold, 5β-10LM achieved 100% within-tolerance
+        explanation: 'Results 3.5: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: '(d) proportion within tolerance of ... L: labial surface; P: palatal surface; M: mesial surface; D: distal surface; O: occlusal surface; I: inner crown surface.'
+        explanation: 'Fig. 8 caption: the within-tolerance value is a proportion of the crown surface, given per surface (labial, palatal, mesial, distal, occlusal, inner), at plus or minus 120 micrometres.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Among the groups, 5β-10LM exhibited the lowest AD and RMS
+        explanation: 'Results 3.5: average and root-mean-square deviation.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Based on shrinkage compensation, maxillary left first premolar crowns (FDI #24, n = 3) were fabricated from the same CAD model.'
+        explanation: 'Methods 2.3: the crowns.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The molding accuracy was assessed using three-dimensional deviation analysis in Control X (Geomagic, USA).
+        explanation: 'Methods 2.3: the analysis.'
+clinical_uses:
+  - name: Indirect restorations (proposed)
+    use_context: INDIRECT_RESTORATION
+    description: Proposed by its developers for high-load aesthetic restorations, including multi-unit bridges; only printed crowns were made in vitro, and no clinical use is reported.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: offering a viable material-process system for high-load aesthetic restorations such as multi-unit bridges.
+        explanation: 'Conclusion: the proposed use.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Based on shrinkage compensation, maxillary left first premolar crowns (FDI #24, n = 3) were fabricated from the same CAD model.'
+        explanation: 'Methods 2.3: only crowns were made, in vitro.'
+notes: Parent is lithia-based synthetic glass matrix ceramic (OHD:0001054), the curator's choice, as a lithium disilicate glass-ceramic made by a different route. The record follows the formulations of one study; values are for the 5 wt% beta-spodumene and 10 wt% lithium metasilicate formulation unless stated, and most values are read from figures, so only those the text states are recorded. No CURATION_TODO is opened, because a single laboratory's dopant formulation is not a grain to propose as a term; if OHD adds a term for additively manufactured lithium disilicate glass-ceramic, this record would sit under it. The four quaternary or seed-free formulations the study also made are not separate records.
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:00:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:03:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to description.
+  - timestamp: '2026-12-18T22:03:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[0].
+  - timestamp: '2026-12-18T22:03:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[0].
+  - timestamp: '2026-12-18T22:03:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[1].
+  - timestamp: '2026-12-18T22:03:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[1].
+  - timestamp: '2026-12-18T22:03:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[1].
+  - timestamp: '2026-12-18T22:03:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[2].
+  - timestamp: '2026-12-18T22:03:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[2].
+  - timestamp: '2026-12-18T22:03:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[2].
+  - timestamp: '2026-12-18T22:03:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[2].
+  - timestamp: '2026-12-18T22:03:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[3].
+  - timestamp: '2026-12-18T22:03:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to composition[3].
+  - timestamp: '2026-12-18T22:03:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:03:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:03:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:03:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:04:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:04:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[0].
+  - timestamp: '2026-12-18T22:04:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[1].
+  - timestamp: '2026-12-18T22:04:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[1].
+  - timestamp: '2026-12-18T22:04:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[1].
+  - timestamp: '2026-12-18T22:04:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[2].
+  - timestamp: '2026-12-18T22:04:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[2].
+  - timestamp: '2026-12-18T22:04:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[2].
+  - timestamp: '2026-12-18T22:04:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[3].
+  - timestamp: '2026-12-18T22:04:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[3].
+  - timestamp: '2026-12-18T22:04:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[3].
+  - timestamp: '2026-12-18T22:04:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[3].
+  - timestamp: '2026-12-18T22:04:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[4].
+  - timestamp: '2026-12-18T22:04:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[4].
+  - timestamp: '2026-12-18T22:04:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[4].
+  - timestamp: '2026-12-18T22:04:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[4].
+  - timestamp: '2026-12-18T22:04:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[4].
+  - timestamp: '2026-12-18T22:04:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[5].
+  - timestamp: '2026-12-18T22:04:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[5].
+  - timestamp: '2026-12-18T22:04:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[5].
+  - timestamp: '2026-12-18T22:04:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to properties[5].
+  - timestamp: '2026-12-18T22:04:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.006 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Wrote description, parents, synonyms, setting mechanisms, composition (parent glass, beta-spodumene, lithium metasilicate, lithium disilicate phase), six properties (biaxial flexural strength, fracture toughness, Vickers hardness, elastic modulus, relative density, printed-crown accuracy), a proposed clinical use and notes from DOI:10.1016/j.dental.2026.07.006, quoted from the local full text; set status PROPOSED.
+  - timestamp: '2026-12-19T00:13:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the description now reads the 100% within-tolerance result as the share of the scanned crown surface within plus or minus 120 micrometres, as the property does, with the Fig. 8 caption quoted for it; debinding is now quoted from Methods 2.2."

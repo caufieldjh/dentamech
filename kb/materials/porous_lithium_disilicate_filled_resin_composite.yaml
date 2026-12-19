@@ -1,0 +1,830 @@
+id: dentamech:63849a66-7e38-4221-a71a-fc9d09af4f7f
+name: Porous lithium disilicate-filled resin composite
+description: An experimental light-cured resin composite whose filler is lithium disilicate (Li₂Si₂O₅) microparticles etched with hydrofluoric acid to make them porous, then silanized, in a matrix based on a newly synthesized biphenyl dimethacrylate monomer, TMBP-EMA. The pores are meant to interlock mechanically with the resin as well as bond to it through the silane. In the one study curated, longer etching gave higher flexural strength and modulus, and the porous-filled composites wore less than a silica-filled control made the same way.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study aims to design and investigate the mechanical, aesthetic, tribological, and biocompatibility performance of a tetramethyl-biphenyl dimethacrylate (TMBP-EMA)–based dental composite resin reinforced with porous lithium disilicate (Li₂Si₂O₅) microcrystalline particles.
+    explanation: What the material is.
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 3–8 μm Li₂Si₂O₅ powders (Fig. S1) were hydrofluoric-acid etched to obtain porous fillers and subsequently silanized with γ-methacryloxypropyltrimethoxysilane (γ-MPS), with non-porous Li₂Si₂O₅ and SiO₂ treated as controls.
+    explanation: Filler made porous by etching, then silanized; silica-filled control.
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Together with chemical bonding provided by the silane coupling agent, the porous Li₂Si₂O₅ fillers and TMBP-EMA resin matrix form a dual interfacial reinforcement system (physical + chemical)
+    explanation: Mechanical interlocking plus silane bonding.
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Mechanical performance improved progressively as etching time increased from 20 s to 120 s, with the 120 s group exhibiting the best comprehensive mechanical properties.
+    explanation: Longer etching, better mechanical properties.
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: all Li₂Si₂O₅ groups show significantly lower wear depths than both the pure TMBP-EMA matrix and the SiO₂ group (P < 0.001).
+    explanation: Less wear than the silica-filled control.
+  - reference: DOI:10.1016/j.dental.2026.06.015
+    reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Specimens were light-cured, stored in deionized water at 37 °C for 24 ± 2 h, and polished prior to testing.
+    explanation: Light-cured.
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0000036
+synonyms:
+  - porous Li₂Si₂O₅/TMBP-EMA composite resin
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: TMBP-EMA
+    role: MATRIX
+    description: Tetramethyl-biphenyl dimethacrylate, a monomer synthesized by the authors from tetramethyl bisphenol, epichlorohydrin and methacrylic acid. Its biphenyl units are meant to stiffen the network and reduce shrinkage. Mixed 140:58:1:1 by weight with HEMA, camphorquinone and DMAEMA; this resin is 40 wt% of the composite. Unbound; a new compound with no ChEBI term.
+    proportion: 140 parts by weight of the resin (140:58:1:1 with HEMA, camphorquinone and DMAEMA)
+    chemical:
+      preferred_term: tetramethyl-biphenyl dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tetramethyl bisphenol (TMB) was reacted with epichlorohydrin to obtain the intermediate TMBP, which was subsequently esterified with methacrylic acid to synthesize TMBP-EMA under catalytic and inert conditions.
+        explanation: Synthesis.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TMBP-EMA is a newly designed biphenyl-based monomer developed by our group.
+        explanation: A new monomer.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After polymerization, the biphenyl units act as rigid bridges within the crosslinked network, restricting the mobility of polymer chains, reducing volumetric shrinkage during polymerization, and thereby enhancing the mechanical strength of the resin matrix.
+        explanation: Design rationale.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The TMBP-EMA monomer, HEMA, CQ, and DMAEMA were mixed at a weight ratio of 140:58:1:1 under light-protected conditions, followed by incorporation of fillers at predetermined contents.
+        explanation: Resin proportions.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60% Li₂Si₂O₅-120s + 40% TMBP-EMA
+        explanation: 'Table 2: the resin (labelled TMBP-EMA) is 40 wt% of the composite.'
+  - name: HEMA
+    role: MATRIX
+    description: 2-Hydroxyethyl methacrylate, the second monomer of the resin.
+    proportion: 58 parts by weight of the resin
+    chemical:
+      preferred_term: 2-hydroxyethyl methacrylate
+      term:
+        id: CHEBI:34288
+        label: 2-hydroxyethyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The TMBP-EMA monomer, HEMA, CQ, and DMAEMA were mixed at a weight ratio of 140:58:1:1 under light-protected conditions, followed by incorporation of fillers at predetermined contents.
+        explanation: Resin proportions.
+  - name: Camphorquinone
+    role: INITIATOR
+    description: Photoinitiator.
+    proportion: 1 part by weight of the resin
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The TMBP-EMA monomer, HEMA, CQ, and DMAEMA were mixed at a weight ratio of 140:58:1:1 under light-protected conditions, followed by incorporation of fillers at predetermined contents.
+        explanation: Resin proportions; CQ is camphorquinone.
+  - name: DMAEMA
+    role: ACTIVATOR
+    description: Dimethylaminoethyl methacrylate, the amine with camphorquinone. Unbound; ChEBI has only its polymer.
+    proportion: 1 part by weight of the resin
+    chemical:
+      preferred_term: 2-(dimethylamino)ethyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The TMBP-EMA monomer, HEMA, CQ, and DMAEMA were mixed at a weight ratio of 140:58:1:1 under light-protected conditions, followed by incorporation of fillers at predetermined contents.
+        explanation: Resin proportions.
+  - name: Porous lithium disilicate
+    role: FILLER
+    description: Lithium disilicate powder of 3 to 8 µm, etched with hydrofluoric acid for 20 to 120 s to make it porous (the crystal phase is kept), then silanized. 60 wt% of the composite. Unbound; a ChEBI search (l~lithium disilicate) found no term.
+    proportion: 60 wt%
+    chemical:
+      preferred_term: lithium disilicate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3–8 μm Li₂Si₂O₅ powders (Fig. S1) were hydrofluoric-acid etched to obtain porous fillers and subsequently silanized with γ-methacryloxypropyltrimethoxysilane (γ-MPS), with non-porous Li₂Si₂O₅ and SiO₂ treated as controls.
+        explanation: Particle size, etching and silanization.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60% Li₂Si₂O₅-120s + 40% TMBP-EMA
+        explanation: 'Table 2: 60 wt% filler (120 s group shown; all filled groups are 60%).'
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: indicating that the etching process does not destroy the crystalline phase
+        explanation: Crystal phase kept after etching.
+  - name: γ-MPS silane
+    role: COUPLING_AGENT
+    description: γ-Methacryloxypropyltrimethoxysilane, used to silanize the etched filler. Unbound; not looked up in ChEBI.
+    chemical:
+      preferred_term: 3-(trimethoxysilyl)propyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3–8 μm Li₂Si₂O₅ powders (Fig. S1) were hydrofluoric-acid etched to obtain porous fillers and subsequently silanized with γ-methacryloxypropyltrimethoxysilane (γ-MPS), with non-porous Li₂Si₂O₅ and SiO₂ treated as controls.
+        explanation: The silane.
+properties:
+  - name: Flexural strength
+    property_type: FLEXURAL_STRENGTH
+    value: 122.10 ± 8.21 (120 s etch); 103.30 ± 5.35 (20 s etch); 100.20 ± 2.02 (silica-filled control)
+    unit: MPa
+    test_method: Three-point bending
+    conditions: In vitro; 60 wt% filler; light-cured specimens stored in deionized water at 37 °C for 24 ± 2 h and polished
+    description: Flexural strength rose with etching time, and the 120 s group had the best mechanical properties overall.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The corresponding flexural strengths were 103.30 ± 5.35, 108.20 ± 4.86, 113.90 ± 5.43, and 122.10 ± 8.21 MPa
+        explanation: Values for the 20, 40, 60 and 120 s etched groups.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while the SiO₂ group showed 6.69 ± 0.19 GPa and 100.20 ± 2.02 MPa, respectively.
+        explanation: Silica-filled control.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Mechanical performance improved progressively as etching time increased from 20 s to 120 s, with the 120 s group exhibiting the best comprehensive mechanical properties.
+        explanation: Trend with etching time.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength and modulus were determined by a three-point bending test, while Vickers microhardness was measured using a diamond indenter under a constant load
+        explanation: Test method.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were light-cured, stored in deionized water at 37 °C for 24 ± 2 h, and polished prior to testing.
+        explanation: Specimen conditioning.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60% Li₂Si₂O₅-120s + 40% TMBP-EMA
+        explanation: Filler content.
+  - name: Flexural modulus
+    property_type: ELASTIC_MODULUS
+    value: 7.63 ± 0.24 (120 s etch); 6.55 ± 0.31 (20 s etch); 6.69 ± 0.19 (silica-filled control)
+    unit: GPa
+    test_method: Three-point bending
+    conditions: In vitro; as for flexural strength
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The flexural modulus of the 20 s, 40 s, 60 s, and 120 s groups was 6.55 ± 0.31, 6.97 ± 0.12, 7.23 ± 0.12, and 7.63 ± 0.24 GPa, respectively (P < 0.05).
+        explanation: Values for the etched groups.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while the SiO₂ group showed 6.69 ± 0.19 GPa and 100.20 ± 2.02 MPa, respectively.
+        explanation: Silica-filled control.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength and modulus were determined by a three-point bending test, while Vickers microhardness was measured using a diamond indenter under a constant load
+        explanation: Test method.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were light-cured, stored in deionized water at 37 °C for 24 ± 2 h, and polished prior to testing.
+        explanation: Specimen conditioning.
+  - name: Vickers microhardness
+    property_type: HARDNESS
+    value: 29.67 ± 1.15 (120 s etch); 29.43 ± 1.80 (silica-filled control)
+    unit: HV
+    test_method: Vickers, diamond indenter under constant load
+    conditions: In vitro; as for flexural strength
+    description: Hardness did not differ significantly between the lithium disilicate and silica-filled composites.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the 20 s, 40 s, 60 s, and 120 s groups showed 29.17 ± 1.16, 29.77 ± 1.29, 29.57 ± 1.06, and 29.67 ± 1.15 HV, respectively; and the SiO₂ group showed 29.43 ± 1.80 HV
+        explanation: Values.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Differences between the Li₂Si₂O₅ groups and the SiO₂ group were not statistically significant (P > 0.05).
+        explanation: No difference from silica.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength and modulus were determined by a three-point bending test, while Vickers microhardness was measured using a diamond indenter under a constant load
+        explanation: Test method.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were light-cured, stored in deionized water at 37 °C for 24 ± 2 h, and polished prior to testing.
+        explanation: Specimen conditioning.
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 51.07 ± 0.45 to 52.00 ± 1.08 (etched groups)
+    unit: '%'
+    test_method: FTIR
+    description: Slightly below the unetched lithium disilicate group and slightly above the silica-filled control.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Notably, the DC values of the HF-etched porous Li₂Si₂O₅ groups ranged from 51.07 ± 0.45% to 52.00 ± 1.08%, slightly lower than the unetched Li₂Si₂O₅ group but slightly higher than the traditional SiO₂ group.
+        explanation: Values and comparison.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The degree of conversion (DC) was determined by FTIR spectroscopy
+        explanation: Method.
+  - name: Polymerization shrinkage
+    property_type: POLYMERIZATION_SHRINKAGE
+    value: 2.80 ± 0.10 (120 s etch); 2.50 ± 0.10 (20 s etch); 3.30 ± 0.10 (silica-filled control)
+    unit: '%'
+    test_method: Density change before and after curing, ISO 3521:1997 and ISO 17304:2013
+    description: Only the 20 s and 60 s groups shrank significantly less than the silica-filled control.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for the 20 s, 40 s, 60 s, and 120 s groups were 2.50 ± 0.10%, 3.50 ± 0.20%, 2.70 ± 0.20%, and 2.80 ± 0.10%, respectively (P < 0.001).
+        explanation: Etched groups.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while the traditional SiO₂ group showed 3.30 ± 0.10% (P < 0.01)
+        explanation: Silica-filled control.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In comparison with the conventional SiO₂-filled composite, the 20 s and 60 s groups showed a statistically significant reduction in polymerization shrinkage.
+        explanation: Only 20 s and 60 s differ from silica.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Polymerization Shrinkage (PS) was determined according to ISO 3521:1997 and ISO 17304:2013
+        explanation: Method and standards.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: based on density changes before and...after curing (Fig. S3)
+        explanation: Density-change method.
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    value: 36.36 ± 0.41 (120 s etch); 34.16 ± 0.26 (silica-filled control)
+    unit: μg/mm (as printed in the source)
+    test_method: ISO 4049, disc specimens
+    description: The 120 s group absorbed significantly more water than the silica-filled control.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: and SiO₂ were 32.65 ± 0.50, 31.90 ± 0.20, 32.00 ± 0.26, 33.38 ± 0.16, 36.36 ± 0.41, and 34.16 ± 0.26 μg/mm, respectively.
+        explanation: Values in the order unetched, 20, 40, 60, 120 s, silica.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In addition, the pure TMBP-EMA matrix and the porous Li₂Si₂O₅-120s group exhibited significantly higher water sorption than SiO₂ (P < 0.01).
+        explanation: 120 s group above silica.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption (WS) and solubility (SL) were evaluated according to ISO 4049 using disc specimens.
+        explanation: Method.
+  - name: Water solubility
+    property_type: SOLUBILITY
+    value: 5.77 ± 0.15 (120 s etch); 6.10 ± 0.04 (silica-filled control)
+    unit: μg/mm (as printed in the source)
+    test_method: ISO 4049, disc specimens
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: and SiO₂ were 5.96 ± 0.17, 6.73 ± 0.17, 6.93 ± 0.25, 5.83 ± 0.17, 5.77 ± 0.15, and 6.10 ± 0.04 μg/mm, respectively
+        explanation: Values in the order unetched, 20, 40, 60, 120 s, silica.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption (WS) and solubility (SL) were evaluated according to ISO 4049 using disc specimens.
+        explanation: Method.
+  - name: Colour difference from dentin
+    property_type: OTHER
+    value: 2.59 ± 0.27 (120 s etch); 5.18 ± 0.49 (silica-filled control)
+    unit: ΔE (CIELab)
+    test_method: Portable colorimeter, CIELab, D50 illumination, against dentin specimens
+    description: 'The authors take ΔE ≤ 3.3 as clinically acceptable; the silica-filled control exceeded it. OTHER: no PropertyTypeEnum value for colour match.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The ΔE values of groups A–G were 10.69 ± 0.87, 3.88 ± 0.14, 3.57 ± 0.22, 3.30 ± 0.67, 3.14 ± 0.38, 2.59 ± 0.27, and 5.18 ± 0.49, respectively.
+        explanation: Group F is the 120 s etch, G the silica control.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'F: Li₂Si₂O₅-120s'
+        explanation: 'Table 2: group F.'
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Color difference (ΔE) of the resin and dentin specimens was measured using a portable colorimeter based on the CIELab* system under D50 illumination.
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: with ΔE ≤ 3.3 considered clinically acceptable
+        explanation: Threshold used.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the SiO₂-filled composite (Group G) showed a higher ΔE value, exceeding the clinically acceptable limit.
+        explanation: Silica control above the threshold.
+  - name: Wear depth against a steel ball
+    property_type: WEAR_RESISTANCE
+    value: about 5-6 (porous lithium disilicate groups); about 15-16 (silica-filled control); maximum wear depth
+    unit: µm
+    test_method: Ball-on-disk tribometer, GCr15 steel ball
+    description: All lithium disilicate groups wore significantly less than the silica-filled control and the unfilled resin.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The porous Li₂Si₂O₅ groups (Fig. 8c–f) show relatively shallow and uniformly distributed wear scars, with maximum wear depths of about 5–6 μm.
+        explanation: Porous groups.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In contrast, the SiO₂ group (Fig. 8g) exhibits the roughest surface with pronounced wear grooves and a maximum wear depth of about 15–16 μm, indicating the poorest wear resistance.
+        explanation: Silica control.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: all Li₂Si₂O₅ groups show significantly lower wear depths than both the pure TMBP-EMA matrix and the SiO₂ group (P < 0.001).
+        explanation: Significance.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tribological behavior of the composite resins was evaluated using a ball-on-disk tribometer with a GCr15 steel ball as the counterpart.
+        explanation: Method.
+  - name: Cytotoxicity
+    property_type: BIOCOMPATIBILITY
+    value: above 70% cell viability in all groups
+    test_method: Extract test, L929 cells, CCK-8 assay
+    conditions: In vitro; 1, 4 and 7 days
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Throughout the entire culture period, all experimental groups exhibited cell viability values above 70%, indicating good cytocompatibility.
+        explanation: Result.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Composite resin specimens were light-cured, extracted in cell culture medium, and incubated with L929 cells, after which cell viability was assessed using the CCK− 8 assay.
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.015
+        reference_title: Design and performance evaluation of biphenyl-based high-performance dental composite resins reinforced with porous lithium disilicate
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: present the cell viability results of the seven composite resin groups after 1, 4, and 7 days of incubation
+        explanation: Time points.
+discussions:
+  - discussion_id: in-vitro-only-porous-lithium-disilicate-filled-resin-composite
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro study (DOI:10.1016/j.dental.2026.06.015). Fatigue, interfacial stability under cyclic loading, ageing beyond 24 h in water, and clinical performance are untested.
+    rationale: The authors say mechanical tests were static only and call for fatigue and ageing experiments.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One formulation from one study, DOI:10.1016/j.dental.2026.06.015, at five filler treatments (unetched and etched 20, 40, 60 and 120 s); the values recorded are mainly the 120 s group, which the authors found best, and their silica-filled control made with the same resin. No commercial composite was tested. The study gives no specimen numbers for most tests in the main text. Water sorption and solubility are printed in μg/mm, not the usual μg/mm³; the unit is kept as printed. No CURATION_TODO is opened: this is a single formulation, not a plausible ontology class. Parent is Resin-based composite, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:08:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:10:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to description.
+  - timestamp: '2026-12-18T22:10:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[0].
+  - timestamp: '2026-12-18T22:10:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[0].
+  - timestamp: '2026-12-18T22:10:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[0].
+  - timestamp: '2026-12-18T22:10:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[0].
+  - timestamp: '2026-12-18T22:10:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[0].
+  - timestamp: '2026-12-18T22:10:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[1].
+  - timestamp: '2026-12-18T22:10:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[2].
+  - timestamp: '2026-12-18T22:10:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[3].
+  - timestamp: '2026-12-18T22:10:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[4].
+  - timestamp: '2026-12-18T22:10:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[4].
+  - timestamp: '2026-12-18T22:10:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[4].
+  - timestamp: '2026-12-18T22:10:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to composition[5].
+  - timestamp: '2026-12-18T22:10:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[0].
+  - timestamp: '2026-12-18T22:10:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[1].
+  - timestamp: '2026-12-18T22:10:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[1].
+  - timestamp: '2026-12-18T22:10:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[1].
+  - timestamp: '2026-12-18T22:10:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[1].
+  - timestamp: '2026-12-18T22:10:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[2].
+  - timestamp: '2026-12-18T22:11:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[2].
+  - timestamp: '2026-12-18T22:11:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[2].
+  - timestamp: '2026-12-18T22:11:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[2].
+  - timestamp: '2026-12-18T22:11:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[3].
+  - timestamp: '2026-12-18T22:11:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[3].
+  - timestamp: '2026-12-18T22:11:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[4].
+  - timestamp: '2026-12-18T22:11:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[4].
+  - timestamp: '2026-12-18T22:11:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[4].
+  - timestamp: '2026-12-18T22:11:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[4].
+  - timestamp: '2026-12-18T22:11:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[5].
+  - timestamp: '2026-12-18T22:11:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[5].
+  - timestamp: '2026-12-18T22:11:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[5].
+  - timestamp: '2026-12-18T22:11:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[6].
+  - timestamp: '2026-12-18T22:11:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[6].
+  - timestamp: '2026-12-18T22:11:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[7].
+  - timestamp: '2026-12-18T22:11:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[7].
+  - timestamp: '2026-12-18T22:11:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[7].
+  - timestamp: '2026-12-18T22:11:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[7].
+  - timestamp: '2026-12-18T22:11:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[7].
+  - timestamp: '2026-12-18T22:11:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[8].
+  - timestamp: '2026-12-18T22:11:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[8].
+  - timestamp: '2026-12-18T22:11:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[8].
+  - timestamp: '2026-12-18T22:11:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[8].
+  - timestamp: '2026-12-18T22:11:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[9].
+  - timestamp: '2026-12-18T22:11:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[9].
+  - timestamp: '2026-12-18T22:11:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[9].
+  - timestamp: '2026-12-18T22:27:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, ten properties, a KNOWLEDGE_GAP discussion and notes from DOI:10.1016/j.dental.2026.06.015, all quoted from the local full text; set status PROPOSED."
+  - timestamp: '2026-12-18T22:35:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.015 to properties[4].

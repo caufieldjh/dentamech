@@ -1,0 +1,286 @@
+reference_id: DOI:10.1016/j.dental.2026.06.021
+title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
+source_char_count: 42566
+excerpts:
+- text: (Supplementary Table 1)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After cementation, the specimens were stored for 24 h and subjected to 10,000 thermocycling cycles between 5
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Alkali-free E-glass fiber woven mesh fabric (filament diameter: 5–12 μm; fabric thickness: 0.05 mm), which had been silane-treated during manufacturing'
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All of them were within the relevant standard limits
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bonding strength was evaluated using a tensile debonding test
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: By using RelyX U200 (3 M, Minnesota, USA), crown specimens were cemented onto prepared maxillary right first primary molar resin dies
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Cell viability was assessed using a CCK-8 assay
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Component 1 has no aromatic rings, enhancing yellowing resistance, while Component 2 contains aromatic rings and was introduced to improve the rigidity of the resin matrix.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Component 1 was an alicyclic epoxy vinyl ester resin derived from hydrogenated bisphenol A
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Component 2 was bisphenol A epoxy vinyl ester resin
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: GF-VEP crowns exhibited the highest bonding strength, with a maximum tensile load of 394.9 ± 79.1 N, which was significantly higher
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: GF-VEP resin, crown-bridge resin, and dental casting alloy specimens were tested against a steatite antagonist under a 50 N load for 100,000 cycles.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Glass fibers (55 vol%) were subsequently impregnated using a hand lay-up process on a positive mold, followed by mold closing and thermal curing.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the marginal sealing test, no obvious basic fuchsin penetration was observed in GF-VEP crowns or preformed resin crowns
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: L929 fibroblasts cultured with GF-VEP resin extract for 24–72 h showed relative growth rates (RGRs) ≥ 90%
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Micro-Vickers hardness was measured using plate-shaped specimens under a load of 1.961 N for 10 s.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Preformed metal crowns again did not fracture at 5000 N
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The GF-VEP resin showed a grade I cytotoxicity
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The adhesive layer of preformed metal crowns was extensively stained (Fig. 9).
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The compressive strength of GF-VEP crowns was 1559.8 ± 83 N, significantly higher ... than that of preformed resin crowns (962.7 ± 46 N)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The hemolysis rate of the GF-VEP resin extract was 1.78%.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The mass ratio of Component 1 to Component 2 was 1:1, and the mass ratio of butyl methacrylate to ethylene glycol methacrylate in the acrylic resin was 2:1
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The maximum load at fracture (N) was recorded (n = 6).
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The resin system included Component 1, Component 2, acrylic reactive diluents, zirconia fillers, benzoyl peroxide initiator, and processing additives.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The resulting crown had a lateral wall thickness of 0.5 mm and an occlusal thickness of 1.0 mm.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The wear depth of the GF-VEP resin specimens was 0.029 ± 0.001 mm, while the antagonist steatite wear depth was 0.003 ± 0.0004 mm.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Thermocycled specimens were immersed in 0.5 wt% basic fuchsin solution for 24 h
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Water sorption and solubility were 26.8 ± 1.8 μg/mm³ and 0.29 ± 0.07 μg/mm³, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Zirconia particles were incorporated as inorganic reinforcing fillers.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a 4 mm spherical indenter vertically loaded onto the occlusal surface
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a copolymer system of modified vinyl-epoxy resin and acrylic resin, incorporated with inorganic fillers such as zirconia and reinforced with glass fibers
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: an innovative glass fiber-reinforced resin preformed crown on primary teeth has been created and tested in the present research.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bar-shaped specimens of GF-VEP Resin, VEP Resin, and Crown-Bridge Resin were prepared for three-point bending tests.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: crowns exhibited a fatigue strength of 1152.2 ± 103.6 N, which was significantly higher ... than that of preformed resin crowns (785.9 ± 81.5 N)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: cyclic loading of 100 N at 1 Hz for 100,000 cycles, followed by compressive testing
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: extracts were prepared in 0.9% saline and incubated with diluted anticoagulated rabbit blood
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: fracture surfaces of GF-VEP crowns ... accompanied by fiber pull-out during fracture.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: meeting the biological evaluation requirements for medical devices.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: plate-shaped specimens (10 mm × 10 mm, n = 6)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: preformed metal crowns (PMCs; Shinhung Co., Ltd., South Korea) and preformed resin crowns (Jingci Medical Devices Co., Beijing, China)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: preformed metal crowns did not fracture when the applied load reached the maximum capacity of the testing machine (5000 N)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: than that of preformed resin crowns (215.3 ± 66.1 N, p = 0.001). No significant difference was observed between GF-VEP crowns and preformed metal crowns (343.6 ± 57.7 N, p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the GF-VEP crown ... shows potential as an esthetic, reliable, and scalable restorative option to large defects on primary teeth.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the flexural modulus of GF-VEP Resin specimens was 20.7 ± 1.2 GPa
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the flexural strength of GF-VEP Resin specimens was 381 ± 22.7 MPa, which was significantly higher than that of Crown-Bridge Resin specimens (133.4 ± 4.1 MPa) and non-reinforced VEP Resin specimens (78 ± 4 MPa)
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the micro-Vickers hardness of GF-VEP resin was 59.90 ± 0.42 HV0.2
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: was used as the continuous reinforcing phase.
+  verification:
+    method: local_full_text
+    source_sha256: be9dccddbd549cfcea86ea1d7dabe66a0a0070b953db613ab15343faf943e9dd
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

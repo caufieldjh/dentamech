@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: other
+  slug: paper-triage
+  path: curation/paper_log.tsv
+session:
+  id: 2026-12-18T224755Z-claude-code-56cd38
+  timestamp: '2026-12-18T22:47:55Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: GENERAL
+  outcome: changed
+  summary: Triage and curation of a zip batch of 41 Dental Materials papers.
+  details: '41 papers held as local full text. 31 ACCEPT feeding 38 records (24 new), 8 REJECT (active
+    agents or treatment regimens rather than materials, a mineralization mechanism study, a monomer-blend
+    screen, a measurement-method study), 2 DEFER (thermoplastic appliance sheets under #127; a titanium
+    bone scaffold under #97). Five curation sub-agents each took a group of papers and edited only the
+    records assigned to them; the coordinator made the scope calls for active agents, re-checked all 1,127
+    snippets against pdftotext, quoted unquoted table proportions, signed excerpts, and wrote history
+    and the paper log.'

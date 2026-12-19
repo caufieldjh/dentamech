@@ -1,0 +1,666 @@
+id: dentamech:b7a26d0a-7e23-48fa-a739-da5d9131159b
+name: BPA-free resin-modified calcium silicate cement
+description: An experimental light-curable resin-modified calcium silicate cement whose resin matrix has no monomer derived from bisphenol A. In the one study curated, the base monomer was either a fluorinated urethane dimethacrylate (FUDMA) synthesized in-house or urethane dimethacrylate (UDMA), with TEGDMA, tricalcium silicate filler and zirconia radiopacifier. Both took up less water than a BisGMA-based counterpart; the FUDMA-based version alone formed apatite-like calcium phosphate in simulated body fluid. The authors propose FUDMA as a BisGMA alternative for these cements, pending further optimization.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: experimental resin-modified calcium silicate cements (Rm-CSCs) formulated with BPA-free monomers (FUDMA and UDMA), in comparison with a BisGMA-based counterpart
+    explanation: 'Abstract, objectives: the material, experimental.'
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This study demonstrated that non-BPA-derivative monomers, particularly FUDMA, can serve as a promising alternative to BisGMA in the resin matrix of Rm-CSCs.
+    explanation: Conclusion.
+  - reference: DOI:10.1016/j.dental.2026.08.002
+    reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: further optimization of this promising FUDMA-based system is required
+    explanation: Discussion, limitations.
+status: PROPOSED
+category: CEMENT
+experimental: true
+purpose: PREVENTIVE
+parents:
+  - dentamech:ef73fcba-0806-47da-b487-75d51811e536
+synonyms:
+  - BisGMA-free resin-modified calcium silicate cement
+  - FUDMA-based resin-modified calcium silicate cement
+setting_mechanisms:
+  - LIGHT_CURED
+  - HYDRATION
+composition:
+  - name: FUDMA
+    role: MATRIX
+    description: Fluorinated urethane dimethacrylate, synthesized in-house, the base monomer of the FUDMA-based formulation, 20.79 wt%. Unbound; no ChEBI term was found.
+    proportion: 20.79 wt% (FUDMA-based formulation)
+    chemical:
+      preferred_term: fluorinated urethane dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: FUDMA-based (Experimental)...FUDMA (20.79%), TEGDMA (8.91%)...TCS (49%)...ZrO2(21%)...CQ (0.06%), EDB (0.24%)
+        explanation: 'Table 1, FUDMA-based row: the whole formulation.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: FUDMA was synthesized in-house via a two-step process
+        explanation: Methods 2.1.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'FUDMA: fluorinated urethane dimethacrylate'
+        explanation: Table 1 footnote.
+  - name: UDMA
+    role: MATRIX
+    description: Urethane dimethacrylate, the base monomer of the UDMA-based formulation, 20.79 wt%.
+    proportion: 20.79 wt% (UDMA-based formulation)
+    chemical:
+      preferred_term: urethane dimethacrylate
+      term:
+        id: CHEBI:79946
+        label: Urethane dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: UDMA-based (Experimental)...UDMA (20.79%), TEGDMA (8.91%)
+        explanation: Table 1, UDMA-based row; the fillers and initiators match the FUDMA-based row.
+  - name: TEGDMA
+    role: MATRIX
+    description: Low-viscosity diluent monomer premixed with the base monomer, 8.91 wt%, in both formulations. Unbound; no ChEBI term was found for triethylene glycol dimethacrylate.
+    proportion: 8.91 wt%
+    chemical:
+      preferred_term: triethylene glycol dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Each was premixed with a low-viscosity diluent monomer TEGDMA under magnetic stirring overnight.
+        explanation: Methods 2.2.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: FUDMA (20.79%), TEGDMA (8.91%)
+        explanation: 'Table 1, FUDMA-based row: the proportion (the same in the UDMA-based row).'
+  - name: Tricalcium silicate
+    role: FILLER
+    description: The functional, hydraulic filler, 10 µm particles, 49 wt%. Bound to the broader ChEBI term calcium silicate; ChEBI has no tricalcium silicate term.
+    proportion: 49 wt%
+    chemical:
+      preferred_term: tricalcium silicate
+      term:
+        id: CHEBI:190294
+        label: calcium silicate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TCS functional fillers were added in three increments, followed by the addition of ZrO2 radiopacifier.
+        explanation: 'Methods 2.2: roles of the two fillers.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Tricalcium silicate powder (TCS, particle diameter: 10 µm) and zirconium dioxide (ZrO2, particle diameter: 200 nm)'
+        explanation: 'Methods 2.1: both fillers and their particle sizes.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TCS (49%)
+        explanation: 'Table 1, FUDMA-based row: the proportion (the same in the UDMA-based row).'
+  - name: Zirconium dioxide
+    role: RADIOPACIFIER
+    description: Radiopacifier, 200 nm particles, 21 wt%.
+    proportion: 21 wt%
+    chemical:
+      preferred_term: zirconium dioxide
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TCS functional fillers were added in three increments, followed by the addition of ZrO2 radiopacifier.
+        explanation: 'Methods 2.2: zirconia as radiopacifier.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ZrO2 (21%)
+        explanation: 'Table 1, FUDMA-based row: the proportion (the same in the UDMA-based row).'
+  - name: Camphorquinone
+    role: INITIATOR
+    description: Photoinitiator, 0.06 wt%.
+    proportion: 0.06 wt%
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: camphorquinone (CQ), and 4-(dimethylamino)-benzoic acid ethyl ester (EDB)
+        explanation: Methods 2.1, where the sentence names them as the photoinitiator system.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CQ (0.06%), EDB (0.24%)
+        explanation: 'Table 1, FUDMA-based row: the proportion (the same in the UDMA-based row).'
+  - name: EDB
+    role: ACTIVATOR
+    description: 4-(dimethylamino)-benzoic acid ethyl ester, the amine of the photoinitiator system, 0.24 wt%.
+    proportion: 0.24 wt%
+    chemical:
+      preferred_term: ethyl 4-(dimethylamino)benzoate
+      term:
+        id: CHEBI:52073
+        label: parbenate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: camphorquinone (CQ), and 4-(dimethylamino)-benzoic acid ethyl ester (EDB)
+        explanation: Methods 2.1, where the sentence names CQ and EDB as the photoinitiator system.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CQ (0.06%), EDB (0.24%)
+        explanation: 'Table 1, FUDMA-based row: the proportion (the same in the UDMA-based row).'
+properties:
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 65.86 ± 0.47 (FUDMA-based); 67.68 ± 2.90 (UDMA-based); 57.48 ± 0.80 (BisGMA-based comparator)
+    unit: '%'
+    test_method: ATR-FTIR
+    conditions: In vitro, n = 5.
+    description: Both BPA-free formulations reached conversion comparable to the commercial cements tested. Their conversion was higher than that of the BisGMA-based formulation, but not significantly (abstract, p > 0.05, and Discussion). The BisGMA-based formulation's conversion was significantly lower than that of the commercial cements (Results 3.1); the paper does not contradict itself, as the two significance statements compare it with different groups.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The experimental FUDMA-based (65.86± 0.47%) and UDMA-based (67.68± 2.90%) formulations exhibited DC values comparable to those of the commercial controls
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: BisGMA-based experimental Rm-CSC demonstrated a significantly lower DC (57.48± 0.80%)
+        explanation: 'Results 3.1: the comparator''s value. The sentence goes on to say the difference is against the commercial Rm-CSCs (p < 0.05), not against the BPA-free formulations.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: compared to the BisGMA-based group (57.48%), although the difference was not statistically significant
+        explanation: Discussion.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (ATR-FTIR, ALPHA II, Bruker Optik GmbH, Ettlingen, Germany) (n = 5)
+        explanation: 'Methods 2.3: method and n.'
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    value: 36.22 (FUDMA-based); 40.80 (UDMA-based); 91.59 (BisGMA-based comparator)
+    unit: μg/mm³
+    test_method: ISO 4049:2019
+    conditions: In vitro.
+    description: Both BPA-free formulations took up significantly less water than the BisGMA-based formulation.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: determined following ISO 4049:2019
+        explanation: Methods 2.6.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption of FUDMA- (36.22 μg/mm³) and UDMA-based cements (40.80 μg/mm³) were significantly lower than that of BisGMA-based counterpart (91.59 μg/mm³) (p < 0.05).
+        explanation: Abstract, results.
+  - name: Water solubility
+    property_type: SOLUBILITY
+    test_method: ISO 4049:2019
+    conditions: In vitro.
+    description: Solubility of the two BPA-free formulations was equal to each other and lower than that of the BisGMA-based formulation.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'For Wsl, the order was: TheraCal LC = BioCal-CAP < FUDMA-based = UDMA-based < BisGMA-based'
+        explanation: Results 3.4.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: determined following ISO 4049:2019
+        explanation: Methods 2.6.
+  - name: Calcium ion release
+    property_type: OTHER
+    value: 65.39 ± 36.18 to 150.18 ± 14.86 (FUDMA-based); 41.18 ± 7.23 to 67.63 ± 30.90 (UDMA-based); 88.03 ± 42.22 to 205.26 ± 62.02 (BisGMA-based comparator)
+    unit: mg/L
+    test_method: ICP-OES of deionized water eluates
+    conditions: In vitro, discs in 10 mL deionized water, over 28 days. Range over the time points.
+    description: 'The FUDMA-based cement released calcium comparably to the BisGMA-based one and more than the UDMA-based one, peaking at day 7. OTHER: PropertyTypeEnum has no type for ion release.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the overall release profiles of the FUDMA-and BisGMA-based cements were comparable (65.39 ± 36.18 - 150.18 ± 14.86 mg/L vs. 88.03 ± 42.22 - 205.26 ± 62.02 mg/L, respectively), with both exceeding that of the UDMA-based formulation (41.18 ± 7.23 - 67.63 ± 30.90 mg/L)
+        explanation: 'Discussion: ranges over days 1 to 28.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the FUDMA- and UDMA-based Rm-CSCs, Ca2+ release at day 7 was significantly higher than at day 28
+        explanation: 'Results 3.2: the peak.'
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: immersed individually in 10 mL of deionized water...(ICP-OES
+        explanation: Methods 2.5.
+  - name: Alkalinizing activity
+    property_type: OTHER
+    test_method: pH of the immersion medium
+    conditions: In vitro, over 28 days.
+    description: 'All formulations kept the water alkaline; the FUDMA-based cement gave a significantly higher pH than the UDMA-based one at every time point except day 14. OTHER: PropertyTypeEnum has no type for pH change.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the FUDMA-based cement exhibited significant higher pH values than the UDMA-based formulation across all time points except on day 14
+        explanation: Results 3.3.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All Rm-CSCs exhibited an alkaline profile throughout the test period.
+        explanation: Results 3.3.
+  - name: Apatite-forming ability
+    property_type: OTHER
+    test_method: XRD after 28 days in simulated body fluid or culture medium
+    conditions: In vitro.
+    description: 'Only the FUDMA-based cement formed apatite-like calcium phosphate, mixed with vaterite, in simulated body fluid; the UDMA-based cement formed calcite. In culture medium every cement formed calcite. OTHER: PropertyTypeEnum has no type for apatite-forming ability.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Notably, a mixed phase of apatite and vaterite was observed only in the FUDMA-based Rm-CSC after 28 days of SBF immersion.
+        explanation: Discussion.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: including the UDMA- and BisGMA-based experimental cements as well as the commercial materials, calcite was the predominant crystalline phase
+        explanation: Discussion.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: XRD patterns of all culture medium groups corresponded to the calcite phase
+        explanation: Results 3.5.
+  - name: Cytotoxicity to human dental pulp cells
+    property_type: BIOCOMPATIBILITY
+    test_method: CCK-8 assay
+    conditions: In vitro, undiluted extracts, human dental pulp cells.
+    description: Undiluted extracts of both BPA-free formulations, like the BisGMA-based one, kept cell viability above 82%, with no significant difference among the three.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No significant differences were observed among the experimental FUDMA-, UDMA-, BisGMA-based formulations and BioCal-CAP, all of which supported cell viability above 82.0%.
+        explanation: Results 3.6, undiluted extracts.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell Counting Kit-8 (CCK-8) assay. Human dental pulp cells
+        explanation: Methods 2.8.
+  - name: Initial pulp response in an ex vivo human tooth model
+    property_type: BIOCOMPATIBILITY
+    test_method: Histology after pulp capping of cultured extracted human teeth
+    conditions: Ex vivo, 2 weeks.
+    description: Capped pulps stayed well organized without necrosis, and no mineral foci formed in 2 weeks, which the authors read as short-term pulp tolerance only.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Pulps capped with all Rm-CSCs maintained a well-organized morphology with no necrosis after 2 weeks.
+        explanation: Abstract, results; the ex vivo model used extracted human teeth.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: no mineral foci were formed underneath the exposed pulps in any group
+        explanation: Results 3.7.
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: evidence for short-term pulp tolerance
+        explanation: Discussion.
+clinical_uses:
+  - name: Proposed pulp-capping material
+    use_context: PULP_THERAPY
+    description: Proposed for vital pulp therapy as a BPA-free alternative to BisGMA-based resin-modified calcium silicate cements; tested as a pulp-capping agent ex vivo only. No clinical use is reported.
+    procedure:
+      preferred_term: pulp capping
+      term:
+        id: OHD:0000286
+        label: pulp capping procedure
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.08.002
+        reference_title: BPA-free resin-modified calcium silicate cement with enhanced bioactivity and biocompatibility
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: clinically relevant for assessing pulp capping agents
+        explanation: 'Discussion: the cells were chosen for pulp-capping agents.'
+discussions:
+  - discussion_id: grain-bpa-free-resin-modified-calcium-silicate-cement
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'This record holds two experimental formulations from one study, FUDMA-based and UDMA-based, under the paper''s own grain, BPA-free. If more BPA-free formulations are curated, the FUDMA-based cement may deserve its own record. Whether a single in vitro and ex vivo study is enough for an experimental record is question 3 for the project''s dental materials expert on #50.'
+  - discussion_id: classification-bpa-free-resin-modified-calcium-silicate-cement
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'purpose is set to PREVENTIVE, tentatively, because an experimental record must have one. None of the three values fits as MaterialPurposeEnum defines them: the cement is a pulp-capping agent placed over or near the pulp, which is pulp therapy rather than preventing disease (the PREVENTIVE examples are sealants and fluoride varnishes); it stays in the tooth, so it is not AUXILIARY; and it does not replace tooth structure, so it is not RESTORATIVE. Does MaterialPurposeEnum need a value for endodontic and pulp-therapy materials? For the project''s dental materials expert, as in #50 and #56. Settle with the other pulp-capping and root canal records.'
+    rationale: 'Review of #129: the value was chosen only to satisfy the experimental-record rule, and the notes call it the curator''s reading.'
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'Both formulations are from DOI:10.1016/j.dental.2026.08.002, made at a fixed resin-to-filler ratio. The abstract gives the ratio as 3:5:2 (resin matrix, tricalcium silicate, zirconia); Table 1 gives 29.7:49:21 plus 0.3 photoinitiator, which the record follows. The BisGMA-based formulation of the same study is a comparator, not part of this material, and its values are given only beside the BPA-free ones. The authors did not test mechanical properties and did not confirm BPA-free status by elution analysis. Purpose is PREVENTIVE because the material is meant to protect the pulp rather than replace tooth structure; this is the curator''s reading, as MaterialPurposeEnum has no value for pulp therapy. No OHD term is proposed at this grain; the class term is proposed on the parent, Resin-modified calcium silicate cement, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:06:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:08:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:08:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:08:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to description.
+  - timestamp: '2026-12-18T22:08:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[0].
+  - timestamp: '2026-12-18T22:08:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[0].
+  - timestamp: '2026-12-18T22:08:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[0].
+  - timestamp: '2026-12-18T22:08:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[1].
+  - timestamp: '2026-12-18T22:08:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[2].
+  - timestamp: '2026-12-18T22:08:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[3].
+  - timestamp: '2026-12-18T22:08:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[4].
+  - timestamp: '2026-12-18T22:08:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[5].
+  - timestamp: '2026-12-18T22:08:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[6].
+  - timestamp: '2026-12-18T22:08:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:08:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:08:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:08:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[2].
+  - timestamp: '2026-12-18T22:08:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:08:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:08:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[4].
+  - timestamp: '2026-12-18T22:08:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:09:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:09:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[5].
+  - timestamp: '2026-12-18T22:09:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[6].
+  - timestamp: '2026-12-18T22:09:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:09:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[0].
+  - timestamp: '2026-12-18T22:09:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[1].
+  - timestamp: '2026-12-18T22:09:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[2].
+  - timestamp: '2026-12-18T22:09:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[3].
+  - timestamp: '2026-12-18T22:09:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[4].
+  - timestamp: '2026-12-18T22:09:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[6].
+  - timestamp: '2026-12-18T22:09:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:09:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:09:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[7].
+  - timestamp: '2026-12-18T22:09:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[3].
+  - timestamp: '2026-12-18T22:09:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to properties[1].
+  - timestamp: '2026-12-18T22:25:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote the experimental record by hand from DOI:10.1016/j.dental.2026.08.002: description, FUDMA- and UDMA-based composition, eight properties with the BisGMA-based formulation as comparator, proposed pulp-capping use, a grain question and notes. Parent is Resin-modified calcium silicate cement. Set status PROPOSED.'
+  - timestamp: '2026-12-18T22:43:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[2].
+  - timestamp: '2026-12-18T22:43:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[3].
+  - timestamp: '2026-12-18T22:43:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[4].
+  - timestamp: '2026-12-18T22:43:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[5].
+  - timestamp: '2026-12-18T22:43:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.08.002 to composition[6].
+  - timestamp: '2026-12-19T00:10:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: degree of conversion description and the BisGMA comparator quote's explanation now say which group each significance statement compares against (commercial cements in Results 3.1, BPA-free formulations in the abstract and Discussion)."
+  - timestamp: '2026-12-19T00:11:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: added an OPEN_QUESTION saying PREVENTIVE was chosen only because purpose is required, that no MaterialPurposeEnum value fits a pulp-capping cement, and that an endodontic or pulp-therapy value is needed."

@@ -1,0 +1,789 @@
+id: dentamech:4270ecc8-2848-4c04-bd6c-3012b980f1aa
+name: High-filler 3D-printable resin composite
+description: An experimental resin composite for vat-photopolymerization 3D printing of definitive crowns and bridges, with about 70 wt% silanized cristobalite filler in a TEGDMA and UDMA resin. A proprietary silanization process is meant to allow this filler content without raising the resin's viscosity, and to strengthen the filler-resin interface. In the one study curated, tested wet at 36 °C, its flexural strength matched a milled CAD-CAM composite and its flexural fatigue resistance exceeded both that composite and a commercial printed composite.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the experimental material Magnus (MaJEB)
+    explanation: The paper calls the material experimental.
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Recently, an innovative 3D-printable composite material, Magnus (MaJEB), has been developed for the fabrication of permanent fixed dental prostheses (crowns and bridges).
+    explanation: What the material is for.
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This material is designed to incorporate a markedly higher filler content while maintaining low viscosity and enhanced stability at the filler–resin interface. These properties are achieved through a novel proprietary silanization process.
+    explanation: The design aim and the silanization process.
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Flexural strength was equivalent to Grandio blocs (209.7 vs 219.3 MPa), with similar Weibull modulus.
+    explanation: 'Abstract, results: strength matched the milled composite.'
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: At 150 MPa, Magnus demonstrated flexural fatigue resistance 4.1-fold higher than Grandio blocs and approximately 2,100-fold higher than OnX Tough2.
+    explanation: 'Abstract, results: fatigue resistance above both comparators.'
+  - reference: DOI:10.1016/j.dental.2026.06.014
+    reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+    explanation: Tested wet at 36 °C.
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+parents:
+  - OHD:0000036
+synonyms:
+  - highly filled printable composite resin
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+  - LIGHT_CURED
+composition:
+  - name: TEGDMA
+    role: MATRIX
+    description: Triethylene glycol dimethacrylate, 60% by weight of the monomer mixture. Unbound; no ChEBI term was found for it.
+    proportion: 60 wt% of the monomer mixture
+    chemical:
+      preferred_term: triethylene glycol dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60%/w TEGDMA 40%/w UDMA
+        explanation: 'Table 1, Magnus column: monomer mixture.'
+  - name: UDMA
+    role: MATRIX
+    description: Urethane dimethacrylate, 40% by weight of the monomer mixture.
+    proportion: 40 wt% of the monomer mixture
+    chemical:
+      preferred_term: urethane dimethacrylate
+      term:
+        id: CHEBI:79946
+        label: Urethane dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 60%/w TEGDMA 40%/w UDMA
+        explanation: 'Table 1, Magnus column: monomer mixture.'
+  - name: TPO-L
+    role: INITIATOR
+    description: Photoinitiator, 1.2% by weight of the monomer mixture. Unbound; not looked up in ChEBI.
+    proportion: 1.2 wt% of the monomer mixture
+    chemical:
+      preferred_term: TPO-L
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 1.2%/w TPO-L of monomer mixture
+        explanation: 'Table 1, Magnus column: initiator.'
+  - name: Silanized cristobalite
+    role: FILLER
+    description: Cristobalite filler with a median particle size (D50) of 0.5 µm, silanized by a proprietary process meant to raise filler content without raising viscosity and to stabilize the filler-resin interface. The materials table gives 52 vol%, the text 53 vol%. Unbound; a ChEBI search (l~cristobalite) found no term.
+    proportion: about 70 wt%
+    chemical:
+      preferred_term: cristobalite
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Silaned cristobalite D50 = 0.5 µm
+        explanation: 'Table 1, Magnus column: filler composition.'
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Filler content was estimated at 70 wt% for Magnus and 35 wt% for OnX Tough2.
+        explanation: Measured filler content.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Magnus exhibited the highest filler content reported (~70 wt%, 53 vol%), approximately twice that of OnX Tough2 (~35 wt%, ~22 vol%), while maintaining lower shear viscosity.
+        explanation: 'Abstract: 53 vol% (the table gives 52).'
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This material is designed to incorporate a markedly higher filler content while maintaining low viscosity and enhanced stability at the filler–resin interface. These properties are achieved through a novel proprietary silanization process.
+        explanation: Purpose of the silanization.
+clinical_uses:
+  - name: 3D-printed definitive crowns and bridges (proposed)
+    use_context: INDIRECT_RESTORATION
+    description: The material was developed for printing permanent fixed dental prostheses on conventional vat-photopolymerization printers. It has not been tested clinically.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Recently, an innovative 3D-printable composite material, Magnus (MaJEB), has been developed for the fabrication of permanent fixed dental prostheses (crowns and bridges).
+        explanation: Intended use.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: could be processed using a conventional vat-photopolymerization workflow
+        explanation: Printable on conventional vat-photopolymerization equipment.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: further investigation of long-term wear behavior and biological aspects will be necessary
+        explanation: Clinical potential not yet established.
+properties:
+  - name: Flexural strength, wet
+    property_type: FLEXURAL_STRENGTH
+    value: '209.7'
+    unit: MPa
+    test_method: Three-point bending (ISO 6872), 15 mm span, 1 mm/min, in a 36 °C water bath
+    conditions: In vitro; printed by masked stereolithography (MSLA) as vertical plates, sectioned and polished bars 1.5 × 4.0 × 20 mm, stored 24 h in water at 36 °C, load perpendicular to the printed layers; n = 30
+    description: Equivalent to a milled CAD-CAM composite (Grandio blocs, 219.3 MPa), with a similar Weibull modulus (11.6 against 12.7).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: yielded similar flexural strengths for the Magnus and Grandio blocs (209.7 MPa and 219.3 MPa, respectively, with CVs of 11.2% and 9%
+        explanation: Value and the milled comparator.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'with an 11.6 (95% CI: 8.7–16.1) for Magnus and 12.7 (95% CI: 9.5–16.7) for Grandio blocs'
+        explanation: Weibull moduli.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength testing (ISO 6872)
+        explanation: Standard named in the methods heading.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: tested in a 3-point bending device (15 mm span width)
+        explanation: Span.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The cross-head speed was 1 mm/min. The experiment was conducted in a water bath at 36 °C.
+        explanation: Speed and wet test.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 30.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: OnX Tough 2 was 3D-printed using the SprintRay Pro 2 (DLP system)...Magnus was fabricated by MSLA-based VPP
+        explanation: Printing technology.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All plates were printed vertically relative to the build platform
+        explanation: Build orientation.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: plates were printed and subsequently subjected to the same sectioning and polishing
+        explanation: Specimens sectioned and polished from plates.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 1.5 × 4.0 × 20 ± 0.1 mm for the 3D-printed materials...1.5 × 4.0 × 18 ± 0.1 mm for the CAD-CAM material
+        explanation: Bar dimensions.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+        explanation: Water storage before testing.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: During flexural testing, the load was applied perpendicular
+        explanation: Load direction relative to the layers (perpendicular to the printed layers, per the same sentence).
+  - name: Flexural modulus, wet
+    property_type: ELASTIC_MODULUS
+    value: 7.4 (median)
+    unit: GPa
+    test_method: Three-point bending, in a 36 °C water bath
+    conditions: In vitro; the same bars as for flexural strength (n = 30)
+    description: 3.2 times that of the printed composite OnX Tough 2 (2.3 GPa) and 1.9 times lower than the milled Grandio blocs (14.1 GPa).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The flexural modulus of Magnus was 3.2 times higher than that of OnX Tough2...and 1.9 times lower than that of Grandio blocs...with median values of 7.4 GPa, 2.3 GPa and 14.1 GPa respectively
+        explanation: Medians in the order Magnus, OnX Tough 2, Grandio blocs.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The cross-head speed was 1 mm/min. The experiment was conducted in a water bath at 36 °C.
+        explanation: Wet test.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 30.
+  - name: Flexural fracture energy, wet
+    property_type: OTHER
+    value: 55.3 (median)
+    unit: mJ
+    test_method: Area under the stress-strain curve of the three-point bending test
+    conditions: In vitro; the same bars as for flexural strength (n = 30)
+    description: 'Significantly higher than the milled Grandio blocs (26.8 mJ) and the printed OnX Tough 2 (25.0 mJ) in the results; the discussion instead says OnX Tough 2 had the highest fracture energy. OTHER: PropertyTypeEnum has no type for fracture energy.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The flexural fracture energy of Magnus was significantly higher than Grandio blocs...and OnX Tough2...with median values of 55.3 vs 26.8 and 25.0 mJ, respectively
+        explanation: Results.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: REFUTE
+        evidence_source: IN_VITRO
+        snippet: It is also noteworthy that OnX Tough2 demonstrated the highest fracture energy
+        explanation: The discussion contradicts the results.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural fracture energy was calculated as the area under the stress–strain curve obtained during the flexural test.
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 30.
+  - name: Vickers microhardness
+    property_type: HARDNESS
+    value: 72.3 (median)
+    unit: HV
+    test_method: Vickers, 9.8 N, 10 s
+    conditions: In vitro; 10 bars per material after flexural testing, 12 indentations per bar
+    description: Four times that of the printed OnX Tough 2 (17.7 HV) and lower than the milled Grandio blocs (136.1 HV).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Median microhardness of the materials was 72.3 HV, 136.1 HV and 17.7 HV for Magnus, Grandio blocs and OnX Tough2, respectively.
+        explanation: Values.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Magnus microhardness was four times higher than OnX Tough2.
+        explanation: Comparison with the printed composite.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: three vertical indentations (10 s and 9.8 N) were performed on the periphery
+        explanation: Load and dwell.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Following the flexural strength test, 10 random samples of each of the tested materials
+        explanation: 10 bars per material.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 12 indentations/bar)
+        explanation: Indentations per bar.
+  - name: Flexural cyclic fatigue at 150 MPa
+    property_type: OTHER
+    value: 37,813 (N0, Weibull characteristic number of cycles to failure)
+    unit: cycles
+    test_method: Cyclic flexural fatigue at 150 MPa, square waveform, 1 Hz, in a 36 °C water bath; 2-parameter Weibull analysis
+    conditions: In vitro; bars stored 24 h in water at 36 °C; n = 20
+    description: 'About 4.1 times the fatigue resistance of the milled Grandio blocs and about 2,100 times that of the printed OnX Tough 2. The stress level was chosen from modelling of the stresses on bruxers'' teeth. OTHER: PropertyTypeEnum has no type for fatigue resistance.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: was determined to be 37,813 with m= 2.4 (95% CI 1.7–3.3) for Magnus, 9290 with m= 1.3 (95% CI 0.9–1.8) for Grandio blocks and 18 with m= 1.7 (95% CI 1.2–2.3) for OnX Tough2
+        explanation: N0 values.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: At 150 MPa, Magnus demonstrated flexural fatigue resistance 4.1-fold higher than Grandio blocs and approximately 2,100-fold higher than OnX Tough2.
+        explanation: Ratios to the comparators.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were exposed to cyclic fatigue at 150 MPa, via a square waveform at a frequency of 1 Hz (similar to chewing) while submerged in a water bath maintained at 36 °C
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+        explanation: n = 20.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+        explanation: Water storage before testing.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: bruxer teeth experience mean tensile and compressive stresses of approximately 150 MPa
+        explanation: Why 150 MPa.
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: '95.7'
+    unit: '%'
+    test_method: Near-infrared FTIR, 10 measurements per specimen
+    conditions: In vitro; printed specimens 2 mm high
+    description: Slightly lower than the printed OnX Tough 2 (97.9%); the authors note that the material has much less organic resin.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The degree of monomer conversion on the printed materials was quantified at 97,9% for OnX Tough2 and 95,7% for Magnus.
+        explanation: Value (decimal comma in the source).
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: evaluated by Fourier Transform Infrared Spectroscopy...10 measures on each specimen in near infrared (NIR)
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Magnus contains only 30 wt% organic resin compared with 65 wt% for OnX Tough2
+        explanation: The authors' caution in reading the comparison.
+  - name: Shear viscosity of the uncured resin
+    property_type: OTHER
+    test_method: Shear sweep, cone and plate rheometer
+    description: 'Lower shear viscosity than the printed OnX Tough 2 despite about twice its filler content, with shear-thickening behaviour. OTHER: PropertyTypeEnum has no type for viscosity.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Magnus exhibited the highest filler content reported (~70 wt%, 53 vol%), approximately twice that of OnX Tough2 (~35 wt%, ~22 vol%), while maintaining lower shear viscosity.
+        explanation: Lower viscosity at twice the filler.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Magnus has a clear shear-thickening behavior
+        explanation: Rheological behaviour.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: shear sweep tests
+        explanation: Method.
+      - reference: DOI:10.1016/j.dental.2026.06.014
+        reference_title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: using a cone and plate geometry
+        explanation: Geometry.
+products:
+  - name: Magnus
+    manufacturer: MaJEB
+    description: The name under which the material was tested in DOI:10.1016/j.dental.2026.06.014, which calls it experimental. Its formulation and printing parameters are partly proprietary.
+discussions:
+  - discussion_id: in-vitro-only-high-filler-3d-printable-resin-composite
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one in vitro proof-of-concept study (DOI:10.1016/j.dental.2026.06.014). Wear against opposing teeth, fracture toughness, monomer release and other biological effects, and clinical performance are untested.
+    rationale: The authors list wear, fracture toughness and the biological effects of monomer release as work still to be done.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One formulation from one study, DOI:10.1016/j.dental.2026.06.014, which calls it experimental; the material is supplied by a company with which one author declares a family relationship and another declares receiving supplies. No CURATION_TODO is opened here: the class it belongs to, 3D-printed resin-based composite, already has an open term proposal on the Resin-based composite record. Parent is Resin-based composite, the curator''s choice. The paper is inconsistent in places: filler is 52 vol% in its table and 53 vol% in its text; the results give this material the highest fracture energy while the discussion gives it to OnX Tough 2; and N0 is defined as 62.3% failure probability in the text and 63.2% in the figure captions. The material was printed with parameters the authors call non-optimized. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:01:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:04:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to description.
+  - timestamp: '2026-12-18T22:04:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[0].
+  - timestamp: '2026-12-18T22:04:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[1].
+  - timestamp: '2026-12-18T22:04:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[2].
+  - timestamp: '2026-12-18T22:04:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[3].
+  - timestamp: '2026-12-18T22:04:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[3].
+  - timestamp: '2026-12-18T22:04:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[3].
+  - timestamp: '2026-12-18T22:04:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[3].
+  - timestamp: '2026-12-18T22:04:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to composition[3].
+  - timestamp: '2026-12-18T22:04:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:04:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:05:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[0].
+  - timestamp: '2026-12-18T22:05:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[1].
+  - timestamp: '2026-12-18T22:05:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[1].
+  - timestamp: '2026-12-18T22:05:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[1].
+  - timestamp: '2026-12-18T22:05:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[2].
+  - timestamp: '2026-12-18T22:05:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[2].
+  - timestamp: '2026-12-18T22:05:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[2].
+  - timestamp: '2026-12-18T22:05:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[2].
+  - timestamp: '2026-12-18T22:05:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[3].
+  - timestamp: '2026-12-18T22:05:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[3].
+  - timestamp: '2026-12-18T22:05:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[3].
+  - timestamp: '2026-12-18T22:05:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[3].
+  - timestamp: '2026-12-18T22:05:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[3].
+  - timestamp: '2026-12-18T22:05:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[4].
+  - timestamp: '2026-12-18T22:05:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[5].
+  - timestamp: '2026-12-18T22:05:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[5].
+  - timestamp: '2026-12-18T22:05:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[5].
+  - timestamp: '2026-12-18T22:05:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[6].
+  - timestamp: '2026-12-18T22:05:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[6].
+  - timestamp: '2026-12-18T22:05:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[6].
+  - timestamp: '2026-12-18T22:05:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.014 to properties[6].
+  - timestamp: '2026-12-18T22:27:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote description, composition, clinical use, seven properties, product, a KNOWLEDGE_GAP discussion and notes from DOI:10.1016/j.dental.2026.06.014, all quoted from the local full text; set status PROPOSED."
+  - timestamp: '2026-12-18T22:57:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Trimmed quotes from DOI:10.1016/j.dental.2026.06.014 to stay within the 10% fair-use cap for signed excerpts: removed the burn-out method quote (composition[3]) and the Weibull software quote (properties[4]); shortened the printing-technology, plate-sectioning, bar-dimension, bruxer-stress, FTIR-method, vat-photopolymerization and future-work quotes."

@@ -1,0 +1,142 @@
+reference_id: DOI:10.1016/j.dental.2026.06.018
+title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+source_char_count: 46254
+excerpts:
+- text: '(iii) SH group: SC-APA treatment followed by the application of an MMA/UDMA-based primer (HC Primer; Shofu Inc., Kyoto, Japan); (iv) SS group: SC-APA treatment followed by silane treatment (ESPE-Sil silane coupling agent'
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: '(v) AH group, control: APA (110 μm at 0.2–0.3 MPa) followed by the application of an MMA/UDMA-based primer (HC Primer)'
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A veneering composite (combo.lign; Bredent Group GmbH & Co. KG, Senden, Germany) was immediately applied
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 10,000 thermocycles, the AH group showed a substantial SBS reduction (43.41%), whereas the SH group showed only a minor decrease (10.11%)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CO group, untreated PEEK with only abrasive-paper grinding
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Disk-shaped CF-PEEK specimens (Ø10 ×2.5-mm) were milled from breCAM BioHPP discs
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: EDS mapping showed that NT group retained the highest level of silica coverage (22.37 wt%), whereas the silica coverage on the ST and UL surfaces significantly decreased to 7.24 wt% and 11.21 wt%, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For SBS testing, all CF-PEEK specimens were bonded under the non-cleaned (NT) condition
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Half of the specimens of each group (n = 10) underwent 10,000 thermocycles
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, no significant differences were detected between the PL and NT groups for any of the evaluated parameters.
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: PEEK, nanoceramic filler
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Residual Al2O3 particles and exposed Ti, originating from the TiO2 filler in CF-PEEK, can also be detected.
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: SBS was measured using a universal testing machine
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: SC-APA was performed using 110 μm silica-coated alumina particles (Rocatec Plus; 3 M ESPE, Seefeld, Germany) under 0.3 MPa jet pressure
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Silanization of SC-APA-treated CF-PEEK with the silane coupling agent (SS group) did not enhance adhesion but instead significantly reduced SBS compared with that observed for the untreated group (NT group)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The CA (Fig. 3A) of the NT group decreased by 80.8%, resulting in a highly hydrophilic surface
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: after aging, the SBS remained relatively stable (14.49 MPa)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all specimens in the untreated CO group failed during thermocycling
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: at a crosshead speed of 1 mm/min until failure
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: forming a microretentive, silica-rich surface (22.37 wt% Si)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: no cleaning (NT group), steam cleaning for 5 s (ST group), ultrasonic cleaning in distilled water for 60 s (UL group), and non-thermal plasma cleaning for 30 s (PL group)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the SH group showed the highest initial SBS (16.12 MPa)
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the rest were stored in water at 37
+  verification:
+    method: local_full_text
+    source_sha256: 738251c27acddd896a4d8241010586dab689e3981475a6fb3ff748f48ecc4aba
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

@@ -1,0 +1,376 @@
+reference_id: DOI:10.1016/j.dental.2026.07.005
+title: 'Model-dependent antimicrobial performance of endodontic sealers: An in vitro comparison of planktonic and multispecies biofilm assays'
+source_char_count: 66720
+excerpts:
+- text: '(total incubation period: 72 h)'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 50 ± 1 mL of deionised water was added...for 24 h
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A sequential multispecies biofilm assay was established using E. faecalis, S. oralis, F. nucleatum and P. gingivalis.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A volume of 0.05 mL (± 0.005 mL) of sealer...to achieve a total load of 100 g. After 10 min
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Bioceramic (Fig. 4 B) displayed the characteristic calcium-silicate-based peaks...but these features showed minimal increase over time, indicating limited ongoing hydration
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Bioceramic exhibited a log reduction of 1.1, followed by AH Plus (0.6)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Bioceramic exhibited the highest flow, followed by BioRoot RCS and BioRoot Flow, whereas AH Plus showed the lowest flow. Post hoc analysis identified significant differences between AH Plus Bioceramic and the other sealers
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Bioceramic has been shown to contain less tricalcium silicate than the other sealers tested
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Bioceramic...Zirconium dioxide (50%-75%), tricalcium silicate (5%-15%)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'AH Plus Jet...Paste A: bisphenol-A epoxy resin, bisphenol-F epoxy resin, calcium tungstate, zirconium oxide'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus Jet...zirconium oxide
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus continued to demonstrate minimal activity (0.6)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus demonstrated negative log reduction (− 1.1), indicating
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus demonstrated the highest log reduction at 28 days (2.5)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus maintained slightly higher activity (1.6) compared to the other groups
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus showed the highest radiopacity
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: AH Plus was characterized by large, bright radiopacifier particles, with energy-dispersive spectroscopy (EDS) confirming the presence of tungsten and zirconium
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All investigated sealers complied with the ISO 6876:2012 requirements for flow, film thickness, and radiopacity
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All sealers contained zirconium oxide (COD 2300203), as reported by the manufacturers.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All tested sealers met the minimum flow requirement specified by ISO 6876:2012 for root canal sealing materials (≥17 mm).
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All the tested hydraulic sealers exceeded the 3% mass-loss limit specified in ISO 6876:2012
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 0 day, BioRoot RCS demonstrated the highest antimicrobial activity with a log reduction of 8.7, followed by AH Plus Bioceramic (5.6), BioRoot Flow (3.7), and AH Plus (0.1).
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot Flow requiring environmental moisture to set while BioRoot RCS was mixed with water. The AH Plus Bioceramic is also presented in a single syringe and requires environmental moisture to set.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot Flow...Tricalcium silicate, zirconium oxide, calcium carbonate, propylene glycol
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot Flow...propylene glycol
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot RCS (3.4) and BioRoot Flow (3.5) maintained moderate activity, AH Plus Bioceramic showed further decline to 3.129.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot RCS displayed a pronounced calcium hydroxide peak (COD 9009098) by day 28
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BioRoot RCS exhibited the highest solubility, followed by BioRoot Flow and AH Plus Bioceramic, while AH Plus demonstrated negligible solubility. All the tested hydraulic sealers exceeded the 3% mass-loss limit specified in ISO 6876:2012
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'BioRoot RCS...Liquid: calcium chloride, polycarboxylate.'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'BioRoot RCS...Powder: tricalcium silicate, zirconium dioxide, povidone. Liquid: calcium chloride, polycarboxylate.'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Both BioRoot RCS and BioRoot Flow demonstrated significantly lower radiopacity compared with AH Plus and AH Plus Bioceramic
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Conventional epoxy resin sealers, such as AH Plus, are widely used due to their favourable handling properties, dimensional stability, and established clinical performance
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Each measurement was performed on three specimens per material for flow, film thickness, and radiopacity, whereas, for solubility, 6 discs per group were used.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Endodontic sealers play a fundamental role in this process by filling the canal space
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Endodontic sealers play a fundamental role in this process by filling the canal space, adapting to irregular canal anatomy, enhancing the integrity of the obturation
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For each sealer and time point, three independent specimens were tested (technical replicates), and the entire experiment was repeated three times
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In planktonic assays, tricalcium silicate sealers demonstrated significant antibacterial activity against both bacterial species (P < 0.001), whereas AH Plus resin- based sealer showed limited inhibition.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Paste B: dibenzyldiamine, aminoadamantane, calcium tungstate'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Paste B: dibenzyldiamine, aminoadamantane, calcium tungstate, tricyclodecane-diamine, zirconium oxide'
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Resin-based AH Plus demonstrated minimal solubility due to epoxy resin sealers forming a dense, cross-linked polymer networks that resist hydrolytic degradation
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Six specimens per material were prepared
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The highest antibacterial activity against multispecies biofilms was observed at 28 days, where all sealers achieved log reductions between 2.1 and 2.5.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The petri dishes were sealed and incubated at 37°C for 24 h
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Tricalcium silicate–based sealers are hydraulic materials that undergo hydration reactions upon contact with moisture, producing calcium hydroxide and generating an alkaline environment through hydroxyl ion release, thereby contributing to antibacterial activity
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Zirconium dioxide (50%-75%)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: all sealers demonstrating substantially greater log reductions in planktonic conditions compared to the biofilm environment
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: aluminium step wedge
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: dimethyl sulfoxide (10%-30%)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: followed by AH Plus Bioceramic (2.3), BioRoot Flow (2.2) and BioRoot (2.1). At 90 days, antimicrobial efficacy decreased across all groups, with log reduction values ranging from 1.5 to 1.6.
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: followed by AH Plus Bioceramic (5.6), BioRoot Flow (3.7), and AH Plus (0.1)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: immediately after setting (day 0) and following immersion in HBSS for 28 and 90 days
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the BioRoot RCS and BioRoot Flow displayed superior time-dependent enhancement of C–S–H and associated hydration-derived peaks
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the antimicrobial effect of epoxy resin sealers is mainly related to the short-term release of reactive components during polymerisation, which decreases once the material has fully set
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the establishment of a durable, three-dimensional seal to prevent reinfection
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the film thickness of AH Plus Bioceramic was significantly lower than that of AH Plus (p < 0.01). Furthermore, BioRoot showed a significantly higher film thickness than AH Plus (p < 0.01). Despite the recorded variations, all measured values remained within the ISO 6876:2012 specification limit for endodontic sealers (<50 µm).
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: these sealers are limited by their cytotoxicity and lack of sustained antimicrobial activity
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: three specimens per material for flow, film thickness, and radiopacity
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: three tricalcium silicate-based sealers (AH Plus Bioceramic, BioRoot RCS, and BioRoot Flow) and an epoxy resin-based sealer (AH Plus)
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: tricalcium silicate–based sealers exhibited greater solubility, indicating higher release of particulate matter
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: whereas AH Plus consistently showed weak inhibition, with CFU levels close to those of the untreated control
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: whereas AH Plus showed the lowest flow
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: which specifies that the radiopacity of an endodontic sealer should be greater than 3 mm of aluminium thickness
+  verification:
+    method: local_full_text
+    source_sha256: 3e6e535766a3bf4cb644a952875f0de4b9e2c6af9c5a8b4f2a11d0253aeb9498
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

@@ -145,6 +145,252 @@ properties:
         evidence_source: OTHER
         snippet: with lower values indicating improved wetting behaviour
         explanation: How to read a contact angle; background.
+  - name: Two-body wear volume loss under chewing simulation (five CAD/CAM lithium disilicates)
+    property_type: WEAR_RESISTANCE
+    value: Amber Mill 0.54 (0.09); GC Initial LiSi Block 0.81 (0.14); Amber Mill Direct 1.22 (0.17); CEREC Tessera 1.48 (0.24); IPS e.max CAD 1.56 (0.20); means, each followed by the bracketed spread the paper prints without naming it
+    unit: mm3
+    test_method: Chewing simulator (SD Mechatronics) against 6.0 mm steatite spheres; polyvinyl siloxane replicas of each wear facet digitized with a 3D optical profilometer, volume loss computed per ISO 25178
+    conditions: In vitro; 1,200,000 cycles at 50 N, specimens immersed in distilled water; specimens cut from CAD/CAM blocks, Amber Mill, CEREC Tessera and IPS e.max CAD crystallized per the manufacturer's instructions, polished with 1 µm diamond paste; n = 10 per material
+    description: Amber Mill lost the least volume, CEREC Tessera and IPS e.max CAD the most. Wear area did not differ among the five materials. Wear of the steatite antagonists is under adverse_effects.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Lithium disilicate volumetric loss (mm3)
+        explanation: 'Table 2: the column header, giving the unit; values are means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Amber Mill ... 0.54 (0.09) d ... Amber Mill Direct ... 1.22 (0.17) b ... Cerec Tessera ... 1.48 (0.24) ab ... GC Initial LiSi Block ... 0.81 (0.14) c ... IPS e.max CAD ... 1.56 (0.20) a
+        explanation: Table 2, volumetric loss column, row by row; letters mark significant differences.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For volumetric loss, Amber Mill exhibited the lowest values, whereas CEREC Tessera and IPS e.max CAD showed the highest material losses. No significant differences in wear areas were observed among the lithium disilicate materials tested.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Amber Mill (AM), Amber Mill Direct (AMD), CEREC Tessera (CT), GC Initial LiSi Block (LiSi), and IPS e.max CAD (EM). AM, CT, and EM specimens were crystallized according to the manufacturer's instructions.
+        explanation: 'Abstract, methods: the five commercial blocks, and which were crystallized after cutting.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fifty rectangular-shaped specimens (n = 10 per material) were sectioned from CAD/CAM blocks
+        explanation: 'Methods 2.1: specimens and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were finally polished with 1 μm diamond paste to achieve a mirror-like surface finish.
+        explanation: 'Methods 2.1: surface finish.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Spherical steatite antagonists (SD Mechatronics, Feldkirchen-Westerham, Germany; diameter 6.0 mm) were employed for wear testing.
+        explanation: 'Methods 2.2: the antagonist.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: under a constant load of 50 N. A total of 1,200,000 loading cycles were applied.
+        explanation: 'Methods 2.3: load and cycles.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Lithium disilicate specimens were fixed to the lower platform and immersed in distilled water for the duration of testing
+        explanation: 'Methods 2.3: wet testing.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Light-body polyvinyl siloxane impressions (Silagum, DMG, Hamburg, Germany) were obtained from each wear facet and digitized with a three-dimensional (3D) optical profilometer
+        explanation: 'Methods 2.4: replicas and profilometry.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Volumetric loss and maximum depth were computed relative to this plane in accordance with ISO 25178 using the analysis software
+        explanation: 'Methods 2.4: the standard followed.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Mean volumetric loss, wear area, and maximum vertical wear depth for the lithium disilicate specimens are summarized in Table 2.
+        explanation: 'Results 3.1: Table 2 gives means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Wear testing was performed in a chewing simulator (SD Mechatronics).
+        explanation: 'Methods 2.3: the simulator.'
+  - name: Maximum vertical wear depth under chewing simulation (five CAD/CAM lithium disilicates)
+    property_type: WEAR_RESISTANCE
+    value: Amber Mill 0.15 (0.02); GC Initial LiSi Block 0.16 (0.02); Amber Mill Direct 0.25 (0.03); CEREC Tessera 0.30 (0.03); IPS e.max CAD 0.33 (0.03); means, each followed by the bracketed spread the paper prints without naming it
+    unit: mm
+    test_method: Chewing simulator (SD Mechatronics) against 6.0 mm steatite spheres; depth computed per ISO 25178 from profilometer scans of polyvinyl siloxane replicas
+    conditions: In vitro; 1,200,000 cycles at 50 N in distilled water; n = 10 per material
+    description: IPS e.max CAD wore significantly deepest; Amber Mill and GC Initial LiSi Block the shallowest.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Maximum vertical wear depth (mm)
+        explanation: 'Table 2: the column header, giving the unit; values are means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 0.15 (0.02) d ... 0.25 (0.03) c ... 0.30 (0.03) b ... 0.16 (0.02) d ... 0.33 (0.03) a
+        explanation: 'Table 2, maximum vertical wear depth, rows in table order: Amber Mill, Amber Mill Direct, CEREC Tessera, GC Initial LiSi Block, IPS e.max CAD.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For maximum vertical wear depth, IPS e.max CAD showed significantly the greatest depth, while Amber Mill and GC Initial LiSi Block showed the shallowest wear depths.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Spherical steatite antagonists (SD Mechatronics, Feldkirchen-Westerham, Germany; diameter 6.0 mm) were employed for wear testing.
+        explanation: 'Methods 2.2: the antagonist.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: under a constant load of 50 N. A total of 1,200,000 loading cycles were applied.
+        explanation: 'Methods 2.3: load and cycles.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Lithium disilicate specimens were fixed to the lower platform and immersed in distilled water for the duration of testing
+        explanation: 'Methods 2.3: wet testing.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fifty rectangular-shaped specimens (n = 10 per material) were sectioned from CAD/CAM blocks
+        explanation: 'Methods 2.1: specimens and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Volumetric loss and maximum depth were computed relative to this plane in accordance with ISO 25178 using the analysis software
+        explanation: 'Methods 2.4: the standard followed.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Mean volumetric loss, wear area, and maximum vertical wear depth for the lithium disilicate specimens are summarized in Table 2.
+        explanation: 'Results 3.1: Table 2 gives means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Wear testing was performed in a chewing simulator (SD Mechatronics).
+        explanation: 'Methods 2.3: the simulator.'
+  - name: Vickers microhardness before and after chewing simulation (five CAD/CAM lithium disilicates)
+    property_type: HARDNESS
+    value: 'Before: GC Initial LiSi Block 677.80 (11.50), Amber Mill Direct 667.45 (11.69), CEREC Tessera 658.90 (12.50), Amber Mill 619.80 (6.99), IPS e.max CAD 583.38 (6.79). After: Amber Mill 533.67 (11.71), IPS e.max CAD 536.15 (16.10), Amber Mill Direct 538.50 (14.76), CEREC Tessera 544.92 (14.96), GC Initial LiSi Block 547.39 (15.43); means, each followed by the bracketed spread the paper prints without naming it'
+    unit: HV
+    test_method: Vickers microhardness tester (Mitutoya), 500 g load, 25 s dwell; mean of five indentations per specimen, in unworn regions before and in worn regions after simulation
+    conditions: In vitro; before and after 1,200,000 chewing cycles at 50 N against steatite; n = 10 per material
+    description: Before simulation Amber Mill Direct and GC Initial LiSi Block, both supplied fully crystallized, were hardest and IPS e.max CAD softest. Hardness fell significantly in every material, and after simulation the five did not differ.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Pre-wear microhardness ... Post-wear microhardness
+        explanation: Table 3 headers; values are means in HV.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Amber Mill ... 619.80 (6.99) c* ... 533.67 (11.71) A
+        explanation: 'Table 3, Amber Mill row: before, after.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Amber Mill Direct ... 667.45 (11.69) ab* ... 538.50 (14.76) A
+        explanation: Table 3, Amber Mill Direct row.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CEREC Tessera ... 658.90 (12.50) b* ... 544.92 (14.96) A
+        explanation: Table 3, CEREC Tessera row.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: GC Initial LiSi BLock ... 677.80 (11.50) a* ... 547.39 (15.43) A
+        explanation: Table 3, GC Initial LiSi Block row (the table spells it BLock).
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: IPS e.max CAD ... 583.38 (6.79) d* ... 536.15 (16.10) A
+        explanation: Table 3, IPS e.max CAD row.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Prior to simulation, Amber Mill Direct and GC Initial LiSi Block demonstrated significantly higher microhardness values, while IPS e.max CAD exhibited the lowest hardness. Following simulation, microhardness values decreased significantly for all lithium disilicate ceramics, with no significant differences observed among materials.
+        explanation: Results 3.2.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vickers microhardness was measured with a microhardness tester (Mitutoya, Takatsu-ku, Japan) under a load of 500 g and a dwell time of 25 s.
+        explanation: 'Methods 2.5: load and dwell.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Prior to chewing simulation, five indentations were placed within the non-worn regions of each specimen; following chewing simulation, five indentations were placed within the worn regions.
+        explanation: 'Methods 2.5: where the indentations were placed.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fully crystallized lithium disilicate ceramic
+        explanation: 'Table 1: the material type given for Amber Mill Direct and GC Initial LiSi Block.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: under a constant load of 50 N. A total of 1,200,000 loading cycles were applied.
+        explanation: 'Methods 2.3: load and cycles.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fifty rectangular-shaped specimens (n = 10 per material) were sectioned from CAD/CAM blocks
+        explanation: 'Methods 2.1: specimens and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Mean Vickers microhardness values before and after chewing simulation are reported in Table 3.
+        explanation: 'Results 3.2: Table 3 gives means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Vickers microhardness values (HV) of lithium disilicate materials before and after chewing simulation.
+        explanation: 'Table 3 caption: the unit.'
 clinical_performance:
   - name: Survival of implant-supported single crowns at 12 months (VITA SUPRINITY)
     measure_type: SURVIVAL_RATE
@@ -263,6 +509,223 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Antagonist wear was not analyzed.
         explanation: Antagonist wear was not measured.
+adverse_effects:
+  - name: Wear of steatite antagonists (five CAD/CAM lithium disilicates)
+    effect_category: ANTAGONIST_WEAR
+    description: In vitro two-body wear against 6.0 mm steatite spheres, 1,200,000 cycles at 50 N, n = 10 per material. Steatite volume loss opposite Amber Mill was 3.58 (0.47) mm3, significantly more than opposite Amber Mill Direct 2.56 (0.26), CEREC Tessera 2.96 (0.39), GC Initial LiSi Block 2.48 (0.55) and IPS e.max CAD 2.46 (0.46), which did not differ from each other. The authors conclude that Amber Mill, which lost least volume itself, wore the opposing material more.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Objectives: To compare the two-body wear behavior of several commercially available lithium disilicate ceramics and their effects on steatite antagonists using a chewing simulator.'
+        explanation: "Abstract: the study's aim."
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Antagonist volumetric loss (mm3)
+        explanation: 'Table 2: the column header, giving the unit; values are means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 3.58 (0.47) a ... 2.56 (0.26) b ... 2.96 (0.39) b ... 2.48 (0.55) b ... 2.46 (0.46) b
+        explanation: 'Table 2, antagonist volumetric loss, rows in table order: Amber Mill, Amber Mill Direct, CEREC Tessera, GC Initial LiSi Block, IPS e.max CAD.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Steatite specimens opposing Amber Mill exhibited significantly higher volumetric loss compared to the other lithium disilicate materials, which showed no significant differences.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Materials that exhibited finer, well-interlocked, and more uniformly distributed crystals in the submicron-to-nanometer range, such as Amber Mill, tended to enhance resistance to volumetric loss; however, this was associated with increased wear of the opposing material, highlighting the importance of evaluating both restorative and antagonist wear.
+        explanation: Conclusions.
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Spherical steatite antagonists (SD Mechatronics, Feldkirchen-Westerham, Germany; diameter 6.0 mm) were employed for wear testing.
+        explanation: 'Methods 2.2: the antagonist.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: under a constant load of 50 N. A total of 1,200,000 loading cycles were applied.
+        explanation: 'Methods 2.3: load and cycles.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fifty rectangular-shaped specimens (n = 10 per material) were sectioned from CAD/CAM blocks
+        explanation: 'Methods 2.1: specimens and n.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Mean volumetric loss and wear area for the steatite antagonist are also presented in Table 2.
+        explanation: 'Results 3.1: Table 2 gives means.'
+      - reference: DOI:10.1016/j.dental.2026.06.005
+        reference_title: Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Wear testing was performed in a chewing simulator (SD Mechatronics).
+        explanation: 'Methods 2.3: the simulator.'
+  - name: Connector fracture of lithium disilicate fixed dental prostheses (clinically failed prostheses)
+    effect_category: MECHANICAL_FAILURE
+    description: From a scoping review of 44 fractographic studies of clinically failed all-ceramic prostheses, 26 of them of adequate fractographic quality. Every tooth-supported posterior monolithic fixed dental prosthesis in the review, four 3-unit lithium disilicate ones among them, fractured from the gingival surface of the connector; the authors relate connector fractures more to manufacturing and design than to material properties. Most lithium disilicate failures involved early formulations such as Empress 2, or materials whose processing or brand was unknown. The one IPS e.max Press case was a 3-unit prosthesis on a molar abutment, outside the manufacturer's indication of up to the second premolar. Lithium disilicate crowns were also among the tooth-supported crowns with margin fractures, after alumina-based and veneered zirconia ones.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This study aimed to map and critically appraise the available evidence on fractographic analyses of clinically failed all-ceramic prostheses, focusing on fracture origins and reporting quality.
+        explanation: "Abstract: the scoping review's aim."
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Consequently, 52 studies were selected for full-text evaluation. After reviewing the manuscripts, 44 studies were included
+        explanation: 'Results 3.1: studies included.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Of the 44 studies included in the descriptive analysis, only 26 (59%) were eligible for the fractographic assessment after evaluation of the quality of the fractographic analysis.
+        explanation: 'Results 3.1: studies of adequate fractographic quality.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: All tooth-supported posterior monolithic FDPs (four 3-unit lithium disilicate FDPs and one 4-unit zirconia-based) fractured from the gingival surface of the connector area, regardless of the time to fracture
+        explanation: 'Results 3.3: the monolithic lithium disilicate FDPs.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: In tooth-supported posterior FDPs, most fractures originated from the gingival surface of the connector, particularly in zirconia-based and, to a lesser extent, in lithium disilicate-based restorations
+        explanation: Results 3.2.
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This suggests that the primary reason behind is not inherent with ... material properties but is more strongly related to manufacturing and design issues.
+        explanation: "Discussion 4.3: the authors' reading of connector fractures."
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Regarding lithium disilicate restorations, most of the observed failures were associated either with early commercial formulations (e.g., Empress 2) or with cases in which the processing method/brand name of the material was unknown to the primary studies' authors.
+        explanation: Discussion 4.3.
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Notably, only one study by Esquivel-Upshaw, described a double connector fracture of a monolithic lithium disilicate (IPS e.max Press) 3-unit FDP using a molar and premolar as abutment teeth
+        explanation: 'Discussion 4.3: the IPS e.max Press case.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The use of a molar, deviates from the manufacturer's instruction allowing 3-unit FDPs in monolithic lithium disilicate only up to the second premolar, considering its limited mechanical behavior under posterior loading.
+        explanation: "Discussion 4.3: the manufacturer's indication."
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Most of tooth-supported crowns that presented margin fractures were alumina-based, followed by veneered zirconia and lithium disilicate
+        explanation: 'Results 3.2: margin fractures in crowns.'
+      - reference: DOI:10.1016/j.dental.2026.07.008
+        reference_title: A critical scoping review of fractographic studies on clinically fractured all-ceramic fixed dental prostheses
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Lithium disilicate ... Not described ... Empress 2 (Ivoclar AG) ... IPS e.max Press (Ivoclar AG)
+        explanation: 'Table 2: the lithium disilicate products in the included studies.'
+  - name: Environmental impact of lithium disilicate crowns (life cycle assessment)
+    effect_category: ENVIRONMENTAL
+    description: A cradle-to-grave life cycle assessment of one crown made in the UK, reporting global warming potential only. A lithium disilicate crown takes 2 g of material. Milled from a pre-crystallized block in a laboratory digital workflow with several appointments it came to 10.89 to 10.90 kgCO2e per crown (local transport), and pressed from an ingot by the lost-wax technique in the conventional workflow to 9.27 kgCO2e; patient travel was the largest share of both. Excluding transport, the investment powder was 75% of the conventional workflow's 0.8 kgCO2e. In a chairside one-appointment workflow, excluding patient travel, the ceramic block (lithium disilicate or zirconia) accounted for about 21% of 0.6 kgCO2e.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 'Objectives: The aim of this study is to undertake an environmental life cycle analysis to compare in detail the conventional and digital workflows for the fabrication of a ceramic dental crown (zirconia and lithium disilicate).'
+        explanation: 'Abstract: the aim; a modelled life cycle assessment, so IN_SILICO.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: The scope of this LCA is cradle-to-grave, and the functional unit is one dental crown manufactured and ready to cement in a private dental practice in the UK.
+        explanation: 'Abstract: scope and functional unit.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: the detailed results presented subsequently consider Global warming potential (GWP) as the only impact category.
+        explanation: 'Limitations: GWP only.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 3 g is required for each Zirconia crown, and 2 g for each LS2 crown.
+        explanation: 'Methods 3.8: material per crown.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Lithium disilicate is used both in the conventional workflow in form of ingots of lithium disilicate
+        explanation: 'Methods 3.6: the conventional route.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: through a combination of lost-wax and molten pressing techniques and in the digital workflow by milling a (pre-) crystallized block finally resulting in a lithium disilicate (LS2) restoration
+        explanation: 'Methods 3.6, continuing: pressing in the conventional workflow, milling in the digital one.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: 'Digital: Lithium Disilicate block ... Digital: Zirconia block ... Digital: Zirconia disc (460 g) ... Digital: Zirconia disc (300 g) ... Conventional'
+        explanation: Table 3 column headers, in order.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Waste treatment ... Mixed (MT) ... Landfill (LF)
+        explanation: 'Table 3: each digital column is split into mixed treatment and landfill.'
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: "Multiple patient appointments with remote dental technology laboratory ... with the inclusion of patient travel and laboratory transportation (Fig. 3). This 'digital multiple appts' scenario creates 13.1 kgCO2e total impact (460 g zirconia disc) and 10.8 kgCO2e (LS2 block) (Table 3). ... Table 3 Global Warming Potential (GWP) for Digital workflow with multiple appointments and Conventional workflow for three transport cases."
+        explanation: "Results 4.2 and the Table 3 caption: Table 3's digital columns are the laboratory workflow with several patient appointments, and its totals include patient travel and laboratory transport."
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: Local transport ... 10.89 ... 10.90 ... 10.87 ... 10.79 ... 13.18 ... 13.19 ... 12.39 ... 12.41 ... 9.27
+        explanation: "Table 3, the 'Local transport' row (the local one of the table's three laboratory transport cases), kgCO2e per crown. The values carry no labels of their own; they are read in the order of the column and waste-treatment headers quoted above: lithium disilicate block MT, LF; zirconia block MT, LF; 460 g disc MT, LF; 300 g disc MT, LF; conventional LF."
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: The highest impacts for both scenarios are directly attributed to patient transport
+        explanation: Results 4.2.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: In the 'conventional' scenario the investment powder used in the manufacturing accounted for 75% of the total 0.8 kgCO2e. Zirconia discs carry the highest impacts compared to other materials, irrespective of the waste management scenario.
+        explanation: Results 4.2, transport excluded.
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
+        snippet: This 'digital one-time appt' scenario creates 0.6 kgCO2e total impact. The highest impacts are directly attributed to the CAD/CAM milling machine accounting for 50% of the total 0.6 kgCO2e produced in these scenarios. The actual fabrication materials (lithium disilicate or zirconia) and the intraoral scanner, each accounted for approximately 21% of the total 0.6 kgCO2e produced in these scenarios.
+        explanation: 'Results 4.2: chairside workflow, patient travel excluded.'
 products:
   - name: VITA SUPRINITY
     manufacturer: VITA Zahnfabrik H. Rauter GmbH & Co. KG
@@ -270,7 +733,7 @@ products:
   - name: IPS e.max CAD
     manufacturer: Ivoclar Vivadent
     description: Lithium disilicate CAD/CAM block, crystallized after milling; its untreated water contact angle is from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
-notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there.
+notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. Those five brands are named in the entries but not added under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
 discussions:
   - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate
     kind: CURATION_TODO
@@ -515,7 +978,439 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added a CURATION_TODO discussion for the missing OHD term for zirconia-reinforced lithium silicate.
-updated_date: '2026-12-01'
+  - timestamp: '2026-12-18T22:13:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:13:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:13:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:13:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:13:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:14:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:14:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:14:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:14:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:14:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:14:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:14:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:14:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:15:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:15:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:15:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:15:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.008 to adverse_effects[1].
+  - timestamp: '2026-12-18T22:15:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:15:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.05.021 to adverse_effects[2].
+  - timestamp: '2026-12-18T22:17:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Hand-wrote properties[1] to properties[3] (two-body wear volume loss, maximum wear depth, Vickers microhardness of five CAD/CAM lithium disilicates) and adverse_effects[0] (steatite antagonist wear) from DOI:10.1016/j.dental.2026.06.005, adverse_effects[1] (connector fracture of lithium disilicate fixed dental prostheses) from DOI:10.1016/j.dental.2026.07.008, and adverse_effects[2] (environmental impact, life cycle assessment) from DOI:10.1016/j.dental.2026.05.021; extended notes. Evidence was added item by item with add-evidence; the bracketed spread values are not labelled SD because the paper does not name them.
+  - timestamp: '2026-12-18T22:21:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:21:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[1].
+  - timestamp: '2026-12-18T22:21:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:21:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[2].
+  - timestamp: '2026-12-18T22:21:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:21:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to properties[3].
+  - timestamp: '2026-12-18T22:21:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-18T22:21:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.005 to adverse_effects[0].
+  - timestamp: '2026-12-19T00:11:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the life cycle assessment entry now quotes Results 4.2 and the Table 3 caption for the scenario behind Table 3 (laboratory digital workflow with several appointments, patient travel and laboratory transport included), and the local-transport row's explanation says its bare values are read by the quoted column order."
+updated_date: '2026-12-18'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
     reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'

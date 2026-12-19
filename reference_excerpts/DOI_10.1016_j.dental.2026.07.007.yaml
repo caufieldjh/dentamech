@@ -1,0 +1,154 @@
+reference_id: DOI:10.1016/j.dental.2026.07.007
+title: Kinetics of polymerization shrinkage and shrinkage stress in a self-cured resin composite
+source_char_count: 41983
+excerpts:
+- text: A novel self-cure bulk-fill restorative system, STELA Automix (SDI Ltd, Bayswater, Victoria, Australia), uses a dedicated tertiary amine-free primer and is intended for definitive restorations in stress-bearing areas.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'After 60 min, the STELA groups exhibited mean shrinkage strains ranging from 6.43% to 7.38%, with no statistically significant differences in final shrinkage strain among the four STELA configurations (p > 0.05), indicating that primer, Adhese Universal, or additional light curing did not alter the ultimate magnitude of shrinkage within this system. Both light-cured bulk-fill RBCs exhibited significantly lower shrinkage strains than any STELA group (p < 0.05): Filtek One 2.64 ± 0.23% and SDR 4.25 ± 0.20%; SDR was also significantly higher than Filtek One (p < 0.05).'
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Axial strain was continuously recorded for 60 min with a sampling rate of one sample per second (n = 3).
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bis-GMA, HEMA, MDP, MCAP, decandiol dimethacrylate, dimethacrylate, ethanol, silicon dioxide, water, initiator, stabilizers
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Despite higher polymerization shrinkage strain than the light-cured composites, STELA exhibited slower stress build-up and a prolonged viscoelastic response during early polymerization. The dedicated primer altered the early shrinkage-kinetic profile by increasing Δt, whereas additional light activation compressed this interval.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Fifteen specimens (n = 5) were prepared using a cylindrical Teflon TM mold (15 mm × 1 mm) at 23°C.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Filtek One maintained the highest HM throughout (434 ± 20 N/mm²), followed by STELA (345 ± 17 N/mm²); SDR gave the lowest value (269 ± 21 N/mm²), with all pairwise differences significant (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Final shrinkage stresses ranged from 1.34 to 2.39 MPa, with STA + AU yielding the lowest and STA + AU + LCU the highest values (p < 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For all groups, shrinkage stress development was recorded continuously for 3600 s.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For both materials, the glass plate was bonded with Adhese Universal and light-cured for 10 s, followed by placement of resin composite and subsequent light-curing for 20 s in accordance with the manufacturers' instructions.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For the two light-cured bulk-fill RBCs, Filtek One and SDR showed final shrinkage stresses of 1.43 ± 0.02 MPa and 1.56 ± 0.03 MPa, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In contrast, both light-cured RBCs exhibited a slight but consistent HM decline between 24 h and 7 days, suggesting early viscoelastic relaxation or plasticisation.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Notably, the STELA protocols continued to exhibit measurable stress development beyond 1 h, whereas the two light-cured bulk-fill composites approached a plateau earlier.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Polymerization shrinkage (PS) was measured for the STELA RBCs in its four different adhesive protocols and two commercial light-cured bulk-fill RBCs (Filtek One and SDR) using the bonded-disk technique
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: STA + PST had the longest Δt (57.3 s), whereas STA + AU + LCU showed the shortest Δt among the STELA groups (14.7 s)
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: STELA Automix (SDI, Bayswater, Victoria, Australia), a self-cured bulk-fill RBC, was used.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: STELA exhibited the lowest hardness at the initial 5 min measurement; however, it surpassed SDR after 30 min and continued to rise steadily up to 7 days, reflecting ongoing post-cure cross-linking.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Shrinkage stress was measured using a Bioman II stress analyser
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens were stored dry in an incubator at 37°C between each measurement time point.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The STELA groups developed shrinkage stresses ranging from 1.34 to 2.39 MPa.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The baseline measurement was recorded 5 min after the start of mixing or light curing. Subsequent measurements for the STELA groups were obtained after 10 min, 30 min, 60 min, 1 day, and 7 days.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The dedicated STELA Primer advanced shrinkage onset and increased the interval between onset and the maximum shrinkage-strain rate (Δt), indicating an altered early shrinkage-kinetic profile in the bonded configuration.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This RBC was analyzed alone or in combination with either its dedicated STELA Primer (SDI, Bayswater, Victoria, Australia) or with Adhese Universal (AU, Ivoclar Vivadent, Schaan, Liechtenstein). Two commercial light-cured bulk-fill composites, Filtek One Bulk Fill Restorative (3 M Oral Care, St Paul, MN, USA) and SureFil SDR flow (Dentsply Sirona, Konstanz, Germany) were used.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'UDMA, GDMA; fumed silica, barium aluminoborosilicate glass, calcium aluminate, fluoro aminosilicate glass, YbF3;Hydroperoxide based initiators, stabilizers, pigment; Filler loading: 61.2 wt% (36.4 vol%).'
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: for 60 min at 23 ± 1°C.
+  verification:
+    method: local_full_text
+    source_sha256: 4051b161eee25515b837023f679163b88c119629a51dd9c5fbac51f471c39458
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

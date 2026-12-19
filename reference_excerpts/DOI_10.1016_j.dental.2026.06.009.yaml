@@ -1,0 +1,220 @@
+reference_id: DOI:10.1016/j.dental.2026.06.009
+title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
+source_char_count: 69743
+excerpts:
+- text: 30° off-axis, and the load was applied lingually at the incisal edge of the crown using a flat tungsten carbide indenter of 25 mm at a frequency of 2 Hz with a stress ratio of 0.1 until fracture in distilled water at 37 °C
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 7 days of incubation period, the internal content of each implant was cultured, and microbial growth was quantified as colony-forming units per milliliter (CFU/mL)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All samples failed during the SSALT test.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: BSL coating represents a promising strategy to reduce peri-implantitis risk
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: By distributing 5 specimens across three distinct profiles (mild, moderate, and aggressive)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Control (as sintered/control), BSL (5Y-PSZ zirconia coated with boron-doped soda-lime glass), and BSLAg (5Y-PSZ zirconia coated with boron-doped soda-lime glass with silver).
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Despite its lower flexural strength (~ 485 MPa) ... relative to conventional 3Y-TZP (900-1200 MPa ... most failures occurred in the Ti-base abutments rather than in the zirconia itself.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Given the absence of antimicrobial activity observed in the CFU analysis, the BSLAg group was not considered for the fatigue testing.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, at the early failure range (4% probability), the overlap of the 95% confidence interval indicated no significant difference between groups.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In both groups, bending with or without the Ti base abutment fracture was the most recurrent cause for failure.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: In the BSL group micrographs (Fig. 4d–f), microbial adhesion seemed reduced.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Katana Super Translucent Multi Layered, UTML, Kuraray Noritake Dental, Miyoshi, JP
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Microbial infiltration was assessed using the outside-in leakage model
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No significant difference could be detected between the groups after the fatigue lifetime analysis.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: One-way ANOVA and Tukey's test were used to statistically analyze the CFUs
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Subsequently, the internal surfaces of the milled 5Y-PSZ zirconia crowns were sandblasted, silanized, and cemented onto the zirconia abutments using the same protocol employed for abutment cementation.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The BSL group significantly reduced microbial leakage for all tested specimens
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The fracture load values observed for the BSL group (177–226 N) fall within the range of functional masticatory forces
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The probability of survival (%) was calculated for the completion of a mission of 2000,000 cycles at 80 N.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The respective glass powders, BSL and BSLAg, were individually diluted in propylene glycol at a ratio of 0.2 g of glass powder to 0.2 g of propylene glycol
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The silicic acid was mixed with the corresponding salts to achieve the mass oxide compositions described in Table 1.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The soda-lime glass consisted of SiO2 (41.6 wt%), Na2O (20 w%), CaO (19.5 w%), Al2O3 (10.1 w%), B2O3 (6.4 w%), MgO (0.21 w%), K2O (0.61 w%)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The tubes were incubated for 24 h at 37 °C and 5% CO2 for 7 days.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Then, the specimens with soda-lime glass were sintered (InFire HTC Speed, Dentsply Sirona, Charlotte, US), following two firing ... cycles: 1200 °C for 20 min and 700 °C for 30 min.'
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Thirty crowns and forty-five abutments were milled in 5Y-PSZ zirconia (Katana UTML, Kuraray Noritake, Tokyo, JP)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Weibull modulus (β) (lower-upper bounds) ... BSL ... 1.05 ... (0.60 - 1.87)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Weibull modulus (β) (lower-upper bounds) ... Control ... 0.57 ... (0.32-1.01)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a custom zirconia abutment for a maxillary central incisor was digitally designed
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: absence of antimicrobial activity observed for the BSLAg glass in the triple-species model
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the BSL group exhibited a significant antimicrobial effect against all tested microorganisms (C. albicans, p = 0.028; S. sanguinis, p = 0.002; E. coli, p = 0.02). In contrast, the BSLAg glass group showed no statistically significant difference compared to the control group for any of the tested microorganisms (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the control group (black line) exhibited a longer characteristic lifetime than the BSL group (blue line)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the soda-lime glass with silver was composed of SiO2 (37.4 w%), Na2O ... (18 w%), CaO (17.6 w%), Al2O3 (9.1 w%), B2O3 (5.8 w%), MgO (0.19 w%), K2O (0.55 w%), AgNO3 (10 w%). Silver nitrate was the silver source, which oxidized during the calcination process.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the zirconia abutment/base T assemblies (n = 9)
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the zirconia abutments were cemented to the titanium base abutments using dual-cure resin cement (Multilink N, Ivoclar AG), following the manufacturer's instructions.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: two soda-lime-based glass compositions were developed based on the formulation studied by López et al. (2022) ... boron-doped soda-lime glass (BSL) and boron-doped soda-lime glass containing silver (BSLAg).
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: with the aid of a brush, the mixture was applied to the emergence profile of the sintered zirconia abutments.
+  verification:
+    method: local_full_text
+    source_sha256: 15ecec18ceab484748ba90f3ca07a72c49c44319a1b98130c24da1c06d58711f
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

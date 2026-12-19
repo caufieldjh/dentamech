@@ -47,6 +47,52 @@ composition:
         evidence_source: HUMAN_CLINICAL
         snippet: The framework with integrated secondary telescopic crowns was milled from unfilled medical-grade PEEK
         explanation: The PEEK used is unfilled and medical grade.
+  - name: Titanium dioxide filler (filled PEEK)
+    role: FILLER
+    proportion: 20.1 ± 0.3 wt% TiO2 in one ceramic-filled PEEK (Tecno Med Mineral); absent from unfilled PEEK
+    chemical:
+      preferred_term: titanium dioxide
+      term:
+        id: CHEBI:32234
+        label: titanium dioxide
+    description: A filler of some filled PEEK products, not of PEEK itself. Electron microprobe analysis found titanium dioxide as the dominant oxide of one ceramic-filled PEEK and only traces of oxides in its unfilled counterpart; in a second study, titanium exposed on abraded BioHPP was attributed to its TiO2 filler.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The dominant oxide detected was titanium oxide (TiO2), with a concentration of 20.1 ± 0.3 wt%.
+        explanation: 'Results 3.4: the titanium dioxide content of the filled PEEK, by electron microprobe.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Unfilled PEEK contained only trace amounts of inorganic oxides
+        explanation: 'Results 3.4: the unfilled PEEK has no filler to speak of.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tecno Med Mineral, Zirkonzahn, Gais, Italy
+        explanation: 'Table 1: the filled PEEK product.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Polyetheretherketone, ceramic fillers
+        explanation: 'Table 1: its composition as the manufacturer gives it, in the row for Tecno Med Mineral.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Common fillers used to enhance mechanical stability and color include carbon and glass fibers, as well as ceramic and titanium dioxide additives
+        explanation: 'Introduction: fillers used in PEEK. OTHER: background the paper cites, not its own result.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Residual Al2O3 particles and exposed Ti, originating from the TiO2 filler in CF-PEEK, can also be detected.
+        explanation: 'Discussion: titanium exposed on abraded BioHPP comes from its TiO2 filler.'
 properties:
   - name: Elastic modulus (manufacturer's value)
     property_type: ELASTIC_MODULUS
@@ -62,6 +108,329 @@ properties:
         evidence_source: OTHER
         snippet: elastic modulus ~ 4 GPa per manufacturer
         explanation: The manufacturer's value, reported in the methods; not measured in the study.
+  - name: Shear bond strength of a veneering composite to nanoceramic-filled PEEK after silica-coated alumina abrasion
+    property_type: BOND_STRENGTH
+    value: 16.12 (silica-coated alumina abrasion and MMA/UDMA primer); 14.49 after thermocycling
+    unit: MPa
+    test_method: Shear bond strength, universal testing machine, crosshead speed 1 mm/min
+    conditions: 'In vitro: discs milled from breCAM BioHPP (PEEK, nanoceramic filler), abraded with 110 μm silica-coated alumina (Rocatec Plus) at 0.3 MPa and not cleaned, then primed with an MMA/UDMA primer (HC Primer), a silane (ESPE-Sil) or nothing, and veneered with a composite (combo.lign); control groups were alumina abrasion with the same MMA/UDMA primer, and ground PEEK only; tested after storage in water or after 10,000 thermocycles; n = 10 per group.'
+    description: Silica-coated alumina abrasion followed by the MMA/UDMA primer gave the highest bond and lost about 10% with thermocycling, while alumina abrasion with the same primer lost about 43%. Silane after the silica coating lowered the bond below that with no primer. Untreated PEEK debonded during thermocycling.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped CF-PEEK specimens (Ø10 ×2.5-mm) were milled from breCAM BioHPP discs
+        explanation: 'Methods 2.1: the PEEK, milled from BioHPP discs.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: PEEK, nanoceramic filler
+        explanation: 'Table 1: the composition of breCAM BioHPP.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SC-APA was performed using 110 μm silica-coated alumina particles (Rocatec Plus; 3 M ESPE, Seefeld, Germany) under 0.3 MPa jet pressure
+        explanation: 'Methods 2.1: the silica-coated alumina abrasion.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For SBS testing, all CF-PEEK specimens were bonded under the non-cleaned (NT) condition
+        explanation: 'Methods 2.3: bonded uncleaned after abrasion.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: '(iii) SH group: SC-APA treatment followed by the application of an MMA/UDMA-based primer (HC Primer; Shofu Inc., Kyoto, Japan); (iv) SS group: SC-APA treatment followed by silane treatment (ESPE-Sil silane coupling agent'
+        explanation: 'Methods 2.3: the MMA/UDMA primer and silane groups.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: '(v) AH group, control: APA (110 μm at 0.2–0.3 MPa) followed by the application of an MMA/UDMA-based primer (HC Primer)'
+        explanation: 'Methods 2.3: the alumina abrasion control with the same primer.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Half of the specimens of each group (n = 10) underwent 10,000 thermocycles
+        explanation: 'Methods 2.3: thermocycling and group size.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the rest were stored in water at 37
+        explanation: 'Methods 2.3: the non-aged groups were stored in water (the temperature is cut, as its degree sign differs between renderings).'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A veneering composite (combo.lign; Bredent Group GmbH & Co. KG, Senden, Germany) was immediately applied
+        explanation: 'Methods 2.3: the veneering composite.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SBS was measured using a universal testing machine
+        explanation: 'Methods 2.3: the shear test.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: at a crosshead speed of 1 mm/min until failure
+        explanation: 'Methods 2.3: crosshead speed.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the SH group showed the highest initial SBS (16.12 MPa)
+        explanation: 'Results 3.4: the highest bond before aging.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: after aging, the SBS remained relatively stable (14.49 MPa)
+        explanation: 'Results 3.4: the same group after thermocycling.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 10,000 thermocycles, the AH group showed a substantial SBS reduction (43.41%), whereas the SH group showed only a minor decrease (10.11%)
+        explanation: 'Discussion: the losses with thermocycling, alumina abrasion against silica coating, both with the MMA/UDMA primer.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Silanization of SC-APA-treated CF-PEEK with the silane coupling agent (SS group) did not enhance adhesion but instead significantly reduced SBS compared with that observed for the untreated group (NT group)
+        explanation: 'Discussion: silane lowered the bond.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: all specimens in the untreated CO group failed during thermocycling
+        explanation: 'Discussion: the untreated control.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CO group, untreated PEEK with only abrasive-paper grinding
+        explanation: 'Fig. 1 caption: the untreated control group.'
+  - name: Surface silica on nanoceramic-filled PEEK after silica-coated alumina abrasion and cleaning
+    property_type: OTHER
+    value: 22.37 (not cleaned); 7.24 (steam); 11.21 (ultrasonic)
+    unit: wt% Si on the surface, by EDS
+    conditions: 'In vitro: breCAM BioHPP discs abraded with 110 μm silica-coated alumina (Rocatec Plus) at 0.3 MPa, then not cleaned, steam cleaned for 5 s, ultrasonically cleaned in water for 60 s or plasma cleaned for 30 s.'
+    description: 'Abrasion made the surface highly hydrophilic and rich in silica. Steam and ultrasonic cleaning removed much of the silica; plasma cleaning left the surface no different from the uncleaned one. OTHER: the enum has no type for surface chemistry or wettability.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped CF-PEEK specimens (Ø10 ×2.5-mm) were milled from breCAM BioHPP discs
+        explanation: 'Methods 2.1: the PEEK, milled from BioHPP discs.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: SC-APA was performed using 110 μm silica-coated alumina particles (Rocatec Plus; 3 M ESPE, Seefeld, Germany) under 0.3 MPa jet pressure
+        explanation: 'Methods 2.1: the silica-coated alumina abrasion.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: no cleaning (NT group), steam cleaning for 5 s (ST group), ultrasonic cleaning in distilled water for 60 s (UL group), and non-thermal plasma cleaning for 30 s (PL group)
+        explanation: 'Fig. 1 caption: the four cleaning protocols.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The CA (Fig. 3A) of the NT group decreased by 80.8%, resulting in a highly hydrophilic surface
+        explanation: 'Results 3.2: the abraded surface became highly hydrophilic.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: forming a microretentive, silica-rich surface (22.37 wt% Si)
+        explanation: 'Abstract, results: the silica-rich surface.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: EDS mapping showed that NT group retained the highest level of silica coverage (22.37 wt%), whereas the silica coverage on the ST and UL surfaces significantly decreased to 7.24 wt% and 11.21 wt%, respectively.
+        explanation: 'Results 3.3: silica left after each cleaning protocol.'
+      - reference: DOI:10.1016/j.dental.2026.06.018
+        reference_title: Effect of surface silica content on primer‑dependent resin bonding to nanoceramic‑filled polyetheretherketone
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Notably, no significant differences were detected between the PL and NT groups for any of the evaluated parameters.
+        explanation: 'Results 3.3: plasma cleaning made no difference.'
+  - name: Biofilm formation in situ on filled and unfilled PEEK
+    property_type: OTHER
+    value: nearly 15 (filled PEEK); 3.5 to 7.3 (every other material)
+    unit: '% of surface colonized after 24 h in the mouth'
+    test_method: Fluorescence microscopy of stained biofilm on specimens worn in intraoral splints; in vitro, crystal violet staining of Streptococcus sanguinis biofilm
+    conditions: 'In situ: specimens polished to Ra < 0.2 μm, including a ceramic-filled PEEK (Tecno Med Mineral) and an unfilled PEEK (Tecno Med) from one manufacturer, with other polyaryletherketones, titanium, zirconia and PMMA as references, worn in splints for 24 h by 20 participants. In vitro: Streptococcus sanguinis on the two PEEKs.'
+    description: 'Only the filled PEEK collected more biofilm than the other materials, in the mouth and in vitro (1.8 to 5.1 times the unfilled PEEK with S. sanguinis), though surface free energy was comparable. The relative make-up of bacteria and fungi did not differ between the two PEEKs. The authors name the titanium dioxide filler as the most plausible cause. OTHER: colonization of the surface, not an antibacterial effect of the material.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Custom-made intraoral splints with mounted material specimens were worn by 20 participants for 24 h.
+        explanation: 'Abstract, methods: the splints, the participants and the wearing time.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: all specimens were polished to a surface roughness of Ra < 0.2 μm
+        explanation: 'Methods 2.1: all specimens polished to the same roughness.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Tecno Med Mineral, Zirkonzahn, Gais, Italy
+        explanation: 'Table 1: the filled PEEK product.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Polyetheretherketone, ceramic fillers
+        explanation: 'Table 1: its composition as the manufacturer gives it, in the row for Tecno Med Mineral.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Tecno Med, Zirkonzahn, Gais, Italy
+        explanation: 'Table 1: the unfilled PEEK product, whose composition is given as polyetheretherketone.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: as these are two almost identical materials that only differ due to the presence or absence of filler materials, according to the manufacturer's specifications
+        explanation: 'Results 3.2: the two PEEKs differ only in filler.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the materials exhibited comparable SFE values
+        explanation: 'Results 3.1: surface free energy was comparable.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: All the tested materials, including the references titanium, zirconium dioxide and PMMA, showed comparable levels of mean
+        explanation: 'Results 3.1: the other materials, with the next quote.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: bacterial colonization, averaging between 3.5% and 7.3%, except for the filled PEEK.
+        explanation: 'Results 3.1: the range for every material but filled PEEK.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: This material showed a significant higher (p-value ≤ 0,0001) level of colonization with nearly 15% in mean.
+        explanation: 'Results 3.1: the value for filled PEEK.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Filled PEEK showed increased biofilm formation compared with unfilled PEEK in vitro and in vivo (p < 0.0001), while biofilm composition remained unchanged.
+        explanation: 'Abstract, results: more biofilm on filled PEEK in vitro and in the mouth, with unchanged composition.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Quantification by crystal violet staining demonstrated that biofilm formation on filled PEEK was 1.8- to 5.1-fold higher than on unfilled PEEK
+        explanation: 'Results: the in vitro ratio.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Streptococcus sanguinis (strain 20068, Leibniz Institute DSMZ
+        explanation: 'Methods 2.6: the organism used in vitro.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Both filled and unfilled PEEK exhibited the same relative composition of bacteria and fungi.
+        explanation: 'Discussion: same make-up of bacteria and fungi on both PEEKs.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: As TiO2 (20.1 wt%) exceeds the minor Al2O3 and SiO2 by approximately two orders of magnitude, it is the most plausible principal driver of the increased biofilm formation
+        explanation: 'Discussion: the authors name titanium dioxide as the likely driver, an interpretation resting on the in vitro oxide analysis of the specimens; IN_VITRO, not HUMAN_CLINICAL.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Five PAEKs (unfilled PEEK, filled PEEK, pressed PEEK, PEKK, and AKP) and reference materials (titanium, zirconium dioxide, PMMA)
+        explanation: 'Abstract, methods: the materials, other polyaryletherketones among them.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Biofilm visualization was first achieved by staining with Hoechst 33342.
+        explanation: 'Methods 2.5: fluorescence staining of the biofilm.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: allowing the determination of the percentage of surface area covered by biofilm
+        explanation: 'Methods 2.5: the measure is the share of surface covered.'
+  - name: Gingival fibroblast viability on filled and unfilled PEEK
+    property_type: BIOCOMPATIBILITY
+    test_method: CCK-8 assay, human gingival fibroblasts, 24 to 72 h
+    conditions: 'In vitro: a ceramic-filled PEEK (Tecno Med Mineral) and an unfilled PEEK (Tecno Med), with titanium as the reference.'
+    description: Fibroblast viability was lower on both PEEKs than on titanium, and did not differ between filled and unfilled PEEK.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For biocompatibility assessment, in vitro assays with human gingival fibroblasts were conducted.
+        explanation: 'Methods 2.1: human gingival fibroblasts.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After an incubation time of 24, 48, 72 h, cell viability was determined using the Cell Counting Kit
+        explanation: 'Methods 2.9: the assay and times.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tecno Med Mineral, Zirkonzahn, Gais, Italy
+        explanation: 'Table 1: the filled PEEK product.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tecno Med, Zirkonzahn, Gais, Italy
+        explanation: 'Table 1: the unfilled PEEK product.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Both unfilled and filled PEEK showed lower cell viability compared to titanium
+        explanation: 'Results 3.4: both PEEKs below titanium.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: However, no difference was observed between the two PEEK variants.
+        explanation: 'Results 3.4: no difference between the two PEEKs.'
+      - reference: DOI:10.1016/j.dental.2026.07.002
+        reference_title: PEEK containing titanium dioxide fillers promotes biofilm formation
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TiO2 in PEEK increased biofilm formation without enhancing fibroblast viability
+        explanation: Abstract, significance.
 clinical_uses:
   - name: Milled secondary telescopic crowns and framework of an implant-retained mandibular overdenture
     use_context: PROSTHODONTIC
@@ -321,10 +690,11 @@ discussions:
   - discussion_id: composite-peek-polyether-ether-ketone
     kind: OPEN_QUESTION
     status: OPEN
-    prompt: 'The overdenture clip trial (DOI:10.1038/s41405-026-00419-y) used BioHPP, a composite (filled) PEEK, while the telescopic crown trial used unfilled PEEK. Both sit on this record for now. Should filled PEEK get a record of its own, with this one as its parent, once a source gives its filler and properties? The clip trial notes that PEEK composites have been reported to wear less than unfilled PEEK.'
-notes: Built from two CC BY 4.0 papers, DOI:10.1186/s40729-026-00690-6 (unfilled PEEK telescopic crowns) and DOI:10.1038/s41405-026-00419-y (composite PEEK bar and clips), quoted from local copies of their full text through signed excerpts. Parent is dental restoration material (OHD:0000000), the only OHD-keyed ancestor that fits; denture base polymer was considered and rejected, because PEEK here is a prosthetic framework and telescopic crown in one trial, and an implant bar and retentive clips picked up into the denture in the other, not a denture base in either. purpose is left unset (optional for a commercial material); experimental is unset because both trials used commercial products, an unfilled milling block and BioHPP granulate heat-pressed into clips. No regulatory_status is recorded, as none of the 21 CFR part 872 sections already verified in docs/regulatory.md or cached here names PEEK, and no regulation was guessed. A PEEK dental product's 510(k) would show which regulation applies.
+    prompt: 'The overdenture clip trial (DOI:10.1038/s41405-026-00419-y) used BioHPP, a composite (filled) PEEK, while the telescopic crown trial used unfilled PEEK. Both sit on this record for now. Should filled PEEK get a record of its own, with this one as its parent, once a source gives its filler and properties? The clip trial notes that PEEK composites have been reported to wear less than unfilled PEEK. Since then the record has gained data that are about filled PEEK in particular: a titanium dioxide filler component (composition[1], about 20 wt% in Tecno Med Mineral, a TiO2 filler in BioHPP), bonding to abraded BioHPP, and more biofilm on filled than on unfilled PEEK (DOI:10.1016/j.dental.2026.07.002). That study is a source that gives a filler and properties, so the question is now whether filled PEEK formulations (ceramic- or TiO2-filled, such as BioHPP and Tecno Med Mineral) should move to a record of their own. Nothing has been moved; each entry names the product it was measured on.'
+    rationale: 'The filler component and the filled-PEEK findings blur this record''s grain: a reader of the PEEK record could take TiO2 for a constituent of PEEK, or the biofilm result for a property of unfilled PEEK, although the same study found the two differ.'
+notes: Built from two CC BY 4.0 papers, DOI:10.1186/s40729-026-00690-6 (unfilled PEEK telescopic crowns) and DOI:10.1038/s41405-026-00419-y (composite PEEK bar and clips), quoted from local copies of their full text through signed excerpts. In vitro and in situ entries were added later from DOI:10.1016/j.dental.2026.06.018 (bonding to BioHPP, a closed paper) and DOI:10.1016/j.dental.2026.07.002 (CC BY 4.0; biofilm on filled and unfilled PEEK); that study's polyetherketoneketone and arylketonepolymer specimens are not PEEK and are not recorded here. Parent is dental restoration material (OHD:0000000), the only OHD-keyed ancestor that fits; denture base polymer was considered and rejected, because PEEK here is a prosthetic framework and telescopic crown in one trial, and an implant bar and retentive clips picked up into the denture in the other, not a denture base in either. purpose is left unset (optional for a commercial material); experimental is unset because both trials used commercial products, an unfilled milling block and BioHPP granulate heat-pressed into clips. No regulatory_status is recorded, as none of the 21 CFR part 872 sections already verified in docs/regulatory.md or cached here names PEEK, and no regulation was guessed. A PEEK dental product's 510(k) would show which regulation applies.
 creation_date: '2026-12-01'
-updated_date: '2026-12-04'
+updated_date: '2026-12-18'
 curation_history:
   - timestamp: '2026-12-01T18:10:41+00:00'
     curator: claude-code
@@ -590,3 +960,352 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Second review of #105: notes justify the parent and experimental for both trials, the BioHPP bar and clips included.'
+  - timestamp: '2026-12-18T22:03:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to composition[1].
+  - timestamp: '2026-12-18T22:03:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to composition[1].
+  - timestamp: '2026-12-18T22:03:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:03:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:03:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[1].
+  - timestamp: '2026-12-18T22:04:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.06.018 to properties[2].
+  - timestamp: '2026-12-18T22:04:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:04:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:05:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[3].
+  - timestamp: '2026-12-18T22:05:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+  - timestamp: '2026-12-18T22:05:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.002 to properties[4].
+
+  - timestamp: '2026-12-18T22:05:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated two Dental Materials papers: added composition[1] (titanium dioxide filler of filled PEEK products) and properties[1] to [4] (shear bond strength of a veneering composite to BioHPP after silica-coated alumina abrasion and primers, and surface silica after cleaning, DOI:10.1016/j.dental.2026.06.018; in situ and in vitro biofilm and fibroblast viability on filled and unfilled PEEK, DOI:10.1016/j.dental.2026.07.002), with methods and conditions quoted; extended notes. Status left at DRAFT."
+  - timestamp: '2026-12-19T00:12:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Changed the evidence_source of the Discussion quote naming TiO2 as the likely driver of biofilm formation (biofilm property) from HUMAN_CLINICAL to IN_VITRO, since it rests on the in vitro oxide analysis.'
+  - timestamp: '2026-12-19T00:12:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Extended the composite-peek OPEN_QUESTION discussion, with a rationale, to ask whether filled PEEK formulations (the TiO2 filler component, BioHPP bonding and filled-PEEK biofilm data) need a record of their own; no data removed. Added the missing trailing newline.'

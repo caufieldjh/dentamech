@@ -1,0 +1,965 @@
+id: dentamech:8599ac35-71ca-4c24-9aac-db8a08b7f5bb
+name: Dual-cured acrylate-epoxy 3D-printed denture base resin
+description: An experimental resin for 3D printing denture bases by digital light processing, a blend of a photocurable acrylate resin (a urethane dimethacrylate-based prepolymer with functional monomers and a photoinitiator) and a thermally curable bisphenol-A epoxy resin with an anhydride hardener and a catalyst. It is printed and UV post-cured, then heat-cured, so that the acrylate and epoxy networks interpenetrate. In the one study curated, the 60:40 acrylate to epoxy blend by mass (A6E4) was stronger and tougher, absorbed less water and shrank less than the acrylate resin alone, printed a denture base accurately, and was not cytotoxic to gingival fibroblasts in vitro.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The dual-cured liquid resins were prepared by blending photocurable acrylate (A) and thermally curable epoxy (E) resin at special ratios.
+    explanation: 'Abstract, methods: the material and that the authors made it.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This research verified the feasibility of a dual-cured system for DLP printing denture bases, providing an advanced solution for addressing brittleness and polymerization shrinkage in 3D printing denture base
+    explanation: 'Abstract, significance: what it is for.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the specimens were first constructed using a DLP printer (ASIGA MAX UV385, Sydney, Australia)
+    explanation: 'Methods 2.2: printed by DLP.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Then, post-curing was performed in a UV curing chamber (Otoflash G171, NK Optik, Baierbrunn, Germany) with 4000 light flashes under a nitrogen atmosphere (Stage I).
+    explanation: 'Methods 2.2: UV post-curing, stage I.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Following the UV curing stage, specimens were put into an oven for thermal polymerization at 80°C for 120 min, followed by curing at 100°C for another 120 min (Stage II).
+    explanation: 'Methods 2.2: heat curing, stage II.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Under appropriate curing conditions, these two independent networks interpenetrate to form an interpenetrating polymer network (IPN).
+    explanation: 'Discussion: the two networks interpenetrate.'
+  - reference: DOI:10.1016/j.dental.2026.07.010
+    reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: These findings highlight the potential of dual-cured resins as high-performance materials for DLP printing denture bases.
+    explanation: Conclusion.
+status: PROPOSED
+category: POLYMER
+experimental: true
+purpose: RESTORATIVE
+restorative_class: POLYMER
+parents:
+  - dentamech:644a236e-c751-4a06-bb50-1172a61590c0
+synonyms:
+  - acrylate-epoxy dual-cured denture base resin
+  - A6E4 resin
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+composition:
+  - name: Photocurable acrylate resin
+    role: MATRIX
+    description: The light-cured part, from the authors' earlier work, a urethane dimethacrylate-based prepolymer with three functional monomers and a photoinitiator, which polymerizes by free radicals. The monomers and photoinitiator are not named in the paper, so nothing is bound.
+    proportion: 60 wt% of the resin in A6E4
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Acrylate resin was derived from our previous study and consisted of a urethane-dimethacrylate-based prepolymer, three functional monomers, and a photoinitiator
+        explanation: 'Discussion: what the acrylate part is.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In this dual-cured system, acrylate monomers polymerize through free-radical reactions, whereas epoxy E51 and MHHPA undergo cationic polymerization.
+        explanation: 'Discussion: the acrylate polymerizes by free radicals, the epoxy with its hardener separately.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'the A6E4 (mass A: mass E = 6:4)'
+        explanation: 'Abstract, results: the mass ratio of acrylate to epoxy in A6E4.'
+  - name: Epoxy resin E51
+    role: MATRIX
+    description: The heat-cured part, a bisphenol-A liquid epoxy resin, cured with the anhydride hardener after printing to form a second network interpenetrating the acrylate one. Left unbound; the paper gives a trade designation, not a defined chemical.
+    proportion: The thermally curable resin, with its hardener and catalyst, is 40 wt% of the resin in A6E4
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The epoxy part was composed of epoxy resin E51, anhydride curing agent (MHHPA), and thermal catalyst (DMP-30).
+        explanation: 'Discussion: the three parts of the epoxy resin.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: E51 is a bisphenol-A liquid epoxy resin with high crosslink density and good chemical resistance.
+        explanation: 'Discussion: what E51 is.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'the A6E4 (mass A: mass E = 6:4)'
+        explanation: 'Abstract, results: the mass ratio of acrylate to epoxy in A6E4.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Under appropriate curing conditions, these two independent networks interpenetrate to form an interpenetrating polymer network (IPN).
+        explanation: 'Discussion: the interpenetrating network.'
+  - name: MHHPA
+    role: OTHER
+    description: 'The anhydride curing agent (hardener) of the epoxy, named only by its abbreviation in the paper, so left unbound. OTHER: ComponentRoleEnum has no role for a co-reactive hardener.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The epoxy part was composed of epoxy resin E51, anhydride curing agent (MHHPA), and thermal catalyst (DMP-30).
+        explanation: 'Discussion: MHHPA is the anhydride curing agent.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MHHPA has been widely used as an anhydride hardener in epoxy thermosets.
+        explanation: 'Discussion: what MHHPA is generally. OTHER: background the paper cites.'
+  - name: DMP-30
+    role: ACTIVATOR
+    description: The thermal catalyst that accelerates the epoxy-anhydride cure, named only by its abbreviation in the paper, so left unbound.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The epoxy part was composed of epoxy resin E51, anhydride curing agent (MHHPA), and thermal catalyst (DMP-30).
+        explanation: 'Discussion: DMP-30 is the thermal catalyst.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: DMP-30 efficiently accelerates epoxy-anhydride curing
+        explanation: 'Discussion: what DMP-30 does.'
+properties:
+  - name: Flexural strength
+    property_type: FLEXURAL_STRENGTH
+    value: 105.58 ± 9.60 (A6E4); 83.92 ± 11.15 (acrylate resin alone)
+    unit: MPa
+    test_method: Three-point bending, 64 × 10 × 3.3 mm bars, n = 6
+    conditions: In vitro, printed, UV post-cured and heat-cured specimens; the acrylate resin cured by UV only is the control.
+    description: The A6E4 blend was the strongest formulation. After 10,000 thermocycles (5 to 55 °C) its flexural properties fell but, the authors report, still met ISO 20795-1.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The optimized formulation (A6E4 resin) exhibited superior flexural strength of 105.58 ± 9.60 MPa and elastic modulus of 2373.17 ± 89.67 MPa.
+        explanation: 'Conclusion: the values for A6E4.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A100 resin exhibited a flexural strength of 83.92 ± 11.15 MPa and an elastic modulus of 2010.09 ± 40.46 MPa
+        explanation: 'Results 3.3: the values for the acrylate resin alone.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three-point bending tests were performed to assess the flexural strength and elastic modulus using rectangular specimens (64 × 10 × 3.3 mm3, n = 6).
+        explanation: 'Methods 2.3: the test, specimen size and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The pure acrylate resin, cured only by UV, was used as the control group.
+        explanation: 'Methods 2.2: the control.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were also subjected to 10,000 thermal cycles (5/55 °C, with a dwell time of 36 s) to simulate approximately one year of intraoral service
+        explanation: 'Methods 2.3: thermocycling (5/55 °C as given in the paper).'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thermocycling aging reduced the mechanical properties of A6E4 resin, while the flexural properties and fracture toughness of the aged specimens were comparable to or higher than the requirements of ISO 20795-1
+        explanation: "Results 3.3: aging lowered the properties; ISO conformity is the authors' statement."
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After thermal aging, flexural properties of the A6E4 still satisfied the ISO 20795-1 standard.
+        explanation: "Discussion: the authors' statement after aging."
+  - name: Elastic modulus
+    property_type: ELASTIC_MODULUS
+    value: 2373.17 ± 89.67 (A6E4); 2010.09 ± 40.46 (acrylate resin alone)
+    unit: MPa
+    test_method: Three-point bending, 64 × 10 × 3.3 mm bars, n = 6
+    conditions: In vitro, printed, UV post-cured and heat-cured specimens; the acrylate resin cured by UV only is the control.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The optimized formulation (A6E4 resin) exhibited superior flexural strength of 105.58 ± 9.60 MPa and elastic modulus of 2373.17 ± 89.67 MPa.
+        explanation: 'Conclusion: the values for A6E4.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A100 resin exhibited a flexural strength of 83.92 ± 11.15 MPa and an elastic modulus of 2010.09 ± 40.46 MPa
+        explanation: 'Results 3.3: the values for the acrylate resin alone.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three-point bending tests were performed to assess the flexural strength and elastic modulus using rectangular specimens (64 × 10 × 3.3 mm3, n = 6).
+        explanation: 'Methods 2.3: the test, specimen size and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The pure acrylate resin, cured only by UV, was used as the control group.
+        explanation: 'Methods 2.2: the control.'
+  - name: Maximum stress intensity factor
+    property_type: FRACTURE_TOUGHNESS
+    value: 3.31 ± 0.34 (A6E4); 2.08 ± 0.30 (acrylate resin alone)
+    unit: MPa m1/2
+    test_method: Single-edge notched bending, 32 × 8 × 4 mm specimens, n = 12
+    conditions: In vitro, printed, UV post-cured and heat-cured specimens; the acrylate resin cured by UV only is the control.
+    description: The blends failed by ductile rupture where the pure resins fractured in a brittle way. From these values the gain is about 59%; the abstract and conclusion give 279% for this measure and 59% for the work of fracture, the reverse of what the values give (see notes).
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fracture toughness was measured by the single-edge notched bending (SENB) test using specimens of 32 × 8 × 4 mm3 (n = 12).
+        explanation: 'Methods 2.3: the SENB test, specimen size and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A6E4 resin achieved the highest ... toughness, with Kmax of 3.31 ± 0.34 MPa m1/2 and Wt of 2449.97 ± 266.92 J/m2 (P < 0.05)
+        explanation: 'Results 3.3: the A6E4 values.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The pure acrylate resin, cured only by UV, was used as the control group.
+        explanation: 'Methods 2.2: the control.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the A100 resin and E100 resin failed at load values of ~80 N and ~60 N, with Kmax ... values of 2.08 ± 0.30 MPa m1/2 and 1.38 ± 0.36 MPa m1/2, respectively.
+        explanation: 'Results 3.3: Kmax of the acrylate (A100) and epoxy (E100) resins alone.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: 'the fracture toughness of maximum stress intensity factor and total fracture work of the A6E4 (mass A: mass E = 6:4) improved by approximately 279% and 59%, respectively.'
+        explanation: 'Abstract, results: supports that A6E4 raised Kmax, but the 279% it gives for Kmax contradicts the recorded values, which give about 59% (3.31 against 2.08); the paper appears to have swapped the two percentages (see notes).'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Unlike the brittle fracture observed in A100 and E100 resins, the dual-cured resins were characterized by ductile rupture.
+        explanation: 'Results 3.3: the failure mode.'
+  - name: Total fracture work
+    property_type: OTHER
+    value: 2449.97 ± 266.92 (A6E4); 646.61 ± 129.61 (acrylate resin alone)
+    unit: J/m²
+    test_method: Single-edge notched bending, 32 × 8 × 4 mm specimens, n = 12
+    conditions: In vitro, printed, UV post-cured and heat-cured specimens; the acrylate resin cured by UV only is the control.
+    description: 'Work of fracture, an energy per area, so not typed FRACTURE_TOUGHNESS, as on the parent record. From these values the gain is about 279%.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fracture toughness was measured by the single-edge notched bending (SENB) test using specimens of 32 × 8 × 4 mm3 (n = 12).
+        explanation: 'Methods 2.3: the SENB test, specimen size and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A6E4 resin achieved the highest ... toughness, with Kmax of 3.31 ± 0.34 MPa m1/2 and Wt of 2449.97 ± 266.92 J/m2 (P < 0.05)
+        explanation: 'Results 3.3: the A6E4 values.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The pure acrylate resin, cured only by UV, was used as the control group.
+        explanation: 'Methods 2.2: the control.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: low Wt values with 646.61 ± 129.61 J/m2 for A100 resin
+        explanation: 'Results 3.3: the value for the acrylate resin alone.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: 'the fracture toughness of maximum stress intensity factor and total fracture work of the A6E4 (mass A: mass E = 6:4) improved by approximately 279% and 59%, respectively.'
+        explanation: 'Abstract, results: supports that A6E4 raised the work of fracture, but the 59% it gives for Wt contradicts the recorded values, which give about 279% (2449.97 against 646.61); the paper appears to have swapped the two percentages (see notes).'
+  - name: Water sorption
+    property_type: WATER_SORPTION
+    value: 25.79 ± 0.60 (A6E4); 59.53 ± 2.37 (acrylate resin alone)
+    unit: μg/mm³
+    test_method: Dried, stored in water at 37 °C for 7 days and re-dried
+    conditions: In vitro.
+    description: Below the 32 μg/mm³ limit the paper cites from ISO 20795-1:2013 for A6E4; the acrylate resin alone was above it.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the specimens were immersed in deionized water at 37°C for 7 days and then re-dried to determine water sorption (Wsp) and solubility (Wsl).
+        explanation: 'Methods 2.3: the sorption and solubility test.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: According to ISO 20795-1:2013
+        explanation: 'Discussion: the standard the limits are from; the limits are background the paper cites.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Wsp and Wsl values of the denture base resin should not exceed 32 μg/mm3 and 1.6 μg/mm3, respectively.
+        explanation: 'Discussion: the limits.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The values further declined to 25.79 ± 0.60 μg/mm3 for A6E4 resin
+        explanation: 'Results 3.2: A6E4.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the A100 resin exhibited the highest Wsp of 59.53 ± 2.37 μg/mm3.
+        explanation: 'Results 3.2: the acrylate resin alone.'
+  - name: Solubility
+    property_type: SOLUBILITY
+    value: 1.12 ± 0.17 (A6E4); 2.83 ± 1.05 (acrylate resin alone)
+    unit: μg/mm³
+    test_method: Dried, stored in water at 37 °C for 7 days and re-dried
+    conditions: In vitro.
+    description: Below the 1.6 μg/mm³ limit the paper cites from ISO 20795-1:2013 for A6E4; the acrylate resin alone was above it.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the specimens were immersed in deionized water at 37°C for 7 days and then re-dried to determine water sorption (Wsp) and solubility (Wsl).
+        explanation: 'Methods 2.3: the sorption and solubility test.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: According to ISO 20795-1:2013
+        explanation: 'Discussion: the standard the limits are from; the limits are background the paper cites.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Wsp and Wsl values of the denture base resin should not exceed 32 μg/mm3 and 1.6 μg/mm3, respectively.
+        explanation: 'Discussion: the limits.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: dropping from 2.83 ± 1.05 μg/mm3 for A100 resin to 1.12 ± 0.17 μg/mm3 for A6E4 resin.
+        explanation: 'Results 3.2: both values.'
+  - name: Volume shrinkage
+    property_type: POLYMERIZATION_SHRINKAGE
+    value: below 6 (10 to 40 wt% epoxy); ~6.7 (acrylate resin alone)
+    unit: '%'
+    test_method: Pycnometric density method, ISO 17304:2013
+    conditions: In vitro.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The dual-cured resin containing 10-40 wt% epoxy exhibited reduced volume shrinkage (< 6%)
+        explanation: 'Results 3.2: the blends.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the A100 resin exhibited the highest shrinkage of ~6.7%
+        explanation: 'Results 3.2: the acrylate resin alone.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Volume shrinkage (VS) was measured by a pycnometric density method according to ISO 17304: 2013'
+        explanation: 'Methods 2.3: the method.'
+  - name: Printing accuracy of a maxillary denture base
+    property_type: OTHER
+    value: 0.0443 ± 0.0063 (A6E4)
+    unit: mm (root mean square deviation)
+    test_method: Root mean square error between the printed denture base and its CAD design
+    conditions: In vitro, a maxillary denture base printed in A6E4 and fitted to an edentulous gypsum model.
+    description: 'The authors attribute the low deviation to the reduced shrinkage. OTHER: the enum has no type for dimensional accuracy.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the RMS values (mean ± SD) for A6E4 resin were extremely low (0.0443 ± 0.0063 mm), attributed to the reduced shrinkage.
+        explanation: "Results 3.4: the value and the authors' reason."
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: printing accuracy was assessed by calculating the root mean square error (RMS) between the printed model and the CAD design
+        explanation: 'Methods 2.4: the measure.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: maxillary denture bases fabricated with A6E4 resin were adapted to edentulous gypsum models.
+        explanation: 'Results 3.4: the denture base printed.'
+  - name: Viscosity of the liquid resin
+    property_type: OTHER
+    test_method: Rotational rheometer
+    conditions: In vitro, uncured liquid resins.
+    description: 'Viscosity rose with epoxy content but stayed below 3 Pa·s up to A6E4, the limit the authors cite for vat photopolymerization. OTHER: the enum has no type for viscosity.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The viscosity of the hybrid resins increased with epoxy resin content and remained below 3 Pa⋅s up to that of A6E4 resin.
+        explanation: Results 3.1.
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: For vat-photopolymerization, viscosity should be below 3.0 Pa⋅s to ensure efficient layer recoating
+        explanation: 'Discussion: the limit the authors cite. OTHER: background.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Viscosity was measured using a rotational rheometer
+        explanation: 'Methods 2.2: the instrument.'
+  - name: Epoxy conversion after heat curing
+    property_type: DEGREE_OF_CONVERSION
+    value: 89.94 to 99.60 (all blends)
+    unit: '%'
+    test_method: FTIR
+    conditions: In vitro, after the thermal stage.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: while the epoxy conversion attained 89.94–99.60% after thermal curing
+        explanation: 'Results 3.1: epoxy conversion across the blends.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Fourier transform infrared spectroscopy (FTIR) spectra of the curing procedure were recorded using an ALPHA II spectrometer
+        explanation: 'Methods 2.2: FTIR.'
+  - name: Vickers hardness
+    property_type: HARDNESS
+    test_method: Vickers hardness, 9.8 N for 10 s, n = 4
+    conditions: In vitro.
+    description: Blends with 10 to 40 wt% epoxy were harder than the acrylate resin alone; the text gives no values.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: dual-cured resins with 10–40 wt% epoxy exhibited higher Vickers hardness
+        explanation: Results 3.3.
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface hardness was conducted using disk-shaped specimens (Φ15 mm × 4 mm, n = 4) by a Vickers hardness tester with a 9.8 N load for 10 s.
+        explanation: 'Methods 2.3: the test, load, time and n.'
+  - name: Cytotoxicity to gingival fibroblasts
+    property_type: BIOCOMPATIBILITY
+    value: above 80 (A6E4 and the acrylate resin alone)
+    unit: '% cell viability'
+    test_method: CCK-8 assay of human gingival fibroblasts in resin extracts for 1, 3 and 5 days, per ISO 10993-5:2009
+    conditions: In vitro.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: cell viability in A100 and A6E4 resin groups was higher than 80%
+        explanation: Results 3.5.
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'According to ISO 10993-5: 2009, resin extracts were prepared by soaking the resin samples in α-MEM medium, after which human gingival fibroblasts (HGFs) were cultured in the extract for 1, 3, and 5 days.'
+        explanation: 'Results 3.5: the assay, cells and times.'
+clinical_uses:
+  - name: 3D-printed denture base
+    use_context: PROSTHODONTIC
+    description: Proposed for printing denture bases by digital light processing; tested in vitro only, including a maxillary denture base fitted to a gypsum model.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This research verified the feasibility of a dual-cured system for DLP printing denture bases, providing an advanced solution for addressing brittleness and polymerization shrinkage in 3D printing denture base
+        explanation: 'Abstract, significance: the intended use.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: maxillary denture bases fabricated with A6E4 resin were adapted to edentulous gypsum models.
+        explanation: 'Results 3.4: a denture base printed and fitted to a model.'
+      - reference: DOI:10.1016/j.dental.2026.07.010
+        reference_title: Advanced dual-cured resin with excellent mechanical properties, printing accuracy, and biocompatibility for the application of 3D printing denture base
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: These findings highlight the potential of dual-cured resins as high-performance materials for DLP printing denture bases.
+        explanation: Conclusion.
+discussions:
+  - discussion_id: ohd-term-dual-cured-denture-base-resin
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'OHD has no term for this material or its parent, denture base polymer (proposed to OHD as oral-health-and-disease-ontologies/ohd-ontology#206). A term for a dual-cured (light and heat) 3D-printing denture base resin would follow that one. Whether this experimental formulation warrants a term, or should wait for a broader additively manufactured denture base resin term, is for OHD and the project''s expert.'
+  - discussion_id: classification-dual-cured-denture-base-resin
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'purpose RESTORATIVE and restorative_class POLYMER are tentative, set as on the nanozeolite-filled 3D-printed denture base resin record so that the experimental record validates. Whether a denture base material is RESTORATIVE is still open with the project''s dental materials expert on #51; the parent record leaves both unset.'
+notes: 'Values are those of DOI:10.1016/j.dental.2026.07.010 only, for the A6E4 blend the authors favour, against the acrylate resin cured by UV alone; values for the other blends (10 to 60 wt% epoxy) are not recorded. The abstract and conclusion state that A6E4 raised the maximum stress intensity factor by about 279% and the total fracture work by about 59%; the values in the results give about 59% for the first (3.31 against 2.08) and about 279% for the second (2449.97 against 646.61), so the percentages appear swapped, and only the values are recorded. The text gives the minimum printable hole as 1 μm, the figure caption as 1 mm, so it is not recorded. ISO 20795-1 conformity is the authors'' claim; the parent record does not apply the 2013 limits to printed resins. setting_mechanisms lists only ADDITIVE_MANUFACTURING: the paper calls the resin dual-cured, meaning light then heat, while SettingMechanismEnum''s DUAL_CURED means light and chemical (self) cure, and the enum has no heat-curing value (see #59 on the parent). Parent is denture base polymer, the curator''s choice.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T22:05:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:07:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:07:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:07:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:07:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:07:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:08:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:08:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to description.
+  - timestamp: '2026-12-18T22:08:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[0].
+  - timestamp: '2026-12-18T22:08:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[0].
+  - timestamp: '2026-12-18T22:08:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[0].
+  - timestamp: '2026-12-18T22:08:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[1].
+  - timestamp: '2026-12-18T22:08:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[1].
+  - timestamp: '2026-12-18T22:08:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[1].
+  - timestamp: '2026-12-18T22:08:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[1].
+  - timestamp: '2026-12-18T22:08:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[2].
+  - timestamp: '2026-12-18T22:08:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[2].
+  - timestamp: '2026-12-18T22:08:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[3].
+  - timestamp: '2026-12-18T22:08:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to composition[3].
+  - timestamp: '2026-12-18T22:08:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[1].
+  - timestamp: '2026-12-18T22:08:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[1].
+  - timestamp: '2026-12-18T22:08:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[1].
+  - timestamp: '2026-12-18T22:08:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[1].
+  - timestamp: '2026-12-18T22:08:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[0].
+  - timestamp: '2026-12-18T22:08:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[3].
+  - timestamp: '2026-12-18T22:08:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[3].
+  - timestamp: '2026-12-18T22:08:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[3].
+  - timestamp: '2026-12-18T22:08:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[2].
+  - timestamp: '2026-12-18T22:08:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[3].
+  - timestamp: '2026-12-18T22:08:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[3].
+  - timestamp: '2026-12-18T22:08:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[4].
+  - timestamp: '2026-12-18T22:08:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[4].
+  - timestamp: '2026-12-18T22:08:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[4].
+  - timestamp: '2026-12-18T22:09:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[5].
+  - timestamp: '2026-12-18T22:09:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[5].
+  - timestamp: '2026-12-18T22:09:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[5].
+  - timestamp: '2026-12-18T22:09:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[4].
+  - timestamp: '2026-12-18T22:09:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[4].
+  - timestamp: '2026-12-18T22:09:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[5].
+  - timestamp: '2026-12-18T22:09:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[6].
+  - timestamp: '2026-12-18T22:09:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[6].
+  - timestamp: '2026-12-18T22:09:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[6].
+  - timestamp: '2026-12-18T22:09:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[7].
+  - timestamp: '2026-12-18T22:09:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[7].
+  - timestamp: '2026-12-18T22:09:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[7].
+  - timestamp: '2026-12-18T22:09:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[8].
+  - timestamp: '2026-12-18T22:09:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[8].
+  - timestamp: '2026-12-18T22:09:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[8].
+  - timestamp: '2026-12-18T22:09:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[9].
+  - timestamp: '2026-12-18T22:09:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[9].
+  - timestamp: '2026-12-18T22:09:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[10].
+  - timestamp: '2026-12-18T22:09:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[10].
+  - timestamp: '2026-12-18T22:09:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[11].
+  - timestamp: '2026-12-18T22:09:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to properties[11].
+  - timestamp: '2026-12-18T22:09:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:09:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:09:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.010 to clinical_uses[0].
+
+  - timestamp: '2026-12-18T22:09:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Wrote the record from DOI:10.1016/j.dental.2026.07.010: description, parent (denture base polymer, curator's choice), setting mechanism, four components named as the paper names them and left unbound, twelve properties of the A6E4 blend against the acrylate resin alone (flexural strength and modulus, fracture toughness and work, water sorption and solubility, shrinkage, printing accuracy, viscosity, epoxy conversion, hardness, cytotoxicity), the denture base use, two discussions and notes on the swapped percentages and the setting-mechanism enum. Set to PROPOSED."
+  - timestamp: '2026-12-19T00:10:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Changed the abstract quote giving 279% and 59% from SUPPORT to PARTIAL under both the maximum stress intensity factor and the total fracture work, since the recorded values give the percentages the other way round; explanations say so and the swap stays in notes.'

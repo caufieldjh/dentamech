@@ -1,0 +1,160 @@
+reference_id: DOI:10.1016/j.dental.2026.07.019
+title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
+source_char_count: 47378
+excerpts:
+- text: 10 N force was applied
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A three-point bending test was conducted with specimens positioned in a universal testing machine on 20 mm separated supports.
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Asiga MAX / Digital light processing (DLP)
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 75% E/W D7, HM for PCR, VCP, CT and Gr was 157.1, 178.4, 183.6 and 699.3 N/mm2, respectively; Ef and EIT had a lower reduction.
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At dry condition, mechanical properties for PCR, VCP, CT and Gr were; for FS 135.6, 120.3, 132.3 and 231.0 MPa, respectively
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ef and EIT had a lower reduction.
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural strength (σ) and modulus (Ef) calculations were based on the following formulas as in ISO 4049:2019
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Following the guidelines of ISO 14577-4:2016
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For 75% E/W D7, there was a significant reduction (≈ 20%) in the FS of all materials (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Form 3B (Formlabs) / stereolithography (SLA)
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Measurements were performed before immersion and repeated after 1 and 7 days of immersion.
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Printing was performed at a 50 µm layer thickness
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Specimens of each material were divided randomly into five groups (n = 10) according to the storage media and storage time: dry at room temperature, 1 day at 37 °C in DW, 7 days at 37 °C in DW, 1 day at 37 °C in 75% E/W and 7 days at 37 °C in 75% E/W.'
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Storage time in 75% E/W significantly affected the HM of all tested materials
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimen surfaces were finished and polished using silicon carbide paper
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were oriented vertically for printing
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'Three 3D-printed definitive crown resin composites: Permanent Crown (Formlab; PCR), VarseoSmile Crown plus (BEGO; VCP) and Crowntec (Saremco print; CT) and one milled resin composites: Grandio Blocs/Disc (VOCO; Gr) were tested.'
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: at a crosshead speed of 1 mm/min until the specimen failed
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bar-shaped specimens of the investigated materials with dimensions of (2 × 2 × 25 mm)
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: for Ef 4318, 3963, 4109 and 13500 MPa, respectively
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: for HM 218.6, 213.6, 219.7 and 858.5 N/mm2, respectively; and for EIT 6.0, 5.7, 5.8 and 22.7 kN/mm², respectively
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: six indentations were performed on the surface of each specimen, resulting in 18 measurements per experimental group
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: stored in an incubator at 37 °C in a dark environment for 7 days
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the mechanical properties of both 3D-printed and milled resin composites for definitive crowns are adversely affected by solvent exposure, particularly in 75% ethanol/water
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: then after 1 and 7 days of storage in either distilled water (DW D1/D7) or 75% ethanol/water (75% E/W D1/D7)
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: three specimens were analysed per experimental group
+  verification:
+    method: local_full_text
+    source_sha256: 8c92c78e8e0b1952a4baded4f57816a850b44611cacdff7e5dd5551804e83929
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

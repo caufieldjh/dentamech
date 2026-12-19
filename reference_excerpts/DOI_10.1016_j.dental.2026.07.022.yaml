@@ -1,0 +1,310 @@
+reference_id: DOI:10.1016/j.dental.2026.07.022
+title: New nano-grain dental zirconia with chairside processability and superior bio-mechanical properties
+source_char_count: 56542
+excerpts:
+- text: 3Y-TZP specimens was also prepared, with the sintering temperature set at 1450 °C for 2 h and a heating rate of 10 °C/min.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A modest decrease was observed for Ca-TZP after aging.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Accelerated aging of the specimens was conducted under autoclave conditions at 134 °C and 2 bar water vapor pressure for 100 h (n = 3).
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After 4 h of incubation, Ca-TZP showed significantly fewer adherent bacteria than 3Y-TZP.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: After LTD, TP of the 3Y-TZP decreased slightly, while it was nearly unchanged for Ca-TZP
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At the optimized condition of 500 °C/min, Ca-TZP exhibited significantly lower Vickers hardness than 3Y-TZP
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bacterial adhesion was tested by Streptococcus mutans
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Before aging, Rietveld refinement of the XRD patterns showed that both Ca-TZP and 3Y-TZP were primarily composed of tetragonal ZrO₂ with a minor fraction of cubic ZrO₂.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Biaxial flexural strength was measured using zirconia specimens (14 mm in diameter, 1.2 ± 0.2 mm in thickness, n = 15) using a universal testing machine
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ca-TZP exhibited a fine-grained and highly uniform microstructure with an average grain size around 120 nm, in stark contrast to the significantly larger, ~500 nm grains observed in the 3Y-TZP
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ca-TZP maintained a uniform microstructure without a detectable m-phase formation layer, while 3Y-TZP developed a continuous transformed layer approximately 10 μm thick
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ca-TZP powders (4.4 mol% CaO, HSY-0480, DAIICHI KIGENSO KAGAKU KOGYO CO., Ltd., Osaka, Japan)
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ca-TZP sintered at 500 °C/min with a 10 min holding time was subjected to this test.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Ca-TZP specimens were sintered at 1200 °C for certain times, with the heating rate ranging from 10 °C/min to 500 °C/min
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Calcium-stabilized zirconia ceramics were fabricated and subjected to fast sintering with a total sintering time of less than 20 min, and compared with conventionally slow-sintered specimens.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Compared with reference 3Y-TZP, Ca-TZP exhibited higher fracture toughness, improved machinability, and superior resistance to LTD, although its translucency remained lower than that of highly translucent zirconia systems.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Disc-shape specimens (Φ14.5 × 1.2 mm3) were prepared by dry pressing at 167 MPa for 5 min.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Each specimen was first ground for 5 min with a coarse diamond bur and then polished with a rubber bur for the specified durations under dry conditions.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Finally, LTD resistance was outstanding in Ca-TZP, with only ~3% monoclinic content detected after 100 h aging, in contrast to ~70% in 3Y-TZP.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: For anterior applications with high esthetic demands, veneering may still be required.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Grain size remained stable with increasing heating rate (~120 nm) and mechanical properties ... were nearly unaffected by heating rate
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Grinding and polishing were performed for machinability tests by a trained operator using coarse diamond burs
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Hardness of the sintered specimens (n = 6) was measured by the Vickers indentation method. A load of 49.03 N (HV5) was subjected to the mirror-polished specimens with a holding time of 15 s
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: However, scratches remained apparent after 60 s, and Sa changed only slightly to 0.82 μm.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Interestingly, the fast-sintered Ca-TZP exhibited even higher resistance to low-temperature degradation (LTD) compared with the slow-sintered counterpart (Figure S11).
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: No detectable monoclinic ZrO2 was observed within the detection limit of XRD.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Optical density (OD) values of Ca-TZP and 3Y-TZP specimens ... both increased over the culture period, and no significant difference in cell proliferation rates was observed.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: SEVNB fracture toughness of the Ca-TZP was significantly superior and performed values of 13 MPa⋅m¹/² compared with 3Y-TZP
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Sa decreased to 0.63 μm after 30 s and to 0.45 μm after 60 s
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Sa for Ca-TZP (0.94 μm) was lower than that of 3Y-TZP (1.14 μm).
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Sintering efficiency was markedly higher in Ca-TZP within 20 min ... compared to ~300 min for 3Y-TZP, highlighting its potential for chairside applications.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The Ca-TZP with heating rate of 500 °C/min and a holding time of 10 min exhibited satisfied mechanical and optical properties.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The biocompatibility was evaluated by hBMSCs and HGFs proliferation, and quantitative results by CCK8 assay were shown in Fig. 4a.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The biological performance of nanograined Ca-TZP and 3Y-TZP polished for 60 s was evaluated in terms of biocompatibility and bacterial adhesion.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The colony-forming unit (CFU) count for Ca-TZP was 1.15 × 10⁶ CFU, which was less than half of the 3Y-TZP (3.25 × 10⁶ CFU)
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The fracture toughness of the as-sintered specimens (n = 6 per ... group) was determined using the SEVNB method
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The grinding efficiency was quantified by measuring the weight loss of the specimens before and after grinding.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The translucency of fast-sintered Ca-TZP (TP ≈ 19.9) was lower ... than that of many commercially available high translucency zirconias, but may be considered sufficient for posterior monolithic restorations where mechanical reliability and rapid chairside processing are prioritized.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The translucency parameter (TP) of zirconia disc specimens (14 mm in diameter and 1 mm in thickness, n = 3) was measured with a spectrophotometer (VITA Easyshade Advance 4.0; VITA Zahnfabrik)
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: These estimates are semi-quantitative and should not be interpreted as absolute KIC values or directly compared with the SEVNB results.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: a grinding efficiency value of 16.8 ± 1.3 mg/min for Ca-TZP, which was higher than the 3Y- ... TZP of 14.0 ± 1.2 mg/min.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: additional studies on clinically relevant post-processing procedures, such as coloring and glazing, are still required before its practical applicability as an alternative to conventional 3Y-TZP.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bar specimens with dimensions of 20 mm × 4 mm × 3 mm (length × width × thickness) were prepared and tested under three-point bending with a support span of 16 mm.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: fast-sintered Ca-TZP exhibited a higher Weibull modulus (m = 11.60) than 3Y-TZP (m = 9.21)
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: making it a promising candidate for monolithic dental restorations requiring rapid chairside processing.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: reached 69.63% after 100 h.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: specimens sintered at 10–30 °C/min appeared opaque, and the TP value was below 10, which is unacceptable for dental applications. The translucency was improved to > 17.8 when the heating rate exceeded 200 °C/min.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the biaxial flexural strength of Ca-TZP (971.11 MPa) was also significantly higher than that of 3Y-TZP (773.07 MPa).
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the specimens (n = 5) were fixed to a rigid and flat base
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: this study aims to develop a calcium-stabilized nano-grain zirconia optimized for rapid chairside processing.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: which showed close intensities and reflected a comparable osteogenic induction property.
+  verification:
+    method: local_full_text
+    source_sha256: b6eb112829e4063bf75af8d11bb5b32d25efa215b24ef3dd7d2238f91f0fd559
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

@@ -1,0 +1,88 @@
+reference_id: DOI:10.1016/j.dental.2026.07.016
+title: Mechanical performance of high-impact 3D-printed denture base resins subjected to thermomechanical aging
+source_char_count: 46188
+excerpts:
+- text: (n = 10 per material per aging condition)
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: A load of 25 g was applied to each specimen for 30 s
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All tested 3D-printed DBRs met ISO requirements for flexural strength and modulus after thermomechanical aging.
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All tested DBRs showed a significant reduction in VHN values following thermomechanical aging (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Each specimen underwent 10,000 vertical loading cycles at 5 Hz
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural strength testing was conducted in accordance with ISO 20795-1:2013 standards ... using a 3-point bending apparatus
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Following thermomechanical aging, FS values significantly decreased in TH and FI materials (p ≤ 0.011).
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Four 3D-printed DBRs were evaluated in conventional (Tera Harz Denture Base [TH] and Denturetec [DT]) and high-impact (Freeprint Denture Impact [FI] and Printodent GR-14.2 Denture HI | MSI [PT]) formulations (n = 80).
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: PT materials demonstrated the highest VHN values among all tested materials under both aging conditions (p < 0.001).
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The aforementioned classification was based on manufacturers' technical documentation rather than independent chemical analysis.
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The specimens were subsequently subjected to 10,000 thermocycles between 5°C and 55°C
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Thermomechanical aging resulted in a significant reduction in FM values in for all tested DBRs
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Under both aging conditions, significantly higher FS values were observed for DT and PT compared with TH and FI (p ≤ 0.007).
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: at a crosshead speed of 5 mm/min
+  verification:
+    method: local_full_text
+    source_sha256: 908da0c7004c4af652befc27e181b9f3fc97a0f7734186bd82fe40b0abe97c1b
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

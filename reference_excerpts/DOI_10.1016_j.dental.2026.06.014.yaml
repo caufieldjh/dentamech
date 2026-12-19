@@ -1,0 +1,280 @@
+reference_id: DOI:10.1016/j.dental.2026.06.014
+title: A high-filler-content 3D-printable composite enabled by a novel silanization process bridging the performance gap with milled materials for definitive dental prostheses
+source_char_count: 39923
+excerpts:
+- text: (n = 12 indentations/bar)
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 1.2%/w TPO-L of monomer mixture
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 60%/w TEGDMA 40%/w UDMA
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: All plates were printed vertically relative to the build platform
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: At 150 MPa, Magnus demonstrated flexural fatigue resistance 4.1-fold higher than Grandio blocs and approximately 2,100-fold higher than OnX Tough2.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Bar specimens underwent three-point flexural testing (n = 30/material) and cyclic flexural fatigue at 150 MPa (1 Hz; n = 20/material).
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: During flexural testing, the load was applied perpendicular
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Filler content was estimated at 70 wt% for Magnus and 35 wt% for OnX Tough2.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural fracture energy was calculated as the area under the stress–strain curve obtained during the flexural test.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural strength testing (ISO 6872)
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Flexural strength was equivalent to Grandio blocs (209.7 vs 219.3 MPa), with similar Weibull modulus.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Following the flexural strength test, 10 random samples of each of the tested materials
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: It is also noteworthy that OnX Tough2 demonstrated the highest fracture energy
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Magnus contains only 30 wt% organic resin compared with 65 wt% for OnX Tough2
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Magnus exhibited the highest filler content reported (~70 wt%, 53 vol%), approximately twice that of OnX Tough2 (~35 wt%, ~22 vol%), while maintaining lower shear viscosity.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Magnus has a clear shear-thickening behavior
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Magnus microhardness was four times higher than OnX Tough2.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Median microhardness of the materials was 72.3 HV, 136.1 HV and 17.7 HV for Magnus, Grandio blocs and OnX Tough2, respectively.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: OnX Tough2 failed to maintain this stress level, rendering it unsuitable for patients with parafunctional habits.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Recently, an innovative 3D-printable composite material, Magnus (MaJEB), has been developed for the fabrication of permanent fixed dental prostheses (crowns and bridges).
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Silaned cristobalite D50 = 0.5 µm
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The cross-head speed was 1 mm/min. The experiment was conducted in a water bath at 36 °C.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The degree of monomer conversion on the printed materials was quantified at 97,9% for OnX Tough2 and 95,7% for Magnus.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The flexural fracture energy of Magnus was significantly higher than Grandio blocs...and OnX Tough2...with median values of 55.3 vs 26.8 and 25.0 mJ, respectively
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: The flexural modulus of Magnus was 3.2 times higher than that of OnX Tough2...and 1.9 times lower than that of Grandio blocs...with median values of 7.4 GPa, 2.3 GPa and 14.1 GPa respectively
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: This material is designed to incorporate a markedly higher filler content while maintaining low viscosity and enhanced stability at the filler–resin interface. These properties are achieved through a novel proprietary silanization process.
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: flexural strength calculations were limited to a maximum strain of 5%
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: none of the OnX Tough 2 specimens fractured within this strain range, and their reported flexural strength values correspond to the stress reached at 5% strain rather than to their ultimate fracture strength
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: shear sweep tests
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: tested in a 3-point bending device (15 mm span width)
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: the experimental material Magnus (MaJEB)
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: three vertical indentations (10 s and 9.8 N) were performed on the periphery
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: using a cone and plate geometry
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: was determined to be 37,813 with m= 2.4 (95% CI 1.7–3.3) for Magnus, 9290 with m= 1.3 (95% CI 0.9–1.8) for Grandio blocks and 18 with m= 1.7 (95% CI 1.2–2.3) for OnX Tough2
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: were exposed to cyclic fatigue at 150 MPa, via a square waveform at a frequency of 1 Hz (similar to chewing) while submerged in a water bath maintained at 36 °C
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 'with an 11.6 (95% CI: 8.7–16.1) for Magnus and 12.7 (95% CI: 9.5–16.7) for Grandio blocs'
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: yielded similar flexural strengths for the Magnus and Grandio blocs (209.7 MPa and 219.3 MPa, respectively, with CVs of 11.2% and 9%
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: (1) OnX Tough 2 (SprintRay), a 3D-printed composite and (2) Grandio blocs (VOCO), a latest-generation milled CAD-CAM composite
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: 1.5 × 4.0 × 20 ± 0.1 mm for the 3D-printed materials...1.5 × 4.0 × 18 ± 0.1 mm for the CAD-CAM material
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: OnX Tough 2 was 3D-printed using the SprintRay Pro 2 (DLP system)...Magnus was fabricated by MSLA-based VPP
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: bruxer teeth experience mean tensile and compressive stresses of approximately 150 MPa
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: could be processed using a conventional vat-photopolymerization workflow
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: evaluated by Fourier Transform Infrared Spectroscopy...10 measures on each specimen in near infrared (NIR)
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: further investigation of long-term wear behavior and biological aspects will be necessary
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: plates were printed and subsequently subjected to the same sectioning and polishing
+  verification:
+    method: local_full_text
+    source_sha256: f1e2ccaa8d32fd46c09821bfc2990d5cec78795e828b35050b8352808e2698d1
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'

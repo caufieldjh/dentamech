@@ -1,0 +1,639 @@
+id: dentamech:bc40587c-83a6-4005-8d76-b05563b0c691
+name: Experimental self-adhesive flowable resin composite
+status: PROPOSED
+category: RESIN_COMPOSITE
+experimental: true
+purpose: RESTORATIVE
+restorative_class: COMPOSITE
+description: A family of experimental self-adhesive flowable resin composites from a two-level factorial design, with a UDMA and PPGDMA matrix holding 10-MDP or HEMA as the functional monomer at 5 or 25 mol%, camphorquinone without an amine co-initiator, and barium glass and silica fillers at a powder-to-liquid ratio of 2.5 or 3.2. Placed directly on dentin, the sixteen formulations bonded weakly (shear bond strength 0.26 to 7.18 MPa); 10-MDP favoured bonding and HEMA favoured conversion, and no formulation was best on every response. The model predicted the best compromise at 10-MDP, 25 mol% and a powder-to-liquid ratio of 2.72.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.012
+    reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Sixteen SAFRC formulations were prepared from a two-level formulation matrix varying monomer type (HEMA or 10-MDP), acidic monomer concentration (5 or 25 mol%), powder/liquid ratio (2.5 or 3.2) and filler condition.
+    explanation: 'Abstract, methods: the factorial design.'
+  - reference: DOI:10.1016/j.dental.2026.07.012
+    reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: No formulation simultaneously optimized all responses.
+    explanation: Abstract, results.
+  - reference: DOI:10.1016/j.dental.2026.07.012
+    reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: For the CP subset, multi-response optimization identified a predicted optimum at 10-MDP, 25 mol%, and P/L 2.72, with a composite desirability of 0.509. At this setting, the model predicted high SBS (5.48 MPa), lower apparent viscosity than the high-P/L corner (135,328 mPa⋅s), and lower calculated Wsl (-7.91 μg/mm3), while the overall desirability remained limited mainly by sorption (13.11 μg/mm3) and, to a lesser extent, DC40 (71.38%).
+    explanation: 'Results: the predicted optimum.'
+parents:
+  - dentamech:b9eacd08-47ae-4478-8b96-7ec5ebe7bf1e
+synonyms:
+  - experimental SAFRC
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: UDMA
+    role: MATRIX
+    description: Base monomer, 3.0 g of the 6 g liquid phase in every formulation.
+    proportion: 3.0 g of 6 g liquid
+    chemical:
+      preferred_term: urethane dimethacrylate
+      term:
+        id: CHEBI:79946
+        label: Urethane dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid phase was standardized to 6 g and consisted of urethane dimethacrylate (UDMA; Sigma-Aldrich), poly(propylene glycol) dimethacrylate (PPGDMA; Sigma-Aldrich), the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare), or 2-hydroxyethyl methacrylate (HEMA; Tokyo Chemical Industry, Tokyo, Japan), and camphorquinone (CQ; PCM Industries) as photoinitiator.
+        explanation: 'Methods: the liquid phase.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Camphorquinone was incorporated at 1 wt% of the liquid phase. UDMA was kept constant at 3.0 g in all formulations, whereas the relative amounts of functional monomer and PPGDMA were adjusted according to the experimental design matrix. No separate amine coinitiator was included.
+        explanation: 'Methods: UDMA constant at 3.0 g; CQ; no amine.'
+  - name: PPGDMA
+    role: MATRIX
+    description: Poly(propylene glycol) dimethacrylate, the co-monomer, adjusted against the functional monomer. Unbound; not searched in ChEBI by its full name.
+    chemical:
+      preferred_term: poly(propylene glycol) dimethacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid phase was standardized to 6 g and consisted of urethane dimethacrylate (UDMA; Sigma-Aldrich), poly(propylene glycol) dimethacrylate (PPGDMA; Sigma-Aldrich), the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare), or 2-hydroxyethyl methacrylate (HEMA; Tokyo Chemical Industry, Tokyo, Japan), and camphorquinone (CQ; PCM Industries) as photoinitiator.
+        explanation: 'Methods: PPGDMA in the liquid phase.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Camphorquinone was incorporated at 1 wt% of the liquid phase. UDMA was kept constant at 3.0 g in all formulations, whereas the relative amounts of functional monomer and PPGDMA were adjusted according to the experimental design matrix. No separate amine coinitiator was included.
+        explanation: 'Methods: PPGDMA adjusted against the functional monomer.'
+  - name: 10-MDP
+    role: MATRIX
+    description: Functional (acidic) monomer in half the formulations, at 5 or 25 mol%. Unbound; ChEBI searches for 10-MDP and its full name found no term (2026-12-18).
+    proportion: 5 or 25 mol%
+    chemical:
+      preferred_term: 10-methacryloyloxydecyl dihydrogen phosphate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare)
+        explanation: 'Methods: 10-MDP as the functional monomer.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sixteen SAFRC formulations were prepared from a two-level formulation matrix varying monomer type (HEMA or 10-MDP), acidic monomer concentration (5 or 25 mol%), powder/liquid ratio (2.5 or 3.2) and filler condition.
+        explanation: 'Abstract, methods: 5 or 25 mol%.'
+  - name: HEMA
+    role: MATRIX
+    description: The alternative functional monomer in the other half of the formulations, at 5 or 25 mol%.
+    proportion: 5 or 25 mol%
+    chemical:
+      preferred_term: 2-hydroxyethyl methacrylate
+      term:
+        id: CHEBI:34288
+        label: 2-hydroxyethyl methacrylate
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The liquid phase was standardized to 6 g and consisted of urethane dimethacrylate (UDMA; Sigma-Aldrich), poly(propylene glycol) dimethacrylate (PPGDMA; Sigma-Aldrich), the functional monomer 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP; DM Healthcare), or 2-hydroxyethyl methacrylate (HEMA; Tokyo Chemical Industry, Tokyo, Japan), and camphorquinone (CQ; PCM Industries) as photoinitiator.
+        explanation: 'Methods: HEMA as the alternative.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sixteen SAFRC formulations were prepared from a two-level formulation matrix varying monomer type (HEMA or 10-MDP), acidic monomer concentration (5 or 25 mol%), powder/liquid ratio (2.5 or 3.2) and filler condition.
+        explanation: 'Abstract, methods: 5 or 25 mol%.'
+  - name: Camphorquinone
+    role: INITIATOR
+    description: Photoinitiator, 1 wt% of the liquid phase, with no separate amine co-initiator.
+    proportion: 1 wt% of the liquid phase
+    chemical:
+      preferred_term: camphorquinone
+      term:
+        id: CHEBI:34607
+        label: bornane-2,3-dione
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Camphorquinone was incorporated at 1 wt% of the liquid phase. UDMA was kept constant at 3.0 g in all formulations, whereas the relative amounts of functional monomer and PPGDMA were adjusted according to the experimental design matrix. No separate amine coinitiator was included.
+        explanation: 'Methods: CQ at 1 wt% of the liquid, no amine.'
+  - name: Barium glass fillers
+    role: FILLER
+    description: Two barium glass fillers, mean particle sizes 7 μm and 0.7 μm, with silica, in mass ratios of 70:29:1 (low nanosilica) or 60:30:10 (high), at a powder-to-liquid ratio of 2.5 or 3.2. Unbound.
+    proportion: powder-to-liquid ratio 2.5 or 3.2
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder phase was adjusted according to the selected powder-to-liquid ratio and consisted of barium glass fillers with mean particle sizes of 7 μm and 0.7 μm (SCHOTT DentalGlass, SCHOTT AG, Landshut, Germany), together with silica (SiO2).
+        explanation: 'Methods: the fillers.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The low filler proportion corresponded to a Ba glass/0.7 μm Ba glass/SiO2 mass ratio of 70:29:1, whereas the high filler proportion corresponded to a mass ratio of 60:30:10.
+        explanation: 'Methods: the two filler mass ratios.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Sixteen SAFRC formulations were prepared from a two-level formulation matrix varying monomer type (HEMA or 10-MDP), acidic monomer concentration (5 or 25 mol%), powder/liquid ratio (2.5 or 3.2) and filler condition.
+        explanation: 'Abstract, methods: powder-to-liquid ratios.'
+  - name: Silica
+    role: FILLER
+    description: Silica (SiO2), 1 or 10 parts of the filler by mass.
+    chemical:
+      preferred_term: silicon dioxide
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The powder phase was adjusted according to the selected powder-to-liquid ratio and consisted of barium glass fillers with mean particle sizes of 7 μm and 0.7 μm (SCHOTT DentalGlass, SCHOTT AG, Landshut, Germany), together with silica (SiO2).
+        explanation: 'Methods: silica.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The low filler proportion corresponded to a Ba glass/0.7 μm Ba glass/SiO2 mass ratio of 70:29:1, whereas the high filler proportion corresponded to a mass ratio of 60:30:10.
+        explanation: "Methods: silica's share of the filler."
+clinical_uses:
+  - name: One-step restoration bonded directly to dentin
+    use_context: DIRECT_RESTORATION
+    description: Formulated to combine adhesive and restorative functions in one material. Tested in vitro only, placed directly on smear-covered dentin of human molars in a 0.2 mm layer cured for 20 s, then a final layer cured for 40 s.
+    anatomical_site:
+      preferred_term: dentin
+      term:
+        id: UBERON:0001751
+        label: dentine
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: To this end, self-adhesive flowable resin composites (SAFRC) formulations emerged in the late 2000s as a means to integrate adhesive and restorative functions within a single material
+        explanation: 'Introduction: the class combines adhesive and restorative functions. OTHER: background.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: An initial 0.2 mm layer of each experimental SAFRC was placed directly onto dentin, covered with a polyester strip and light-cured for 20 s; a subsequent final layer was then placed and light-cured for 40 s.
+        explanation: 'Methods: placement on dentin and light curing; also the source for LIGHT_CURED.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Occlusal enamel was removed to expose superficial dentin, which was standardized under water cooling with 600-grit SiC paper to obtain a uniform smear-covered surface.
+        explanation: 'Methods: the dentin surface.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Eighty extracted sound human molars were used
+        explanation: 'Methods: the teeth.'
+properties:
+  - name: Shear bond strength to dentin
+    property_type: BOND_STRENGTH
+    value: 0.26 to 7.18 (range across 16 formulations); 5.48 predicted at the optimum
+    unit: MPa
+    test_method: Shear of 2 mm composite cylinders at 1 mm/min after 24 h in water; three cylinders per tooth averaged, n = 5 teeth
+    conditions: In vitro, superficial dentin of human molars ground with 600-grit SiC paper, no separate adhesive.
+    description: Bond strength was low throughout, which is why a conventional shear test was used. Highest with 10-MDP at the higher concentration; the powder-to-liquid ratio had no significant effect in the low-viscosity subset.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Across the full dataset, SBS ranged from 0.26 to 7.18 MPa, DC20 from 16.63% to 87.10%, and DC40 from 54.43% to 89.93%. Water sorption ranged from 5.86 to 16.25 μg/mm3, whereas water solubility ranged from -9.36 to 1.38 μg/mm3.
+        explanation: 'Results: ranges of every response across the 16 formulations.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the CP subset, multi-response optimization identified a predicted optimum at 10-MDP, 25 mol%, and P/L 2.72, with a composite desirability of 0.509. At this setting, the model predicted high SBS (5.48 MPa), lower apparent viscosity than the high-P/L corner (135,328 mPa⋅s), and lower calculated Wsl (-7.91 μg/mm3), while the overall desirability remained limited mainly by sorption (13.11 μg/mm3) and, to a lesser extent, DC40 (71.38%).
+        explanation: 'Results: the predicted bond strength at the optimum.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Bond strength was primarily controlled by monomer chemistry and mol%, with both main effects significant and a significant monomer × mol% interaction; the highest fitted SBS values were obtained in the 10-MDP/high-mol% region, whereas P/L did not significantly influence the response.
+        explanation: 'Results, low-viscosity (CP) subset: what governed bond strength.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Because rheological geometry was linked to formulation consistency, lower-viscosity cone-plate (CP) and higher-viscosity parallel-plate (PP) subsets were analyzed separately.
+        explanation: 'Abstract, methods: the CP and PP subsets.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A conventional SBS configuration was selected because the very low adhesion expected for these self-adhesive formulations made smaller microshear cylinders particularly vulnerable to pre-test debonding
+        explanation: 'Methods: why a conventional shear test.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three composite cylinders (Ø2 × 2 mm) were bonded per tooth
+        explanation: 'Methods: cylinder size.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Specimens were stored in distilled water for 24 h before testing. SBS was measured in a universal testing machine at 1 mm/min (Shimadzu AGS-X, Tokyo, Japan)
+        explanation: 'Methods: storage and loading.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The three cylinder measurements were averaged at the tooth level before statistical analysis, and the tooth was treated as the experimental unit (thus n = 5).
+        explanation: 'Methods: n.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Occlusal enamel was removed to expose superficial dentin, which was standardized under water cooling with 600-grit SiC paper to obtain a uniform smear-covered surface.
+        explanation: 'Methods: the dentin surface.'
+  - name: Degree of conversion
+    property_type: DEGREE_OF_CONVERSION
+    value: 16.63 to 87.10 (20 s); 54.43 to 89.93 (40 s); range across 16 formulations
+    unit: '%'
+    test_method: ATR-FTIR during and after light curing for 20 or 40 s, three specimens each
+    description: HEMA formulations tended to convert more than 10-MDP formulations.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Across the full dataset, SBS ranged from 0.26 to 7.18 MPa, DC20 from 16.63% to 87.10%, and DC40 from 54.43% to 89.93%. Water sorption ranged from 5.86 to 16.25 μg/mm3, whereas water solubility ranged from -9.36 to 1.38 μg/mm3.
+        explanation: 'Results: ranges.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Overall, HEMA-containing formulations tended to show higher conversion values, whereas 10-MDP-containing formulations generally displayed higher bond strength and lower calculated Wsl.
+        explanation: 'Results: HEMA against 10-MDP.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Polymerization kinetics were evaluated by ATR-FTIR with continuous spectral acquisition before, during and after light exposure
+        explanation: 'Methods: ATR-FTIR.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Three specimens were light-cured for 20 s and three for 40 s.
+        explanation: 'Methods: curing times and n.'
+  - name: Water sorption and solubility
+    property_type: WATER_SORPTION
+    value: Sorption 5.86 to 16.25; solubility -9.36 to 1.38 (range across 16 formulations)
+    unit: μg/mm3
+    test_method: ISO 4049-based protocol, 7 days in distilled water at 37 °C
+    description: 10-MDP formulations generally had lower calculated solubility. At the predicted optimum, sorption (13.11 μg/mm3) was the main limiting response.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Across the full dataset, SBS ranged from 0.26 to 7.18 MPa, DC20 from 16.63% to 87.10%, and DC40 from 54.43% to 89.93%. Water sorption ranged from 5.86 to 16.25 μg/mm3, whereas water solubility ranged from -9.36 to 1.38 μg/mm3.
+        explanation: 'Results: ranges.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Overall, HEMA-containing formulations tended to show higher conversion values, whereas 10-MDP-containing formulations generally displayed higher bond strength and lower calculated Wsl.
+        explanation: 'Results: lower solubility with 10-MDP.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the CP subset, multi-response optimization identified a predicted optimum at 10-MDP, 25 mol%, and P/L 2.72, with a composite desirability of 0.509. At this setting, the model predicted high SBS (5.48 MPa), lower apparent viscosity than the high-P/L corner (135,328 mPa⋅s), and lower calculated Wsl (-7.91 μg/mm3), while the overall desirability remained limited mainly by sorption (13.11 μg/mm3) and, to a lesser extent, DC40 (71.38%).
+        explanation: 'Results: sorption limits the optimum.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Water sorption (Wsp) and water solubility (Wsl) were evaluated according to an ISO 4049-based protocol for polymer-based restorative materials
+        explanation: 'Methods: ISO 4049-based protocol.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: They were then immersed individually in distilled water at 37 ± 2°C for 7 days
+        explanation: 'Methods: immersion.'
+  - name: Viscosity
+    property_type: OTHER
+    test_method: Rotational rheometry, apparent viscosity over shear rates of 0.1 to 1000 s-1
+    description: 'Rose markedly with 10-MDP, a high functional monomer concentration and a high powder-to-liquid ratio; predicted at 135,328 mPa⋅s at the optimum. OTHER: PropertyTypeEnum has no value for viscosity.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In the geometry-specific CP rheology model, P/L and monomer were the dominant terms, and rheological magnitude increased markedly toward the 10-MDP/high-mol%/high-P/L corner of the design space.
+        explanation: 'Results: viscosity by factor.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For the CP subset, multi-response optimization identified a predicted optimum at 10-MDP, 25 mol%, and P/L 2.72, with a composite desirability of 0.509. At this setting, the model predicted high SBS (5.48 MPa), lower apparent viscosity than the high-P/L corner (135,328 mPa⋅s), and lower calculated Wsl (-7.91 μg/mm3), while the overall desirability remained limited mainly by sorption (13.11 μg/mm3) and, to a lesser extent, DC40 (71.38%).
+        explanation: 'Results: predicted viscosity at the optimum.'
+      - reference: DOI:10.1016/j.dental.2026.07.012
+        reference_title: Design of Experiments (DOE) approach for multi-response optimization of experimental self-adhesive flowable resin composites
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Apparent viscosity was recorded as a function of shear rate over a range commonly used for dental resin composites (0.1-1000 s-1) to characterize flow behavior and shear-thinning response
+        explanation: 'Methods: rheometry.'
+discussions:
+  - discussion_id: exploratory-experimental-safrc
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: All evidence is from one exploratory design-of-experiments study (DOI:10.1016/j.dental.2026.07.012). Its optimum is model-predicted and was not made and tested, and only immediate bond strength and short-term water behaviour were measured; ageing, mechanical properties and biocompatibility are unknown.
+    rationale: The authors list these limitations.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
+notes: 'One record for the sixteen formulations of DOI:10.1016/j.dental.2026.07.012, which the authors present as one formulation space with a favoured window rather than as separate materials. Parent is Self-adhesive flowable resin-based composite, the curator''s choice; the class term is proposed there, so no CURATION_TODO is opened here. Purpose RESTORATIVE and restorative_class COMPOSITE: a resin composite restorative. Values are ranges across formulations or model predictions, not measurements of one material. No regulatory status: experimental. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:56:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:37:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to description.
+  - timestamp: '2026-12-18T22:37:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to description.
+  - timestamp: '2026-12-18T22:37:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to description.
+  - timestamp: '2026-12-18T22:37:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[0].
+  - timestamp: '2026-12-18T22:37:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[0].
+  - timestamp: '2026-12-18T22:37:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[1].
+  - timestamp: '2026-12-18T22:37:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[1].
+  - timestamp: '2026-12-18T22:37:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[2].
+  - timestamp: '2026-12-18T22:37:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[2].
+  - timestamp: '2026-12-18T22:37:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[3].
+  - timestamp: '2026-12-18T22:37:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[3].
+  - timestamp: '2026-12-18T22:37:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[4].
+  - timestamp: '2026-12-18T22:37:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[5].
+  - timestamp: '2026-12-18T22:37:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[5].
+  - timestamp: '2026-12-18T22:37:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[5].
+  - timestamp: '2026-12-18T22:37:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[6].
+  - timestamp: '2026-12-18T22:37:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to composition[6].
+  - timestamp: '2026-12-18T22:37:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:37:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:37:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:37:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:37:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[0].
+  - timestamp: '2026-12-18T22:37:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[1].
+  - timestamp: '2026-12-18T22:38:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[1].
+  - timestamp: '2026-12-18T22:38:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[1].
+  - timestamp: '2026-12-18T22:38:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[1].
+  - timestamp: '2026-12-18T22:38:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[2].
+  - timestamp: '2026-12-18T22:38:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[2].
+  - timestamp: '2026-12-18T22:38:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[2].
+  - timestamp: '2026-12-18T22:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[2].
+  - timestamp: '2026-12-18T22:38:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[2].
+  - timestamp: '2026-12-18T22:38:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[3].
+  - timestamp: '2026-12-18T22:38:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[3].
+  - timestamp: '2026-12-18T22:38:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.012 to properties[3].
+  - timestamp: '2026-12-18T22:38:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Wrote description, parent (Self-adhesive flowable resin-based composite), synonym, setting, composition (UDMA, PPGDMA, 10-MDP or HEMA, camphorquinone, barium glass, silica), one clinical use, four properties (shear bond strength, conversion, water sorption and solubility, viscosity) as ranges across the formulations and model predictions, a KNOWLEDGE_GAP and notes, from DOI:10.1016/j.dental.2026.07.012 (local full text); set status PROPOSED.'

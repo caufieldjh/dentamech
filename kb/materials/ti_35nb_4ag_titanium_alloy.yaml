@@ -1,0 +1,993 @@
+id: dentamech:84c146e4-fc28-4763-8a11-b86b30fa9a47
+name: Ti-35Nb-4Ag titanium alloy
+description: An experimental low-modulus beta titanium alloy with 35% niobium and 4 wt% silver, made by pressureless sintering of elemental powders and proposed for dental implants. In the one study curated, the silver stayed in solid solution in a mostly beta-titanium matrix, the elastic modulus was 67.9 GPa, and against commercially pure grade 4 titanium the alloy wetted better, had higher surface free energy, was not cytotoxic, supported fibroblast growth at least as well, and carried fewer bacteria. All results are in vitro.
+description_evidence:
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: pressureless sintering of elemental powder mixtures
+    explanation: 'Methods 2.1: powder compaction and sintering.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: heating to 1300°C with a dwell time of 180 min, followed by furnace cooling.
+    explanation: 'Methods 2.1: the final sintering stage.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+    explanation: 'Introduction, last paragraph: the material, its route and its intended use.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ti-35Nb-4Ag alloy produced by powder metallurgy exhibited greater hydrophilicity and higher total surface energy, particularly in its polar component, than commercially pure grade 4 titanium
+    explanation: 'Conclusions: surface properties against the control.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The alloy exhibited a mean elastic modulus of 67.9 ± 1.1 GPa, an ultimate compressive strength of 220 ± 49.7 MPa, and a strain at fracture of 4.0 ± 0.8% (n = 5).
+    explanation: 'Results: the modulus.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: the Ti-35Nb-4Ag alloy does not present cytotoxicity in the two types of cells studied for all the dilutions tested.
+    explanation: 'Results: not cytotoxic.'
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The results showed that in all cases, the Ti-35Nb-4Ag alloy had fewer CFU values than grade 4 titanium.
+    explanation: 'Results: fewer bacteria than the control.'
+status: PROPOSED
+category: METAL
+experimental: true
+purpose: RESTORATIVE
+restorative_class: METAL
+parents:
+  - OHD:0001087
+synonyms:
+  - Ti-35Nb-4Ag
+setting_mechanisms:
+  - SINTERING
+composition:
+  - name: Titanium
+    role: OTHER
+    description: 'The base metal, the balance of the alloy. OTHER: ComponentRoleEnum has no value for the base metal of an alloy.'
+    chemical:
+      preferred_term: titanium
+      term:
+        id: CHEBI:33341
+        label: titanium atom
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ti-35Nb-4Ag, with commercially pure titanium grade 4 (cp-Ti) used as control.
+        explanation: "Methods 2.1: the alloy's designation."
+  - name: Niobium
+    role: ALLOYING_ELEMENT
+    description: Alloying element, 35%, the beta stabilizer that lowers the modulus, in the formulation curated.
+    proportion: 35%
+    chemical:
+      preferred_term: niobium
+      term:
+        id: CHEBI:33344
+        label: niobium atom
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A beta titanium alloy with 35% niobium and 4% silver has been ... obtained using a powder metallurgy method, achieving a lower elastic modulus than commercially pure titanium
+        explanation: 'Discussion, first sentence: 35% niobium in a beta titanium alloy with a lower modulus.'
+  - name: Silver
+    role: ALLOYING_ELEMENT
+    description: Antibacterial alloying element, 4 wt%, chosen low enough that no intermetallic compound forms and the silver stays in solid solution in the beta-titanium matrix, rather than as nanoparticles or a coating.
+    proportion: 4 wt%
+    chemical:
+      preferred_term: silver
+      term:
+        id: CHEBI:30512
+        label: silver atom
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+        explanation: 'Introduction: 4 wt% silver, for bactericidal effect.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The selected silver content (4 wt%) ensures that no intermetallic compounds are formed, allowing silver to remain in solid solution within the β-Ti matrix.
+        explanation: 'Results: silver in solid solution, no intermetallics.'
+  - name: Beta-titanium phase
+    role: CRYSTALLINE_PHASE
+    description: Body-centred cubic beta-titanium, 95.2% by X-ray diffraction, with 4.8% hexagonal alpha-titanium, in the sintered alloy.
+    proportion: 95.2% beta, 4.8% alpha (XRD)
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The resulting alloy exhibits a BCC phase structure (βTi 95.2%) with a small amount of HCP (αTi 4.8%), as shown in the X-ray diffraction pattern in Fig. 1.
+        explanation: 'Results: phase fractions by XRD.'
+clinical_uses:
+  - name: Dental implants (proposed)
+    use_context: IMPLANT
+    description: Proposed by its developers for dental implants, for its lower elastic modulus and its antibacterial activity; tested in vitro only. The authors call for fatigue testing and in vivo studies of osseointegration.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+        explanation: 'Introduction: proposed for dental implants, evaluated in vitro.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: evaluating the fatigue performance of the alloy
+        explanation: 'Discussion: fatigue not yet tested.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Finally, in vivo studies are required to evaluate osseointegration outcomes
+        explanation: 'Discussion: in vivo studies still needed.'
+properties:
+  - name: Elastic modulus in compression
+    property_type: ELASTIC_MODULUS
+    value: 67.9 ± 1.1
+    unit: GPa
+    test_method: Uniaxial compression, ASTM E9-89a at 0.2 mm/min; modulus per ASTM E111-97
+    conditions: In vitro; pressureless-sintered cylinders, n = 5
+    description: Lower than commercially pure titanium, which the authors expect to favour load transfer to bone.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The alloy exhibited a mean elastic modulus of 67.9 ± 1.1 GPa, an ultimate compressive strength of 220 ± 49.7 MPa, and a strain at fracture of 4.0 ± 0.8% (n = 5).
+        explanation: 'Results: modulus and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were tested under uniaxial compression using a universal testing machine
+        explanation: 'Methods 2.2: compression test.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: in accordance with ASTM E9–89a at a crosshead speed of 0.2 mm/min
+        explanation: 'Methods 2.2: test standard and speed.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The elastic modulus was determined according to ASTM E111–97
+        explanation: 'Methods 2.2: modulus standard.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A beta titanium alloy with 35% niobium and 4% silver has been ... obtained using a powder metallurgy method, achieving a lower elastic modulus than commercially pure titanium
+        explanation: 'Discussion: lower than cp-Ti.'
+  - name: Ultimate compressive strength
+    property_type: COMPRESSIVE_STRENGTH
+    value: 220 ± 49.7 (strain at fracture 4.0 ± 0.8%)
+    unit: MPa
+    test_method: Uniaxial compression, ASTM E9-89a at 0.2 mm/min
+    conditions: In vitro; pressureless-sintered cylinders, n = 5
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The alloy exhibited a mean elastic modulus of 67.9 ± 1.1 GPa, an ultimate compressive strength of 220 ± 49.7 MPa, and a strain at fracture of 4.0 ± 0.8% (n = 5).
+        explanation: 'Results: strength, strain and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: were tested under uniaxial compression using a universal testing machine
+        explanation: 'Methods 2.2: compression test.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: in accordance with ASTM E9–89a at a crosshead speed of 0.2 mm/min
+        explanation: 'Methods 2.2: test standard and speed.'
+  - name: Density after sintering
+    property_type: DENSITY
+    value: 5.274 ± 0.042 (relative density 94.93 ± 0.76%)
+    unit: g/cm3
+    test_method: Archimedes method, ASTM B962-17
+    conditions: Sintered samples, n = 10
+    description: The sintered alloy keeps some porosity, seen in electron backscatter diffraction maps.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The final density was 5.274 ± 0.042 g/cm³, corresponding to a relative density of 94.93 ± 0.76%.
+        explanation: 'Methods 2.2: the values.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: (n = 10) ... Archimedes method in accordance with ASTM B962–17
+        explanation: 'Methods 2.2: method and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: White regions in the EBSD mapping are attributed to porosity and/or no solution zones.
+        explanation: 'Figure 3 legend: residual porosity.'
+  - name: Surface roughness Sa, polished
+    property_type: OTHER
+    value: 0.38 ± 0.12 (cp-Ti grade 4 0.23 ± 0.02)
+    unit: µm
+    test_method: White light interferometry, five samples, twenty measurements per surface
+    conditions: In vitro; mechanically polished discs
+    description: 'Roughness did not differ significantly from the commercially pure titanium control. OTHER: PropertyTypeEnum has no value for surface roughness.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 0.23 ± 0.02 ... 0.38 ± 0.12
+        explanation: 'Table 1, Sa column: cp-Ti grade 4 then Ti-35Nb-4Ag.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the roughness values did not present statistically significant differences
+        explanation: 'Results: no significant difference.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: white light interferometry equipment
+        explanation: 'Methods 2.2: instrument.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Five samples were analysed, and twenty measurements were obtained per surface.
+        explanation: 'Methods 2.2: sampling.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All specimens were mechanically polished to remove surface irregularities
+        explanation: 'Methods 2.1: surface preparation.'
+  - name: Water contact angle, polished
+    property_type: OTHER
+    quality_term:
+      preferred_term: wettability (water contact angle)
+      term:
+        id: PATO:0001886
+        label: hydrophilicity
+    value: 46.1 ± 0.3 (cp-Ti grade 4 61.2 ± 0.6)
+    unit: degree
+    test_method: Sessile drop, contact angle goniometer, apparent contact angles, ten tests per surface
+    conditions: In vitro; mechanically polished discs, 37°C and 100% relative humidity
+    description: 'Significantly lower than the commercially pure titanium control, so the alloy wets better. The abstract gives 46° and 62°; the second does not match the control''s 61.2 by rounding. OTHER: PropertyTypeEnum has no value for wettability.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 61.2 ± 0.6 ... 46.1 ± 0.3 *
+        explanation: 'Table 2, water column: cp-Ti grade 4 then Ti-35Nb-4Ag; the asterisk marks a significant difference.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the low modulus alloy increased the wettability of the surface
+        explanation: 'Results: better wetting.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface wettability was assessed using the sessile drop method with a contact angle goniometer
+        explanation: 'Methods 2.2: method.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ten tests were performed for each surface at a temperature of 37°C and 100% relative humidity
+        explanation: 'Methods 2.2: conditions and number of tests.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The reported contact angles (CA') correspond to apparent values
+        explanation: 'Methods 2.2: apparent angles.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All specimens were mechanically polished to remove surface irregularities
+        explanation: 'Methods 2.1: surface preparation.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: the Ti-35Nb-4Ag alloy had a lower contact angle (46°) than titanium (62°), and the surface energy was higher for the alloy (58 mJ/m²) than for titanium (41 mJ/m²).
+        explanation: 'Abstract: lower contact angle for the alloy, in rounded figures (46° matches 46.1, but 62° does not round from the control''s 61.2); the surface energies in the same sentence contradict the results; see notes.'
+  - name: Surface free energy
+    property_type: OTHER
+    value: 59.44 ± 2.44 total; polar 21.43 ± 0.97; dispersive 38.02 ± 1.73 (cp-Ti grade 4 47.65 ± 0.80; 13.70 ± 0.46; 33.96 ± 0.75)
+    unit: mJ/m2
+    test_method: Owens-Wendt method from contact angles of water, diiodomethane and formamide, corrected for roughness by Wenzel's model
+    conditions: In vitro; mechanically polished discs
+    description: 'Total, polar and dispersive components were all significantly higher than for the commercially pure titanium control, mainly the polar component. The values are from the results text and Table 3; the abstract gives different ones (58 against 41 total, 29 against 16 polar); see notes. OTHER: PropertyTypeEnum has no value for surface free energy.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Ti-35Nb-4Ag alloy exhibited a significantly higher total surface free energy than cp-Ti grade 4 (59.44 ± 2.44 vs. 47.65 ± 0.80 mJ/m², p < 0.05).
+        explanation: 'Results: total surface free energy.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: significantly higher polar component (21.43 ± 0.97 vs. 13.70 ± 0.46 mJ/m²), while the dispersive component also showed a moderate but significant increase.
+        explanation: 'Results: the components.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 33.96 ± 0.75 ... 38.02 ± 1.73*
+        explanation: 'Table 3, dispersive column: cp-Ti grade 4 then Ti-35Nb-4Ag.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface free energy (SFE) was calculated using the Owens-Wendt method based on contact angle measurements.
+        explanation: 'Methods 2.2: method.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'three probe liquids: ultrapure water, diiodomethane, and formamide'
+        explanation: 'Methods 2.2: probe liquids.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Wenzel’s model was applied to obtain roughness-corrected contact angles prior to SFE calculations.
+        explanation: 'Methods 2.2: roughness correction.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All specimens were mechanically polished to remove surface irregularities
+        explanation: 'Methods 2.1: surface preparation.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: the Ti-35Nb-4Ag alloy had a lower contact angle (46°) than titanium (62°), and the surface energy was higher for the alloy (58 mJ/m²) than for titanium (41 mJ/m²).
+        explanation: 'Abstract: supports the direction (higher for the alloy), but its totals of 58 and 41 mJ/m2 contradict the recorded results values of 59.44 and 47.65; see notes.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: The increase in the polar component of the alloy (29 mJ/m2) compared to pure titanium (16 mJ/m2) was noteworthy.
+        explanation: 'Abstract: supports the direction (higher polar component for the alloy), but its 29 and 16 mJ/m2 contradict the recorded results values of 21.43 and 13.70; see notes.'
+  - name: Ion release
+    property_type: OTHER
+    test_method: Immersion in Hank's Balanced Salt Solution at 37°C, ICP-MS
+    conditions: In vitro; 1 to 120 days
+    description: 'Ion release rose continuously over time, and more silver was released than titanium or niobium despite silver''s lower content. No values are recorded; they are shown only in a figure. OTHER: PropertyTypeEnum has no value for ion release.'
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: immersing samples in 100 mL of Hank’s Balanced Salt Solution (HBSS) at 37°C for 1, 7, 14, 30, 60, and 120 days.
+        explanation: 'Methods 2.3: medium and time points.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: inductively coupled plasma mass spectrometry
+        explanation: 'Methods 2.3: analysis.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: where a continuous increase in ion release over time can be observed.
+        explanation: 'Results: release rose over time.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: It is noteworthy that despite the lower concentration of silver in the solid metal solution, the release of silver is higher than that of the other two elements.
+        explanation: 'Results: silver released most.'
+  - name: Cytotoxicity of extracts
+    property_type: BIOCOMPATIBILITY
+    test_method: ISO 10993-5:2009 extract test, LDH assay; human foreskin fibroblasts and SaOS-2 osteoblast-like cells
+    conditions: In vitro; extracts made for 72 h at 37 ± 2°C, tested in serial dilutions
+    description: Not cytotoxic to either cell type at any dilution tested, by the ISO criterion of more than 70% cell survival.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cytotoxicity was assessed according to UNE-EN ISO 10993–5:2009
+        explanation: 'Methods 2.4: standard.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: human foreskin fibroblasts (HFFs ... and SaOS−2 osteoblast-like cells
+        explanation: 'Methods 2.4: the cells.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Material extracts were prepared ... for 72 h at 37 ± 2°C.
+        explanation: 'Methods 2.4: extraction.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell viability was determined by lactate dehydrogenase (LDH) assay
+        explanation: 'Methods 2.4: assay.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: cell survival of more than 70% is considered a cytocompatible material
+        explanation: 'Results: the criterion.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: the Ti-35Nb-4Ag alloy does not present cytotoxicity in the two types of cells studied for all the dilutions tested.
+        explanation: 'Results: not cytotoxic.'
+  - name: Fibroblast and osteoblast growth on the surface
+    property_type: BIOCOMPATIBILITY
+    conditions: In vitro; direct contact with discs, human foreskin fibroblasts and SaOS-2 cells, against cp-Ti grade 4
+    description: Fibroblast densities were higher on the alloy than on commercially pure titanium at every time point, significantly at day 14. Osteoblast numbers did not differ significantly, and alkaline phosphatase activity showed a non-significant trend in favour of the alloy. The methods give fibroblast time points to day 21, the results to day 14.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 2, 4, 7, and 14 days of culture, the Ti-35Nb-4Ag discs consistently supported higher cell densities compared to cp-Ti, with a significant difference observed at day 14
+        explanation: 'Results: fibroblast densities.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No statistically significant differences were observed between commercially pure titanium and the Ti-35Nb-4Ag alloy at any time point.
+        explanation: 'Results: osteoblast numbers.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Although no statistically significant differences were found between the materials, a trend toward higher ALP activity was observed for the sintered Ti-35Nb-4Ag alloy compared to cp Ti at all evaluated time points.
+        explanation: 'Results: alkaline phosphatase.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: HFFs were seeded ... evaluated after 2, 4, 7, and 21 days.
+        explanation: 'Methods 2.5: time points as the methods give them; see description.'
+  - name: Antibacterial activity against Gram-positive bacteria
+    property_type: ANTIBACTERIAL_ACTIVITY
+    test_method: Colony counts per mm2 (n = 20 per strain) and resazurin reduction
+    conditions: In vitro; Streptococcus gordonii, Staphylococcus aureus and Enterococcus faecalis on discs, against cp-Ti grade 4
+    description: For all three strains, colony counts and metabolic activity were lower on the alloy than on commercially pure titanium. The abstract calls the differences significant; the discussion calls the colony-count reduction a trend. No values are recorded; they are shown only in figures.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: results were expressed as CFU/mm² to allow comparison between materials (n = 20 per strain).
+        explanation: 'Methods 2.6: colony counts and n.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Gram-positive strains: Streptococcus gordonii ... Staphylococcus aureus ... and Enterococcus faecalis'
+        explanation: 'Methods 2.6: strains.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Metabolic activity was assessed by Resazurin reduction
+        explanation: 'Methods 2.6: metabolic activity.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The results showed that in all cases, the Ti-35Nb-4Ag alloy had fewer CFU values than grade 4 titanium.
+        explanation: 'Results: colony counts.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: for all bacterial strains, metabolic activity was lower when growing on the Ti-35Nb-4Ag alloy
+        explanation: 'Results: metabolic activity.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In addition, the Ti-35Nb-4Ag alloy exhibited significantly lower CFU counts and bacterial metabolic activity than commercially pure titanium.
+        explanation: 'Abstract: called significant.'
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a trend toward a reduction in colony-forming units (CFUs)
+        explanation: 'Discussion: called a trend.'
+notes: 'The record is the single formulation of DOI:10.1016/j.dental.2026.07.023. Purpose is RESTORATIVE and restorative_class METAL because OHD places titanium and titanium alloy under dental restoration material and the alloy is meant for implants that carry tooth replacements; no purpose value names implants. Parent is titanium alloy (OHD:0001087), the curator''s choice: OHD''s definition names niobium among the stabilizers. No term is proposed: one sintered composition is too narrow a grain for an ontology term; a term for low-modulus beta titanium alloys, or silver-containing titanium alloys, could be proposed if more formulations are curated. The paper is inconsistent in places: the abstract''s contact angles, surface free energies and polar components (46° against 62°; 58 against 41; 29 against 16 mJ/m2) differ from the results text and tables, whose values are recorded here; the methods give fibroblast time points to day 21 and the results to day 14; and the abstract calls the lower colony counts significant while the discussion calls them a trend. Composition proportions are as the paper gives them; it does not say whether 35% niobium is by weight. Only Gram-positive single species were tested, no multispecies biofilm.'
+creation_date: '2026-12-18'
+updated_date: '2026-12-18'
+curation_history:
+  - timestamp: '2026-12-18T21:57:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-18T22:01:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[3].
+  - timestamp: '2026-12-18T22:01:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[2].
+  - timestamp: '2026-12-18T22:01:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:01:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to description.
+  - timestamp: '2026-12-18T22:01:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[0].
+  - timestamp: '2026-12-18T22:01:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[1].
+  - timestamp: '2026-12-18T22:01:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[2].
+  - timestamp: '2026-12-18T22:01:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[2].
+  - timestamp: '2026-12-18T22:01:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to composition[2].
+  - timestamp: '2026-12-18T22:01:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:01:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:01:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to clinical_uses[0].
+  - timestamp: '2026-12-18T22:01:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[0].
+  - timestamp: '2026-12-18T22:01:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[0].
+  - timestamp: '2026-12-18T22:01:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[0].
+  - timestamp: '2026-12-18T22:01:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[0].
+  - timestamp: '2026-12-18T22:01:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[0].
+  - timestamp: '2026-12-18T22:01:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[1].
+  - timestamp: '2026-12-18T22:01:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[1].
+  - timestamp: '2026-12-18T22:02:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[1].
+  - timestamp: '2026-12-18T22:02:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[2].
+  - timestamp: '2026-12-18T22:02:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[2].
+  - timestamp: '2026-12-18T22:02:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[3].
+  - timestamp: '2026-12-18T22:02:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[3].
+  - timestamp: '2026-12-18T22:02:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[3].
+  - timestamp: '2026-12-18T22:02:10+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[3].
+  - timestamp: '2026-12-18T22:02:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[3].
+  - timestamp: '2026-12-18T22:02:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[4].
+  - timestamp: '2026-12-18T22:02:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:33+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[5].
+  - timestamp: '2026-12-18T22:02:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[6].
+  - timestamp: '2026-12-18T22:02:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[6].
+  - timestamp: '2026-12-18T22:02:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[6].
+  - timestamp: '2026-12-18T22:02:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[6].
+  - timestamp: '2026-12-18T22:02:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[7].
+  - timestamp: '2026-12-18T22:02:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[8].
+  - timestamp: '2026-12-18T22:02:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[8].
+  - timestamp: '2026-12-18T22:02:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[8].
+  - timestamp: '2026-12-18T22:02:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[8].
+  - timestamp: '2026-12-18T22:02:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[8].
+  - timestamp: '2026-12-18T22:02:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:02:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:03:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:03:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:03:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:03:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Added evidence from DOI:10.1016/j.dental.2026.07.023 to properties[9].
+  - timestamp: '2026-12-18T22:10:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Curated from DOI:10.1016/j.dental.2026.07.023 (local full text): wrote description, parent (titanium alloy, curator''s choice), synonym, sintering route, four composition entries (titanium, niobium, silver, beta phase), one proposed clinical use (implants), ten in vitro properties (modulus, compressive strength, density, roughness, water contact angle, surface free energy, ion release, cytotoxicity, cell growth, antibacterial activity) and notes on the paper''s internal inconsistencies; all evidence added with add-evidence. Set to PROPOSED.'
+  - timestamp: '2026-12-18T22:58:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.07.023 to stay within the 10% fair-use cap for signed excerpts: shortened snippets to the part that carries the claim (description, composition, clinical use, density, roughness, contact angle, surface free energy, ion release, cytotoxicity, cell growth and antibacterial evidence) and removed two redundant items (silver as solid solution rather than nanoparticles in composition[2]; fibroblasts grew on both surfaces in properties[8]).'
+  - timestamp: '2026-12-19T00:09:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Changed the two abstract quotes in properties (surface free energy) giving 58 against 41 and 29 against 16 mJ/m2 from SUPPORT to PARTIAL, since they contradict the recorded results values; also the same abstract sentence under the contact angle, whose 62 degrees does not round from 61.2. Explanations say why; the discrepancy stays in notes.'
+  - timestamp: '2026-12-19T00:10:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Dropped ten samples per condition for the resazurin assay from the antibacterial test_method; no quote supports it since the snippet was trimmed.'

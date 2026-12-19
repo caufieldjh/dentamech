@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: lithia_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/lithia_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-18T224722Z-claude-code-474f99
+  timestamp: '2026-12-18T22:47:22Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - properties
+  - adverse_effects
+  summary: Added evidence from the Dental Materials batch of 2026-12-18.
+  details: 'Curated from DOI:10.1016/j.dental.2026.05.021, DOI:10.1016/j.dental.2026.06.005, DOI:10.1016/j.dental.2026.07.008
+    (local full text from a zip batch of 41 Dental Materials papers; quotes signed into reference_excerpts/).
+    Sections touched: properties, adverse_effects. Drafted by a curation sub-agent working on one group
+    of papers; the coordinator re-checked every quote against pdftotext of the PDF (misses only line-break
+    hyphens, soft hyphens, degree glyphs and page or footnote breaks), re-validated the record and signed
+    the excerpts. The math markup of quoted paragraphs in the local .md copies was normalised to the PDF
+    text. Status DRAFT.'
