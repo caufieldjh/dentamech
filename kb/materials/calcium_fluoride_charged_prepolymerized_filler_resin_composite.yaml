@@ -254,11 +254,11 @@ clinical_uses:
 properties:
   - name: Fluoride release
     property_type: FLUORIDE_RELEASE
-    value: 5.12 ± 0.34 (15% CaF₂ in the particles); 3.20 ± 0.52 (10%); 2.18 ± 0.14 (5%); 0.10 ± 0.01 (control without particles); cumulative
+    value: 5.12 ± 0.34 (15% CaF₂ in the particles); 3.20 ± 0.52 (10%); 2.18 ± 0.14 (5%); cumulative
     unit: mmol/L
     test_method: Fluoride ion-selective electrode, 1 to 77 days
     conditions: In vitro; three 2 × 2 × 12 mm specimens per composite in NaCl solution buffered with HEPES, pH 7.4, 37 °C
-    description: Release was sustained over the 77 days. The results also give cumulative values of 2.17 and 3.33 mmol/L for the 5% and 10% groups, and say the control released no measurable fluoride.
+    description: Release was sustained over the 77 days. The results also give cumulative values of 2.17 and 3.33 mmol/L for the 5% and 10% groups. The particle-free control is not recorded in the value, because the results disagree about it, saying in one paragraph that it released only traces (0.10 ± 0.01 mmol/L) and in another that it released no measurable fluoride.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
@@ -271,19 +271,19 @@ properties:
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The control composite (C) (0.10 ± 0.01 mmol/L) released only traces amounts of F-.
-        explanation: Control.
+        explanation: 'Results, first fluoride paragraph: traces from the particle-free control; not recorded in the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.024
+        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: All composites containing THCaF₂ particles exhibited sustained fluoride release throughout the 77-day evaluation period, reaching cumulative values of 2.17 mmol/L (CaF5), 3.33 mmol/L (CaF10), and 5.12 mmol/L (CaF15).
+        explanation: Sustained release and the 15% value; its 5% and 10% values (2.17, 3.33) differ from those recorded (2.18, 3.20).
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: All composites containing THCaF₂ particles exhibited sustained fluoride release throughout the 77-day evaluation period, reaching cumulative values of 2.17 mmol/L (CaF5), 3.33 mmol/L (CaF10), and 5.12 mmol/L (CaF15).
-        explanation: Sustained release; differing cumulative values for 5% and 10%.
-      - reference: DOI:10.1016/j.dental.2026.07.024
-        reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
-        supports: REFUTE
-        evidence_source: IN_VITRO
         snippet: In contrast, no measurable fluoride release was observed for the control composite (C), which contained no THCaF₂ particles.
-        explanation: Contradicts the trace value for the control.
+        explanation: 'Results, second fluoride paragraph: no measurable fluoride from the control, at odds with the traces reported in the first; the control is therefore not recorded in the value.'
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -388,14 +388,14 @@ properties:
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 65.2 (3.1)a
-        explanation: Table 2, CaF15 column DC%.
+        snippet: CaF15...65.2 (3.1)a
+        explanation: Table 2, row CaF15 (15% CaF₂), column DC% (%); the quote's gap is the cell boundary between the row label and this cell.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: 65.6 (1.5)
-        explanation: Table 2, control DC%.
+        explanation: Table 2, row C (control, no particles), column DC% (%); the row label is one letter, so it is not quoted.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -432,14 +432,14 @@ properties:
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 100.4 (12.2)b
-        explanation: Table 2, CaF15 flexural strength.
+        snippet: CaF15...100.4 (12.2)b
+        explanation: Table 2, row CaF15 (15% CaF₂), column FS (MPa); the quote's gap skips the row's earlier cells.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: 122.5 (19.5)
-        explanation: Table 2, control flexural strength.
+        explanation: Table 2, row C (control, no particles), column FS (MPa); the row label is one letter, so it is not quoted.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -476,14 +476,14 @@ properties:
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 5.6 (0.9)b
-        explanation: Table 2, CaF15 flexural modulus.
+        snippet: CaF15...5.6 (0.9)b
+        explanation: Table 2, row CaF15 (15% CaF₂), column FM (GPa); the quote's gap skips the row's earlier cells.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: 6.4 (0.5)
-        explanation: Table 2, control flexural modulus.
+        explanation: Table 2, row C (control, no particles), column FM (GPa); the row label is one letter, so it is not quoted.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -513,14 +513,14 @@ properties:
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 51.2 (3.1)b
-        explanation: Table 2, CaF15 water sorption.
+        snippet: CaF15...51.2 (3.1)b
+        explanation: Table 2, row CaF15 (15% CaF₂), column Wsp (µg/mm3); the quote's gap skips the row's earlier cells.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: 28.6 (2.4)
-        explanation: Table 2, control water sorption.
+        explanation: Table 2, row C (control, no particles), column Wsp (µg/mm3); the row label is one letter, so it is not quoted.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -550,14 +550,14 @@ properties:
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: − 4.7 (1.4)b
-        explanation: Table 2, CaF15 water solubility.
+        snippet: CaF15...− 4.7 (1.4)b
+        explanation: Table 2, row CaF15 (15% CaF₂), column Wsl (µg/mm3); the quote's gap skips the row's earlier cells.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: 4.4 (0.6)a
-        explanation: Table 2, control water solubility.
+        explanation: Table 2, row C (control, no particles), column Wsl (µg/mm3); the row label is one letter, so it is not quoted.
       - reference: DOI:10.1016/j.dental.2026.07.024
         reference_title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
         supports: SUPPORT
@@ -1074,3 +1074,15 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Trimmed quotes from DOI:10.1016/j.dental.2026.07.024 to stay within the 10% fair-use cap for signed excerpts: shortened the lesion-model, three-point-bending method, proposed-use and future-work quotes, and dropped the unquoted 7-day biofilm duration from properties[1] conditions."
+  - timestamp: '2026-12-19T00:30:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: dropped the control's 0.10 mmol/L from the fluoride release value, since the paper both reports traces and no measurable release for it; the 'no measurable' quote is now SUPPORT for the description, which states the inconsistency, and the 2.17/3.33 quote is PARTIAL because its 5% and 10% values differ from those recorded."
+  - timestamp: '2026-12-19T00:30:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the Table 2 snippets for the 15% group now carry the row label (CaF15...value); the control cells stay bare because the row label is the single letter C; every Table 2 explanation names its row and column."

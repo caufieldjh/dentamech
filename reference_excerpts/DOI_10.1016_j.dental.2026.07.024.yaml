@@ -2,12 +2,6 @@ reference_id: DOI:10.1016/j.dental.2026.07.024
 title: Development of remineralizing dental composites incorporating prepolymerized particles charged with CaF2
 source_char_count: 44676
 excerpts:
-- text: 100.4 (12.2)b
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: 122.5 (19.5)
   verification:
     method: local_full_text
@@ -26,25 +20,7 @@ excerpts:
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: 5.6 (0.9)b
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: 51.2 (3.1)b
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: 6.4 (0.5)
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: 65.2 (3.1)a
   verification:
     method: local_full_text
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
@@ -81,6 +57,36 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: C (− 2.2 ± 0.6%) and CaF5 (− 1.4 ± 0.3%)...which characterize no enamel remineralization potential (p > 0.05).
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CaF15...100.4 (12.2)b
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CaF15...5.6 (0.9)b
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CaF15...51.2 (3.1)b
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CaF15...65.2 (3.1)a
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: CaF15...− 4.7 (1.4)b
   verification:
     method: local_full_text
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
@@ -230,7 +236,19 @@ excerpts:
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: a promising strategy for developing bioactive restorative materials capable of promoting enamel remineralization and potentially reducing the risk of recurrent caries
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: buffered with 50 mmol/L HEPES (pH 7.4, 37 °C)
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: caries-like enamel lesions were induced by S. mutans biofilm
   verification:
     method: local_full_text
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
@@ -249,6 +267,12 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: into four groups (n = 5), bonded with Adper Single Bond 2 (3 M ESPE, St. Paul, MN, USA), and bulk-filled with the respective experimental dental composites.
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: long-term investigations under simulated oral conditions, including mechanical fatigue and aging protocols, are required
   verification:
     method: local_full_text
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
@@ -296,6 +320,12 @@ excerpts:
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: three-point bending test...with an 8-mm span and at a crosshead speed of 1 mm/min
+  verification:
+    method: local_full_text
+    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: using a fluoride ion-selective electrode
   verification:
     method: local_full_text
@@ -309,36 +339,6 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: were charged with 5, 10, and 15 wt% CaF₂.
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: − 4.7 (1.4)b
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: a promising strategy for developing bioactive restorative materials capable of promoting enamel remineralization and potentially reducing the risk of recurrent caries
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: caries-like enamel lesions were induced by S. mutans biofilm
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: long-term investigations under simulated oral conditions, including mechanical fatigue and aging protocols, are required
-  verification:
-    method: local_full_text
-    source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: three-point bending test...with an 8-mm span and at a crosshead speed of 1 mm/min
   verification:
     method: local_full_text
     source_sha256: 7cb2e291f64ec89c53f2da426c84ee43c4102badfd5dc343140baccb71891c66
