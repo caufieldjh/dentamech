@@ -147,15 +147,15 @@ clinical_uses:
       - reference: DOI:10.1016/j.dental.2026.07.003
         reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: Standardized Class I cavities were prepared on the maxillary first molars under anesthesia, and cavity restoration was performed following the same
-        explanation: 'Methods, animal study: Class I cavities in rat molars.'
+        explanation: 'Animal study (#63): Methods, Class I cavities in rat molars.'
       - reference: DOI:10.1016/j.dental.2026.07.003
         reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: Male Sprague-Dawley rats (3-4 weeks old) were randomly assigned to three groups (n = 6)
-        explanation: 'Methods, animal study: the rats. IN_VITRO is the closest evidence source; this is an animal study.'
+        explanation: 'Animal study (#63): Methods, the rats.'
 properties:
   - name: Composition of the film by weight
     property_type: OTHER
@@ -329,9 +329,9 @@ properties:
       - reference: DOI:10.1016/j.dental.2026.07.003
         reference_title: A multifunctional SACP-PEP/TMC film for enhanced resin-dentin interface via biomimetic remineralization, collagenase suppression, and bacterial inhibition
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: After 3 months, histological examination of major organs (Fig. S2) showed no pathological changes, and hematological and serum biochemical analyses (Table S1) showed no obvious abnormalities.
-        explanation: 'Results, animal study: systemic safety at 3 months.'
+        explanation: 'Animal study (#63): Results, systemic safety at 3 months.'
 discussions:
   - discussion_id: ohd-term-dentin-bonding-pretreatment
     kind: CURATION_TODO
@@ -603,3 +603,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Wrote description, parent, synonym, setting, composition (TMC, SACP, PEP-QP5), one clinical use, eight properties (composition by weight, ion and peptide release, conversion, micro-shear bond strength, microleakage and MMP activity, antibacterial activity, collagen mineralization, cytotoxicity), two discussions and notes from DOI:10.1016/j.dental.2026.07.003 (local full text); set status PROPOSED. Long quotes were then trimmed with ellipses, and two redundant description quotes dropped, to stay within the fair-use cap for the source.'
+  - timestamp: '2026-12-19T00:09:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: three rat-study evidence items moved from IN_VITRO to OTHER per #63, and an explanation that called IN_VITRO the closest source corrected."

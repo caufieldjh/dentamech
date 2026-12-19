@@ -120,9 +120,9 @@ properties:
       - reference: DOI:10.1016/j.dental.2026.06.016
         reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: Vitapex in teeth degraded the most (52.1 ± 4.3%), followed by CH-I (43.0 ± 0.4%) and CH-PP-I (33.0 ± 3.2%) at 90 days post-implantation. In PE tubes, CH-PP-I (34.5 ± 6.6%) degraded lower than Vitapex (48.2 ± 6.9%)
-        explanation: Results 3.4.3; rat subcutaneous implantation.
+        explanation: 'Animal study (#63): Results 3.4.3, rat subcutaneous implantation.'
   - name: Tissue response after subcutaneous implantation
     property_type: BIOCOMPATIBILITY
     conditions: In vivo, subcutaneous implantation, Vitapex.
@@ -131,15 +131,15 @@ properties:
       - reference: DOI:10.1016/j.dental.2026.06.016
         reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: CH-I and CH-PP-I induced moderate...inflammatory infiltrate, while Vitapex triggered a more extensive response, primarily neutrophils.
-        explanation: Results 3.4.3, day 15; rat subcutaneous implantation.
+        explanation: 'Animal study (#63): Results 3.4.3, day 15, rat subcutaneous implantation.'
       - reference: DOI:10.1016/j.dental.2026.06.016
         reference_title: Improvement of the biological performance of filling materials for primary teeth after pulpectomy by incorporating Ca-polyP microparticles
         supports: SUPPORT
-        evidence_source: IN_VITRO
+        evidence_source: OTHER
         snippet: whereas Vitapex maintained moderate inflammation for 60 days
-        explanation: Results 3.4.3.
+        explanation: 'Animal study (#63): Results 3.4.3, rat subcutaneous implantation.'
 clinical_uses:
   - name: Root canal filling of primary teeth after pulpectomy
     use_context: ENDODONTIC
@@ -193,7 +193,7 @@ discussions:
     kind: CURATION_TODO
     status: OPEN
     prompt: 'OHD has no term for a calcium hydroxide-iodoform root canal filling paste (l~iodoform, l~paste, l~root canal and l~endodontic find no material term; l~calcium hydroxide finds only calcium hydroxide cement, searched 2026-12-18). Propose one, as a child of calcium hydroxide cement dental restoration material or of a root canal filling material class: a resorbable paste of calcium hydroxide and iodoform in a vehicle, used to fill the root canals of primary teeth.'
-notes: 'A class record for commercial calcium hydroxide-iodoform pastes. The one product curated is Vitapex, from DOI:10.1016/j.dental.2026.06.016, which describes it as mainly calcium hydroxide and iodoform; it is named in conditions, not under products. The paper does not give Vitapex''s vehicle. Category is OTHER because the material is a paste that does not set as a cement. The clinical success figures are background the paper cites, not its own data. The paper''s animal work is recorded under IN_VITRO, as EvidenceSourceEnum has no value for animal studies. Parent is Calcium hydroxide cement, the curator''s choice: OHD defines it as calcium hydroxide suspended in a carrier, though its records are cavity liners. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
+notes: 'A class record for commercial calcium hydroxide-iodoform pastes. The one product curated is Vitapex, from DOI:10.1016/j.dental.2026.06.016, which describes it as mainly calcium hydroxide and iodoform; it is named in conditions, not under products. The paper does not give Vitapex''s vehicle. Category is OTHER because the material is a paste that does not set as a cement. The clinical success figures are background the paper cites, not its own data. The paper''s animal work (rat subcutaneous implantation) is recorded under evidence_source OTHER, with explanations beginning Animal study (#63), as EvidenceSourceEnum has no value for animal studies. Parent is Calcium hydroxide cement, the curator''s choice: OHD defines it as calcium hydroxide suspended in a carrier, though its records are cavity liners. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
 creation_date: '2026-12-18'
 updated_date: '2026-12-18'
 curation_history:
@@ -317,3 +317,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Wrote the class record by hand from DOI:10.1016/j.dental.2026.06.016 (Vitapex): description, composition, solubility, antibacterial, degradation and tissue-response properties, primary-tooth pulpectomy use, cited 24-month clinical success, premature resorption as an adverse effect, an OHD term CURATION_TODO and notes. Category changed from CEMENT to OTHER after scaffolding. Set status PROPOSED.'
+  - timestamp: '2026-12-19T00:09:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: three rat subcutaneous implantation evidence items moved from IN_VITRO to OTHER per #63; notes corrected to match."
