@@ -19,7 +19,7 @@ description_evidence:
 parents:
   - OHD:0000000
 synonyms:
-  - two-step self-etch primer
+  - two-step self-etching adhesive
 setting_mechanisms:
   - LIGHT_CURED
 composition:
@@ -703,3 +703,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: removed the background quote from DOI:10.1016/j.dental.2026.07.012, another study's formulation, from composition[0]; the Table 1 quote from DOI:10.1016/j.dental.2026.05.019 already supports 10-MDP in Clearfil SE Bond II."
+  - timestamp: '2026-12-19T00:10:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: replaced the synonym 'two-step self-etch primer', which names only one component of the system, with 'two-step self-etching adhesive'."

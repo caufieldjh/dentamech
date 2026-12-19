@@ -33,7 +33,6 @@ parents:
 synonyms:
   - self-adhesive flowable composite
   - self-adhesive flowable composite resin
-  - self-adhesive composite resin
   - SAFRC
 setting_mechanisms:
   - LIGHT_CURED
@@ -687,3 +686,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Wrote description, parent (flowable resin-based composite), synonyms, setting, composition (acidic functional monomers, HEMA, barium glass), one clinical use, four properties of four commercial products (microhardness, roughness, colour change, bacterial adhesion), four products, a CURATION_TODO proposing the term and a KNOWLEDGE_GAP, from DOI:10.1016/j.dental.2026.06.008 with background from DOI:10.1016/j.dental.2026.07.012 (local full text); set status PROPOSED.'
+  - timestamp: '2026-12-19T00:10:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: removed the synonym 'self-adhesive composite resin', which also covers non-flowable materials."
