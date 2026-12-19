@@ -56,7 +56,7 @@ composition:
         explanation: "Natural feldspars or synthetic aluminosilicate glasses."
   - name: Crystalline phase
     role: CRYSTALLINE_PHASE
-    description: Crystals grown in or added to the glass. The three main crystal types are leucite, lithium disilicate and fluorapatite; each is described in its own synthetic glass matrix ceramic record. Feldspathic ceramics may hold leucite, and glass-infiltrated ceramics are a porous crystalline core of alumina, spinel or zirconia-alumina infiltrated with glass. No single ChEBI term covers the crystalline phase of the class.
+    description: Crystals grown in or added to the glass. The three main crystal types are leucite, lithium disilicate and fluorapatite; each is described in its own synthetic glass matrix ceramic record. Glass-infiltrated ceramics are instead a porous crystalline core with an interpenetrating glass. No single ChEBI term covers the crystalline phase of the class.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
