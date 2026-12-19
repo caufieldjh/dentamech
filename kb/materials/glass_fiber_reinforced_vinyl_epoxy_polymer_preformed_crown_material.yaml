@@ -1,6 +1,6 @@
 id: dentamech:3ce7d0bb-9e62-4d71-a0a8-2bc2056d1c10
 name: Glass fiber-reinforced vinyl-epoxy polymer preformed crown material
-description: An experimental material for preformed crowns on primary teeth, a vinyl-epoxy resin (two epoxy vinyl ester resins with acrylic diluent monomers) filled with zirconia particles and reinforced with a woven E-glass fibre fabric, heat-cured on a mould into crown forms. In vitro, after thermocycling, its cemented crowns withstood higher fracture loads before and after cyclic loading than commercial preformed resin crowns but lower than preformed metal crowns, which did not fracture; they were retained better than the resin crowns and as well as the metal crowns, and showed no dye leakage at the margin. Its water sorption, solubility and cytotoxicity were within the limits the authors applied.
+description: An experimental material for preformed crowns on primary teeth, a vinyl-epoxy resin (two epoxy vinyl ester resins with acrylic diluent monomers) filled with zirconia particles and reinforced with a woven E-glass fibre fabric, heat-cured on a mould into crown forms. In vitro, after thermocycling, its cemented crowns withstood higher fracture loads before and after cyclic loading than commercial preformed resin crowns but lower than preformed metal crowns, which did not fracture; they were retained better than the resin crowns and as well as the metal crowns, and showed no obvious dye penetration at the margin. Its water sorption and solubility were, with extract pH and evaporation residue, reported as within the relevant standard limits, and its extract showed grade I cytotoxicity.
 description_evidence:
   - reference: DOI:10.1016/j.dental.2026.06.021
     reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
@@ -255,7 +255,7 @@ properties:
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: All of them were within the relevant standard limits
-        explanation: 'Results 3.2: within the limits.'
+        explanation: 'Results 3.2: within the limits; "all of them" are the extract pH, evaporation residue, water sorption and solubility named just before.'
       - reference: DOI:10.1016/j.dental.2026.06.021
         reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
         supports: SUPPORT
@@ -280,7 +280,7 @@ properties:
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: All of them were within the relevant standard limits
-        explanation: 'Results 3.2: within the limits.'
+        explanation: 'Results 3.2: within the limits; "all of them" are the extract pH, evaporation residue, water sorption and solubility named just before.'
       - reference: DOI:10.1016/j.dental.2026.06.021
         reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
         supports: SUPPORT
@@ -472,7 +472,7 @@ properties:
     property_type: OTHER
     test_method: Basic fuchsin (0.5 wt%) dye penetration for 24 h, sectioned
     conditions: 'In vitro: the same crowns, cement, dies and thermocycling as the fracture load test.'
-    description: 'No dye penetrated at GF-VEP or preformed resin crowns; the cement layer of preformed metal crowns was stained. OTHER: the enum has no type for marginal leakage.'
+    description: 'No obvious dye penetration at GF-VEP or preformed resin crowns; the cement layer of preformed metal crowns was stained. OTHER: the enum has no type for marginal leakage.'
     evidence:
       - reference: DOI:10.1016/j.dental.2026.06.021
         reference_title: Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer
@@ -1093,3 +1093,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.06.021 to stay within the 10% fair-use cap for signed excerpts: removed the two background (OTHER) introduction quotes, the reference-tooth, crown-bridge-resin supplier, slurry-mixing and cytotoxicity-extract method quotes (each covered by another quote), and shortened fourteen long quotes to the parts that carry the claim. The clinical use cites the cement-and-dies quote for the tooth tested, and its description no longer lists the crowns in use now.'
+  - timestamp: '2026-12-19T00:12:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Reworded the description to what the quotes say: no obvious dye penetration rather than no dye leakage, water sorption and solubility (with extract pH and evaporation residue) within the relevant standard limits, and grade I cytotoxicity stated as such rather than as within limits; the marginal sealing description and the two within-limits explanations say the same.'
