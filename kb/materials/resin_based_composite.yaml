@@ -412,7 +412,7 @@ properties:
     unit: MPa
     test_method: Three-point bending, ISO 4049:2019, 20 mm span, 1 mm/min
     conditions: In vitro; the same three 3D-printed definitive crown resin composites and milled composite, bars and storage conditions as for flexural strength (n = 10 per group)
-    description: Flexural modulus fell less than flexural strength and Martens hardness after 7 days in 75% ethanol/water.
+    description: After 7 days in 75% ethanol/water, flexural modulus (with indentation modulus) fell less than Martens hardness did. The paper does not compare its fall with that of flexural strength.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.019
         reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
@@ -425,7 +425,7 @@ properties:
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: Ef and EIT had a lower reduction.
-        explanation: Modulus fell less than strength and hardness after 7 days in 75% ethanol/water.
+        explanation: 'Abstract, results: the sentence giving Martens hardness at 75% E/W D7 (7 days in 75% ethanol/water); Ef and EIT fell less than hardness.'
       - reference: DOI:10.1016/j.dental.2026.07.019
         reference_title: Effect of solvents on mechanical properties of 3D-printed materials for definitive crowns
         supports: SUPPORT
@@ -1540,4 +1540,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Trimmed quotes from DOI:10.1016/j.dental.2026.06.014 to stay within the 10% fair-use cap for signed excerpts: removed the background quote on Grandio blocs' earlier fatigue results and the Weibull software quote (properties[13]) and the matching sentence of its description; shortened the product, printing-technology and bar-dimension quotes (properties[11] to properties[13]), and dropped the unquoted sectioning and polishing step from properties[11] conditions."
+  - timestamp: '2026-12-19T00:13:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the solvent-storage flexural modulus property (DOI:10.1016/j.dental.2026.07.019) now says modulus fell less than Martens hardness only, as the quote does, not less than flexural strength; description and explanation reworded."
 updated_date: '2026-12-18'
