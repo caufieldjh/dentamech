@@ -2,37 +2,7 @@ reference_id: DOI:10.1016/j.dental.2026.07.014
 title: In situ formation of amorphous cupric phosphate for improved dentin bonding
 source_char_count: 40840
 excerpts:
-- text: After pretreatment with Nano-ACuP for 1 day, the nano-leakage rate was significantly reduced. After 12 months of water aging, the nano-leakage rate increased in all groups, although the increase was smaller in the Nano-ACuP pretreatment groups than in the control group
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: CLSM images and semi-quantitative fluorescence measurements showed that pretreatment with Nano-ACuP significantly inhibited the ... activity of gelatinase
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: For the Control group, the dentin surface was first etched and rinsed
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: For the H-Cu group, Nano-ACuP pretreatment was performed with the concentrations of the pretreatment agents increased to 0.15 M CuSO4 solution and 0.1 M K2HPO4 solution.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: For the L-Cu group, the dentin surface was first rubbed with 20 μL of 0.015 M CuSO4 solution for 20 s.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: In conventional mode, after acid etching and rinsing, the dentin surface was kept moist by removing excess water with a small brush.
   verification:
     method: local_full_text
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
@@ -44,25 +14,7 @@ excerpts:
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: In the conventional mode, the fluorescence of Nile red was significantly stronger and more uniform in the L-Cu and H-Cu groups than in the control group (Fig. 3B, C). Infiltration of both the resin tags and binder was deeper in the pretreatment groups than in the control group.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: In the dry mode, the SB2 control group failed to form an effective bond, and the SBU control group had poor bonding results. The dry mode resulted in significantly stronger bonds for the L-Cu and H-Cu groups, regardless of whether SB2 or SBU was used.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Long-term cytocompatibility, pulp response, and in vivo safety studies are necessary before clinical translation.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Low-temperature transmission electron microscopy images showed that copper phosphate existed as nanoparticles (sizes of 5-10 nm) aggregated into clusters (Fig. 1D). SAED profiles indicated that the nanoparticles were amorphous.
   verification:
     method: local_full_text
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
@@ -74,85 +26,13 @@ excerpts:
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: Pre-treatment with copper sulfate and dipotassium hydrogen phosphate enabled the in situ formation of Nano-ACuP in the DDM, which reduced interfacial hydration,
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: SEM images of the demineralized dentin surfaces showed that nanoparticles were deposited on surface collagen fibers and dentin tubules in the H-Cu and L-Cu groups.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The CCK-8 assay confirmed that Nano-ACuP did not induce acute cytotoxicity in L929 fibroblasts under the tested conditions. However, this preliminary ... assessment does not constitute comprehensive biosafety validation.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The excess solution was absorbed with a small dry brush, and then the dentin surface was rubbed with 20 μL of 0.01 M K2HPO4 solution for 20 s. After the dentin surface was rinsed with deionized water for 20 s, excess water was removed with a small brush. This operation was named Nano-ACuP pretreatment.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The hydroxyproline release assay showed that the H-Cu group exhibited significantly lower hydroxyproline release (11.0 ± 2.4 μg/mL) compared to the control group (15.8 ± 3.2 μg/mL, P = 0.003), while the L-Cu group showed a moderate reduction (13.2 ± 2.8 μg/mL, P = 0.048)
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: The microtensile bond strength (μ-TBS) was determined using a microstretch tester (BISCO, Schaumburg, IL, USA).
   verification:
     method: local_full_text
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
     validator_version: 0.10.0
     verified_at: '2026-12-18'
-- text: The nanoindentation test showed that the Young's modulus of the H-Cu group was significantly higher than that of the control group (Fig. 2H).
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: The operational complexity of the pretreatment process also requires further optimization, and in vivo studies are needed to validate the safety and efficacy of this approach.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Using direct contact and agar diffusion tests, we confirmed that Nano-ACuP had an antibacterial effect, which positively correlated with the concentration of the pretreatment agent
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: Water absorption was highest in the control group, followed by the L-Cu and H-Cu groups
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: We designed a pretreatment agent consisting of copper sulfate and dipotassium hydrogen phosphate to form amorphous copper phosphate nanoparticles (Nano-ACuP) in situ for improved dentin bonding.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
 - text: With the application of Single Bond 2 adhesive or SBU adhesive, the ... μ-TBS of the L-Cu and H-Cu groups was significantly higher than that of the control group. After 1 year of water aging, the μ-TBS of the control group decreased by more than 25%, while that of the L-Cu and H-Cu ... groups decreased by only 10%.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: improved adhesive infiltration, increased the dentin bonding strength, and improved the initial bond strength and long-term durability of dentin bonding.
-  verification:
-    method: local_full_text
-    source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
-    validator_version: 0.10.0
-    verified_at: '2026-12-18'
-- text: there were no dead bacteria in the control group ... A stronger antibacterial effect was observed in the H-Cu group than in the L-Cu group
   verification:
     method: local_full_text
     source_sha256: e33ccf3fa94113e2f86a023db121f8c2b4e2216bd0926ce35651f51ecf2e4ec6
