@@ -180,7 +180,7 @@ properties:
     property_type: FLEXURAL_STRENGTH
     test_method: Biaxial flexural strength, Weibull analysis
     conditions: In vitro; experimental 70/30 ZTA against alumina and two 3Y-TZP zirconias, before and after aging
-    description: The ZTA composite's characteristic strength fell between the two zirconias, above alumina. Measured values for an 80/20 ZTA (464 MPa) are on Zirconia toughened alumina ceramic.
+    description: The ZTA composite's characteristic strength was intermediate, together with that of the Zpex zirconia, below the 3YSB-E zirconia and above alumina; the study does not rank ZTA against Zpex. Measured values for an 80/20 ZTA (464 MPa) are on Zirconia toughened alumina ceramic.
     evidence:
       - reference: PMID:32561117
         reference_title: "Aging resistant ZTA composite for dental applications: Microstructural, optical and mechanical characterization."
@@ -279,4 +279,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: re-searched ChEBI for yttrium oxide and recorded the searches; no term found."
+  - timestamp: '2026-12-19T18:08:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: reworded the strength ranking to match its quote (ZTA intermediate with Zpex, not ranked above it)."
 updated_date: '2026-12-19'
