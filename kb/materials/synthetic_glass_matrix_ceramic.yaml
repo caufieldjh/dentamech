@@ -178,7 +178,7 @@ properties:
   - name: Flexural strength across subtypes
     property_type: FLEXURAL_STRENGTH
     unit: MPa
-    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa after crystallization (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none.
+    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
