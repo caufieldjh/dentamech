@@ -198,7 +198,7 @@ properties:
   - name: Flexural strength across subtypes
     property_type: FLEXURAL_STRENGTH
     unit: MPa
-    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none.
+    description: As given by one narrative review, without test conditions. Fluorapatite-based glass ceramics are the weakest (90-110 MPa), leucite-based about 160 MPa, zirconia-reinforced lithium silicate 370 MPa, and lithium disilicate about 407 MPa (the review says lithium silicate ceramics here, in its passage on lithium disilicate), the highest among silicate ceramics. No range is given as a value because the review states none. One in vitro study measured lithium disilicate (IPS e.max CAD) directly, and it had the highest biaxial flexural strength of three CAD/CAM glass ceramics, up to 365.38 MPa after polishing and glazing, above zirconia-reinforced lithium silicate and leucite-reinforced ceramic.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
@@ -224,6 +224,24 @@ properties:
         evidence_source: OTHER
         snippet: "Zirconia-reinforced lithium silicate (ZLS) ceramics, while offering enhanced strength due to zirconia inclusion (370 MPa)"
         explanation: "Zirconia-reinforced lithium silicate."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Group PG3 showed a significantly higher FS (365.38 ± 52.52 MPa) than Group P3 (268.15 ± 48.34)."
+        explanation: "Measured strength of lithium disilicate (Group 3, IPS e.max CAD) after polishing and glazing."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "IPS e.max CAD showed the highest FS, which was significantly greater than that of both Celtra Duo and IPS Empress CAD."
+        explanation: "Lithium disilicate strongest of the three subtypes tested."
+      - reference: PMID:33940666
+        reference_title: "Biaxial flexural strength of various CAD-CAM glass-ceramic materials."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "zirconia-reinforced lithium silicate (Celtra Duo, Group 1), leucite-reinforced glass-ceramic (IPS Empress CAD, Group 2), and lithium disilicate ceramic (IPS e.max CAD, Group 3)"
+        explanation: "Identifies Group 3 as lithium disilicate."
   - name: Environmental sensitivity of strength
     property_type: OTHER
     description: Crystal size, number and distribution set the mechanical behavior, and humidity, cyclic loading, thermal shock and pH affect it.
@@ -400,4 +418,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: removed the broad synonym synthetic ceramic."
+  - timestamp: '2026-12-19T18:02:29+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: added a measured lithium disilicate biaxial flexural strength from PMID:33940666 alongside the review's 407 MPa statement, which says lithium silicate."
 updated_date: '2026-12-19'
