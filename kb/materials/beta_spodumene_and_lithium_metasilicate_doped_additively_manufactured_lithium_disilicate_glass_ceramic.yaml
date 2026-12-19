@@ -1,6 +1,6 @@
 id: dentamech:bbc0aa41-4312-43b1-a940-d9c7d9e565fc
 name: Beta-spodumene and lithium metasilicate doped additively manufactured lithium disilicate glass ceramic
-description: An experimental lithium disilicate glass-ceramic for restorations, shaped by digital light processing from a slurry of parent glass powder with beta-spodumene and lithium metasilicate powders, then debound and sintered without pressure. In the one study curated, the formulation with 5 wt% beta-spodumene and 10 wt% lithium metasilicate reached the highest biaxial flexural strength (about 332.5 MPa) and a fracture toughness of about 2.3 MPa m1/2, with relative density above 98% and printed premolar crowns all within a 120 micrometre deviation tolerance. Adding amorphous silica as well, intended to convert the lithium metasilicate to lithium disilicate, increased porosity and lowered strength.
+description: An experimental lithium disilicate glass-ceramic for restorations, shaped by digital light processing from a slurry of parent glass powder with beta-spodumene and lithium metasilicate powders, then debound and sintered without pressure. In the one study curated, the formulation with 5 wt% beta-spodumene and 10 wt% lithium metasilicate reached the highest biaxial flexural strength (about 332.5 MPa) and a fracture toughness of about 2.3 MPa m1/2, with relative density above 98%, and in three printed premolar crowns 100% of the scanned surface fell within a plus or minus 120 micrometre deviation tolerance of the design. Adding amorphous silica as well, intended to convert the lithium metasilicate to lithium disilicate, increased porosity and lowered strength.
 description_evidence:
   - reference: DOI:10.1016/j.dental.2026.07.006
     reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
@@ -31,7 +31,13 @@ description_evidence:
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: Using a 120 μm threshold, 5β-10LM achieved 100% within-tolerance
-    explanation: 'Results 3.5: crown accuracy.'
+    explanation: 'Results 3.5: crown accuracy. Fig. 8d reports this as the proportion of each crown surface within tolerance (see the dimensional accuracy property).'
+  - reference: DOI:10.1016/j.dental.2026.07.006
+    reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Printed green bodies were cleaned and subjected to a two-stage thermal treatment. In the first stage, multi-step debinding
+    explanation: 'Methods 2.2: debinding before sintering.'
   - reference: DOI:10.1016/j.dental.2026.07.006
     reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
     supports: SUPPORT
@@ -324,6 +330,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Using a 120 μm threshold, 5β-10LM achieved 100% within-tolerance
         explanation: 'Results 3.5: the value.'
+      - reference: DOI:10.1016/j.dental.2026.07.006
+        reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: '(d) proportion within tolerance of ... L: labial surface; P: palatal surface; M: mesial surface; D: distal surface; O: occlusal surface; I: inner crown surface.'
+        explanation: 'Fig. 8 caption: the within-tolerance value is a proportion of the crown surface, given per surface (labial, palatal, mesial, distal, occlusal, inner), at plus or minus 120 micrometres.'
       - reference: DOI:10.1016/j.dental.2026.07.006
         reference_title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
         supports: SUPPORT
@@ -639,3 +651,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Wrote description, parents, synonyms, setting mechanisms, composition (parent glass, beta-spodumene, lithium metasilicate, lithium disilicate phase), six properties (biaxial flexural strength, fracture toughness, Vickers hardness, elastic modulus, relative density, printed-crown accuracy), a proposed clinical use and notes from DOI:10.1016/j.dental.2026.07.006, quoted from the local full text; set status PROPOSED.
+  - timestamp: '2026-12-19T00:13:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the description now reads the 100% within-tolerance result as the share of the scanned crown surface within plus or minus 120 micrometres, as the property does, with the Fig. 8 caption quoted for it; debinding is now quoted from Methods 2.2."

@@ -2,6 +2,12 @@ reference_id: DOI:10.1016/j.dental.2026.07.006
 title: Enhanced mechanical performance of additively manufactured lithium disilicate glass-ceramics through β-spodumene/lithium metasilicate co-addition for dental applications
 source_char_count: 49219
 excerpts:
+- text: '(d) proportion within tolerance of ... L: labial surface; P: palatal surface; M: mesial surface; D: distal surface; O: occlusal surface; I: inner crown surface.'
+  verification:
+    method: local_full_text
+    source_sha256: ba4fc3b6b91492d3230a8210ff6e0c967f8815d71ab4d8e84c20f0e6b267394d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: According to ISO 6872, the strength of this ternary system meets the requirements for Class 3 dental ceramics, qualifying it for single crowns and three-unit anterior/premolar prostheses under both adhesive and non-adhesive conditions
   verification:
     method: local_full_text
@@ -81,6 +87,12 @@ excerpts:
     validator_version: 0.10.0
     verified_at: '2026-12-18'
 - text: Precursor slurries with varying ratios of β-spodumene, LM, and A-SiO2 were shaped using digital light processing and subsequently sintered without applied pressure.
+  verification:
+    method: local_full_text
+    source_sha256: ba4fc3b6b91492d3230a8210ff6e0c967f8815d71ab4d8e84c20f0e6b267394d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
+- text: Printed green bodies were cleaned and subjected to a two-stage thermal treatment. In the first stage, multi-step debinding
   verification:
     method: local_full_text
     source_sha256: ba4fc3b6b91492d3230a8210ff6e0c967f8815d71ab4d8e84c20f0e6b267394d
