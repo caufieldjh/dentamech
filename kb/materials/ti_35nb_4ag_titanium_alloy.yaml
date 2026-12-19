@@ -491,7 +491,7 @@ properties:
         explanation: 'Methods 2.5: time points as the methods give them; see description.'
   - name: Antibacterial activity against Gram-positive bacteria
     property_type: ANTIBACTERIAL_ACTIVITY
-    test_method: Colony counts per mm2 (n = 20 per strain) and resazurin reduction (ten samples per condition)
+    test_method: Colony counts per mm2 (n = 20 per strain) and resazurin reduction
     conditions: In vitro; Streptococcus gordonii, Staphylococcus aureus and Enterococcus faecalis on discs, against cp-Ti grade 4
     description: For all three strains, colony counts and metabolic activity were lower on the alloy than on commercially pure titanium. The abstract calls the differences significant; the discussion calls the colony-count reduction a trend. No values are recorded; they are shown only in figures.
     evidence:
@@ -985,3 +985,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Review of #129: Changed the two abstract quotes in properties (surface free energy) giving 58 against 41 and 29 against 16 mJ/m2 from SUPPORT to PARTIAL, since they contradict the recorded results values; also the same abstract sentence under the contact angle, whose 62 degrees does not round from 61.2. Explanations say why; the discrepancy stays in notes.'
+  - timestamp: '2026-12-19T00:10:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Dropped ten samples per condition for the resazurin assay from the antibacterial test_method; no quote supports it since the snippet was trimmed.'
