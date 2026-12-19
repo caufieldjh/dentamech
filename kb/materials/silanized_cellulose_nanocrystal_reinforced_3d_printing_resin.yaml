@@ -1,6 +1,6 @@
 id: dentamech:a5821e40-a297-4cd5-b49a-f3b757e54083
 name: Silanized cellulose nanocrystal-reinforced 3D-printing resin
-description: An experimental urethane acrylate resin for digital light processing (DLP) 3D printing of dental restorations, reinforced with a small amount of cellulose nanocrystals grafted with a methacrylate silane. Silanization made the nanocrystals disperse instead of clumping. In the one study curated, 0.5 wt% of them gave the most accurate printed crowns and bridges and the highest degree of conversion, hardness and tensile strength, with a smoother surface and no cytotoxicity, while flexural strength stayed about that of the unfilled resin.
+description: An experimental urethane acrylate resin for digital light processing (DLP) 3D printing of dental restorations, reinforced with a small amount of cellulose nanocrystals grafted with a methacrylate silane. Silanization made the nanocrystals disperse instead of clumping. In the one study curated, 0.5 wt% of them gave the most accurate printed crowns and bridges and the highest degree of conversion, hardness and tensile strength, with a smoother surface, while flexural strength stayed about that of the unfilled resin.
 description_evidence:
   - reference: DOI:10.1016/j.dental.2026.06.011
     reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
@@ -406,16 +406,17 @@ properties:
         explanation: Threshold cited from other work.
   - name: Cytotoxicity
     property_type: BIOCOMPATIBILITY
-    value: viability above 110% at the higher loadings
+    value: viability above 110% for the loadings above 0.1 wt% as a group
     test_method: Extract test, human gingival fibroblasts, WST-8, 24 h
     conditions: In vitro
+    description: The paper gives viability for the control and 0.1 wt% and then only for "higher filler loadings" together; 0.5, 1 and 2 wt% were tested, so the figure covers this 0.5 wt% formulation only as one of that group. Its own value is shown only in a figure and is not recorded.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.06.011
         reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: IN_VITRO
         snippet: At higher filler loadings, viability rates exceeded 110% for both CNC and Si-CNC groups.
-        explanation: Result.
+        explanation: 'Results 3.6: a figure for the loadings above 0.1 wt% together, not for 0.5 wt% alone.'
       - reference: DOI:10.1016/j.dental.2026.06.011
         reference_title: Enhancing printing accuracy and mechanical properties of DLP dental resin via silanized cellulose nanocrystals
         supports: SUPPORT
@@ -764,3 +765,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from DOI:10.1016/j.dental.2026.06.011 to properties[0].
+  - timestamp: '2026-12-19T00:11:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Removed no cytotoxicity from the description, since the paper gives no viability figure for 0.5 wt% alone; the cytotoxicity property value now says the over-110% figure is for the loadings above 0.1 wt% as a group, a description explains, and its quote is PARTIAL.'
