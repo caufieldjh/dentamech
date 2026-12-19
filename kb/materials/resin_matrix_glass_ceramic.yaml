@@ -286,7 +286,7 @@ regulatory_status:
     regulation_title: Tooth shade resin material
     identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
     source_url: https://www.ecfr.gov/current/title-21/section-872.3690
-    notes: No cleared product shown to belong to this class was found, so no class, product code or pathway is asserted. 21 CFR 872.3690 is recorded as the likely device type, because the sibling resin matrix zirconia silica ceramic and resin nano ceramic records rest on blocks cleared there under product code EBF, and Pac-Dent, the maker of Rodin Sculpture 1.0, holds K210412 for Pac-Dent Ceramic Nanohybrid Resin under the same code. K210412 is not attached to Rodin Sculpture 1.0, because neither openFDA nor the clearance letter names Rodin Sculpture or a lithium disilicate filler. openFDA 510(k) searches (2026-12-19) by device name ("rodin", "sculpture") found no Rodin Sculpture clearance; a search by applicant Pac-Dent found K210412. Other Rodin-branded products are cleared to Belport Company (RODIN Titan 3D Resin, K240688, EBI, 21 CFR 872.3760; RODIN Cement, K251775, EMA, 21 CFR 872.3275) and are not this material. The Tethon 3D lithium disilicate-filled resin is not cleared as a restorative material, by the account of the paper that tested it.
+    notes: No cleared product shown to belong to this class was found, so no class, product code or pathway is asserted. 21 CFR 872.3690 is recorded as the likely device type, because the sibling resin matrix zirconia silica ceramic and resin nano ceramic records rest on blocks cleared there under product code EBF, and Pac-Dent, the maker of Rodin Sculpture 1.0, holds K210412 for Pac-Dent Ceramic Nanohybrid Resin under the same code. K210412 is not attached to Rodin Sculpture 1.0, because neither openFDA nor the clearance letter names Rodin Sculpture or a lithium disilicate filler. openFDA 510(k) searches (2026-12-19) by device name ("rodin", "sculpture") found no Rodin Sculpture clearance; a search by applicant Pac-Dent found K210412. The Tethon 3D lithium disilicate-filled resin is not cleared as a restorative material, by the account of the paper that tested it.
     evidence:
       - reference: CFR:872.3690
         reference_title: 21 CFR 872.3690 Tooth shade resin material
@@ -363,4 +363,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Curated from the stub to PROPOSED: description with quoted evidence (the OHD definition, Rodin Sculpture 1.0, an experimental leucite-filled printed resin), additive manufacturing and light curing, seven composition rows, one clinical use, five properties (bond strength, roughness after sandblasting and after hydrofluoric acid etching, biaxial flexural strength, Weibull modulus), FDA status UNKNOWN with 21 CFR 872.3690 as the likely device type, one product, and three discussions.'
+  - timestamp: '2026-12-19T19:13:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review notes on PR #131: removed two Rodin-branded 510(k) numbers from the regulatory notes; they had no cited source and are not this material."
 updated_date: '2026-12-19'
