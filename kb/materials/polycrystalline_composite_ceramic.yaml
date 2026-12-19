@@ -203,7 +203,7 @@ regulatory_status:
       - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
         use_context: INDIRECT_RESTORATION
     source_url: https://www.ecfr.gov/current/title-21/section-872.6660
-    notes: No regulation names zirconia-alumina composites. This is the material-level device type for dental ceramics (docs/regulatory.md), under which zirconia blanks clear. Paragraph (b) assigns Class II with no 510(k) exemption. No cleared ZTA or ATZ restorative product was looked up, and ATZ implants and abutments would fall under implant device types (docs/regulatory.md lists 872.3640, endosseous dental implant) rather than this one; no ATZ implant or abutment product was checked. CLEARED here describes the device type, as on the parent record.
+    notes: No regulation names zirconia-alumina composites. This is the material-level device type for dental ceramics (docs/regulatory.md), under which zirconia blanks clear. Paragraph (b) assigns Class II with no 510(k) exemption. An openFDA 510(k) search by device name on 2026-12-19 ("alumina toughened zirconia", "zirconia toughened alumina", ATZ, ZTA) found no dental ZTA or ATZ clearance; its one hit, K041940, is a BIOLOX delta femoral head for hip replacement (product code LZO), not a dental device. ATZ implants and abutments would fall under implant device types (docs/regulatory.md lists 872.3640, endosseous dental implant) rather than this one; no ATZ implant or abutment product was checked. CLEARED here describes the device type, as on the parent record.
     evidence:
       - reference: CFR:872.6660
         reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -238,7 +238,7 @@ discussions:
   - discussion_id: gaps-polycrystalline-composite-ceramic
     kind: KNOWLEDGE_GAP
     status: OPEN
-    prompt: 'Not sourced yet: clinical data for glass-free ZTA restorations (the clinical ZTA literature is on glass-infiltrated In-Ceram Zirconia, a glass-matrix ceramic, and is not used here), cleared ZTA or ATZ products and their 510(k)s, the device type of ATZ implants and abutments, adverse effects, and mappings to MeSH or NCIt. Composites of other crystalline phases, if any, were not searched.'
+    prompt: 'Not sourced yet: clinical data for glass-free ZTA restorations (the clinical ZTA literature is on glass-infiltrated In-Ceram Zirconia, a glass-matrix ceramic, and is not used here), cleared dental ZTA or ATZ products (an openFDA device-name search on 2026-12-19 found none; a search by applicant or under 872.3640 was not done), the device type of ATZ implants and abutments, adverse effects, and mappings to MeSH or NCIt. Composites of other crystalline phases, if any, were not searched.'
 notes: 'Reported at the level of the class, per DOMAIN.md. Detail belongs to Zirconia toughened alumina ceramic (OHD:0001041) and Alumina toughened zirconia ceramic (OHD:0001046). OHD cites DOI:10.3390/ma16247541 for this definition; its quotes here are ones already signed for sibling records. DOI:10.3390/ma18102235 (PMC12113582) and DOI:10.3390/ma16247541 (PMC10744432) are open access (CC BY 4.0) and DOI:10.1186/s40729-026-00697-z is quoted through signed excerpts. The experimental ZTA studies (PMID:32561117, PMID:38598918) describe glass-free sintered composites.'
 creation_date: '2026-09-04'
 status: PROPOSED
@@ -267,4 +267,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: added the quoted paragraph (a) of 21 CFR 872.6660 as evidence for the identification."
+  - timestamp: '2026-12-19T17:41:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: recorded an openFDA 510(k) device-name search for ZTA and ATZ that found no dental clearance; the regulatory status stays at the device-type level, as on the parent record."
 updated_date: '2026-12-19'
