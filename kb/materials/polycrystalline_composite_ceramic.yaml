@@ -33,9 +33,6 @@ category: CERAMIC
 setting_mechanisms:
   - SINTERING
   - MILLING
-synonyms:
-  - zirconia-alumina composite
-  - ZTA/ATZ composite
 composition:
   - name: Aluminium oxide
     role: CRYSTALLINE_PHASE
