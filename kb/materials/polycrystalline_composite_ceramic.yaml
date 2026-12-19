@@ -90,7 +90,7 @@ composition:
         explanation: "Zirconia as the main phase of one ATZ."
   - name: Yttrium oxide
     role: STABILIZER
-    description: Stabilizer of the zirconia phase; 4% in one ATZ product, and one ATZ for abutments is co-doped with yttria and niobium. No ChEBI term for yttrium oxide was found (see Polycrystalline ceramic).
+    description: Stabilizer of the zirconia phase; 4% in one ATZ product, and one ATZ for abutments is co-doped with yttria and niobium. No ChEBI term for yttrium oxide was found: `just search-term CHEBI` for "l~yttrium oxide", "l~yttria" and "l~diyttrium", and an OLS4 ChEBI search for "yttrium oxide" and "Y2O3", all returned nothing on 2026-12-19.
     evidence:
       - reference: DOI:10.1186/s40729-026-00697-z
         reference_title: "In vitro analysis of a glass solder matrix on ATZ-ceramic-samples using human dental pulp cells and L929 mouse fibroblasts"
@@ -273,4 +273,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: recorded an openFDA 510(k) device-name search for ZTA and ATZ that found no dental clearance; the regulatory status stays at the device-type level, as on the parent record."
+  - timestamp: '2026-12-19T17:49:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: re-searched ChEBI for yttrium oxide and recorded the searches; no term found."
 updated_date: '2026-12-19'
