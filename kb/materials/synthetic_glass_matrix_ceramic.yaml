@@ -77,7 +77,7 @@ composition:
         explanation: "Potassium oxide gives leucite."
   - name: Lithium oxide
     role: OTHER
-    description: Lithium oxide added to the aluminosilicate glass forms lithium disilicate crystals and acts as a flux, lowering the melting point. No ChEBI term for lithium oxide was found: `just search-term CHEBI` for "lithium oxide", "l~lithium oxide" and "l~dilithium", and an OLS4 ChEBI search for "lithium oxide" and "Li2O", all returned nothing on 2026-12-19, while the same OLS4 search finds silicon dioxide (CHEBI:30563).
+    description: Lithium oxide added to the aluminosilicate glass forms lithium disilicate crystals and acts as a flux, lowering the melting point. No ChEBI term for lithium oxide was found; `just search-term CHEBI` for "lithium oxide", "l~lithium oxide" and "l~dilithium", and an OLS4 ChEBI search for "lithium oxide" and "Li2O", all returned nothing on 2026-12-19, while the same OLS4 search finds silicon dioxide (CHEBI:30563).
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
