@@ -1051,13 +1051,13 @@ DOI:10.3390/ma16247541	2026-12-19	ACCEPT	Definition source OHD cites; already-si
 DOI:10.1186/s40729-026-00697-z	2026-12-19	ACCEPT	Already-signed quotes reused for one ATZ composition and interest in ATZ implants.	polycrystalline_composite_ceramic	history/records/polycrystalline_composite_ceramic/2026-12-19T163138Z-claude-code-43c885.yaml
 DOI:10.1016/j.dental.2020.05.011	2026-12-19	ACCEPT	Experimental glass-free ZTA; aging stability, opacity and strength ranking against zirconias.	polycrystalline_composite_ceramic	history/records/polycrystalline_composite_ceramic/2026-12-19T163138Z-claude-code-43c885.yaml
 DOI:10.1016/j.jmbbm.2024.106533	2026-12-19	ACCEPT	Experimental ZTA CAD/CAM blocks; phases and proposed framework use.	polycrystalline_composite_ceramic	history/records/polycrystalline_composite_ceramic/2026-12-19T163138Z-claude-code-43c885.yaml
-DOI:10.1016/j.cden.2024.11.001	2026-12-19	REJECT	Overview abstract has no class-level statement to quote; full text not open access.		
-DOI:10.1002/jbm.b.35334	2026-12-19	REJECT	Glass-ceramic review abstract is general; full text not open access, and the open review covered the same ground.		
-DOI:10.1016/j.jdent.2024.105053	2026-12-19	REJECT	Abstract is about ceramics generally; nothing specific to the three classes.		
-DOI:10.1016/j.matchemphys.2024.129703	2026-12-19	REJECT	Experimental zirconia-reinforced fluorosilicate glass-ceramic; a new material, not class-level evidence for these records.		
-DOI:10.1016/j.dental.2019.02.027	2026-12-19	REJECT	Lithium silicate pressing study; belongs to the lithia-based child record, not the class.		
-DOI:10.1016/j.dental.2022.08.009	2026-12-19	REJECT	Antibacterial additive to a leucite porcelain; a modification study, not class-level evidence.		
-DOI:10.3390/molecules29133212	2026-12-19	REJECT	Glass-ceramics from waste glass, not a dental material.		
-DOI:10.1590/1807-3107bor-2017.vol31.0058	2026-12-19	REJECT	Ceramics review abstract organized by new products, not by the three classes; no open full text found through PMC.		
-DOI:10.1111/jerd.13016	2026-12-19	REJECT	Indirect restorative systems review; abstract names the classes only in passing and the full text is not open access.		
-DOI:10.3889/oamjms.2018.378	2026-12-19	REJECT	Ceramics review under CC BY-NC; the CC BY review chosen covers the same classes.		
+DOI:10.1016/j.cden.2024.11.001	2026-12-19	REJECT	Overview abstract has no class-level statement to quote; full text not open access.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1002/jbm.b.35334	2026-12-19	REJECT	Glass-ceramic review abstract is general; full text not open access, and the open review covered the same ground.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1016/j.jdent.2024.105053	2026-12-19	REJECT	Abstract is about ceramics generally; nothing specific to the three classes.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1016/j.matchemphys.2024.129703	2026-12-19	REJECT	Experimental zirconia-reinforced fluorosilicate glass-ceramic; a new material, not class-level evidence for these records.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1016/j.dental.2019.02.027	2026-12-19	REJECT	Lithium silicate pressing study; belongs to the lithia-based child record, not the class.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1016/j.dental.2022.08.009	2026-12-19	REJECT	Antibacterial additive to a leucite porcelain; a modification study, not class-level evidence.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.3390/molecules29133212	2026-12-19	REJECT	Glass-ceramics from waste glass, not a dental material.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1590/1807-3107bor-2017.vol31.0058	2026-12-19	REJECT	Ceramics review abstract organized by new products, not by the three classes; no open full text found through PMC.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.1111/jerd.13016	2026-12-19	REJECT	Indirect restorative systems review; abstract names the classes only in passing and the full text is not open access.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
+DOI:10.3889/oamjms.2018.378	2026-12-19	REJECT	Ceramics review under CC BY-NC; the CC BY review chosen covers the same classes.		history/other/paper-triage/2026-12-19T164559Z-claude-code-691ac4.yaml
