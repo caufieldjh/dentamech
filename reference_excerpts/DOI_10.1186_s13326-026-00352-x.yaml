@@ -1,0 +1,46 @@
+reference_id: DOI:10.1186/s13326-026-00352-x
+title: Representing dental restoration materials in the oral health and disease ontology
+source_char_count: 61790
+excerpts:
+- text: A resin matrix ceramic dental restoration material that contains either lithium disilicate or leucite-reinforced glass ceramic filler, typically to improve esthetics, strength, and wear resistance.
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Another type of material is composite material which are compounds composed of at least two different material types.
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: 'Generally, materials are classified according to their molecular structure and chemistry into 3 categories: metal, ceramic and polymer.'
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: In the OHD, material is defined by its structural and compositional characteristics, not by its use in dental procedures.
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: 'It places dental restoration material directly under OBI: processed material'
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: 'OHD Def. of dental restoration material: A processed material that bears a dental restoration material role'
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: We include materials such as metal dental restoration material, ceramic dental restoration material, polymers like hydroxy methyl methacrylate restoration material ... resin-based composite dental restoration material and different types of cement materials.
+  verification:
+    method: local_full_text
+    source_sha256: 657ae3a4463319ace8845bf9ac004dfc4dfdde0283b34f150a86f393539fcde0
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'

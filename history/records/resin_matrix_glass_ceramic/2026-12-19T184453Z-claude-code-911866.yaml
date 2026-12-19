@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_matrix_glass_ceramic
+  path: kb/materials/resin_matrix_glass_ceramic.yaml
+session:
+  id: 2026-12-19T184453Z-claude-code-911866
+  timestamp: '2026-12-19T18:44:53Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated the resin matrix glass ceramic stub; DRAFT to PROPOSED.
+  details: 'Sources: DOI:10.1186/s13326-026-00352-x (OHD paper, CC BY-NC-ND full text from PMC13088783;
+    definition only), DOI:10.3390/polym16131838 (Rodin Sculpture 1.0 bond strength and roughness), DOI:10.3390/polym18212748
+    (HF etching of an unsintered Tethon 3D lithium disilicate-filled resin, PARTIAL) and DOI:10.1055/s-0045-1813750
+    (3D-printed 35 wt% leucite BisGMA/TEGDMA composite), all CC BY full text from PMC except the OHD paper;
+    quotes signed. Added description evidence, additive manufacturing and light curing, six composition
+    rows, one clinical use, five properties, FDA status UNKNOWN with 21 CFR 872.3690 as the likely device
+    type (openFDA showed no Rodin Sculpture 510(k)), one product, and three discussions: the parent/child
+    definition mismatch and the unsupported purpose clause, the clinical and regulatory gap, and placement
+    of the porous lithium disilicate-filled composite. Rodin Sculpture 2.0 (zirconia and lithium disilicate)
+    and VITA Enamic left out on purpose; see notes. ChEBI has no lithium disilicate, leucite or TPO term
+    (searched).'

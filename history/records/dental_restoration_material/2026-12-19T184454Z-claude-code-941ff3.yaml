@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: dental_restoration_material
+  path: kb/materials/dental_restoration_material.yaml
+session:
+  id: 2026-12-19T184454Z-claude-code-941ff3
+  timestamp: '2026-12-19T18:44:54Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated the OHD root, dental restoration material, at the level of the class; DRAFT to PROPOSED.
+  details: 'Source: DOI:10.1186/s13326-026-00352-x (OHD paper, CC BY-NC-ND full text from PMC13088783;
+    quotes signed). Added six description quotes (definition, placement under OBI processed material,
+    classification by structure and composition into metal, ceramic, polymer, composite and cements),
+    the synonym restoration material (OHD IAO:0000118), broadMatch mappings to MESH:D003764 Dental Materials
+    (scope note from MESH:M0005898) and NCIT:C42634 Dental Material, and a CURATION_TODO for an NCIt Restorative
+    Material mapping. Composition, uses, properties and regulatory status are left to child records: no
+    class-wide value or device type exists.'

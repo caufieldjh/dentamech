@@ -1,0 +1,58 @@
+reference_id: DOI:10.1055/s-0045-1813750
+title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
+source_char_count: 20020
+excerpts:
+- text: BisGMA (50 wt%) was heated to 60°C in a glass beaker to reduce its viscosity for easy decanting. TEGDMA (50 wt%) was mixed manually with Lucirin TPO (2 wt%)
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: BisGMA, TEGDMA, and diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide (Lucirin TPO), obtained from Sigma-Aldrich Co, Dorset, UK
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: In contrast, the CG's lower BFS was linked to porosity and filler particle settling during printing.
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The X-ray powder diffraction analysis revealed diffraction peaks aligning with the ICDD reference codes 00–038–1423, indicating the presence of tetragonal potassium aluminum silicate (leucite, KAlSi2O6)
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: The mean BFS of the URG (228.83 MPa) was significantly higher than that of the CG (91.62 MPa).
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: 'This mixture was divided into two equal parts: one served as the unfilled resin group (URG), while the other part was combined with (35 wt%) of silanated fine-size leucite glass-ceramic particles'
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: This study demonstrated that the URG exhibited significantly higher BFS compared with the CG, although both materials performed within acceptable limits for dental applications.
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Weibull analysis revealed a higher Weibull modulus for URG (10.26) compared with CG (5.48), indicating more consistent mechanical performance.
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: the effective filler percentage was likely lower than the intended 35 wt% due to leucite particle settling
+  verification:
+    method: local_full_text
+    source_sha256: e5ac6b6de550074691313ae1847f87d02c02d80054badc4f5b851ea68e6764cd
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
