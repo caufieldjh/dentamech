@@ -327,7 +327,7 @@ properties:
     unit: degree
     test_method: Sessile drop, contact angle goniometer, apparent contact angles, ten tests per surface
     conditions: In vitro; mechanically polished grade 4 discs (Sa 0.23 ± 0.02 µm), 37°C and 100% relative humidity; control in a study of an experimental Ti-35Nb-4Ag alloy
-    description: 'The control of a study of an experimental titanium-niobium-silver alloy, which gave a significantly lower 46.1° under the same protocol. The abstract rounds the value to 62°. OTHER: PropertyTypeEnum has no value for wettability.'
+    description: 'The control of a study of an experimental titanium-niobium-silver alloy, which gave a significantly lower 46.1° under the same protocol. The abstract gives 62°, which does not match 61.2 by rounding. OTHER: PropertyTypeEnum has no value for wettability.'
     evidence:
       - reference: DOI:10.1016/j.dental.2026.07.023
         reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
@@ -373,10 +373,10 @@ properties:
         explanation: 'Table 1, Sa column: cp-Ti grade 4 then the experimental alloy.'
       - reference: DOI:10.1016/j.dental.2026.07.023
         reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: IN_VITRO
         snippet: the Ti-35Nb-4Ag alloy had a lower contact angle (46°) than titanium (62°), and the surface energy was higher for the alloy (58 mJ/m²) than for titanium (41 mJ/m²).
-        explanation: 'Abstract: rounded contact angle, and total surface energies that differ from the results.'
+        explanation: 'Abstract: belongs here for the contact angle only, and only approximately: 62° does not round from the recorded 61.2 ± 0.6. The surface energies in the same sentence (41 mJ/m2 for titanium) contradict the results value of 47.65 and are not evidence for this property.'
   - name: Surface free energy, polished (grade 4)
     property_type: OTHER
     value: 47.65 ± 0.80 total; polar 13.70 ± 0.46; dispersive 33.96 ± 0.75
@@ -429,10 +429,10 @@ properties:
         explanation: 'Methods 2.1: surface preparation.'
       - reference: DOI:10.1016/j.dental.2026.07.023
         reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: IN_VITRO
         snippet: The increase in the polar component of the alloy (29 mJ/m2) compared to pure titanium (16 mJ/m2) was noteworthy.
-        explanation: 'Abstract: polar components that differ from the results.'
+        explanation: 'Abstract: supports a lower polar component for titanium than for the alloy, but its 16 mJ/m2 contradicts the recorded results value of 13.70 ± 0.46.'
 clinical_uses:
   - name: Endosseous dental implants
     use_context: IMPLANT
@@ -934,4 +934,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Trimmed quotes from DOI:10.1016/j.dental.2026.07.023 to stay within the 10% fair-use cap for signed excerpts: shortened the control, contact angle, apparent-angle, polar component and probe-liquid snippets in properties[7] and properties[8].'
+  - timestamp: '2026-12-19T00:09:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Changed the abstract quotes giving 41 total and 16 polar mJ/m2 for titanium from SUPPORT to PARTIAL, since they contradict the recorded results values; the one under the contact angle stays there for the contact angle only, also PARTIAL (62 degrees against 61.2), and the description no longer calls 62 a rounding.'
 updated_date: '2026-12-18'
