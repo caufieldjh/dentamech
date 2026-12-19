@@ -347,6 +347,13 @@ discussions:
     rationale: One preclinical study.
     posed_by: claude-code
     posed_date: '2026-12-18'
+  - discussion_id: classification-remineralizing-chitosan-film-for-dentin-bonding
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'restorative_class is set to COMPOSITE, tentatively, because a RESTORATIVE experimental record must have one. None of the four values fits as RestorativeClassEnum defines them: the film is trimethyl chitosan carrying calcium phosphate nanoparticles and a peptide, applied to dentin as a pretreatment under a universal adhesive, not a resin-based composite of a polymer matrix with filler; COMPOSITE names the restoration it sits under, not the film. purpose RESTORATIVE is itself arguable, as the film does not replace tooth structure. Does the classification need a value for bonding agents and bonding pretreatments? For the project''s dental materials expert, as in #50 and #56.'
+    rationale: 'Review of #129: the value was chosen only to satisfy the experimental-record rule, and the notes call it a stand-in (issue #56).'
+    posed_by: claude-code
+    posed_date: '2026-12-18'
 notes: 'One study, DOI:10.1016/j.dental.2026.07.003. In scope as a bonding agent: the film is applied as a step of the adhesive bonding procedure and becomes part of the adhesive layer. Category is ADHESIVE. Purpose is RESTORATIVE because the film stays in the bonded interface of a resin composite restoration (AUXILIARY is for materials that do not become part of the restoration); restorative_class COMPOSITE names that restoration, since none of the four classes names a bonding pretreatment (issue #56). Parent is dental restoration material (OHD:0000000), the curator''s choice, as for Universal adhesive. LIGHT_CURED because the film is cured with the adhesive it blends into. No regulatory status: experimental. The untreated Single Bond Universal control is also recorded on Universal adhesive. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
 creation_date: '2026-12-18'
 updated_date: '2026-12-18'
@@ -609,3 +616,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: three rat-study evidence items moved from IN_VITRO to OTHER per #63, and an explanation that called IN_VITRO the closest source corrected."
+  - timestamp: '2026-12-19T00:11:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: added an OPEN_QUESTION saying restorative_class COMPOSITE was chosen only because it is required, that no RestorativeClassEnum value fits a dentin bonding pretreatment, and that a value for bonding agents or pretreatments is needed."

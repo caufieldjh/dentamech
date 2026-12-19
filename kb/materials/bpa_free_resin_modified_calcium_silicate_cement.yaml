@@ -389,6 +389,13 @@ discussions:
     kind: OPEN_QUESTION
     status: OPEN
     prompt: 'This record holds two experimental formulations from one study, FUDMA-based and UDMA-based, under the paper''s own grain, BPA-free. If more BPA-free formulations are curated, the FUDMA-based cement may deserve its own record. Whether a single in vitro and ex vivo study is enough for an experimental record is question 3 for the project''s dental materials expert on #50.'
+  - discussion_id: classification-bpa-free-resin-modified-calcium-silicate-cement
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'purpose is set to PREVENTIVE, tentatively, because an experimental record must have one. None of the three values fits as MaterialPurposeEnum defines them: the cement is a pulp-capping agent placed over or near the pulp, which is pulp therapy rather than preventing disease (the PREVENTIVE examples are sealants and fluoride varnishes); it stays in the tooth, so it is not AUXILIARY; and it does not replace tooth structure, so it is not RESTORATIVE. Does MaterialPurposeEnum need a value for endodontic and pulp-therapy materials? For the project''s dental materials expert, as in #50 and #56. Settle with the other pulp-capping and root canal records.'
+    rationale: 'Review of #129: the value was chosen only to satisfy the experimental-record rule, and the notes call it the curator''s reading.'
+    posed_by: claude-code
+    posed_date: '2026-12-18'
 notes: 'Both formulations are from DOI:10.1016/j.dental.2026.08.002, made at a fixed resin-to-filler ratio. The abstract gives the ratio as 3:5:2 (resin matrix, tricalcium silicate, zirconia); Table 1 gives 29.7:49:21 plus 0.3 photoinitiator, which the record follows. The BisGMA-based formulation of the same study is a comparator, not part of this material, and its values are given only beside the BPA-free ones. The authors did not test mechanical properties and did not confirm BPA-free status by elution analysis. Purpose is PREVENTIVE because the material is meant to protect the pulp rather than replace tooth structure; this is the curator''s reading, as MaterialPurposeEnum has no value for pulp therapy. No OHD term is proposed at this grain; the class term is proposed on the parent, Resin-modified calcium silicate cement, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
 creation_date: '2026-12-18'
 updated_date: '2026-12-18'
@@ -651,3 +658,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: degree of conversion description and the BisGMA comparator quote's explanation now say which group each significance statement compares against (commercial cements in Results 3.1, BPA-free formulations in the abstract and Discussion)."
+  - timestamp: '2026-12-19T00:11:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: added an OPEN_QUESTION saying PREVENTIVE was chosen only because purpose is required, that no MaterialPurposeEnum value fits a pulp-capping cement, and that an endodontic or pulp-therapy value is needed."

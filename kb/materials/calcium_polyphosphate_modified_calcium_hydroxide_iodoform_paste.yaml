@@ -244,6 +244,13 @@ discussions:
     kind: OPEN_QUESTION
     status: OPEN
     prompt: 'This record rests on one in vitro and animal study of one formulation. Whether that is enough evidence for an experimental record is question 3 for the project''s dental materials expert on #50.'
+  - discussion_id: classification-calcium-polyphosphate-modified-calcium-hydroxide-iodoform-paste
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: 'purpose is set to PREVENTIVE, tentatively, because an experimental record must have one. None of the three values fits as MaterialPurposeEnum defines them: the paste fills the root canal of a primary tooth after pulpectomy, which is endodontic treatment rather than preventing disease (the PREVENTIVE examples are sealants and fluoride varnishes); it stays in the tooth, so it is not AUXILIARY; and it does not replace tooth structure, so it is not RESTORATIVE. Does MaterialPurposeEnum need a value for endodontic and pulp-therapy materials? For the project''s dental materials expert, as in #50 and #56. Settle with the other root canal and pulp-capping records.'
+    rationale: 'Review of #129: the value was chosen only to satisfy the experimental-record rule, and the notes call it the curator''s reading.'
+    posed_by: claude-code
+    posed_date: '2026-12-18'
 notes: 'One formulation from one study, DOI:10.1016/j.dental.2026.06.016, compared with Vitapex and an unmodified calcium hydroxide-iodoform paste made the same way. The paper is inconsistent in places that are not quoted: the Alizarin Red absorbance is 562 nm in the methods and 540 nm in a figure caption, and the number of rats differs between the methods and the figure caption. The lower volume loss than Vitapex in teeth was not significant (p = 0.241). Purpose is PREVENTIVE because the paste fills and disinfects the root canal to prevent reinfection rather than replace tooth structure; this is the curator''s reading, as MaterialPurposeEnum has no value for root canal filling. Category is OTHER: the material is a paste, not a setting cement. Animal results (rat subcutaneous implantation) are recorded under evidence_source OTHER, with explanations beginning Animal study (#63), as EvidenceSourceEnum has no value for animal studies. No OHD term is proposed at this grain; the class term is proposed on the parent, Calcium hydroxide-iodoform root canal filling paste, the curator''s choice. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
 creation_date: '2026-12-18'
 updated_date: '2026-12-18'
@@ -410,3 +417,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: two rat subcutaneous implantation evidence items moved from IN_VITRO to OTHER per #63; notes corrected to match."
+  - timestamp: '2026-12-19T00:11:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: added an OPEN_QUESTION saying PREVENTIVE was chosen only because purpose is required, that no MaterialPurposeEnum value fits a root canal filling paste, and that an endodontic or pulp-therapy value is needed."
