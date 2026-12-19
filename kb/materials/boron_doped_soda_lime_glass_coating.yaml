@@ -348,7 +348,7 @@ properties:
         explanation: 'Results 3: SEM.'
   - name: Fatigue lifetime of implant-supported crown and coated hybrid abutment assemblies
     property_type: OTHER
-    value: 'Weibull modulus 1.05 (0.60-1.87) coated vs 0.57 (0.32-1.01) uncoated; mean fracture loads of the coated group 177-226 N across profiles'
+    value: 'Weibull modulus 1.05 (0.60-1.87) coated vs 0.57 (0.32-1.01) uncoated; fracture load values of the coated group 177-226 N'
     test_method: Step-stress accelerated life testing, 30° off-axis load at the incisal edge, 2 Hz, stress ratio 0.1, in distilled water at 37 °C; mild, moderate and aggressive profiles, 5 specimens each; survival computed for 2,000,000 cycles at 80 N
     conditions: In vitro; 5Y-PSZ maxillary central incisor crowns cemented onto coated 5Y-PSZ abutments cemented on titanium bases over implants; silver-free coating only.
     description: 'OTHER: PropertyTypeEnum has no fatigue type. No significant difference from uncoated controls (overlapping 95% confidence bounds at the early failure range), though the controls had a longer characteristic lifetime. All specimens failed; in both groups failure was mostly bending with or without fracture of the titanium base. The silver variant was not fatigue tested because it showed no antimicrobial effect.'
@@ -357,20 +357,20 @@ properties:
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 0.57 ... (0.32-1.01)
-        explanation: 'Table 2: Weibull modulus (lower-upper bounds), control.'
+        snippet: Weibull modulus (β) (lower-upper bounds) ... Control ... 0.57 ... (0.32-1.01)
+        explanation: 'Table 2: the column label, then the uncoated control group''s row; 0.57 is its Weibull modulus and 0.32-1.01 its lower-upper bounds, one value for all three fatigue profiles.'
       - reference: DOI:10.1016/j.dental.2026.06.009
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: 1.05 ... (0.60 - 1.87)
-        explanation: 'Table 2: Weibull modulus (lower-upper bounds), silver-free coating.'
+        snippet: Weibull modulus (β) (lower-upper bounds) ... BSL ... 1.05 ... (0.60 - 1.87)
+        explanation: 'Table 2: the column label, then the BSL (silver-free coating) group''s row; 1.05 is its Weibull modulus and 0.60-1.87 its lower-upper bounds, one value for all three fatigue profiles.'
       - reference: DOI:10.1016/j.dental.2026.06.009
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The fracture load values observed for the BSL group (177–226 N) fall within the range of functional masticatory forces
-        explanation: 'Discussion: fracture loads of the coated group.'
+        explanation: 'Discussion: the range of fracture load values the paper gives for the coated (BSL) group.'
       - reference: DOI:10.1016/j.dental.2026.06.009
         reference_title: Fatigue lifetime and microbial inhibition at the implant–abutment interface of 5Y-PSZ zirconia abutments coated with experimental glass
         supports: SUPPORT
@@ -773,3 +773,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from DOI:10.1016/j.dental.2026.06.009 to properties[1].
+  - timestamp: '2026-12-19T00:09:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: Weibull modulus snippets now quote Table 2's column label and group row, with explicit explanations; the fracture-load value no longer says 'mean' or 'across profiles', which the quote does not support."
