@@ -218,13 +218,13 @@ properties:
         evidence_source: IN_VITRO
         snippet: fabricated from one heat-polymerized resin (HT) and two 3D-printed resins
         explanation: 'Abstract, methods: the materials the finding covers.'
-  - name: Martens hardness after simulated gastric acid, by fabrication technique
+  - name: Martens hardness in a simulated gastric acid ageing study, by fabrication technique
     property_type: HARDNESS
     value: 24 (heat-polymerised); 11 (milled)
-    unit: '% decrease in Martens hardness after simulated long-term exposure'
+    unit: '% decrease in Martens hardness, as the discussion reports it'
     test_method: Martens (instrumented) indentation with a Vickers indenter, ISO 14577-1:2015, loaded at 5 N/s to 10 N, held 30 s
     conditions: 'In vitro: three commercial resins, heat-polymerised (Lucitone 199), CAD/CAM milled (G-CAM, PMMA doped with graphene) and 3D-printed (Denturetec, BisEMA, urethane methacrylate, TEGDMA and pyrogenic silica), stored in simulated gastric acid (pH 1.2) or artificial saliva (pH 5.5) for 24 and 96 h; n = 5 per group.'
-    description: The milled resin was hardest and the printed resin softest, whatever the solvent or time. Gastric acid lowered hardness more than saliva for the heat-polymerised resin at 96 h and the milled resin at 24 and 96 h; the printed resin did not differ between solvents. The authors equate 24 and 96 h with about 2.5 and 10 years of exposure, an approximation, and read continuous immersion as a worst case.
+    description: The milled resin was hardest and the printed resin softest, whatever the solvent or time. Gastric acid lowered hardness more than saliva for the heat-polymerised resin at 96 h and the milled resin at 24 and 96 h; the printed resin did not differ between solvents. The authors equate 24 and 96 h with about 2.5 and 10 years of exposure, an approximation, and read continuous immersion as a worst case. The 24% and 11% decreases are as the discussion gives them, for the heat-polymerised resin "after simulated long-term exposure" and for the milled resin as resistance "to acid-induced degradation"; the paper does not state which solvent, baseline or time point they are computed from, and its tables give no per-group values to check them against.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.06.020
         reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
@@ -291,13 +291,13 @@ properties:
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The degradation observed in heat-polymerised PMMA after simulated long-term exposure (24% decrease in HM)
-        explanation: 'Discussion: the value for the heat-polymerised resin.'
+        explanation: 'Discussion: the value for the heat-polymerised resin; solvent, baseline and time point are not stated.'
       - reference: DOI:10.1016/j.dental.2026.06.020
         reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: milled PMMA demonstrated greater resistance to acid-induced degradation (11% decrease in HM)
-        explanation: 'Discussion: the value for the milled resin.'
+        explanation: 'Discussion: the value for the milled resin; baseline and time point are not stated.'
       - reference: DOI:10.1016/j.dental.2026.06.020
         reference_title: Effects of simulated gastric acid ageing on Martens hardness of denture base resins fabricated using different techniques
         supports: SUPPORT
@@ -887,6 +887,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from DOI:10.1016/j.dental.2026.06.020 to properties[11].
+  - timestamp: '2026-12-19T00:10:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: 'Review of #129: Reworded the Martens hardness property from DOI:10.1016/j.dental.2026.06.020 to what the quotes say: renamed it, changed the unit, and noted in the description and explanations that the paper does not tie the 24% and 11% decreases to a solvent, baseline or time point.'
 updated_date: '2026-12-18'
 evidence:
   - reference: ISO.20795:1_2013_2
