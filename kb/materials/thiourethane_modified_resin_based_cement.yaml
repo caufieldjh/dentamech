@@ -166,11 +166,11 @@ composition:
 properties:
   - name: Degree of conversion under ceramic
     property_type: DEGREE_OF_CONVERSION
-    value: 5-12 higher with thiourethane than without
-    unit: '% conversion'
+    value: 5-12% increase with thiourethane over the same cement without it
+    unit: '%'
     test_method: Real-time near-IR spectroscopy during photoactivation (320–500 nm, 1580 mW/cm², 300 s)
     conditions: In vitro, specimens 7 mm in diameter and 0.8 mm thick cured through 0, 0.5 or 1.5 mm of IPS Empress 2 lithium disilicate glass-ceramic, n = 3.
-    description: Thiourethane raised conversion with every photoinitiator and ceramic thickness, without reducing light transmission; the one exception was camphorquinone under 1.5 mm ceramic at 40 s. Conversion fell as ceramic thickness rose. Ivocerin gave the highest conversion at 40 s and camphorquinone the highest final conversion at 300 s.
+    description: Thiourethane raised conversion by 5-12% with every photoinitiator and ceramic thickness, without reducing light transmission; the one exception was camphorquinone under 1.5 mm ceramic at 40 s. The source does not say whether the 5-12% is an absolute gain in percentage points of conversion or an increase relative to the unmodified cement. Conversion fell as ceramic thickness rose. Ivocerin gave the highest conversion at 40 s and camphorquinone the highest final conversion at 300 s.
     evidence:
       - reference: DOI:10.1016/j.dental.2026.06.017
         reference_title: Initiator-dependent effects of thiourethane on resin cement curing under light attenuation conditions
@@ -254,6 +254,9 @@ discussions:
     kind: OPEN_QUESTION
     status: OPEN
     prompt: 'This record rests on one in vitro study of six formulations, which its authors read as mechanistic evidence rather than clinical guidance. Whether that is enough evidence for an experimental record is question 3 for the project''s dental materials expert on #50.'
+    rationale: One in vitro study, read by its own authors as mechanistic rather than clinical evidence, may be too thin to support an experimental record, and the project has not set a threshold.
+    posed_by: claude-code
+    posed_date: '2026-12-18'
 notes: 'Formulations from DOI:10.1016/j.dental.2026.06.017: the thiourethane-modified matrix with each of three photoinitiator systems. The same matrix without thiourethane is the study''s comparator, not this material. Degree of conversion values by group are in a table the converted text scrambles, so the record gives the 5-12% gain from the conclusion rather than group values. Purpose is RESTORATIVE and class COMPOSITE because a filled resin luting cement holds a restoration in place, as DOMAIN.md allows for a resin cement. Parent is Resin-based cement, the curator''s choice, not an OHD is_a link. No OHD term is proposed at this grain. Quotes are from the local full text, with the math markup of the quoted paragraphs normalised to the PDF.'
 creation_date: '2026-12-18'
 updated_date: '2026-12-18'
@@ -420,3 +423,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Wrote the experimental record by hand from DOI:10.1016/j.dental.2026.06.017: description, composition, degree of conversion and polymerization rate under ceramic, proposed luting use, an evidence-threshold question and notes. Parent is Resin-based cement. Set status PROPOSED.'
+  - timestamp: '2026-12-19T00:12:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the evidence-threshold OPEN_QUESTION gains rationale, posed_by and posed_date; the degree-of-conversion value, unit and description now say the gain is a 5-12% increase whose basis (absolute points or relative) the source does not state."
