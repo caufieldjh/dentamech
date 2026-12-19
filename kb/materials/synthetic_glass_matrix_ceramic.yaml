@@ -158,7 +158,7 @@ clinical_uses:
         evidence_source: OTHER
         snippet: "the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs."
         explanation: "Leucite-reinforced (LRG) and lithium disilicate (LDS) recommended for veneers."
-  - name: Single crowns and short-span bridges
+  - name: Single crowns
     use_context: INDIRECT_RESTORATION
     procedure:
       preferred_term: ceramic crown
@@ -170,7 +170,7 @@ clinical_uses:
       term:
         id: UBERON:0003675
         label: tooth crown
-    description: Leucite-reinforced ceramics are limited to anterior crowns, inlays and onlays; lithium disilicate covers anterior and posterior crowns and short-span bridges.
+    description: Leucite-reinforced ceramics are limited to anterior crowns, inlays and onlays; lithium disilicate covers anterior and posterior crowns.
     evidence:
       - reference: DOI:10.3390/ma18102235
         reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
@@ -183,7 +183,22 @@ clinical_uses:
         supports: SUPPORT
         evidence_source: OTHER
         snippet: "Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics."
-        explanation: "Lithium disilicate subtype: posterior crowns and short bridges."
+        explanation: "Lithium disilicate subtype: posterior crowns."
+  - name: Short-span fixed dental prostheses (lithium disilicate)
+    use_context: PROSTHODONTIC
+    procedure:
+      preferred_term: fixed partial denture
+      term:
+        id: OHD:0000313
+        label: fixed partial denture restoration procedure
+    description: Of the synthetic glass ceramics, lithium disilicate extends to short-span bridges.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics."
+        explanation: "Lithium disilicate subtype: short-span bridges."
   - name: Veneering and glazing of frameworks
     use_context: PROSTHODONTIC
     description: Fluorapatite glass ceramic veneers and glazes lithium disilicate frameworks.
@@ -430,4 +445,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Follow-up to review of PR #130: removed a trailing space."
+  - timestamp: '2026-12-19T18:08:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Follow-up to review of PR #130: split short-span bridges into their own clinical use, binding OHD:0000313 (fixed partial denture restoration procedure)."
 updated_date: '2026-12-19'
