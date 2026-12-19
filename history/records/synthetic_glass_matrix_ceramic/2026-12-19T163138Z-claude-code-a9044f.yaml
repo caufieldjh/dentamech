@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: synthetic_glass_matrix_ceramic
+  path: kb/materials/synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-19T163138Z-claude-code-a9044f
+  timestamp: '2026-12-19T16:31:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated the synthetic glass matrix ceramic stub at the level of the subgroup; DRAFT to PROPOSED.
+  details: 'Sources: DOI:10.3390/ma18102235 (CC BY full text, quotes signed), PMID:38220160, PMID:41489982
+    and PMID:39523553 (abstracts). Added description evidence, composition (aluminosilicate glass, potassium
+    oxide, lithium oxide, crystalline phase), clinical uses, properties, clinical performance by subtype,
+    the FDA device type, standards and a KNOWLEDGE_GAP. Sodium oxide, named in OHD''s definition, is not
+    sourced. Zirconia-reinforced lithium silicate is left to the open question on the lithia-based record.'

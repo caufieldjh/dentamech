@@ -1,14 +1,318 @@
 id: OHD:0001032
 name: Glass matrix ceramic
-description: A ceramic dental restoration material that contains crystallized ceramic portions which are uniformally distributed within a glass phase.
+description: A ceramic dental restoration material that contains a glass phase, which separates it from the glass-free polycrystalline ceramics and from the resin-matrix ceramics. The class has three subgroups, feldspathic, synthetic and glass-infiltrated, and its crystalline phases (leucite, lithium disilicate, fluorapatite) set strength against translucency. Glass-matrix ceramics are used mainly for esthetic single-tooth restorations and veneering, and they are etched with hydrofluoric acid and silanized before adhesive cementation.
+description_evidence:
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "an all-ceramic material is classified according to whether a glass-matrix phase is present (glass-matrix ceramics) or absent (polycrystalline ceramics) or whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)"
+    explanation: "The class is defined by the presence of a glass phase, against polycrystalline and resin-matrix ceramics."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "glass matrix ceramics must include non-metallic inorganic ceramic materials that contain a glass phase in their composition"
+    explanation: "Defining feature: a glass phase in the composition."
+  - reference: DOI:10.3390/ma18102235
+    reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "These ceramics are divided into three subgroups: glass-infiltrated, synthetic, and feldspathic ceramics"
+    explanation: "The three subgroups."
 record_term:
   id: OHD:0001032
   label: glass matrix ceramic dental restoration material
 category: CERAMIC
+synonyms:
+  - glass-matrix ceramic
+  - glass-matrix ceramics
+  - glass-based ceramic
+setting_mechanisms:
+  - SINTERING
+  - HEAT_PRESSING
+  - MILLING
+composition:
+  - name: Silicate glass phase
+    role: MATRIX
+    chemical:
+      preferred_term: silica
+      term:
+        id: CHEBI:30563
+        label: silicon dioxide
+    description: The glass matrix, mostly silica with varying amounts of alumina. Natural feldspars or synthetic aluminosilicate glasses are used to make it. More glass gives more translucency and less resistance to crack growth.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The materials used in the manufacturing of glass-based systems primarily consist of silicon dioxide, referred to as silica or quartz, together with different quantities of alumina (aluminium oxide, Al2O3)"
+        explanation: "Silica, with alumina, makes up the glass."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Feldspars are modified in various ways to produce glasses used in clinical dentistry. Synthetic aluminosilicate glasses are also manufactured for dental ceramics"
+        explanation: "Natural feldspars or synthetic aluminosilicate glasses."
+  - name: Crystalline phase
+    role: CRYSTALLINE_PHASE
+    description: Crystals grown in or added to the glass. The three main crystal types are leucite, lithium disilicate and fluorapatite; each is described in its own synthetic glass matrix ceramic record. Feldspathic ceramics may hold leucite, and glass-infiltrated ceramics are a porous crystalline core of alumina, spinel or zirconia-alumina infiltrated with glass. No single ChEBI term covers the crystalline phase of the class.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The three basic crystal types nowadays are leucite, lithium disilicate, and fluorapatite."
+        explanation: "The main crystalline phases."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The difference is that various quantities of multiple crystals have either grown in the glass matrix or been inserted into it."
+        explanation: "Crystals are grown in, or added to, the glass."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "These dental ceramics are ceramic glass composites with two interpenetrating phases, with aesthetic and strength properties determined by porous core chemical composition"
+        explanation: "The glass-infiltrated subgroup: a porous core with an interpenetrating glass."
+clinical_uses:
+  - name: Laminate veneers
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: porcelain laminate veneer
+      term:
+        id: OHD:0000046
+        label: porcelain laminate veneer restoration procedure
+    description: Feldspathic, leucite-reinforced and lithium disilicate glass-matrix ceramics are recommended for laminate veneers.
+    evidence:
+      - reference: PMID:38220160
+        reference_title: "Clinical performance of laminate veneers: A review of the literature."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "the use of silica-based ceramic feldspathic porcelain, LRG, and LDS is recommended for LVs."
+        explanation: "Glass-matrix subtypes recommended for laminate veneers."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Feldspathic and leucite-reinforced ceramics excel in anterior aesthetics for veneers, inlays, and onlays due to their translucency, though they exhibit lower strength."
+        explanation: "Veneers, inlays and onlays for the weaker, more translucent subtypes."
+  - name: Inlays and onlays
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic inlay
+      term:
+        id: OHD:0000094
+        label: ceramic inlay restoration procedure
+    description: Single-tooth inlays and onlays. OHD:0000095 (ceramic onlay restoration procedure) covers onlays.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
+        explanation: "Inlays, onlays and crowns, single-tooth only in the posterior arch."
+  - name: Single crowns
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: ceramic crown
+      term:
+        id: OHD:0000155
+        label: ceramic crown restoration procedure
+    anatomical_site:
+      preferred_term: tooth crown
+      term:
+        id: UBERON:0003675
+        label: tooth crown
+    description: Anterior crowns, and in the posterior arch single crowns only. Lithium disilicate extends the class to posterior crowns and short-span bridges; see Lithia based synthetic glass matrix ceramic.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Due to the significant stresses generated in the posterior dental arch areas, glass ceramics are utilised exclusively for single-tooth restorations (inlays, onlays, and crowns)."
+        explanation: "Crowns among the single-tooth restorations."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Lithium disilicate offers a significant step up in strength, broadening its applicability to anterior and posterior crowns and short-span bridges while maintaining good aesthetics."
+        explanation: "The lithium disilicate subtype widens the indications."
+  - name: Veneering of oxide-ceramic frameworks
+    use_context: PROSTHODONTIC
+    description: Glass ceramics are pressed onto or layered over zirconia frameworks of long-span bridges to give them the look of natural teeth.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Glass ceramics are then either pressed to or built up on top of these oxide ceramic substructures to mimic the aesthetic and tribological properties of the natural dentine."
+        explanation: "Veneering of oxide-ceramic substructures."
+properties:
+  - name: Glass-to-crystal ratio, translucency against strength
+    property_type: TRANSLUCENCY
+    description: The type and amount of crystalline phase set the mechanical and optical properties. More glass raises translucency and lowers resistance to crack propagation; more crystal does the reverse.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The mechanical and aesthetic properties of dental ceramics are mostly determined by the type and proportion of crystalline phase present. Increased glassy phases optimise ceramic translucency; yet they simultaneously compromise structural integrity by reducing crack propagation resistance."
+        explanation: "The trade-off the glass phase sets."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Glasses or ceramics are reinforced by incorporating a dispersed crystalline phase, which inhibits the propagation of cracks within the material."
+        explanation: "Dispersed crystals stop crack growth."
+  - name: Strength range for anterior restorations
+    property_type: OTHER
+    value: 200-400
+    unit: MPa
+    description: The review gives a strength range for the esthetic glass ceramics chosen for anterior teeth, without naming the test. Subtype flexural strengths are on the child records (for example about 407 MPa for lithium disilicate and 90-110 MPa for fluorapatite-based glass ceramics, from the same review).
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "To reconstruct anterior teeth, aesthetically pleasing glass ceramics with strength values ranging from 200 to 400 MPa are frequently selected"
+        explanation: "The strength range; the test method is not stated."
+  - name: Etchability and adhesive bonding
+    property_type: BOND_STRENGTH
+    description: The glass phase can be etched with hydrofluoric acid, which allows adhesive bonding. Glass-ceramic restorations are etched, then silanized, before a bonding agent and resin cement. The crystalline polycrystalline and glass-infiltrated (interpenetrating phase) ceramics cannot be etched this way.
+    evidence:
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "All glass ceramic restorations will require hydrofluoric acid demineralisation prior to the application of a silane-based primer, bonding agent, and resin cement"
+        explanation: "The bonding protocol for glass ceramics."
+      - reference: DOI:10.3390/ma18102235
+        reference_title: "Clinician’s Guide to Material Selection for All-Ceramics in Modern Digital Dentistry"
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Etchable glass-based systems (including glass-based systems and glass-based systems with a crystalline phase) facilitate bonding, thereby enhancing the long-term success of prosthetic treatment. Materials with a crystalline structure, such as interpenetrating phase ceramics and polycrystalline solids, cannot be etched"
+        explanation: "Glass-based systems are etchable; interpenetrating phase and polycrystalline ceramics are not."
+      - reference: PMID:38220160
+        reference_title: "Clinical performance of laminate veneers: A review of the literature."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "hydrofluoric acid etching followed by silane priming of the surface of ceramic LVs is necessary for improved clinical outcomes."
+        explanation: "Etching and silane priming for clinical success of ceramic veneers."
+clinical_performance:
+  - name: Tooth-supported single crowns, five-year survival by glass-matrix subtype
+    measure_type: SURVIVAL_RATE
+    value: 90.4-98.5
+    unit: '%'
+    follow_up_years: 5
+    population: Systematic review and meta-analysis of 64 clinical studies of tooth-supported single crowns (3,509 metal-ceramic and 8,051 all-ceramic), mean follow-up of at least 3 years
+    comparator: Monolithic lithium disilicate crowns; metal-ceramic crowns (97.1%)
+    description: Five-year survival was 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 95.7% for veneered leucite or lithium-disilicate reinforced glass-ceramic, 94.3% for glass-infiltrated alumina and 90.4% for feldspathic/silica-based ceramic. All but monolithic lithium disilicate were significantly lower than monolithic lithium disilicate. The pooled value is a range across subtypes, not one estimate.
+    evidence:
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, ... 97.1% for metal-ceramic, ... 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, ... 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+        explanation: "Five-year survival of each glass-matrix subtype, and metal-ceramic as comparator."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Survival rates of feldspathic/silica-based ceramic (P<0.0001), glass-infiltrated alumina (P=0.019), densely sintered alumina (P=0.002), and veneered leucite/lithium-disilicate reinforced glass-ceramic (P=0.021) were significantly lower than monolithic lithium-disilicate SCs."
+        explanation: "Subtypes significantly below monolithic lithium disilicate."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs."
+        explanation: "Population."
+  - name: Laminate veneers, pooled survival by glass-matrix subtype
+    measure_type: SURVIVAL_RATE
+    value: 93.70-96.81
+    unit: '%'
+    follow_up_years: 10.4
+    population: Systematic review and meta-analysis of 29 clinical studies of anterior and premolar ceramic laminate veneers, follow-up of at least 1 year
+    comparator: Between subtypes; no difference was found
+    description: Pooled survival was 96.13% for feldspathic, 93.70% for leucite-reinforced and 96.81% for lithium disilicate veneers. Technical complications were much more common for feldspathic (41.48%) and leucite-reinforced (29.87%) than for lithium disilicate veneers (6.1%).
+    evidence:
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials."
+        explanation: "Survival by subtype, no difference."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Complication rates (technical/esthetic/biological) were as follows: Feldspathic: 41.48%/19.64%/6.51%; LRGC: 29.87%/17.89%/4.4%; LDS: 6.1%/1.9%/0.45% at 10.4 years."
+        explanation: "Complication rates by subtype."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Twenty-nine studies were included."
+        explanation: "Population."
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: No regulation names glass-matrix ceramics. This is the material-level device type for dental ceramics (docs/regulatory.md); its identification names kaolin, felspar and quartz and a glass-like finish. Paragraph (b) assigns Class II with no 510(k) exemption. A cleared glass-ceramic product under EIH is on the child record Leucite based synthetic glass matrix ceramic (IPS Empress, K913372). The CFR text and product code were read from the cache on 2026-12-19.
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+        explanation: Identification paragraph, quoted in full.
+      - reference: CFR:872.6660
+        reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (b) Classification. Class II.
+        explanation: Classification paragraph, quoted in full; it contains no exemption sentence.
+      - reference: FDA_PRODUCT_CODE:EIH
+        reference_title: Powder, Porcelain
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1'
+        explanation: Device name, class and regulation of product code EIH. Submission type 1 is 510(k).
+standards:
+  - identifier: ISO 6872
+    title: Dentistry - Ceramic materials
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45644
+  - identifier: ISO 18675
+    title: Dentistry - Machinable ceramic blanks
+    organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45030
 parents:
   - OHD:0000135
+discussions:
+  - discussion_id: ohd-term-glass-infiltrated-ceramic
+    kind: CURATION_TODO
+    status: OPEN
+    prompt: 'The classification behind this term (Gracis et al., PMID:25965634, as summarized in DOI:10.3390/ma18102235) divides glass-matrix ceramics into feldspathic, synthetic and glass-infiltrated subgroups. OHD has terms for the first two (OHD:0001051, OHD:0001052) but none for glass-infiltrated ceramics (In-Ceram Alumina, Spinell and Zirconia); `l~infiltrat` and `l~glass` found none, searched 2026-12-19. DOI:10.3390/ma16247541 reports that slip-cast glass-infiltrated ceramics have been withdrawn from the market, but clinical survival data exist for them (PMID:41489982). Decide whether a record is wanted and, if so, propose the term to OHD as a child of this one. Note also that OHD''s definition (crystals uniformly distributed within a glass phase) fits glass-infiltrated ceramics poorly, since their crystalline core is continuous.'
+  - discussion_id: gaps-glass-matrix-ceramic
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    prompt: 'Not sourced yet at the level of the class: adverse effects (antagonist enamel wear, fracture and chipping as complications), a measured flexural strength or fracture toughness with a named test, and mappings to MeSH or NCIt. Most quotes come from one narrative review (DOI:10.3390/ma18102235); the clinical figures come from two systematic reviews that report by subtype.'
+notes: 'Reported at the level of the class, per DOMAIN.md. Subtype detail belongs to Feldspathic glass matrix ceramic (OHD:0001051) and Synthetic glass matrix ceramic (OHD:0001052) and its leucite, lithia and fluorapatite children. OHD cites DOI:10.3390/ma16247541 as the definition source, but that review covers polycrystalline ceramics and is not quoted here. DOI:10.3390/ma18102235 is open access (CC BY 4.0); its quotes are checked against the full text from PMC (PMC12113582) and signed in reference_excerpts/. The setting mechanisms (sintering of powders, heat pressing, milling of blocks) are named in the same review and on the child records. Products are listed on the child records, not here.'
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -16,4 +320,10 @@ curation_history:
     model: claude-opus-5-5
     action: CREATE
     description: Converted from dentamech at cddf481, entry Glass_Matrix_Ceramic.
-updated_date: '2026-11-07'
+  - timestamp: '2026-12-19T16:27:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: Curated the stub at the level of the class. Added description evidence, synonyms, setting mechanisms, composition (glass phase, crystalline phase), clinical uses (veneers, inlays and onlays, crowns, veneering of frameworks), properties (glass-to-crystal trade-off, strength range, etching and bonding), clinical performance from two systematic reviews, the FDA device type, standards, a CURATION_TODO for glass-infiltrated ceramics and a KNOWLEDGE_GAP. Quotes from DOI:10.3390/ma18102235 are signed. Status DRAFT to PROPOSED.
+updated_date: '2026-12-19'
