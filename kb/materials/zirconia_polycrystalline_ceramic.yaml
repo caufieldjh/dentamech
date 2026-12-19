@@ -350,8 +350,14 @@ adverse_effects:
         reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
         supports: SUPPORT
         evidence_source: IN_SILICO
+        snippet: "Multiple patient appointments with remote dental technology laboratory ... with the inclusion of patient travel and laboratory transportation (Fig. 3). This 'digital multiple appts' scenario creates 13.1 kgCO2e total impact (460 g zirconia disc) and 10.8 kgCO2e (LS2 block) (Table 3). ... Table 3 Global Warming Potential (GWP) for Digital workflow with multiple appointments and Conventional workflow for three transport cases."
+        explanation: "Results 4.2 and the Table 3 caption: Table 3's digital columns are the laboratory workflow with several patient appointments, and its totals include patient travel and laboratory transport."
+      - reference: DOI:10.1016/j.dental.2026.05.021
+        reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
+        supports: SUPPORT
+        evidence_source: IN_SILICO
         snippet: Local transport ... 10.89 ... 10.90 ... 10.87 ... 10.79 ... 13.18 ... 13.19 ... 12.39 ... 12.41 ... 9.27
-        explanation: 'Table 3, local transport row, kgCO2e per crown: lithium disilicate block MT, LF; zirconia block MT, LF; 460 g disc MT, LF; 300 g disc MT, LF; conventional LF.'
+        explanation: "Table 3, the 'Local transport' row (the local one of the table's three laboratory transport cases), kgCO2e per crown. The values carry no labels of their own; they are read in the order of the column and waste-treatment headers quoted above: lithium disilicate block MT, LF; zirconia block MT, LF; 460 g disc MT, LF; 300 g disc MT, LF; conventional LF."
       - reference: DOI:10.1016/j.dental.2026.05.021
         reference_title: 'Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment'
         supports: SUPPORT
@@ -705,4 +711,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Hand-wrote adverse_effects[0] (fracture origins in clinically failed zirconia-based prostheses) from DOI:10.1016/j.dental.2026.07.008 and adverse_effects[1] (environmental impact of milled zirconia crowns, life cycle assessment) from DOI:10.1016/j.dental.2026.05.021; extended notes. Evidence was added item by item with add-evidence.
+  - timestamp: '2026-12-19T00:11:21+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #129: the life cycle assessment entry now quotes Results 4.2 and the Table 3 caption for the scenario behind Table 3 (laboratory digital workflow with several appointments, patient travel and laboratory transport included), and the local-transport row's explanation says its bare values are read by the quoted column order."
 updated_date: '2026-12-18'

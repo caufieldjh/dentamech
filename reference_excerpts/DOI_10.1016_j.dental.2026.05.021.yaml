@@ -38,6 +38,12 @@ excerpts:
     source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
     validator_version: 0.10.0
     verified_at: '2026-12-18'
+- text: Multiple patient appointments with remote dental technology laboratory ... with the inclusion of patient travel and laboratory transportation (Fig. 3). This 'digital multiple appts' scenario creates 13.1 kgCO2e total impact (460 g zirconia disc) and 10.8 kgCO2e (LS2 block) (Table 3). ... Table 3 Global Warming Potential (GWP) for Digital workflow with multiple appointments and Conventional workflow for three transport cases.
+  verification:
+    method: local_full_text
+    source_sha256: 0b41fb48ee182d13d24ec4a4eba6a8777d47f7f4b21e30849002a056ceaae89d
+    validator_version: 0.10.0
+    verified_at: '2026-12-18'
 - text: 'Objectives: The aim of this study is to undertake an environmental life cycle analysis to compare in detail the conventional and digital workflows for the fabrication of a ceramic dental crown (zirconia and lithium disilicate).'
   verification:
     method: local_full_text
