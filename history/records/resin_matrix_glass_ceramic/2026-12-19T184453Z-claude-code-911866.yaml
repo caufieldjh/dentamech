@@ -19,10 +19,9 @@ events:
     definition only), DOI:10.3390/polym16131838 (Rodin Sculpture 1.0 bond strength and roughness), DOI:10.3390/polym18212748
     (HF etching of an unsintered Tethon 3D lithium disilicate-filled resin, PARTIAL) and DOI:10.1055/s-0045-1813750
     (3D-printed 35 wt% leucite BisGMA/TEGDMA composite), all CC BY full text from PMC except the OHD paper;
-    quotes signed. Added description evidence, additive manufacturing and light curing, six composition
+    quotes signed. Added description evidence, additive manufacturing and light curing, seven composition
     rows, one clinical use, five properties, FDA status UNKNOWN with 21 CFR 872.3690 as the likely device
-    type (openFDA showed no Rodin Sculpture 510(k)), one product, and three discussions: the parent/child
+    type (openFDA showed no Rodin Sculpture 510(k); Pac-Dent''s K210412, Pac-Dent Ceramic Nanohybrid Resin, EBF, is recorded as PARTIAL evidence and a lead, not attached to the product), one product, and three discussions: the parent/child
     definition mismatch and the unsupported purpose clause, the clinical and regulatory gap, and placement
     of the porous lithium disilicate-filled composite. Rodin Sculpture 2.0 (zirconia and lithium disilicate)
-    and VITA Enamic left out on purpose; see notes. ChEBI has no lithium disilicate, leucite or TPO term
-    (searched).'
+    and VITA Enamic left out on purpose; see notes. ChEBI searches found no lithium disilicate or leucite term; TPO is unbound (full-name search timed out).'

@@ -74,6 +74,18 @@ composition:
         evidence_source: IN_VITRO
         snippet: the effective filler percentage was likely lower than the intended 35 wt% due to leucite particle settling
         explanation: The authors' reading of their fractography; the effective fraction was not measured.
+  - name: Methyl methacrylate resin (Rodin Sculpture 1.0)
+    role: MATRIX
+    chemical:
+      preferred_term: methyl methacrylate resin
+    description: The resin of Rodin Sculpture 1.0, as listed in the paper's materials table along with a photoinitiator, a photoinhibitor, pigment and ceramic fillers. No proportion or monomer detail is given, and the table does not say where its compositions come from. Left unbound; "methyl methacrylate resin" does not say whether it means the monomer or a polymer.
+    evidence:
+      - reference: DOI:10.3390/polym16131838
+        reference_title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Rodin Sculpture 1.0 Ceramic Nanohybrid ... Pac-Dent ... Methyl methacrylate resin, Photo initiator, Photo inhibitor, Pigment, Ceramic fillers
+        explanation: The row for Rodin Sculpture 1.0 in Table 1 (materials used); cells joined with an ellipsis.
   - name: Bis-GMA (experimental leucite composite)
     role: MATRIX
     proportion: 50 wt% of the resin
@@ -82,7 +94,7 @@ composition:
       term:
         id: CHEBI:34580
         label: Bisphenol A glycidylmethacrylate
-    description: Base monomer of the experimental leucite-filled resin. The matrix of Rodin Sculpture 1.0 is not described in the paper read.
+    description: Base monomer of the experimental leucite-filled resin.
     evidence:
       - reference: DOI:10.1055/s-0045-1813750
         reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
@@ -108,7 +120,7 @@ composition:
     proportion: 2 wt%
     chemical:
       preferred_term: diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide
-    description: Photoinitiator of the experimental leucite-filled resin. ChEBI returned no term for it (searched "trimethylbenzoyl", "phosphine oxide" and "TPO"), so it is unbound.
+    description: Photoinitiator of the experimental leucite-filled resin. Not bound to ChEBI. The search by its full name timed out twice, and searches for "trimethylbenzoyl", "trimethylbenzoyl diphenylphosphine oxide" and "TPO" returned no match.
     evidence:
       - reference: DOI:10.1055/s-0045-1813750
         reference_title: Exploratory Investigation of Biaxial Flexural Strength and Fracture Characteristics of 3D-Printed Leucite-Reinforced BisGMA/TEGDMA Composites
@@ -138,7 +150,7 @@ properties:
     property_type: BOND_STRENGTH
     unit: MPa
     test_method: Shear bond test of a resin cement (DuoLink Universal) after 24 h, with or without silane, zirconia primer and a universal bonding agent (All-Bond Universal)
-    conditions: In vitro; discs light-cured in a mold and post-cured, not printed; sandblasted with 25 µm alumina
+    conditions: In vitro; discs shaped with a light curing unit and post-cured, not cured within the printer; sandblasted with 25 µm alumina
     description: A bonding agent raised the bond strength of Rodin Sculpture 1.0 from about 23 MPa to about 35 to 38 MPa; the paper does not say which value belongs to which primer condition, so none is recorded in `value`. Silane or zirconia primer alone increased adhesive failures on this resin. The authors recommend a bonding agent and a silane primer.
     evidence:
       - reference: DOI:10.3390/polym16131838
@@ -274,7 +286,7 @@ regulatory_status:
     regulation_title: Tooth shade resin material
     identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
     source_url: https://www.ecfr.gov/current/title-21/section-872.3690
-    notes: No cleared product of this class was found, so no class, product code or pathway is asserted. 21 CFR 872.3690 is recorded as the likely device type, because the sibling resin matrix zirconia silica ceramic and resin nano ceramic records rest on blocks cleared there under product code EBF. An openFDA 510(k) search by device name ("rodin", "sculpture") and by applicant (Pac-Dent, Belport) found no Rodin Sculpture clearance; it found other Rodin products, RODIN Titan 3D Resin (K240688, EBI) and RODIN Cement (K251775, EMA), which are not this material. The Tethon 3D lithium disilicate-filled resin is not cleared as a restorative material, by the account of the paper that tested it.
+    notes: No cleared product shown to belong to this class was found, so no class, product code or pathway is asserted. 21 CFR 872.3690 is recorded as the likely device type, because the sibling resin matrix zirconia silica ceramic and resin nano ceramic records rest on blocks cleared there under product code EBF, and Pac-Dent, the maker of Rodin Sculpture 1.0, holds K210412 for Pac-Dent Ceramic Nanohybrid Resin under the same code. K210412 is not attached to Rodin Sculpture 1.0, because neither openFDA nor the clearance letter names Rodin Sculpture or a lithium disilicate filler. openFDA 510(k) searches (2026-12-19) by device name ("rodin", "sculpture") found no Rodin Sculpture clearance; a search by applicant Pac-Dent found K210412. Other Rodin-branded products are cleared to Belport Company (RODIN Titan 3D Resin, K240688, EBI, 21 CFR 872.3760; RODIN Cement, K251775, EMA, 21 CFR 872.3275) and are not this material. The Tethon 3D lithium disilicate-filled resin is not cleared as a restorative material, by the account of the paper that tested it.
     evidence:
       - reference: CFR:872.3690
         reference_title: 21 CFR 872.3690 Tooth shade resin material
@@ -288,13 +300,19 @@ regulatory_status:
         evidence_source: OTHER
         snippet: The manufacturer supplies this material for research and development use; it is not cleared as a clinical restorative material.
         explanation: The regulatory state of one lithium disilicate-filled resin, as the paper reports it.
+      - reference: FDA_PMN:K210412
+        reference_title: Pac-Dent Ceramic Nanohybrid Resin
+        supports: PARTIAL
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K210412 Device name: Pac-Dent Ceramic Nanohybrid Resin Applicant: Pac-Dent, Inc. Product code: EBF Regulation number: 872.3690 Decision date: 2021-07-26 Decision: Substantially Equivalent'
+        explanation: A Pac-Dent ceramic nanohybrid resin cleared under 21 CFR 872.3690, product code EBF. PARTIAL because the record does not name Rodin Sculpture or its filler. Read 2026-12-19 through openFDA, which serves FDA's 510(k) database.
 products:
   - name: Rodin Sculpture 1.0 Ceramic Nanohybrid
     synonyms:
       - Rodin Sculpture 1.0
       - Rodin 1.0
     manufacturer: Pac-Dent
-    description: 3D printing resin described as having 50% lithium disilicate fillers (DOI:10.3390/polym16131838). openFDA returned no 510(k) under the names Rodin or Sculpture, or under Pac-Dent or Belport as applicant. Rodin Sculpture 2.0, with zirconia and lithium disilicate fillers, is not listed here (see notes).
+    description: 3D printing resin described as having 50% lithium disilicate fillers (DOI:10.3390/polym16131838). openFDA shows no 510(k) under the name Rodin Sculpture. Pac-Dent's K210412 (Pac-Dent Ceramic Nanohybrid Resin) may be this product but is not attached; see regulatory notes. Rodin Sculpture 2.0, with zirconia and lithium disilicate fillers, is not listed here (see notes).
 parents:
   - OHD:0001047
 notes: 'Membership. OHD defines this class by a lithium disilicate or leucite-reinforced glass ceramic filler. None of the sources read calls its material a resin matrix glass ceramic; each is placed here by its filler. Rodin Sculpture 1.0 is placed here for its lithium disilicate filler and the experimental composite of DOI:10.1055/s-0045-1813750 for its leucite glass-ceramic filler. The Tethon 3D resin of DOI:10.3390/polym18212748 is a sinterable feedstock tested before sintering, so its evidence is PARTIAL and it is not listed as a product.
@@ -303,7 +321,7 @@ notes: 'Membership. OHD defines this class by a lithium disilicate or leucite-re
   Not used. Rodin Sculpture 2.0 is described as having zirconia and lithium disilicate fillers in the abstract of DOI:10.3390/polym16131838 and as a zirconia-infused resin in its methods; its results are not recorded here, because its filler would also fit resin matrix zirconia silica ceramic (OHD:0001050). The leucite paper suggests anterior or provisional restorations as possible uses; that is a suggestion, not a tested use, so it is not a clinical use here. VITA Enamic, a glass ceramic network infiltrated with polymer, is not placed here (see discussion ohd-definition-glass-ceramic-filler).
 
 
-  Setting. The two setting mechanisms follow the printed and light-cured specimens of the sources; `setting_mechanisms` carries no evidence. The Rodin specimens were light-cured in a mold, not printed.
+  Setting. The two setting mechanisms follow the printed and light-cured specimens of the sources; `setting_mechanisms` carries no evidence. The Rodin specimens were shaped with a light curing unit and, as the authors note, not cured within the printer.
 
 
   Sources. All quotes cited as DOI: are checked against open-access full text from PMC and signed in reference_excerpts/. DOI:10.3390/polym16131838, DOI:10.3390/polym18212748 and DOI:10.1055/s-0045-1813750 are CC BY 4.0. DOI:10.1186/s13326-026-00352-x, the OHD paper, is CC BY-NC-ND 4.0, and only its definition is quoted.'
@@ -321,7 +339,7 @@ discussions:
     attaches_to:
       - clinical_performance
       - regulatory_status
-    prompt: 'Is any lithium disilicate- or leucite-filled resin cleared by FDA, and has one been followed clinically? No clinical study was found, and openFDA showed no clearance for Rodin Sculpture 1.0 (searched by name and by applicant). Also not sourced yet: wear, adverse effects, a measured filler content for Rodin Sculpture 1.0 with its basis (wt% or vol%), and its matrix monomers.'
+    prompt: 'Is any lithium disilicate- or leucite-filled resin cleared by FDA, and has one been followed clinically? No clinical study was found, and openFDA showed no clearance under the name Rodin Sculpture. Pac-Dent''s K210412, Pac-Dent Ceramic Nanohybrid Resin (EBF, 2021), may be this product, since Rodin Sculpture 1.0''s full name ends in Ceramic Nanohybrid, but neither openFDA nor the clearance letter names Rodin Sculpture or its filler. Confirm the link, for instance from the device listing or labeling, before attaching K210412 to the product. Also not sourced yet: wear, adverse effects, a measured filler content for Rodin Sculpture 1.0 with its basis (wt% or vol%), and the monomers of the methyl methacrylate resin its materials table lists.'
     rationale: The record rests on three in vitro studies, two of them on specimens that were not made as a clinical restoration would be.
   - discussion_id: porous-lithium-disilicate-filled-composite-placement
     kind: CURATION_TODO
@@ -344,5 +362,5 @@ curation_history:
     llm_assisted: true
     model: claude-opus-5-5
     action: EDIT
-    description: 'Curated from the stub to PROPOSED: description with quoted evidence (the OHD definition, Rodin Sculpture 1.0, an experimental leucite-filled printed resin), additive manufacturing and light curing, six composition rows, one clinical use, five properties (bond strength, roughness after sandblasting and after hydrofluoric acid etching, biaxial flexural strength, Weibull modulus), FDA status UNKNOWN with 21 CFR 872.3690 as the likely device type, one product, and three discussions.'
+    description: 'Curated from the stub to PROPOSED: description with quoted evidence (the OHD definition, Rodin Sculpture 1.0, an experimental leucite-filled printed resin), additive manufacturing and light curing, seven composition rows, one clinical use, five properties (bond strength, roughness after sandblasting and after hydrofluoric acid etching, biaxial flexural strength, Weibull modulus), FDA status UNKNOWN with 21 CFR 872.3690 as the likely device type, one product, and three discussions.'
 updated_date: '2026-12-19'

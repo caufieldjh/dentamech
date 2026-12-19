@@ -1,76 +1,82 @@
 reference_id: DOI:10.3390/polym16131838
 title: Evaluation of Shear Bond Strengths of 3D Printed Materials for Permanent Restorations with Different Surface Treatments
-source_char_count: 19433
+source_char_count: 20249
 excerpts:
 - text: After the bonding agent treatment, Rodin 1.0 significantly increased its bond strength compared to the untreated samples (22.93 ± 6.57 and 23.16 ± 7.48 to 38.12 ± 5.89 and 35.08 ± 5.87, respectively)
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: Bonding values were recorded in MPa units.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: Each material was shaped into a disc (diameter 10 mm, thickness 2 mm) using a light curing unit
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: First, the 3D printed materials utilized were not cured within the printer, potentially impacting their inherent properties and surface homogeneity.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: In the 3D printed resin samples, the sandblasting eroded the resin matrix between the ceramic fillers, creating the observed deeper grooves.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: Rodin 1.0 exhibited increased adhesive failure with silane or zirconia primer coating, but significantly improved bond strengths with bonding agent application.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: Rodin Sculpture 1.0 Ceramic Nanohybrid (Rodin 1.0; with 50% lithium disilicate fillers)
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
+- text: Rodin Sculpture 1.0 Ceramic Nanohybrid ... Pac-Dent ... Methyl methacrylate resin, Photo initiator, Photo inhibitor, Pigment, Ceramic fillers
+  verification:
+    method: local_full_text
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: The representative surface topography of three materials after sandblasting treatment is shown in Figure 3. The Sa values were 224.73 nm, 481.12 nm, and 336.29 nm, respectively.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: This study evaluates shear bond strengths of high-filler 3D printed materials for permanent restorations with various surface treatments.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: While marketed as suitable for permanent use, variations exist in their mechanical and biological properties, particularly in terms of filler type, size, and weight percentage.
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: it is recommended to utilize bonding agent and silane primer coating for achieving optimal bond strength when cementing restorations made from 3D printing resin used in this study
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
 - text: three types of specimens (composite resin, Rodin 1.0, and Rodin 2.0) were analyzed using an optical profilometer
   verification:
     method: local_full_text
-    source_sha256: ee32f11fe3f43e957e3912b41fecf81cb4539013126427e62e812bede2d8789c
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
